@@ -101,7 +101,7 @@ Phase examples:
 - Claude/Codex agent tooling -> `levyra-codex-bootstrap`;
 - final branch/PR review -> `levyra-pr-review`;
 - release/runtime validation -> `levyra-release-check`;
-- PR description -> `levyra-humanizer`;
+- PR description -> pstack `unslop` if installed and routed, else `levyra-humanizer`;
 - requirements/roadmap -> `levyra-project-manager`;
 - cross-domain orientation -> `levyra-engineering`;
 - OpenClaw coordination -> `levyra-openclaw-orchestrator`;
@@ -109,8 +109,8 @@ Phase examples:
 
 Do not preload skill bodies. Read only routed
 `.agents/skills/<name>/SKILL.md` files for the active phase. External workflows
-in `docs/ai/MATT_POCOCK_SKILLS.md` are supplementary and opt-in; repository
-rules remain authoritative.
+in `docs/ai/MATT_POCOCK_SKILLS.md` and `docs/ai/PSTACK_INTEGRATION.md`
+remain subordinate to Levyra rules; never stack equivalent workflows.
 
 ## Product invariants
 
@@ -119,9 +119,11 @@ favorites, playlists, queues, lyrics, history, settings, localization,
 onboarding, sessions, and backups unless explicitly changed. Keep audio/song and
 native-video modes distinct. Motion artwork is decorative and must never delay
 audible playback. Keep playback, MediaSession, notification, Android Auto,
-queue, and background service synchronized. Do not add account login, cookies,
-private tokens, telemetry, or tracking unless explicitly requested. Android and
-Desktop versions/releases remain independent.
+queue, and background service synchronized. Do not add telemetry or tracking
+unless explicitly requested. Deliver every new APK feature and user-facing
+change on Windows and Linux in the same PR. Record platform limitations in the PR.
+All three use `levyraVersionName` in root `gradle.properties`. A verified new APK
+release receives Windows and Linux downloads built from the same commit.
 Android UI follows Levyra's Material 3 Expressive design direction, not generic templates.
 For Kotlin and Android UI work, consult the upstream `kotlin-footguns` and `material-3`
 skills in focused phases per `docs/ai/UPSTREAM_ANDROID_SKILLS.md`; keep the two-skill cap.
@@ -186,8 +188,8 @@ explicit owner authorization for that action and scope.
 
 When PR publication is authorized, use a dedicated branch and draft PR by
 default, preserve the complete `.github/pull_request_template.md`, keep
-validation claims truthful, and apply `levyra-humanizer` only in the PR-writing
-phase without changing facts.
+validation claims truthful, and use just one prose pass: installed pstack
+`unslop` when routed, else `levyra-humanizer`; do not change facts.
 
 ## Delivery contract
 

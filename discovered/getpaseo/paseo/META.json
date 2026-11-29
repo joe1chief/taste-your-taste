@@ -1,0 +1,25 @@
+{
+  "stars": 26190,
+  "language": "TypeScript",
+  "description": "Orchestrate multiple coding agents from desktop and mobile",
+  "url": "https://github.com/getpaseo/paseo",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
+    "Supported agents: Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity, and Muse Code.",
+    "This is an npm workspace monorepo:",
+    "`packages/server` — Daemon: agent lifecycle, WebSocket API, MCP server"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~6357 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+    "CLAUDE.md": "e08e1afb61e781726c88225ca672be7a807dafb1"
+  },
+  "discovered_at": "2026-11-29T09:38:28.407037+00:00",
+  "repo": "getpaseo/paseo"
+}

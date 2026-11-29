@@ -1,0 +1,26 @@
+{
+  "stars": 51880,
+  "language": "TypeScript",
+  "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
+  "url": "https://github.com/moeru-ai/airi",
+  "archetype": "Engineering Craft",
+  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "highlights": [
+    "Project AIRI Agent Guide",
+    "This file gives the core rules for all work in the `moeru-ai/airi` monorepo. Skills and nested `AGENTS.md` files give the rules for specific tasks. Before you start a task, find it",
+    "All apps use Vue 3, Vite, TypeScript, Pinia, VueUse, UnoCSS, Vitest, and ESLint.",
+    "| Path | Content |"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~5005 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "701bfc7e419d3ce9ce3443489224ccfa5f946aaf",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    ".github/copilot-instructions.md": "2f6f1262c629aa5c6f7e4bc94b158c518f8005f0"
+  },
+  "discovered_at": "2026-11-29T09:38:51.370653+00:00",
+  "repo": "moeru-ai/airi"
+}

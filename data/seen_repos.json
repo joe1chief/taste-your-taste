@@ -3404,7 +3404,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "b463a6948aadac4754127b75669ca5c80d736550",
+      "AGENTS.md": "da7df47c6e1a033ef45a057bb42eba955dbad0a8",
       "CLAUDE.md": "1ca3ded48e8881470d41a9668c4d0b9f875b9143"
     },
     "source": "popular_stars",
@@ -3413,7 +3413,17 @@
     "discovered_at": "2026-10-23T06:42:51.023495+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/156",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "b463a6948aadac4754127b75669ca5c80d736550",
+        "new_sha": "da7df47c6e1a033ef45a057bb42eba955dbad0a8",
+        "vibe_shift": "Shifted towards controlled external-tool integration with explicit precedence and anti-duplication guardrails",
+        "summary": "The author introduced a controlled integration of the external pstack toolchain, making `unslop` the preferred PR-description path when installed and routed while keeping `levyra-humanizer` as the fallback. At the same time, the external-workflow clause was tightened from a soft 'supplementary and opt-in' note into an explicit precedence rule that subordinates both Matt Pocock and pstack docs to Levyra rules and forbids stacking equivalent workflows.",
+        "timestamp": "2026-11-29T09:38:12.668428+00:00"
+      }
+    ]
   },
   "pykeio/ort": {
     "stars": 2581,
@@ -4805,7 +4815,7 @@
     ],
     "file_shas": {
       "AGENTS.md": "5b148439259097d6e3a308e801bb4f083db801a7",
-      "CLAUDE.md": "fb909c122e9c486fd168cbbff8321ae7058bb47b"
+      "CLAUDE.md": "7fe8772c6675eb84b98dbde35cce5bfaf8080857"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -4813,7 +4823,17 @@
     "discovered_at": "2026-11-05T08:42:14.794468+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/253",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "fb909c122e9c486fd168cbbff8321ae7058bb47b",
+        "new_sha": "7fe8772c6675eb84b98dbde35cce5bfaf8080857",
+        "vibe_shift": "Shifted toward tighter CI-compliance and concurrency-safety constraints, each paired with the precise mechanism and failure mode it guards against.",
+        "summary": "The author added two narrowly scoped, rationale-backed rules rather than restructuring the file: one guarding a deliberate synchronous dispatch in the semantic reset route, and one mandating DCO sign-off on every commit. Both additions follow the existing house style of stating the constraint, the mechanism behind it, and the exact failure it prevents, suggesting the author is hardening the prompt around CI gates and event-loop safety discovered through real breakage.",
+        "timestamp": "2026-11-29T09:38:16.653379+00:00"
+      }
+    ]
   },
   "github/spec-kit": {
     "stars": 147545,
@@ -7300,6 +7320,110 @@
     "vibe": "Ship through the right checks, keep public source clean, and never surprise the data.",
     "discovered_at": "2026-11-28T09:37:11.024704+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/444",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "getpaseo/paseo": {
+    "stars": 26190,
+    "language": "TypeScript",
+    "description": "Orchestrate multiple coding agents from desktop and mobile",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "CLAUDE.md": "e08e1afb61e781726c88225ca672be7a807dafb1"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-11-29T09:38:29.115264+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "moeru-ai/airi": {
+    "stars": 51880,
+    "language": "TypeScript",
+    "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
+    "files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "701bfc7e419d3ce9ce3443489224ccfa5f946aaf",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      ".github/copilot-instructions.md": "2f6f1262c629aa5c6f7e4bc94b158c518f8005f0"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+    "discovered_at": "2026-11-29T09:38:52.090341+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/446",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "Parcha-ai/agentrun": {
+    "stars": 1279,
+    "language": "JavaScript",
+    "description": "AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "76024d46dc909629a22e96723f85d4ca2056ea8b",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-11-29T09:38:57.855811+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/447",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "LodyAI/Lody": {
+    "stars": 1879,
+    "language": "TypeScript",
+    "description": "Share coding agents with your team on phone and desktop",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".agents/AGENTS.md",
+      ".agents/CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "8938f9a9db3aacf5c56ea56cc45b9af7b89c518e",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      ".agents/AGENTS.md": "8ac79faff0796841cec72332eb9484a5a7d5cb5a",
+      ".agents/CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-11-29T09:39:20.869789+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/448",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "1lck/Lithe-IDEA": {
+    "stars": 2756,
+    "language": "Go",
+    "description": "A lightweight, cross-platform IDE for the AI era, with on-demand tools and services.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "32c983ee3cb856051e83b01dac7450f12d47edd3",
+      "CLAUDE.md": "7dbce07addcdd7997451869fc365194acd76a7f2"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "discovered_at": "2026-11-29T09:39:27.927593+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/449",
     "pr_url": null,
     "status": "pending_review"
   }

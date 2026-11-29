@@ -83,26 +83,26 @@ npx taste-code badge --type tax --output taste-badge.svg
 
 Updated after each completed daily scan. Discoveries and rule changes are automated observations awaiting review; curated labels refer to project selection.
 
-**319 tracked projects** | **26 curated** | **293 pending review**
+**324 tracked projects** | **26 curated** | **298 pending review**
 
-Last completed scan: [2026-11-28 09:37:11 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/46131174437).
+Last completed scan: [2026-11-29 09:39:27 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/46248309309).
 
-Latest content activity: **2026-11-28 09:37:11 UTC**.
+Latest content activity: **2026-11-29 09:39:27 UTC**.
 
 [Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Review discoveries](https://github.com/joe1chief/taste-your-taste/issues?q=is%3Aissue+is%3Aopen+label%3Ataste-discovery)
 
 | Updated (UTC) | Project | Activity | Review status | Rules |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-29 09:39:27 | [1lck/Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/449) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/1lck/lithe-idea) |
+| 2026-11-29 09:39:20 | [LodyAI/Lody](https://github.com/LodyAI/Lody) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/448) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lodyai/lody) |
+| 2026-11-29 09:38:57 | [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/447) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/parcha-ai/agentrun) |
+| 2026-11-29 09:38:52 | [moeru-ai/airi](https://github.com/moeru-ai/airi) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/446) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/moeru-ai/airi) |
+| 2026-11-29 09:38:29 | [getpaseo/paseo](https://github.com/getpaseo/paseo) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/445) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getpaseo/paseo) |
+| 2026-11-29 09:38:16 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/253) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/auto-ontology) |
+| 2026-11-29 09:38:12 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/156) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/luc4n3x/levyra-deepsound) |
 | 2026-11-28 09:37:11 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/444) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mdiri-ai/soduwork) |
 | 2026-11-28 09:36:49 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/443) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ebony-vinyl/dsh-our-free-model) |
 | 2026-11-28 09:36:28 | [nyakang/nyaterm](https://github.com/nyakang/nyaterm) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/442) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nyakang/nyaterm) |
-| 2026-11-28 09:36:23 | [make-all/tuya-local](https://github.com/make-all/tuya-local) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/441) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/make-all/tuya-local) |
-| 2026-11-28 09:36:17 | [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/440) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/misakano7545/workbuddy2api-panel) |
-| 2026-11-28 09:36:10 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/140) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sickn33/agentic-awesome-skills) |
-| 2026-11-28 09:36:04 | [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/186) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nightly-labs/openbot) |
-| 2026-11-28 09:35:59 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | Rules updated | Curated project | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw) |
-| 2026-11-28 09:35:50 | [rails/rails](https://github.com/rails/rails) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/226) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rails/rails) |
-| 2026-11-28 09:35:46 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/3) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heygen-com/hyperframes) |
 <!-- TASTE:LATEST:END -->
 
 ---

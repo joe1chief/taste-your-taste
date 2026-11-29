@@ -1,0 +1,29 @@
+{
+  "stars": 1879,
+  "language": "TypeScript",
+  "description": "Share coding agents with your team on phone and desktop",
+  "url": "https://github.com/LodyAI/Lody",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Repository rules",
+    "`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only.",
+    "Read the ancestor and scoped `AGENTS.md` files for the paths you change, then",
+    "the Specs, `.agents/docs/` pages, module READMEs, and the notes they link."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2810 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".agents/AGENTS.md",
+    ".agents/CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "8938f9a9db3aacf5c56ea56cc45b9af7b89c518e",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+    ".agents/AGENTS.md": "8ac79faff0796841cec72332eb9484a5a7d5cb5a",
+    ".agents/CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-11-29T09:39:20.054934+00:00",
+  "repo": "LodyAI/Lody"
+}

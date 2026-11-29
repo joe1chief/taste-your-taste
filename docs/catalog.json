@@ -1,17 +1,267 @@
 {
   "schema_version": 1,
-  "source_sha256": "a3d27f65512a15eae18a4680d1064e85bb86e28df195bb29bcfcbd03a6673021",
+  "source_sha256": "7f0e05e916d277cfa14235b0dea7f13eb58c689d48a7a356757e4935cf827584",
   "last_scan": {
-    "completed_at": "2026-11-28T09:37:11Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46131174437"
+    "completed_at": "2026-11-29T09:39:27Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46248309309"
   },
-  "latest_update": "2026-11-28T09:37:11Z",
+  "latest_update": "2026-11-29T09:39:27Z",
   "counts": {
-    "total": 319,
+    "total": 324,
     "curated": 26,
-    "pending_review": 293
+    "pending_review": 298
   },
   "projects": [
+    {
+      "repo": "1lck/Lithe-IDEA",
+      "status": "pending_review",
+      "stars": 2756,
+      "language": "Go",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "\u5728\u4ed3\u5e93\u4e2d\u5f00\u59cb\u4efb\u4f55\u5de5\u4f5c\u524d\uff0c\u5148\u52a0\u8f7d\u5e76\u9075\u5faa `.agents/skills/develop-lithe/SKILL.md` \u4e2d\u7684 `develop-lithe` Skill\u3002\u5b83\u662f AI \u7f16\u7801\u548c\u9a8c\u8bc1\u89c4\u5219\u7684\u552f\u4e00\u771f\u6e90\uff0c\u4e5f\u5305\u542b Rust Core \u5fc5\u987b\u9075\u5b88\u7684\u6ce8\u91ca\u89c4\u8303\u3002",
+      "highlights": [
+        "\u5728\u4ed3\u5e93\u4e2d\u5f00\u59cb\u4efb\u4f55\u5de5\u4f5c\u524d\uff0c\u5148\u52a0\u8f7d\u5e76\u9075\u5faa `.agents/skills/develop-lithe/SKILL.md` \u4e2d\u7684 `develop-lithe` Skill\u3002\u5b83\u662f AI \u7f16\u7801\u548c\u9a8c\u8bc1\u89c4\u5219\u7684\u552f\u4e00\u771f\u6e90\uff0c\u4e5f\u5305\u542b Rust Core \u5fc5\u987b\u9075\u5b88\u7684\u6ce8\u91ca\u89c4\u8303\u3002",
+        "\u5982\u679c\u4efb\u52a1\u4f1a\u521b\u5efa\u3001\u8fc1\u79fb\u3001\u66f4\u65b0\u3001\u5f52\u6863\u6216\u5ba1\u67e5 Agent \u7b14\u8bb0\uff0c\u6216\u8005\u4f1a\u628a\u67b6\u6784\u51b3\u7b56\u5185\u5bb9\u4ece `docs/` \u79fb\u51fa\uff0c\u5f00\u59cb\u524d\u8fd8\u8981\u52a0\u8f7d `.agents/skills/agent-notes/SKILL.md`\u3002Agent \u7b14\u8bb0\u662f\u67b6\u6784\u51b3\u7b56\u548c\u5de5\u7a0b\u53d6\u820d\u7684\u4e2d\u6587\u771f\u6e90\u3002",
+        "\u5982\u679c\u4efb\u52a1\u4f1a\u521b\u5efa\u3001\u4fee\u6539\u6216\u5ba1\u67e5\u6d4b\u8bd5\u4ee3\u7801\u3001\u6d4b\u8bd5\u57fa\u7840\u8bbe\u65bd\uff0c\u5f00\u59cb\u524d\u8fd8\u8981\u52a0\u8f7d `.agents/skills/write-stable-tests/SKILL.md`\u3002\u8be5 Skill \u89c4\u5b9a macOS \u548c Windows \u6d4b\u8bd5\u5fc5\u987b\u9075\u5b88\u7684\u6709\u754c\u7b49\u5f85\u3001\u786e\u5b9a\u6027\u65f6\u95f4\u3001\u8d44\u6e90\u6e05\u7406\u548c\u5355\u6d4b\u8bd5\u8ba1\u65f6\u89c4\u5219\u3002"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/1lck/lithe-idea/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/1lck/lithe-idea/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/1lck/lithe-idea/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/1lck/lithe-idea/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/1lck/Lithe-IDEA",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/1lck/lithe-idea",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/449",
+      "discovered_at": "2026-11-29T09:39:27Z",
+      "updated_at": "2026-11-29T09:39:27Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "LodyAI/Lody",
+      "status": "pending_review",
+      "stars": 1879,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, .agents/AGENTS.md, .agents/CLAUDE.md",
+      "highlight": "Repository rules",
+      "highlights": [
+        "Repository rules",
+        "`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only.",
+        "Read the ancestor and scoped `AGENTS.md` files for the paths you change, then"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".agents/AGENTS.md",
+          "path": "discovered/lodyai/lody/.agents/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/.agents/AGENTS.md"
+        },
+        {
+          "name": ".agents/CLAUDE.md",
+          "path": "discovered/lodyai/lody/.agents/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/.agents/CLAUDE.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/lodyai/lody/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/lodyai/lody/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/LodyAI/Lody",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lodyai/lody",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/448",
+      "discovered_at": "2026-11-29T09:39:20Z",
+      "updated_at": "2026-11-29T09:39:20Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "Parcha-ai/agentrun",
+      "status": "pending_review",
+      "stars": 1279,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Agent instructions",
+      "highlights": [
+        "Agent instructions",
+        "Guidance for coding agents working in this repository. [CONTRIBUTING.md](CONTRIBUTING.md) is the",
+        "authority where the two differ. To add AgentRun to another project, use"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/parcha-ai/agentrun/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/parcha-ai/agentrun/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Parcha-ai/agentrun",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/parcha-ai/agentrun",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/447",
+      "discovered_at": "2026-11-29T09:38:57Z",
+      "updated_at": "2026-11-29T09:38:57Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "moeru-ai/airi",
+      "status": "pending_review",
+      "stars": 51880,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, .github/copilot-instructions.md",
+      "highlight": "Project AIRI Agent Guide",
+      "highlights": [
+        "Project AIRI Agent Guide",
+        "This file gives the core rules for all work in the `moeru-ai/airi` monorepo. Skills and nested `AGENTS.md` files give the rules for specific tasks. Before you start a task, find it",
+        "All apps use Vue 3, Vite, TypeScript, Pinia, VueUse, UnoCSS, Vitest, and ESLint."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/moeru-ai/airi/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/moeru-ai/airi/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/moeru-ai/airi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/moeru-ai/airi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/moeru-ai/airi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/moeru-ai/airi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/446",
+      "discovered_at": "2026-11-29T09:38:52Z",
+      "updated_at": "2026-11-29T09:38:52Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "getpaseo/paseo",
+      "status": "pending_review",
+      "stars": 26190,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
+      "highlights": [
+        "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
+        "Supported agents: Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity, and Muse Code.",
+        "This is an npm workspace monorepo:"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/getpaseo/paseo/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/getpaseo/paseo/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/getpaseo/paseo",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getpaseo/paseo",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
+      "discovered_at": "2026-11-29T09:38:29Z",
+      "updated_at": "2026-11-29T09:38:29Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "NVIDIA/auto-ontology",
+      "status": "pending_review",
+      "stars": 5982,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
+      "highlights": [
+        "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
+        "All rights reserved.",
+        "SPDX-License-Identifier: Apache-2.0"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nvidia/auto-ontology/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/nvidia/auto-ontology/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/NVIDIA/auto-ontology",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/auto-ontology",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/253",
+      "discovered_at": "2026-11-05T08:42:14Z",
+      "updated_at": "2026-11-29T09:38:16Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "LUC4N3X/Levyra-deepsound",
+      "status": "pending_review",
+      "stars": 1146,
+      "language": "Kotlin",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Levyra Engineering Instructions",
+      "highlights": [
+        "Levyra Engineering Instructions",
+        "This is Levyra's compact always-loaded engineering contract. Keep permanent",
+        "rules here and load detailed procedures only for the current task phase."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/luc4n3x/levyra-deepsound/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/luc4n3x/levyra-deepsound/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/luc4n3x/levyra-deepsound/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/luc4n3x/levyra-deepsound/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/luc4n3x/levyra-deepsound",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/156",
+      "discovered_at": "2026-10-23T06:42:51Z",
+      "updated_at": "2026-11-29T09:38:12Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "mdiri-ai/SoduWork",
       "status": "pending_review",
@@ -4722,41 +4972,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "NVIDIA/auto-ontology",
-      "status": "pending_review",
-      "stars": 5982,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
-      "highlights": [
-        "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
-        "All rights reserved.",
-        "SPDX-License-Identifier: Apache-2.0"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nvidia/auto-ontology/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/nvidia/auto-ontology/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/NVIDIA/auto-ontology",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/auto-ontology",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/253",
-      "discovered_at": "2026-11-05T08:42:14Z",
-      "updated_at": "2026-11-05T08:42:14Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "kirodotdev/KiroCrew",
       "status": "pending_review",
       "stars": 4484,
@@ -6739,41 +6954,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/157",
       "discovered_at": "2026-10-23T06:42:59Z",
       "updated_at": "2026-10-23T06:42:59Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "LUC4N3X/Levyra-deepsound",
-      "status": "pending_review",
-      "stars": 1146,
-      "language": "Kotlin",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Levyra Engineering Instructions",
-      "highlights": [
-        "Levyra Engineering Instructions",
-        "This is Levyra's compact always-loaded engineering contract. Keep permanent",
-        "rules here and load detailed procedures only for the current task phase."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/luc4n3x/levyra-deepsound/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/luc4n3x/levyra-deepsound/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/luc4n3x/levyra-deepsound/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/luc4n3x/levyra-deepsound/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/luc4n3x/levyra-deepsound",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/156",
-      "discovered_at": "2026-10-23T06:42:51Z",
-      "updated_at": "2026-10-23T06:42:51Z",
       "latest_change": "New discovery"
     },
     {

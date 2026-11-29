@@ -1,0 +1,24 @@
+{
+  "stars": 1279,
+  "language": "JavaScript",
+  "description": "AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.",
+  "url": "https://github.com/Parcha-ai/agentrun",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Agent instructions",
+    "Guidance for coding agents working in this repository. [CONTRIBUTING.md](CONTRIBUTING.md) is the",
+    "authority where the two differ. To add AgentRun to another project, use",
+    "[docs/agent-instructions.md](docs/agent-instructions.md) instead."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3309 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "76024d46dc909629a22e96723f85d4ca2056ea8b",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-11-29T09:38:57.234985+00:00",
+  "repo": "Parcha-ai/agentrun"
+}
