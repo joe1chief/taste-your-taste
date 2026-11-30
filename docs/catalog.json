@@ -1,17 +1,247 @@
 {
   "schema_version": 1,
-  "source_sha256": "7f0e05e916d277cfa14235b0dea7f13eb58c689d48a7a356757e4935cf827584",
+  "source_sha256": "e1c14770650322b3677b9cd01992ad10b7f82e0ddb9640fba5cc10e1b9b47c26",
   "last_scan": {
-    "completed_at": "2026-11-29T09:39:27Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46248309309"
+    "completed_at": "2026-11-30T10:47:50Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46403120935"
   },
-  "latest_update": "2026-11-29T09:39:27Z",
+  "latest_update": "2026-11-30T10:47:50Z",
   "counts": {
-    "total": 324,
+    "total": 329,
     "curated": 26,
-    "pending_review": 298
+    "pending_review": 303
   },
   "projects": [
+    {
+      "repo": "MariaDB/server",
+      "status": "pending_review",
+      "stars": 8674,
+      "language": "C++",
+      "archetype": "Defensive Architect",
+      "vibe": "Correctness is the only gate that matters \u2014 and since no formatter runs here, the reviewer is the compiler.",
+      "file": ".github/copilot-instructions.md",
+      "highlight": "Explicit priority ladder: correctness > on-disk/protocol/replication compatibility > plausible-only performance > tests > style \u2014 with style still mandatory because no automated formatter exists.",
+      "highlights": [
+        "Explicit priority ladder: correctness > on-disk/protocol/replication compatibility > plausible-only performance > tests > style \u2014 with style still mandatory because no automated formatter exists.",
+        "Deep MariaDB-specific memory-lifetime taxonomy: MEM_ROOT vs my_malloc vs stmt_arena, mismatched alloc/free families, and the subtlety that `delete` on a MEM_ROOT `Item` is correct because `operator delete` is a no-op.",
+        "Anti-pattern named precisely: `thd->is_error()` / `thd->clear_error()` act on the whole THD, so scoped detection requires `Internal_error_handler` push/pop around exactly that operation."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/mariadb/server/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mariadb/server/.github/copilot-instructions.md"
+        }
+      ],
+      "source_url": "https://github.com/MariaDB/server",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mariadb/server",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/454",
+      "discovered_at": "2026-11-30T10:47:50Z",
+      "updated_at": "2026-11-30T10:47:50Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "langfuse/langfuse",
+      "status": "pending_review",
+      "stars": 38004,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md, .agents/AGENTS.md",
+      "highlight": "Agent Guidelines for Langfuse",
+      "highlights": [
+        "Agent Guidelines for Langfuse",
+        "Langfuse is an open source LLM engineering platform for developing, monitoring,",
+        "evaluating, and debugging AI applications."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".agents/AGENTS.md",
+          "path": "discovered/langfuse/langfuse/.agents/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langfuse/langfuse/.agents/AGENTS.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/langfuse/langfuse/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langfuse/langfuse/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/langfuse/langfuse",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langfuse/langfuse",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/453",
+      "discovered_at": "2026-11-30T10:47:46Z",
+      "updated_at": "2026-11-30T10:47:46Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "microsoft/playwright-java",
+      "status": "pending_review",
+      "stars": 1574,
+      "language": "Java",
+      "archetype": "Defensive Architect",
+      "vibe": "Port upstream statement by statement, never touch generated code, and never push without permission.",
+      "file": "AGENTS.md",
+      "highlight": "Line-by-line fidelity to the JavaScript client: read the corresponding JS file first and translate it statement by statement, so the Java port never drifts from upstream semantics.",
+      "highlights": [
+        "Line-by-line fidelity to the JavaScript client: read the corresponding JS file first and translate it statement by statement, so the Java port never drifts from upstream semantics.",
+        "Hard boundary around generated code: every interface and options class is produced by scripts/generate_api.sh from upstream docs, and editing one is reverted on the next roll \u2014 a missing method is an upstream docs change, not a local patch.",
+        "Bug triage protocol: if the same calls fail in a Node.js test upstream, the fix belongs in microsoft/playwright; only when Node.js passes is the bug in the Java client."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/microsoft/playwright-java/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/microsoft/playwright-java/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/microsoft/playwright-java",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/microsoft/playwright-java",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/452",
+      "discovered_at": "2026-11-30T10:47:23Z",
+      "updated_at": "2026-11-30T10:47:23Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "simplexai-labs/linger",
+      "status": "pending_review",
+      "stars": 5502,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/AGENTS.md",
+      "highlight": "Linger: Human and Agent collaboration centered on Rooms",
+      "highlights": [
+        "Linger: Human and Agent collaboration centered on Rooms",
+        "This monorepo uses React/Vite for Web, Go for TeamHub and the Local Computer",
+        "Daemon, and TypeScript for the Agent Service, Document Runtime, LLM Wiki,"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/simplexai-labs/linger/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/simplexai-labs/linger/AGENTS.md"
+        },
+        {
+          "name": "skills/AGENTS.md",
+          "path": "discovered/simplexai-labs/linger/skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/simplexai-labs/linger/skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/simplexai-labs/linger",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/simplexai-labs/linger",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/451",
+      "discovered_at": "2026-11-30T10:47:16Z",
+      "updated_at": "2026-11-30T10:47:16Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "anomalyco/opencode-rune",
+      "status": "pending_review",
+      "stars": 1686,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "OpenCode (Rune) (`opencode-rune`)",
+      "highlights": [
+        "OpenCode (Rune) (`opencode-rune`)",
+        "`anomalyco/opencode-rune` houses OpenCode (Rune) (`apps/desktop`, `apps/web`, `apps/installer`) and the shared Rust crates (`crates/*`) that any Rune app can embed by git dependenc",
+        "Layout (Progressive Disclosure)"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/opencode-rune/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode-rune/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/opencode-rune",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode-rune",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/450",
+      "discovered_at": "2026-11-30T10:47:10Z",
+      "updated_at": "2026-11-30T10:47:10Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "career-ops-hq/career-ops",
+      "status": "pending_review",
+      "stars": 82870,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "career-ops: open-source AI job search agent",
+      "highlights": [
+        "career-ops: open-source AI job search agent",
+        "Built and used by [santifer](https://santifer.io) for his own job search: 740 listings evaluated, 68 applied, 12 interviews, 1 offer, a Head of Applied AI role. The archetypes, scoring, and negotiation scripts reflect that search; his portfolio is also open source: [cv-santiago](https://github.com/santifer/cv-santiago).",
+        "It works out of the box, but it's designed to be made yours.** You (AI Agent) can edit the user's files: they say \"change the archetypes to data engineering roles\" and you do it. That's the whole point."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/career-ops-hq/career-ops/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/career-ops-hq/career-ops/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/career-ops-hq/career-ops",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
+      "discovered_at": "2026-11-16T08:45:58Z",
+      "updated_at": "2026-11-30T10:47:05Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "twentyhq/twenty",
+      "status": "pending_review",
+      "stars": 59367,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "CLAUDE.md",
+      "highlights": [
+        "CLAUDE.md",
+        "Twenty is an open-source CRM \u2014 an Nx / Yarn 4 monorepo. Main packages: `twenty-front` (React 18, Jotai, Linaria, Vite), `twenty-server` (NestJS, TypeORM, PostgreSQL, Redis, GraphQL), `twenty-shared` (isomorphic types/utils), `twenty-ui`, `twenty-sdk` (application SDK + CLI), `twenty-e2e-testing` (Playwright).",
+        "Match the surrounding code \u2014 the adjacent files in the directory you are editing beat any written rule, including for file naming, which varies by area."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/twentyhq/twenty/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/twentyhq/twenty/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/twentyhq/twenty/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/twentyhq/twenty/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/twentyhq/twenty",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twentyhq/twenty",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/149",
+      "discovered_at": "2026-10-22T06:48:57Z",
+      "updated_at": "2026-11-30T10:46:57Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "1lck/Lithe-IDEA",
       "status": "pending_review",
@@ -3122,41 +3352,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "career-ops-hq/career-ops",
-      "status": "pending_review",
-      "stars": 82870,
-      "language": "JavaScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "career-ops: open-source AI job search agent",
-      "highlights": [
-        "career-ops: open-source AI job search agent",
-        "Built and used by [santifer](https://santifer.io) for his own job search: 740 listings evaluated, 68 applied, 12 interviews, 1 offer, a Head of Applied AI role. The archetypes, scoring, and negotiation scripts reflect that search; his portfolio is also open source: [cv-santiago](https://github.com/santifer/cv-santiago).",
-        "It works out of the box, but it's designed to be made yours.** You (AI Agent) can edit the user's files: they say \"change the archetypes to data engineering roles\" and you do it. That's the whole point."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/career-ops-hq/career-ops/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/career-ops-hq/career-ops/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/career-ops-hq/career-ops",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
-      "discovered_at": "2026-11-16T08:45:58Z",
-      "updated_at": "2026-11-16T08:45:58Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "pollinations/pollinations",
       "status": "pending_review",
       "stars": 5302,
@@ -4189,41 +4384,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/52",
       "discovered_at": "2026-10-08T08:09:36Z",
       "updated_at": "2026-11-10T08:56:21Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "twentyhq/twenty",
-      "status": "pending_review",
-      "stars": 59367,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "CLAUDE.md",
-      "highlights": [
-        "CLAUDE.md",
-        "Twenty is an open-source CRM \u2014 an Nx / Yarn 4 monorepo. Main packages: `twenty-front` (React 18, Jotai, Linaria, Vite), `twenty-server` (NestJS, TypeORM, PostgreSQL, Redis, GraphQL), `twenty-shared` (isomorphic types/utils), `twenty-ui`, `twenty-sdk` (application SDK + CLI), `twenty-e2e-testing` (Playwright).",
-        "Match the surrounding code \u2014 the adjacent files in the directory you are editing beat any written rule, including for file naming, which varies by area."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/twentyhq/twenty/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/twentyhq/twenty/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/twentyhq/twenty/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/twentyhq/twenty/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/twentyhq/twenty",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twentyhq/twenty",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/149",
-      "discovered_at": "2026-10-22T06:48:57Z",
-      "updated_at": "2026-11-10T08:56:17Z",
       "latest_change": "Rules updated"
     },
     {

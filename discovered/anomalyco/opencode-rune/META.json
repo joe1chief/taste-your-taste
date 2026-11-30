@@ -1,0 +1,24 @@
+{
+  "stars": 1686,
+  "language": "Rust",
+  "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+  "url": "https://github.com/anomalyco/opencode-rune",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "OpenCode (Rune) (`opencode-rune`)",
+    "`anomalyco/opencode-rune` houses OpenCode (Rune) (`apps/desktop`, `apps/web`, `apps/installer`) and the shared Rust crates (`crates/*`) that any Rune app can embed by git dependenc",
+    "Layout (Progressive Disclosure)",
+    "Start at the top and go deeper only when a feature needs lower-level control. See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the complete crate inventory, dependency graph, and \"Whic"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2441 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9ca20148c1f6721d6b52af38ac87f006788e364a",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-11-30T10:47:10.129557+00:00",
+  "repo": "anomalyco/opencode-rune"
+}

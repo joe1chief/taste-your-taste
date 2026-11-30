@@ -1,0 +1,25 @@
+{
+  "stars": 5502,
+  "language": "TypeScript",
+  "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+  "url": "https://github.com/simplexai-labs/linger",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Linger: Human and Agent collaboration centered on Rooms",
+    "This monorepo uses React/Vite for Web, Go for TeamHub and the Local Computer",
+    "Daemon, and TypeScript for the Agent Service, Document Runtime, LLM Wiki,",
+    "Memory, and Voice services."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3022 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "skills/AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "84772433e4f541aa05c3d452cf9b30e112e3fe0f",
+    "skills/AGENTS.md": "d20ea469f0d62d7816d076a167ac1a721c9d1ca6"
+  },
+  "discovered_at": "2026-11-30T10:47:16.253256+00:00",
+  "repo": "simplexai-labs/linger"
+}

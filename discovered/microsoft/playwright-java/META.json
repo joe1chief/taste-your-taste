@@ -1,0 +1,25 @@
+{
+  "stars": 1574,
+  "language": "Java",
+  "description": "Java version of the Playwright testing and automation library",
+  "url": "https://github.com/microsoft/playwright-java",
+  "archetype": "Defensive Architect",
+  "vibe": "Port upstream statement by statement, never touch generated code, and never push without permission.",
+  "highlights": [
+    "Line-by-line fidelity to the JavaScript client: read the corresponding JS file first and translate it statement by statement, so the Java port never drifts from upstream semantics.",
+    "Hard boundary around generated code: every interface and options class is produced by scripts/generate_api.sh from upstream docs, and editing one is reverted on the next roll — a missing method is an upstream docs change, not a local patch.",
+    "Bug triage protocol: if the same calls fail in a Node.js test upstream, the fix belongs in microsoft/playwright; only when Node.js passes is the bug in the Java client.",
+    "Irreversible-action guardrails: never amend commits, never git push without an explicit instruction, no Co-Authored-By agents, no 'Generated with' trailers, no test plans in PR bodies.",
+    "Silent-failure awareness: a test filter matching nothing reports 'Tests run: 0' and passes, so the count must be checked; PW_MAX_RETRIES is forbidden locally because CI owns retries.",
+    "Java 8 language ceiling enforced by CI on JDK 8 and JDK 25, with Google Java Style, two-space indent, and no comments."
+  ],
+  "assessment": "This file is unusually effective because it encodes the repo's actual failure modes rather than generic advice: a port drifts, generated files get hand-edited, and agents rewrite history or push unasked. By naming the exact upstream paths, the driver build pipeline, and the triage rule for where a bug lives, it removes the guesswork that usually produces plausible-but-wrong patches. The tone is terse and prohibitive in the right places — the 'never' list targets irreversible or review-destroying actions, while the test and commit sections stay concrete enough to follow mechanically.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "f6930915734dbec01c8f0b80ce486f4fdea9a6b6"
+  },
+  "discovered_at": "2026-11-30T10:47:22.460844+00:00",
+  "repo": "microsoft/playwright-java"
+}

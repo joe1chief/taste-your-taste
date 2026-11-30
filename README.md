@@ -83,26 +83,26 @@ npx taste-code badge --type tax --output taste-badge.svg
 
 Updated after each completed daily scan. Discoveries and rule changes are automated observations awaiting review; curated labels refer to project selection.
 
-**324 tracked projects** | **26 curated** | **298 pending review**
+**329 tracked projects** | **26 curated** | **303 pending review**
 
-Last completed scan: [2026-11-29 09:39:27 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/46248309309).
+Last completed scan: [2026-11-30 10:47:50 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/46403120935).
 
-Latest content activity: **2026-11-29 09:39:27 UTC**.
+Latest content activity: **2026-11-30 10:47:50 UTC**.
 
 [Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Review discoveries](https://github.com/joe1chief/taste-your-taste/issues?q=is%3Aissue+is%3Aopen+label%3Ataste-discovery)
 
 | Updated (UTC) | Project | Activity | Review status | Rules |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 10:47:50 | [MariaDB/server](https://github.com/MariaDB/server) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/454) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mariadb/server) |
+| 2026-11-30 10:47:46 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/453) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langfuse/langfuse) |
+| 2026-11-30 10:47:23 | [microsoft/playwright-java](https://github.com/microsoft/playwright-java) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/452) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/microsoft/playwright-java) |
+| 2026-11-30 10:47:16 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/451) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/simplexai-labs/linger) |
+| 2026-11-30 10:47:10 | [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/450) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode-rune) |
+| 2026-11-30 10:47:05 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/342) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops) |
+| 2026-11-30 10:46:57 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/149) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twentyhq/twenty) |
 | 2026-11-29 09:39:27 | [1lck/Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/449) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/1lck/lithe-idea) |
 | 2026-11-29 09:39:20 | [LodyAI/Lody](https://github.com/LodyAI/Lody) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/448) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lodyai/lody) |
 | 2026-11-29 09:38:57 | [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/447) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/parcha-ai/agentrun) |
-| 2026-11-29 09:38:52 | [moeru-ai/airi](https://github.com/moeru-ai/airi) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/446) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/moeru-ai/airi) |
-| 2026-11-29 09:38:29 | [getpaseo/paseo](https://github.com/getpaseo/paseo) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/445) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getpaseo/paseo) |
-| 2026-11-29 09:38:16 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/253) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/auto-ontology) |
-| 2026-11-29 09:38:12 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/156) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/luc4n3x/levyra-deepsound) |
-| 2026-11-28 09:37:11 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/444) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mdiri-ai/soduwork) |
-| 2026-11-28 09:36:49 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/443) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ebony-vinyl/dsh-our-free-model) |
-| 2026-11-28 09:36:28 | [nyakang/nyaterm](https://github.com/nyakang/nyaterm) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/442) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nyakang/nyaterm) |
 <!-- TASTE:LATEST:END -->
 
 ---

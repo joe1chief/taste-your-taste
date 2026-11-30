@@ -1,0 +1,24 @@
+{
+  "stars": 8674,
+  "language": "C++",
+  "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
+  "url": "https://github.com/MariaDB/server",
+  "archetype": "Defensive Architect",
+  "vibe": "Correctness is the only gate that matters — and since no formatter runs here, the reviewer is the compiler.",
+  "highlights": [
+    "Explicit priority ladder: correctness > on-disk/protocol/replication compatibility > plausible-only performance > tests > style — with style still mandatory because no automated formatter exists.",
+    "Deep MariaDB-specific memory-lifetime taxonomy: MEM_ROOT vs my_malloc vs stmt_arena, mismatched alloc/free families, and the subtlety that `delete` on a MEM_ROOT `Item` is correct because `operator delete` is a no-op.",
+    "Anti-pattern named precisely: `thd->is_error()` / `thd->clear_error()` act on the whole THD, so scoped detection requires `Internal_error_handler` push/pop around exactly that operation.",
+    "Test adequacy over test presence: a `.test` must fail without the fix, every new branch needs both sides covered, and a `.result`-only change is treated as a red flag that may silently bless a regression or gut an EXPLAIN.",
+    "Performance review is calibrated, not cargo-culted: flag O(N²) only when N is unbounded, and explicitly do NOT flag bounded O(N²) where a heavier structure would be slower and less readable."
+  ],
+  "assessment": "This is a rare review charter that encodes institutional knowledge rather than generic advice — the MEM_ROOT/stmt_arena lifetime rules, the `null_value`-only-valid-after-evaluation trap, and the scoped error-handler guidance are exactly the bugs that plague a 25-year-old C++ fork. The performance section shows real taste by refusing speculative micro-optimization while still demanding critical-section shrinkage and hot-loop hygiene. The 'Do NOT' block (no STL suggestions, no restating the diff, no asserting about code outside the diff) is a strong anti-slop firewall that keeps reviews high-signal.",
+  "files": [
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    ".github/copilot-instructions.md": "7ff4817feac8ca9e7c0d45e9dfd5f05cd4f0b595"
+  },
+  "discovered_at": "2026-11-30T10:47:50.263329+00:00",
+  "repo": "MariaDB/server"
+}

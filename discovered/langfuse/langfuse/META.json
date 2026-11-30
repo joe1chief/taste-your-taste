@@ -1,0 +1,25 @@
+{
+  "stars": 38004,
+  "language": "TypeScript",
+  "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+  "url": "https://github.com/langfuse/langfuse",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "Agent Guidelines for Langfuse",
+    "Langfuse is an open source LLM engineering platform for developing, monitoring,",
+    "evaluating, and debugging AI applications.",
+    "Outside contributions use the code and `CONTRIBUTING.md`. For maintainer work, consult linked issues or the handbook when relevant to the task; tracker access is optional for ordin"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4357 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    ".agents/AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "41280d2fa808081dc9c5bd47c047fe1ea62e6aae",
+    ".agents/AGENTS.md": "e3b6dd05724e325eff5b618bea81a238b4089bed"
+  },
+  "discovered_at": "2026-11-30T10:47:45.951070+00:00",
+  "repo": "langfuse/langfuse"
+}

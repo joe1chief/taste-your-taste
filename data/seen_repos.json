@@ -3263,7 +3263,7 @@
     ],
     "file_shas": {
       "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
-      "CLAUDE.md": "a0326ce72fd474938a153527e42ac809cb739a91"
+      "CLAUDE.md": "bd7c18b90461806e78a834c5c5f4dccbdc1af3b0"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -3288,6 +3288,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated CLAUDE.md instructions.",
         "timestamp": "2026-11-10T08:56:17.963744+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "a0326ce72fd474938a153527e42ac809cb739a91",
+        "new_sha": "bd7c18b90461806e78a834c5c5f4dccbdc1af3b0",
+        "vibe_shift": "No shift — the prompt is unchanged.",
+        "summary": "The two versions are identical; no rules, commands, or gotchas were added, removed, or reworded. The author made no detectable prompt engineering changes in this revision, so the file's constraints and taste signals remain exactly as before.",
+        "timestamp": "2026-11-30T10:46:57.896749+00:00"
       }
     ]
   },
@@ -6164,8 +6172,10 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "2dfb9ee6748ad3ce627234a85488cea3f5aa0fd2",
-      "CLAUDE.md": "3959513407423e88db72a74fe398c9ff237e67e9"
+      "AGENTS.md": "f1f567f349da27b9db3933ebb4fd8a0c364ea2a0",
+      "CLAUDE.md": "3959513407423e88db72a74fe398c9ff237e67e9",
+      "GEMINI.md": "d86436b3b9826d21539ad4212b46f3be23fb4707",
+      ".github/copilot-instructions.md": "c15e223256bd94cdbfa0ee39b80d2bc12c875059"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -6173,7 +6183,17 @@
     "discovered_at": "2026-11-16T08:45:58.829995+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "2dfb9ee6748ad3ce627234a85488cea3f5aa0fd2",
+        "new_sha": "f1f567f349da27b9db3933ebb4fd8a0c364ea2a0",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 93 added and 442 removed non-empty lines (net -434 lines, -18603 est. tokens).",
+        "timestamp": "2026-11-30T10:47:05.445686+00:00"
+      }
+    ]
   },
   "getarcaneapp/arcane": {
     "stars": 8995,
@@ -7424,6 +7444,101 @@
     "vibe": "Clean and practical instructions tailored for real-world development.",
     "discovered_at": "2026-11-29T09:39:27.927593+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/449",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "anomalyco/opencode-rune": {
+    "stars": 1686,
+    "language": "Rust",
+    "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9ca20148c1f6721d6b52af38ac87f006788e364a",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-11-30T10:47:10.854178+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/450",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "simplexai-labs/linger": {
+    "stars": 5502,
+    "language": "TypeScript",
+    "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+    "files": [
+      "AGENTS.md",
+      "skills/AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "84772433e4f541aa05c3d452cf9b30e112e3fe0f",
+      "skills/AGENTS.md": "d20ea469f0d62d7816d076a167ac1a721c9d1ca6"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-11-30T10:47:16.956409+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/451",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "microsoft/playwright-java": {
+    "stars": 1574,
+    "language": "Java",
+    "description": "Java version of the Playwright testing and automation library",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "f6930915734dbec01c8f0b80ce486f4fdea9a6b6"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Port upstream statement by statement, never touch generated code, and never push without permission.",
+    "discovered_at": "2026-11-30T10:47:23.105982+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/452",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "langfuse/langfuse": {
+    "stars": 38004,
+    "language": "TypeScript",
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+    "files": [
+      "AGENTS.md",
+      ".agents/AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "41280d2fa808081dc9c5bd47c047fe1ea62e6aae",
+      ".agents/AGENTS.md": "e3b6dd05724e325eff5b618bea81a238b4089bed"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-11-30T10:47:46.775757+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/453",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "MariaDB/server": {
+    "stars": 8674,
+    "language": "C++",
+    "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
+    "files": [
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      ".github/copilot-instructions.md": "7ff4817feac8ca9e7c0d45e9dfd5f05cd4f0b595"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Correctness is the only gate that matters — and since no formatter runs here, the reviewer is the compiler.",
+    "discovered_at": "2026-11-30T10:47:50.840168+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/454",
     "pr_url": null,
     "status": "pending_review"
   }
