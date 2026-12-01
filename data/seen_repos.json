@@ -6222,7 +6222,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "0d39e31d526a7649a7e81ad21344719468d25c36",
+      "AGENTS.md": "08fee2a439c6c32ba144ec3e000fa9ffcac8cd7d",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
       ".github/copilot-instructions.md": "4f34898ff22c32c541cc1b4d929a83fe439d2f0e"
     },
@@ -6257,6 +6257,14 @@
         "vibe_shift": "No shift detected; the prompt remains anchored on slash-command-first UX, cross-harness portability, and strict changelog/version lockstep discipline.",
         "summary": "The two versions are byte-for-byte identical in the provided content, including the same truncation point mid-sentence in the release section. No rules, structure entries, commands, or constraints were added, removed, or reworded. The author's prompt engineering taste and constraint set appear unchanged between these snapshots.",
         "timestamp": "2026-11-27T10:17:34.268248+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "0d39e31d526a7649a7e81ad21344719468d25c36",
+        "new_sha": "08fee2a439c6c32ba144ec3e000fa9ffcac8cd7d",
+        "vibe_shift": "No shift — the prompt remains unchanged, preserving the same host-agnostic, slash-command-first, changelog-disciplined stance.",
+        "summary": "The two versions are byte-for-byte identical in the provided content, with no added, removed, or reworded rules. No detectable evolution in prompt engineering taste or constraints occurred between them. The file remains a stable, host-agnostic Agent Skills orientation document with the same structure, commands, and changelog discipline.",
+        "timestamp": "2026-12-01T18:17:36.479148+00:00"
       }
     ]
   },
@@ -7539,6 +7547,104 @@
     "vibe": "Correctness is the only gate that matters — and since no formatter runs here, the reviewer is the compiler.",
     "discovered_at": "2026-11-30T10:47:50.840168+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/454",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "apache/datafusion": {
+    "stars": 9714,
+    "language": "Rust",
+    "description": "Apache DataFusion SQL Query Engine",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "b9840908c5bc5ea28a700e1398cbf1e0d0436703",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Ship only what the title says, prove it with tests and benchmarks, and keep the public surface small.",
+    "discovered_at": "2026-12-01T18:18:03.807029+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/455",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "MetrolistGroup/Metrolist": {
+    "stars": 15515,
+    "language": "Kotlin",
+    "description": "Material Design YouTube Music client for Android, iOS and desktop",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "858ea2d3a9794d0fe7942fc401536262941eb318",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-01T18:18:09.412867+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/456",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "can1357/oh-my-pi": {
+    "stars": 40291,
+    "language": "TypeScript",
+    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "328aeb9955c6575bf091fcecb5f29a283f4abcf5"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "There is exactly one sanctioned way to do everything — if you're writing a new helper, you've already lost.",
+    "discovered_at": "2026-12-01T18:18:14.173006+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/457",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "super-productivity/super-productivity": {
+    "stars": 24257,
+    "language": "TypeScript",
+    "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "26be7f7eca5690afd5dd78f33950aaede56d4468",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-01T18:18:36.441220+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/458",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "NVIDIA-NeMo/Megatron-Bridge": {
+    "stars": 1013,
+    "language": "Python",
+    "description": "Training library for Megatron-based models with bidirectional Hugging Face conversion capability",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "049ac1987c50bb1f7b858315f933d57bf9d0e7cd",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-01T18:18:43.720250+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/459",
     "pr_url": null,
     "status": "pending_review"
   }

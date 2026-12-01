@@ -1,17 +1,217 @@
 {
   "schema_version": 1,
-  "source_sha256": "e1c14770650322b3677b9cd01992ad10b7f82e0ddb9640fba5cc10e1b9b47c26",
+  "source_sha256": "8a4e7b6633158ede41acac8949409cbfb4b2e88f3342ca59eb1f31b01fca9e26",
   "last_scan": {
-    "completed_at": "2026-11-30T10:47:50Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46403120935"
+    "completed_at": "2026-12-01T18:18:43Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46712932636"
   },
-  "latest_update": "2026-11-30T10:47:50Z",
+  "latest_update": "2026-12-01T18:18:43Z",
   "counts": {
-    "total": 329,
+    "total": 334,
     "curated": 26,
-    "pending_review": 303
+    "pending_review": 308
   },
   "projects": [
+    {
+      "repo": "NVIDIA-NeMo/Megatron-Bridge",
+      "status": "pending_review",
+      "stars": 1013,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md \u2014 Megatron Bridge",
+      "highlights": [
+        "AGENTS.md \u2014 Megatron Bridge",
+        "> Project: PyTorch-native bridge between Hugging Face and Megatron-Core.",
+        "> Bidirectional checkpoint conversion, pretraining, SFT, and LoRA recipes"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/megatron-bridge",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/459",
+      "discovered_at": "2026-12-01T18:18:43Z",
+      "updated_at": "2026-12-01T18:18:43Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "super-productivity/super-productivity",
+      "status": "pending_review",
+      "stars": 24257,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Guidance for AI agents working in this repository. Super Productivity is a todo and time-tracking app on Angular + Electron + Capacitor.",
+      "highlights": [
+        "Guidance for AI agents working in this repository. Super Productivity is a todo and time-tracking app on Angular + Electron + Capacitor.",
+        "Start with the [repository content map](docs/repository-map.md) (task keywords, code entry points, focused tests) and follow only the relevant links. Layer boundaries: [app map](sr",
+        "Read by section, not whole: the long sync docs open with a Sections index and `ARCHITECTURE-DECISIONS.md` with a Decisions index; for any long doc, `rg -n '^#{1,3} ' <file>` gives "
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/super-productivity/super-productivity/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/super-productivity/super-productivity/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/super-productivity/super-productivity/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/super-productivity/super-productivity/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/super-productivity/super-productivity",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/super-productivity/super-productivity",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/458",
+      "discovered_at": "2026-12-01T18:18:36Z",
+      "updated_at": "2026-12-01T18:18:36Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "can1357/oh-my-pi",
+      "status": "pending_review",
+      "stars": 40291,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "There is exactly one sanctioned way to do everything \u2014 if you're writing a new helper, you've already lost.",
+      "file": "AGENTS.md",
+      "highlight": "Central-utility absolutism: 'Two implementations of the same thing is a bug even when both work' \u2014 grep before you write, extend the shared helper instead of forking it",
+      "highlights": [
+        "Central-utility absolutism: 'Two implementations of the same thing is a bug even when both work' \u2014 grep before you write, extend the shared helper instead of forking it",
+        "Hard TypeScript hygiene bans: no `any`, no `ReturnType<>`, no inline/dynamic imports, ES `#private` fields over `private` keywords, `Promise.withResolvers()` over `new Promise`",
+        "Prompts are data, not code: never build prompts with template literals or concatenation \u2014 they live in static `.md` files rendered via Handlebars and imported with `with { type: \"text\" }`"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/can1357/oh-my-pi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/can1357/oh-my-pi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/can1357/oh-my-pi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/can1357/oh-my-pi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/457",
+      "discovered_at": "2026-12-01T18:18:14Z",
+      "updated_at": "2026-12-01T18:18:14Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "MetrolistGroup/Metrolist",
+      "status": "pending_review",
+      "stars": 15515,
+      "language": "Kotlin",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Metrolist is a YouTube Music client for Android, desktop and iOS.",
+      "highlights": [
+        "Metrolist is a YouTube Music client for Android, desktop and iOS.",
+        "Keep each PR to one task or issue. Include all affected callers and platforms needed to complete it.",
+        "Include necessary strings and documentation, and tests only where [Tests](#tests) allows them. Leave unrelated features, refactors, formatting, dependency updates and opportunistic"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/metrolistgroup/metrolist/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/metrolistgroup/metrolist/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/metrolistgroup/metrolist/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/metrolistgroup/metrolist/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/MetrolistGroup/Metrolist",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metrolistgroup/metrolist",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/456",
+      "discovered_at": "2026-12-01T18:18:09Z",
+      "updated_at": "2026-12-01T18:18:09Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "apache/datafusion",
+      "status": "pending_review",
+      "stars": 9714,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship only what the title says, prove it with tests and benchmarks, and keep the public surface small.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explicitly rejects fully autonomous agent contributions and requires meaningful, task-specific human supervision.",
+      "highlights": [
+        "Explicitly rejects fully autonomous agent contributions and requires meaningful, task-specific human supervision.",
+        "Mandatory pre-commit gates: cargo fmt, clippy with -D warnings, and the CI lint suite.",
+        "PRs must be single-purpose squashed commits; unrelated renames, reformatting, refactors, and drive-by fixes belong elsewhere."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/apache/datafusion/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/datafusion/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/apache/datafusion/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/datafusion/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/apache/datafusion",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/datafusion",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/455",
+      "discovered_at": "2026-12-01T18:18:03Z",
+      "updated_at": "2026-12-01T18:18:03Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "status": "pending_review",
+      "stars": 68462,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "last30days Skill",
+      "highlights": [
+        "last30days Skill",
+        "Agent Skills package for researching any topic across Reddit, X, YouTube, and web. Installable across Claude Code (most common host), Codex, Cursor, GitHub Copilot, Gemini CLI, Grok (xAI), and 50+ other [Agent Skills](https://agentskills.io) hosts. Python scripts with multi-source search aggregation.",
+        "Structure"
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/mvanhorn/last30days-skill/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mvanhorn/last30days-skill/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mvanhorn/last30days-skill",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/346",
+      "discovered_at": "2026-11-17T09:53:22Z",
+      "updated_at": "2026-12-01T18:17:36Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "MariaDB/server",
       "status": "pending_review",
@@ -946,36 +1146,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/371",
       "discovered_at": "2026-11-19T09:39:19Z",
       "updated_at": "2026-11-27T10:17:41Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "mvanhorn/last30days-skill",
-      "status": "pending_review",
-      "stars": 68462,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "last30days Skill",
-      "highlights": [
-        "last30days Skill",
-        "Agent Skills package for researching any topic across Reddit, X, YouTube, and web. Installable across Claude Code (most common host), Codex, Cursor, GitHub Copilot, Gemini CLI, Grok (xAI), and 50+ other [Agent Skills](https://agentskills.io) hosts. Python scripts with multi-source search aggregation.",
-        "Structure"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/mvanhorn/last30days-skill/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mvanhorn/last30days-skill/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/mvanhorn/last30days-skill",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mvanhorn/last30days-skill",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/346",
-      "discovered_at": "2026-11-17T09:53:22Z",
-      "updated_at": "2026-11-27T10:17:34Z",
       "latest_change": "Rules updated"
     },
     {

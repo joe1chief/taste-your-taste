@@ -1,0 +1,24 @@
+{
+  "stars": 40291,
+  "language": "TypeScript",
+  "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+  "url": "https://github.com/can1357/oh-my-pi",
+  "archetype": "Engineering Craft",
+  "vibe": "There is exactly one sanctioned way to do everything — if you're writing a new helper, you've already lost.",
+  "highlights": [
+    "Central-utility absolutism: 'Two implementations of the same thing is a bug even when both work' — grep before you write, extend the shared helper instead of forking it",
+    "Hard TypeScript hygiene bans: no `any`, no `ReturnType<>`, no inline/dynamic imports, ES `#private` fields over `private` keywords, `Promise.withResolvers()` over `new Promise`",
+    "Prompts are data, not code: never build prompts with template literals or concatenation — they live in static `.md` files rendered via Handlebars and imported with `with { type: \"text\" }`",
+    "Bun-first API table with explicit 'Use / Not' pairs, plus anti-patterns like existence-check-then-read races replaced by `isEnoent` try-catch",
+    "Human-in-the-loop GitHub protocol: never post comments, create issues, or resolve review threads without showing the exact text and getting confirmation"
+  ],
+  "assessment": "This is a rules file written by someone who has been burned: nearly every constraint carries a rationale or a linked issue number (#1011, #1027, #1150), which turns arbitrary style preferences into defensible engineering decisions. The central-utilities doctrine is the strongest idea here — it reframes duplication as a correctness bug because the canonical helpers carry hardening (timeouts, output caps, TUI sanitization) that local copies silently drop. The result is a codebase with a single obvious path for every operation, which is exactly what keeps a multi-package agent runtime navigable.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "328aeb9955c6575bf091fcecb5f29a283f4abcf5"
+  },
+  "discovered_at": "2026-12-01T18:18:13.411442+00:00",
+  "repo": "can1357/oh-my-pi"
+}

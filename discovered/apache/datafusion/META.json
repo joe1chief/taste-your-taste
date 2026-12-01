@@ -1,0 +1,26 @@
+{
+  "stars": 9714,
+  "language": "Rust",
+  "description": "Apache DataFusion SQL Query Engine",
+  "url": "https://github.com/apache/datafusion",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship only what the title says, prove it with tests and benchmarks, and keep the public surface small.",
+  "highlights": [
+    "Explicitly rejects fully autonomous agent contributions and requires meaningful, task-specific human supervision.",
+    "Mandatory pre-commit gates: cargo fmt, clippy with -D warnings, and the CI lint suite.",
+    "PRs must be single-purpose squashed commits; unrelated renames, reformatting, refactors, and drive-by fixes belong elsewhere.",
+    "Default to no comments; comment only invariants, non-obvious constraints, and why a surprising choice is correct.",
+    "Public API changes require the API health policy, private-by-default discipline, and benchmark evidence for modified code."
+  ],
+  "assessment": "This is a mature, process-heavy guardrail file that treats agent output as a supply-chain risk and code review as the real quality gate. Its comment policy and public API rules are especially sharp: they prevent documentation slop and API sprawl rather than merely enforcing formatting. The benchmark requirement ties performance-sensitive changes to evidence, which is exactly right for a query engine.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "b9840908c5bc5ea28a700e1398cbf1e0d0436703",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-01T18:18:03.123819+00:00",
+  "repo": "apache/datafusion"
+}

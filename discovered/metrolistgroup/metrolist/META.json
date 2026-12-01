@@ -1,0 +1,25 @@
+{
+  "stars": 15515,
+  "language": "Kotlin",
+  "description": "Material Design YouTube Music client for Android, iOS and desktop",
+  "url": "https://github.com/MetrolistGroup/Metrolist",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Metrolist is a YouTube Music client for Android, desktop and iOS.",
+    "Keep each PR to one task or issue. Include all affected callers and platforms needed to complete it.",
+    "Include necessary strings and documentation, and tests only where [Tests](#tests) allows them. Leave unrelated features, refactors, formatting, dependency updates and opportunistic",
+    "Agree on separate changes for independent goals before implementing them. Ask about unclear behavior; do not invent requirements."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3639 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "858ea2d3a9794d0fe7942fc401536262941eb318",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-01T18:18:08.763674+00:00",
+  "repo": "MetrolistGroup/Metrolist"
+}

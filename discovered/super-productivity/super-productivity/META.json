@@ -1,0 +1,25 @@
+{
+  "stars": 24257,
+  "language": "TypeScript",
+  "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+  "url": "https://github.com/super-productivity/super-productivity",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Guidance for AI agents working in this repository. Super Productivity is a todo and time-tracking app on Angular + Electron + Capacitor.",
+    "Start with the [repository content map](docs/repository-map.md) (task keywords, code entry points, focused tests) and follow only the relevant links. Layer boundaries: [app map](sr",
+    "Read by section, not whole: the long sync docs open with a Sections index and `ARCHITECTURE-DECISIONS.md` with a Decisions index; for any long doc, `rg -n '^#{1,3} ' <file>` gives ",
+    "Product principles"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4027 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "26be7f7eca5690afd5dd78f33950aaede56d4468",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-01T18:18:35.660170+00:00",
+  "repo": "super-productivity/super-productivity"
+}
