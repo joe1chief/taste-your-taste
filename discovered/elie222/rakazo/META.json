@@ -1,0 +1,24 @@
+{
+  "stars": 10825,
+  "language": "TypeScript",
+  "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+  "url": "https://github.com/elie222/rakazo",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "This is a public repository: assume all tracked content and diffs are public. Never commit secrets, `.env` files, private URLs, personal/customer data, or real production data; use",
+    "Rakazo is one product across web, Electron desktop, and Expo mobile; Electron hosts the web UI. Put shared behavior, contracts, API logic, and reusable UI in packages. Keep only ge",
+    "Exact, the Rust version of Rakazo, is in alpha. Focus changes on the web app (including Electron) and the React Native app built with Expo, and update Exact only when explicitly re",
+    "No hosted vendor is required to run the core product. External services (LLMs, sandboxes, memory, voice, integrations) are welcome when they meet a general need other providers cou"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~7550 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "b343bdb42bd382d8479460a7ef5fd034cf039312",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-02T23:34:48.164716+00:00",
+  "repo": "elie222/rakazo"
+}

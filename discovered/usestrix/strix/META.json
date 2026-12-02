@@ -1,0 +1,23 @@
+{
+  "stars": 78749,
+  "language": "Python",
+  "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+  "url": "https://github.com/usestrix/strix",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Strix — Agent Guide",
+    "Strix is an open-source autonomous AI pentesting tool. This file is for AI coding agents that want to use Strix (run security scans) or contribute to it.",
+    "Using Strix from an agent",
+    "Install the agent skills for step-by-step workflows:"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1921 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "b2fa4156a486bdc5c2f66d773462c7a6e676aca4"
+  },
+  "discovered_at": "2026-12-02T23:34:53.682870+00:00",
+  "repo": "usestrix/strix"
+}

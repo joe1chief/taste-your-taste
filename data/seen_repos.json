@@ -297,7 +297,7 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "9fb21d4193183787ff5d2d6e97bcfed6d24f6712"
+      "AGENTS.md": "525a1205b29219751d4bbb24c1af7a554e4ccef0"
     },
     "evolution_history": [
       {
@@ -371,6 +371,14 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 11 added and 8 removed non-empty lines (net +6 lines, +76 est. tokens).",
         "timestamp": "2026-11-28T09:35:59.789918+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9fb21d4193183787ff5d2d6e97bcfed6d24f6712",
+        "new_sha": "525a1205b29219751d4bbb24c1af7a554e4ccef0",
+        "vibe_shift": "No shift; the prompt remains focused on single-decision authority, deliberate complexity trade-offs, clear ownership boundaries, and disciplined execution.",
+        "summary": "The two versions are textually identical; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints remain unchanged across this revision.",
+        "timestamp": "2026-12-02T23:33:07.913817+00:00"
       }
     ]
   },
@@ -1390,7 +1398,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "2dd0369df69b5e0e160212512a86b1b588b80857"
+      "AGENTS.md": "c100490c76b24423cd5ec5b093d2c897b55fafae"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -1495,6 +1503,14 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 20 added and 76 removed non-empty lines (net -61 lines, -199 est. tokens).",
         "timestamp": "2026-11-26T10:12:59.342803+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "2dd0369df69b5e0e160212512a86b1b588b80857",
+        "new_sha": "c100490c76b24423cd5ec5b093d2c897b55fafae",
+        "vibe_shift": "Shifted toward protecting first-run usability and audience-appropriate communication while preserving strict technical invariants.",
+        "summary": "The prompt adds explicit product-onboarding guarantees and audience-aware communication constraints. It hardens the primary npx setup path against regressions and stale registrations while requiring human-facing setup text to be accessible to non-developers. The overall taste shifts from purely technical correctness toward protecting the first-run user experience and separating agent-facing precision from human-facing clarity.",
+        "timestamp": "2026-12-02T23:33:34.159389+00:00"
       }
     ]
   },
@@ -2805,7 +2821,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "18f9020f2b085a51dc056e5640c605fa96c2947b"
+      "AGENTS.md": "66dd0879cd3526e7c96ad40d5a3d2539f7e5521f"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -2813,7 +2829,17 @@
     "discovered_at": "2026-10-18T06:47:28.703290+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/120",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "18f9020f2b085a51dc056e5640c605fa96c2947b",
+        "new_sha": "66dd0879cd3526e7c96ad40d5a3d2539f7e5521f",
+        "vibe_shift": "Shifted toward stricter process enforcement and narrower, more auditable changes with explicit tooling guardrails",
+        "summary": "The author added two new operational sections—Live Desktop Diagnostics and Pull Requests—that encode hard-won workflow knowledge into explicit guardrails. Commit/PR title rules were tightened to forbid multi-package scopes, and PR hygiene now demands template fidelity, issue linkage, and single-purpose diffs. The style guide itself is unchanged, so the evolution is about process discipline rather than code taste.",
+        "timestamp": "2026-12-02T23:33:38.319277+00:00"
+      }
+    ]
   },
   "PHPantom-dev/phpantom_lsp": {
     "stars": 1242,
@@ -7645,6 +7671,101 @@
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-01T18:18:43.720250+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/459",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "GoogleCloudPlatform/scion": {
+    "stars": 2155,
+    "language": "Go",
+    "description": "No description provided.",
+    "files": [
+      "AGENTS.md",
+      "GEMINI.md",
+      "claude.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "3ab2f0192641ae77ba5fe23a1fc0a105e22337a3",
+      "GEMINI.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      "claude.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-02T23:34:01.743485+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/460",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "doop-design/doop": {
+    "stars": 2485,
+    "language": "TypeScript",
+    "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "9f94fcb731c84a4f47972d117da38707f810b2f9"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Keep the repo legible, the stack boring, and every TypeScript change clean-code reviewed.",
+    "discovered_at": "2026-12-02T23:34:08.977793+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/461",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "elie222/rakazo": {
+    "stars": 10825,
+    "language": "TypeScript",
+    "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "b343bdb42bd382d8479460a7ef5fd034cf039312",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-02T23:34:48.831707+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/462",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "usestrix/strix": {
+    "stars": 78749,
+    "language": "Python",
+    "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "b2fa4156a486bdc5c2f66d773462c7a6e676aca4"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-02T23:34:54.223502+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/463",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "HackTricks-wiki/hacktricks": {
+    "stars": 12883,
+    "language": "JavaScript",
+    "description": "Welcome to the page where you will find each trick/technique/whatever I have learnt in CTFs, real life apps, and reading researches and news.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "06f4225bd930eb52895779d220005f42ef503464"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-02T23:35:16.340810+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/464",
     "pr_url": null,
     "status": "pending_review"
   }

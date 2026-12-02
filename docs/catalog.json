@@ -1,17 +1,263 @@
 {
   "schema_version": 1,
-  "source_sha256": "8a4e7b6633158ede41acac8949409cbfb4b2e88f3342ca59eb1f31b01fca9e26",
+  "source_sha256": "daa8e9166099cd08ad4d3bc980278f5197cc667c71eeedce299acadb5ea59a07",
   "last_scan": {
-    "completed_at": "2026-12-01T18:18:43Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46712932636"
+    "completed_at": "2026-12-02T23:35:16Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46995552857"
   },
-  "latest_update": "2026-12-01T18:18:43Z",
+  "latest_update": "2026-12-02T23:35:16Z",
   "counts": {
-    "total": 334,
+    "total": 339,
     "curated": 26,
-    "pending_review": 308
+    "pending_review": 313
   },
   "projects": [
+    {
+      "repo": "HackTricks-wiki/hacktricks",
+      "status": "pending_review",
+      "stars": 12883,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Guidance for future agents working in this repository.",
+      "highlights": [
+        "Guidance for future agents working in this repository.",
+        "Repository Context",
+        "This is the main HackTricks mdBook repository. The related cloud book lives at:"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/hacktricks-wiki/hacktricks/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hacktricks-wiki/hacktricks/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/HackTricks-wiki/hacktricks",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hacktricks-wiki/hacktricks",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/464",
+      "discovered_at": "2026-12-02T23:35:16Z",
+      "updated_at": "2026-12-02T23:35:16Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "usestrix/strix",
+      "status": "pending_review",
+      "stars": 78749,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Strix \u2014 Agent Guide",
+      "highlights": [
+        "Strix \u2014 Agent Guide",
+        "Strix is an open-source autonomous AI pentesting tool. This file is for AI coding agents that want to use Strix (run security scans) or contribute to it.",
+        "Using Strix from an agent"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/usestrix/strix/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/usestrix/strix/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/usestrix/strix",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/usestrix/strix",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/463",
+      "discovered_at": "2026-12-02T23:34:54Z",
+      "updated_at": "2026-12-02T23:34:54Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "elie222/rakazo",
+      "status": "pending_review",
+      "stars": 10825,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "This is a public repository: assume all tracked content and diffs are public. Never commit secrets, `.env` files, private URLs, personal/customer data, or real production data; use",
+      "highlights": [
+        "This is a public repository: assume all tracked content and diffs are public. Never commit secrets, `.env` files, private URLs, personal/customer data, or real production data; use",
+        "Rakazo is one product across web, Electron desktop, and Expo mobile; Electron hosts the web UI. Put shared behavior, contracts, API logic, and reusable UI in packages. Keep only ge",
+        "Exact, the Rust version of Rakazo, is in alpha. Focus changes on the web app (including Electron) and the React Native app built with Expo, and update Exact only when explicitly re"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/elie222/rakazo/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/elie222/rakazo/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/elie222/rakazo",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elie222/rakazo",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/462",
+      "discovered_at": "2026-12-02T23:34:48Z",
+      "updated_at": "2026-12-02T23:34:48Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "doop-design/doop",
+      "status": "pending_review",
+      "stars": 2485,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Keep the repo legible, the stack boring, and every TypeScript change clean-code reviewed.",
+      "file": "CLAUDE.md",
+      "highlight": "Uses `.context/INDEX.md` as a single entry point to linked tech-stack and code-style docs instead of duplicating guidance.",
+      "highlights": [
+        "Uses `.context/INDEX.md` as a single entry point to linked tech-stack and code-style docs instead of duplicating guidance.",
+        "Mandates the `clean-code:typescript` skill for both writing and reviewing TypeScript.",
+        "Provides a zero-config local dev path with embedded Postgres while preserving a Docker self-host path."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/doop-design/doop/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/doop-design/doop/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/doop-design/doop",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/doop-design/doop",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/461",
+      "discovered_at": "2026-12-02T23:34:08Z",
+      "updated_at": "2026-12-02T23:34:08Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "GoogleCloudPlatform/scion",
+      "status": "pending_review",
+      "stars": 2155,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, GEMINI.md, claude.md",
+      "highlight": "Alpha: changing or removing behavior needs no deprecation path.",
+      "highlights": [
+        "Alpha: changing or removing behavior needs no deprecation path.",
+        "`scion` orchestrates concurrent LLM code agents in containers (Go/Cobra backend, Lit web frontend). Every agent runs through a Hub: locally the workstation server (`scion server st",
+        "| Go build, test or lint in a container; OOM, VCS-status or `fmt-check` failures | `docs-repo/agents/sandbox-go-toolchain.md` |"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/googlecloudplatform/scion/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/AGENTS.md"
+        },
+        {
+          "name": "GEMINI.md",
+          "path": "discovered/googlecloudplatform/scion/GEMINI.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/GEMINI.md"
+        },
+        {
+          "name": "claude.md",
+          "path": "discovered/googlecloudplatform/scion/claude.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/claude.md"
+        }
+      ],
+      "source_url": "https://github.com/GoogleCloudPlatform/scion",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/googlecloudplatform/scion",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/460",
+      "discovered_at": "2026-12-02T23:34:01Z",
+      "updated_at": "2026-12-02T23:34:01Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "anomalyco/opencode",
+      "status": "pending_review",
+      "stars": 215674,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Write code that reads like a well-argued essay: minimal, typed, and honest about its boundaries.",
+      "file": "AGENTS.md",
+      "highlight": "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
+      "highlights": [
+        "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
+        "No speculative complexity: before adding robustness for unlikely races or security edges, explain the concrete failure mode and get user buy-in.",
+        "Validate unknown values once at the boundary that owns them; never defensively revalidate schema-guaranteed values."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/opencode/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/opencode",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/120",
+      "discovered_at": "2026-10-18T06:47:28Z",
+      "updated_at": "2026-12-02T23:33:38Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "morluto/rea",
+      "status": "pending_review",
+      "stars": 10787,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
+      "file": "AGENTS.md",
+      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+      "highlights": [
+        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
+        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
+      ],
+      "evolution_count": 13,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/morluto/rea/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/morluto/rea",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
+      "discovered_at": "2026-10-07T07:53:49Z",
+      "updated_at": "2026-12-02T23:33:34Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "status": "curated",
+      "stars": 390800,
+      "language": "Rust / C",
+      "archetype": "Defensive Architect",
+      "vibe": "Maintainer-curated agent instructions.",
+      "file": "AGENTS.md",
+      "highlight": "Explore the source instructions and their review status.",
+      "highlights": [],
+      "evolution_count": 10,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "openclaw/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/openclaw/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openclaw/openclaw",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/openclaw",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2026-12-02T23:33:07Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "NVIDIA-NeMo/Megatron-Bridge",
       "status": "pending_review",
@@ -908,32 +1154,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "openclaw/openclaw",
-      "status": "curated",
-      "stars": 390800,
-      "language": "Rust / C",
-      "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
-      "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
-      "highlights": [],
-      "evolution_count": 9,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "openclaw/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/openclaw/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openclaw/openclaw",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/openclaw",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-11-28T09:35:59Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "rails/rails",
       "status": "pending_review",
       "stars": 58853,
@@ -1307,36 +1527,6 @@
       "discovered_at": "2026-11-26T10:13:24Z",
       "updated_at": "2026-11-26T10:13:24Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "morluto/rea",
-      "status": "pending_review",
-      "stars": 10787,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
-      "file": "AGENTS.md",
-      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-      "highlights": [
-        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
-        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
-      ],
-      "evolution_count": 12,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/morluto/rea/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/morluto/rea",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
-      "discovered_at": "2026-10-07T07:53:49Z",
-      "updated_at": "2026-11-26T10:12:59Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "nexu-io/openmotion",
@@ -7920,36 +8110,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/121",
       "discovered_at": "2026-10-18T06:47:34Z",
       "updated_at": "2026-10-18T06:47:34Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "anomalyco/opencode",
-      "status": "pending_review",
-      "stars": 215674,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Write code that reads like a well-argued essay: minimal, typed, and honest about its boundaries.",
-      "file": "AGENTS.md",
-      "highlight": "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
-      "highlights": [
-        "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
-        "No speculative complexity: before adding robustness for unlikely races or security edges, explain the concrete failure mode and get user buy-in.",
-        "Validate unknown values once at the boundary that owns them; never defensively revalidate schema-guaranteed values."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/opencode/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/opencode",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/120",
-      "discovered_at": "2026-10-18T06:47:28Z",
-      "updated_at": "2026-10-18T06:47:28Z",
       "latest_change": "New discovery"
     },
     {

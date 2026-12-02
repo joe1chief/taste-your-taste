@@ -1,0 +1,27 @@
+{
+  "stars": 2155,
+  "language": "Go",
+  "description": "No description provided.",
+  "url": "https://github.com/GoogleCloudPlatform/scion",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Alpha: changing or removing behavior needs no deprecation path.",
+    "`scion` orchestrates concurrent LLM code agents in containers (Go/Cobra backend, Lit web frontend). Every agent runs through a Hub: locally the workstation server (`scion server st",
+    "| Go build, test or lint in a container; OOM, VCS-status or `fmt-check` failures | `docs-repo/agents/sandbox-go-toolchain.md` |",
+    "| Code compiled into `./cmd/scion`: `*_unix.go`, private-file writes, path containment, lock files, new commands | `docs-repo/agents/windows-platform-seams.md` (CI enforces it) |"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3304 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "GEMINI.md",
+    "claude.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "3ab2f0192641ae77ba5fe23a1fc0a105e22337a3",
+    "GEMINI.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+    "claude.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-02T23:34:01.027284+00:00",
+  "repo": "GoogleCloudPlatform/scion"
+}

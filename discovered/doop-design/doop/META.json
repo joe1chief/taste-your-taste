@@ -1,0 +1,24 @@
+{
+  "stars": 2485,
+  "language": "TypeScript",
+  "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+  "url": "https://github.com/doop-design/doop",
+  "archetype": "Engineering Craft",
+  "vibe": "Keep the repo legible, the stack boring, and every TypeScript change clean-code reviewed.",
+  "highlights": [
+    "Uses `.context/INDEX.md` as a single entry point to linked tech-stack and code-style docs instead of duplicating guidance.",
+    "Mandates the `clean-code:typescript` skill for both writing and reviewing TypeScript.",
+    "Provides a zero-config local dev path with embedded Postgres while preserving a Docker self-host path.",
+    "Defines a clear project layout separating frontend, server, shared types, desktop shell, scripts, and tests.",
+    "Pins Node via `.node-version` and makes the test suite refuse to start on another major."
+  ],
+  "assessment": "This file is effective because it is low-ceremony but high-signal: it points to canonical context docs, enforces a concrete TypeScript quality gate, and gives exact setup, port, and layout facts. The result is a repo that stays legible as it grows across web, server, realtime, MCP, and desktop surfaces without turning the instruction file into a duplicate wiki.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "9f94fcb731c84a4f47972d117da38707f810b2f9"
+  },
+  "discovered_at": "2026-12-02T23:34:08.330240+00:00",
+  "repo": "doop-design/doop"
+}

@@ -83,26 +83,26 @@ npx taste-code badge --type tax --output taste-badge.svg
 
 Updated after each completed daily scan. Discoveries and rule changes are automated observations awaiting review; curated labels refer to project selection.
 
-**334 tracked projects** | **26 curated** | **308 pending review**
+**339 tracked projects** | **26 curated** | **313 pending review**
 
-Last completed scan: [2026-12-01 18:18:43 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/46712932636).
+Last completed scan: [2026-12-02 23:35:16 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/46995552857).
 
-Latest content activity: **2026-12-01 18:18:43 UTC**.
+Latest content activity: **2026-12-02 23:35:16 UTC**.
 
 [Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Review discoveries](https://github.com/joe1chief/taste-your-taste/issues?q=is%3Aissue+is%3Aopen+label%3Ataste-discovery)
 
 | Updated (UTC) | Project | Activity | Review status | Rules |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 23:35:16 | [HackTricks-wiki/hacktricks](https://github.com/HackTricks-wiki/hacktricks) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/464) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hacktricks-wiki/hacktricks) |
+| 2026-12-02 23:34:54 | [usestrix/strix](https://github.com/usestrix/strix) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/463) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/usestrix/strix) |
+| 2026-12-02 23:34:48 | [elie222/rakazo](https://github.com/elie222/rakazo) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/462) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elie222/rakazo) |
+| 2026-12-02 23:34:08 | [doop-design/doop](https://github.com/doop-design/doop) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/461) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/doop-design/doop) |
+| 2026-12-02 23:34:01 | [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/460) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/googlecloudplatform/scion) |
+| 2026-12-02 23:33:38 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/120) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode) |
+| 2026-12-02 23:33:34 | [morluto/rea](https://github.com/morluto/rea) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/45) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea) |
+| 2026-12-02 23:33:07 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | Rules updated | Curated project | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw) |
 | 2026-12-01 18:18:43 | [NVIDIA-NeMo/Megatron-Bridge](https://github.com/NVIDIA-NeMo/Megatron-Bridge) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/459) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/megatron-bridge) |
 | 2026-12-01 18:18:36 | [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/458) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/super-productivity/super-productivity) |
-| 2026-12-01 18:18:14 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/457) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/can1357/oh-my-pi) |
-| 2026-12-01 18:18:09 | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/456) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metrolistgroup/metrolist) |
-| 2026-12-01 18:18:03 | [apache/datafusion](https://github.com/apache/datafusion) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/455) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/datafusion) |
-| 2026-12-01 18:17:36 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/346) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mvanhorn/last30days-skill) |
-| 2026-11-30 10:47:50 | [MariaDB/server](https://github.com/MariaDB/server) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/454) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mariadb/server) |
-| 2026-11-30 10:47:46 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/453) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langfuse/langfuse) |
-| 2026-11-30 10:47:23 | [microsoft/playwright-java](https://github.com/microsoft/playwright-java) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/452) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/microsoft/playwright-java) |
-| 2026-11-30 10:47:16 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/451) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/simplexai-labs/linger) |
 <!-- TASTE:LATEST:END -->
 
 ---
