@@ -1,17 +1,388 @@
 {
   "schema_version": 1,
-  "source_sha256": "daa8e9166099cd08ad4d3bc980278f5197cc667c71eeedce299acadb5ea59a07",
+  "source_sha256": "b2222c36f87675fb11621452a1b5a3a536affb4f4942facc2ae070597817e304",
   "last_scan": {
-    "completed_at": "2026-12-02T23:35:16Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/46995552857"
+    "completed_at": "2026-12-04T02:41:47Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/47253332012"
   },
-  "latest_update": "2026-12-02T23:35:16Z",
+  "latest_update": "2026-12-04T02:41:47Z",
   "counts": {
-    "total": 339,
+    "total": 342,
     "curated": 26,
-    "pending_review": 313
+    "pending_review": 316
   },
   "projects": [
+    {
+      "repo": "PaloAltoNetworks/docusaurus-openapi-docs",
+      "status": "pending_review",
+      "stars": 1109,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Ship through automated releases, required checks, and regression-aware reviews\u2014not heroics.",
+      "file": "AGENTS.md",
+      "highlight": "Required quality gate: run `yarn lint` and `yarn test` before committing code changes, except docs or comment-only updates.",
+      "highlights": [
+        "Required quality gate: run `yarn lint` and `yarn test` before committing code changes, except docs or comment-only updates.",
+        "Clear package architecture: plugin generates MDX from OpenAPI specs, theme renders it, and the demo proves integration.",
+        "Release discipline: semantic versioning, Lerna-managed versions, categorized changelogs, and automated npm publishing."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/paloaltonetworks/docusaurus-openapi-docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/paloaltonetworks/docusaurus-openapi-docs/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/PaloAltoNetworks/docusaurus-openapi-docs",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paloaltonetworks/docusaurus-openapi-docs",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/467",
+      "discovered_at": "2026-12-04T02:41:47Z",
+      "updated_at": "2026-12-04T02:41:47Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "yanyiwu/nodejieba",
+      "status": "pending_review",
+      "stars": 3233,
+      "language": "JavaScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Write code, then decide whether the world should see it.",
+      "file": "AGENTS.md",
+      "highlight": "Requires an explicit release/version-publish decision after every code update.",
+      "highlights": [
+        "Requires an explicit release/version-publish decision after every code update.",
+        "Forces release reasoning into the final user-facing update.",
+        "Keeps agent instructions extremely small and operationally focused."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/yanyiwu/nodejieba/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yanyiwu/nodejieba/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/yanyiwu/nodejieba",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yanyiwu/nodejieba",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/466",
+      "discovered_at": "2026-12-04T02:41:40Z",
+      "updated_at": "2026-12-04T02:41:40Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "walkccc/CLRS",
+      "status": "pending_review",
+      "stars": 5133,
+      "language": "Markdown",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Solutions to _Introduction to Algorithms_, Third Edition, published at https://walkccc.me/CLRS with MkDocs and Material for MkDocs. Math is rendered client-side by KaTeX (`docs/js/",
+      "highlights": [
+        "Solutions to _Introduction to Algorithms_, Third Edition, published at https://walkccc.me/CLRS with MkDocs and Material for MkDocs. Math is rendered client-side by KaTeX (`docs/js/",
+        "`docs/ChapXX/XX.Y.md`: exercises of section XX.Y, one `## XX.Y-Z` heading per exercise.",
+        "`docs/ChapXX/Problems/XX-Z.md`: end-of-chapter problems."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/walkccc/clrs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/walkccc/clrs/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/walkccc/CLRS",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/walkccc/clrs",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/465",
+      "discovered_at": "2026-12-04T02:41:34Z",
+      "updated_at": "2026-12-04T02:41:34Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "anomalyco/opencode-rune",
+      "status": "pending_review",
+      "stars": 1686,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "OpenCode (Rune) (`opencode-rune`)",
+      "highlights": [
+        "OpenCode (Rune) (`opencode-rune`)",
+        "`anomalyco/opencode-rune` houses OpenCode (Rune) (`apps/desktop`, `apps/web`, `apps/installer`) and the shared Rust crates (`crates/*`) that any Rune app can embed by git dependenc",
+        "Layout (Progressive Disclosure)"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/opencode-rune/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode-rune/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/opencode-rune",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode-rune",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/450",
+      "discovered_at": "2026-11-30T10:47:10Z",
+      "updated_at": "2026-12-04T02:41:11Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "status": "pending_review",
+      "stars": 111438,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
+      "file": "AGENTS.md",
+      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+      "highlights": [
+        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
+        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/earendil-works/pi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/earendil-works/pi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
+      "discovered_at": "2026-10-02T07:43:44Z",
+      "updated_at": "2026-12-04T02:41:02Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "status": "pending_review",
+      "stars": 73877,
+      "language": "JavaScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Repository Guidelines",
+      "highlights": [
+        "Repository Guidelines",
+        "Project Structure & Module Organization",
+        "`skill/` is the source of truth for the Impeccable skill: `SKILL.src.md`, `reference/`, `scripts/`, and `agents/`. `skill/scripts/` holds the launcher (`impeccable`, `impeccable.cmd`), the pinned engine `VERSION`, `command-metadata.json`, and the in-page live-mode JS. Every skill verb (`{{scripts_path}}/impeccable <verb>`) runs in the engine binary, built from this repo's Cargo workspace under `crates/`; the root `ENGINE_VERSION` pins the released binary used by installs. Read `docs/ENGINE.md` before changing runtime code. Build logic lives in `scripts/`, with provider configs in `scripts/lib/transformers/`. `cli/` is the npm shim that runs the same binary, the browser extension lives in `extension/`, and regression coverage lives in the Rust crates and `tests/`, including fixtures under `tests/fixtures/` and behavior goldens under `tests/oracle/`. The website and service live in the separate private `impeccable-site` repo. `dist/` and `build/` are generated and gitignored. The root harness folders (`.agents/`, `.claude/`, `.cursor/`, etc.) and `plugin/` are generated distribution artifacts that are tracked for direct repo installs, not hand-authored source."
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pbakaus/impeccable/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pbakaus/impeccable/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/pbakaus/impeccable/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pbakaus/impeccable/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pbakaus/impeccable",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/11",
+      "discovered_at": "2026-10-02T07:44:16Z",
+      "updated_at": "2026-12-04T02:40:58Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "status": "pending_review",
+      "stars": 60808,
+      "language": "Python",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Write code that reads like prose, test only what you own, and never let AI slop into the repo.",
+      "file": "AGENTS.md",
+      "highlight": "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
+      "highlights": [
+        "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
+        "Tests must fail when the feature breaks, not just when code structure changes; mutation testing should show >90% kill rate.",
+        "Never pin external facts (vendor prices, third-party fields, dates) as literals; assert invariants your code guarantees instead."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/berriai/litellm/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/berriai/litellm/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/BerriAI/litellm",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/berriai/litellm",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/66",
+      "discovered_at": "2026-10-10T07:53:54Z",
+      "updated_at": "2026-12-04T02:40:51Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "makecindy/cindy",
+      "status": "pending_review",
+      "stars": 4272,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
+      "highlights": [
+        "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
+        "> \u672c\u6587\u4ef6\u662f Codex \u4e0e Claude Code \u5171\u7528\u7684\u9879\u76ee\u6307\u4ee4\u6b63\u672c\u3002`CLAUDE.md` \u53ea\u4fdd\u7559",
+        "> `@AGENTS.md`\uff0c\u4e0d\u8981\u5728\u4e24\u5904\u91cd\u590d\u7ef4\u62a4\u89c4\u5219\u3002"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/makecindy/cindy/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/makecindy/cindy",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/makecindy/cindy",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
+      "discovered_at": "2026-10-25T07:05:42Z",
+      "updated_at": "2026-12-04T02:40:48Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "status": "pending_review",
+      "stars": 252918,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/AGENTS.md",
+      "highlight": "Hermes Agent - Development Guide",
+      "highlights": [
+        "Hermes Agent - Development Guide",
+        "For AI coding assistants and developers working on hermes-agent. This root file is a hub: what",
+        "applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work"
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nousresearch/hermes-agent/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/AGENTS.md"
+        },
+        {
+          "name": "skills/AGENTS.md",
+          "path": "discovered/nousresearch/hermes-agent/skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nousresearch/hermes-agent",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/78",
+      "discovered_at": "2026-10-12T08:16:33Z",
+      "updated_at": "2026-12-04T02:40:43Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "status": "curated",
+      "stars": 390800,
+      "language": "Rust / C",
+      "archetype": "Defensive Architect",
+      "vibe": "Maintainer-curated agent instructions.",
+      "file": "AGENTS.md",
+      "highlight": "Explore the source instructions and their review status.",
+      "highlights": [],
+      "evolution_count": 11,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "openclaw/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/openclaw/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openclaw/openclaw",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/openclaw",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2026-12-04T02:40:38Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "status": "pending_review",
+      "stars": 54916,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Hyperframes",
+      "highlights": [
+        "Hyperframes",
+        "Open-source video rendering framework: write HTML, render video.",
+        "This repo ships AI agent skills via [vercel-labs/skills](https://github.com/vercel-labs/skills). Install them before writing compositions \u2014 they encode framework-specific patterns that generic docs don't cover. **Default to the core set** \u2014 the `/hyperframes` router installs each creation workflow on demand; install everything only when the user explicitly asks for the full set."
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/heygen-com/hyperframes/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heygen-com/hyperframes",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/3",
+      "discovered_at": "2026-10-01T07:59:00Z",
+      "updated_at": "2026-12-04T02:40:31Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "status": "pending_review",
+      "stars": 12725,
+      "language": "C++",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": ".github/copilot-instructions.md",
+      "highlight": "OpenVINO Copilot Instructions",
+      "highlights": [
+        "OpenVINO Copilot Instructions",
+        "These instructions apply to changes in this repository. Follow more specific",
+        "instructions and skills when they are available for the files being changed."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/openvinotoolkit/openvino/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openvinotoolkit/openvino/.github/copilot-instructions.md"
+        }
+      ],
+      "source_url": "https://github.com/openvinotoolkit/openvino",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openvinotoolkit/openvino",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/432",
+      "discovered_at": "2026-11-26T10:13:24Z",
+      "updated_at": "2026-12-04T02:40:13Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "HackTricks-wiki/hacktricks",
       "status": "pending_review",
@@ -230,32 +601,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
       "discovered_at": "2026-10-07T07:53:49Z",
       "updated_at": "2026-12-02T23:33:34Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "openclaw/openclaw",
-      "status": "curated",
-      "stars": 390800,
-      "language": "Rust / C",
-      "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
-      "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
-      "highlights": [],
-      "evolution_count": 10,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "openclaw/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/openclaw/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openclaw/openclaw",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/openclaw",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-12-02T23:33:07Z",
       "latest_change": "Rules updated"
     },
     {
@@ -586,36 +931,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/451",
       "discovered_at": "2026-11-30T10:47:16Z",
       "updated_at": "2026-11-30T10:47:16Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "anomalyco/opencode-rune",
-      "status": "pending_review",
-      "stars": 1686,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "OpenCode (Rune) (`opencode-rune`)",
-      "highlights": [
-        "OpenCode (Rune) (`opencode-rune`)",
-        "`anomalyco/opencode-rune` houses OpenCode (Rune) (`apps/desktop`, `apps/web`, `apps/installer`) and the shared Rust crates (`crates/*`) that any Rune app can embed by git dependenc",
-        "Layout (Progressive Disclosure)"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/opencode-rune/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode-rune/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/opencode-rune",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode-rune",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/450",
-      "discovered_at": "2026-11-30T10:47:10Z",
-      "updated_at": "2026-11-30T10:47:10Z",
       "latest_change": "New discovery"
     },
     {
@@ -1184,41 +1499,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "heygen-com/hyperframes",
-      "status": "pending_review",
-      "stars": 54916,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Hyperframes",
-      "highlights": [
-        "Hyperframes",
-        "Open-source video rendering framework: write HTML, render video.",
-        "This repo ships AI agent skills via [vercel-labs/skills](https://github.com/vercel-labs/skills). Install them before writing compositions \u2014 they encode framework-specific patterns that generic docs don't cover. **Default to the core set** \u2014 the `/hyperframes` router installs each creation workflow on demand; install everything only when the user explicitly asks for the full set."
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/heygen-com/hyperframes/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/heygen-com/hyperframes",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heygen-com/hyperframes",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/3",
-      "discovered_at": "2026-10-01T07:59:00Z",
-      "updated_at": "2026-11-28T09:35:46Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "Droid-Deck/DroidDeck",
       "status": "pending_review",
       "stars": 22242,
@@ -1496,36 +1776,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/433",
       "discovered_at": "2026-11-26T10:13:34Z",
       "updated_at": "2026-11-26T10:13:34Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "status": "pending_review",
-      "stars": 12725,
-      "language": "C++",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": ".github/copilot-instructions.md",
-      "highlight": "OpenVINO Copilot Instructions",
-      "highlights": [
-        "OpenVINO Copilot Instructions",
-        "These instructions apply to changes in this repository. Follow more specific",
-        "instructions and skills when they are available for the files being changed."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": ".github/copilot-instructions.md",
-          "path": "discovered/openvinotoolkit/openvino/.github/copilot-instructions.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openvinotoolkit/openvino/.github/copilot-instructions.md"
-        }
-      ],
-      "source_url": "https://github.com/openvinotoolkit/openvino",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openvinotoolkit/openvino",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/432",
-      "discovered_at": "2026-11-26T10:13:24Z",
-      "updated_at": "2026-11-26T10:13:24Z",
       "latest_change": "New discovery"
     },
     {
@@ -1987,41 +2237,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "NousResearch/hermes-agent",
-      "status": "pending_review",
-      "stars": 252918,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, skills/AGENTS.md",
-      "highlight": "Hermes Agent - Development Guide",
-      "highlights": [
-        "Hermes Agent - Development Guide",
-        "For AI coding assistants and developers working on hermes-agent. This root file is a hub: what",
-        "applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nousresearch/hermes-agent/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/AGENTS.md"
-        },
-        {
-          "name": "skills/AGENTS.md",
-          "path": "discovered/nousresearch/hermes-agent/skills/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/skills/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/NousResearch/hermes-agent",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nousresearch/hermes-agent",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/78",
-      "discovered_at": "2026-10-12T08:16:33Z",
-      "updated_at": "2026-11-24T11:47:23Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "pingdotgg/t3code",
       "status": "pending_review",
       "stars": 24826,
@@ -2245,66 +2460,6 @@
       "discovered_at": "2026-11-23T09:59:13Z",
       "updated_at": "2026-11-23T09:59:13Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "earendil-works/pi",
-      "status": "pending_review",
-      "stars": 111438,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
-      "file": "AGENTS.md",
-      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-      "highlights": [
-        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
-        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/earendil-works/pi/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/earendil-works/pi",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
-      "discovered_at": "2026-10-02T07:43:44Z",
-      "updated_at": "2026-11-23T09:58:31Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "BerriAI/litellm",
-      "status": "pending_review",
-      "stars": 60808,
-      "language": "Python",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Write code that reads like prose, test only what you own, and never let AI slop into the repo.",
-      "file": "AGENTS.md",
-      "highlight": "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
-      "highlights": [
-        "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
-        "Tests must fail when the feature breaks, not just when code structure changes; mutation testing should show >90% kill rate.",
-        "Never pin external facts (vendor prices, third-party fields, dates) as literals; assert invariants your code guarantees instead."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/berriai/litellm/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/berriai/litellm/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/BerriAI/litellm",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/berriai/litellm",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/66",
-      "discovered_at": "2026-10-10T07:53:54Z",
-      "updated_at": "2026-11-23T09:58:28Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",
@@ -6337,41 +6492,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "pbakaus/impeccable",
-      "status": "pending_review",
-      "stars": 73877,
-      "language": "JavaScript",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Repository Guidelines",
-      "highlights": [
-        "Repository Guidelines",
-        "Project Structure & Module Organization",
-        "`skill/` is the source of truth for the Impeccable skill: `SKILL.src.md`, `reference/`, `scripts/`, and `agents/`. `skill/scripts/` holds the launcher (`impeccable`, `impeccable.cmd`), the pinned engine `VERSION`, `command-metadata.json`, and the in-page live-mode JS. Every skill verb (`{{scripts_path}}/impeccable <verb>`) runs in the engine binary, built from this repo's Cargo workspace under `crates/`; the root `ENGINE_VERSION` pins the released binary used by installs. Read `docs/ENGINE.md` before changing runtime code. Build logic lives in `scripts/`, with provider configs in `scripts/lib/transformers/`. `cli/` is the npm shim that runs the same binary, the browser extension lives in `extension/`, and regression coverage lives in the Rust crates and `tests/`, including fixtures under `tests/fixtures/` and behavior goldens under `tests/oracle/`. The website and service live in the separate private `impeccable-site` repo. `dist/` and `build/` are generated and gitignored. The root harness folders (`.agents/`, `.claude/`, `.cursor/`, etc.) and `plugin/` are generated distribution artifacts that are tracked for direct repo installs, not hand-authored source."
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/pbakaus/impeccable/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pbakaus/impeccable/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/pbakaus/impeccable/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pbakaus/impeccable/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/pbakaus/impeccable",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pbakaus/impeccable",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/11",
-      "discovered_at": "2026-10-02T07:44:16Z",
-      "updated_at": "2026-10-31T07:42:16Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "thedotmack/claude-mem",
       "status": "pending_review",
       "stars": 95736,
@@ -6660,36 +6780,6 @@
       "discovered_at": "2026-10-29T07:46:48Z",
       "updated_at": "2026-10-29T07:46:48Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "makecindy/cindy",
-      "status": "pending_review",
-      "stars": 4272,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
-      "highlights": [
-        "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
-        "> \u672c\u6587\u4ef6\u662f Codex \u4e0e Claude Code \u5171\u7528\u7684\u9879\u76ee\u6307\u4ee4\u6b63\u672c\u3002`CLAUDE.md` \u53ea\u4fdd\u7559",
-        "> `@AGENTS.md`\uff0c\u4e0d\u8981\u5728\u4e24\u5904\u91cd\u590d\u7ef4\u62a4\u89c4\u5219\u3002"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/makecindy/cindy/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/makecindy/cindy",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/makecindy/cindy",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
-      "discovered_at": "2026-10-25T07:05:42Z",
-      "updated_at": "2026-10-29T07:46:15Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "spacering-net/codeg",

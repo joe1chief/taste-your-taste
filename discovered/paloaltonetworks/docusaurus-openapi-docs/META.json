@@ -1,0 +1,22 @@
+{
+  "stars": 1109,
+  "language": "TypeScript",
+  "description": "🦝 OpenAPI plugin for generating API reference docs in Docusaurus v3.",
+  "url": "https://github.com/PaloAltoNetworks/docusaurus-openapi-docs",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship through automated releases, required checks, and regression-aware reviews—not heroics.",
+  "highlights": [
+    "Required quality gate: run `yarn lint` and `yarn test` before committing code changes, except docs or comment-only updates.",
+    "Clear package architecture: plugin generates MDX from OpenAPI specs, theme renders it, and the demo proves integration.",
+    "Release discipline: semantic versioning, Lerna-managed versions, categorized changelogs, and automated npm publishing.",
+    "Regression-aware contribution review: issues and PRs must be scoped, non-duplicative, and checked for breaking changes.",
+    "Explicit release automation rule: do not manually publish or create tags; the workflow owns that."
+  ],
+  "assessment": "This guide is effective because it treats release mechanics, changelog hygiene, and quality checks as part of engineering craft rather than afterthoughts. It reduces operational risk by centralizing publishing in automation and requiring regression-aware review for fixes and features. The tone is procedural and low-drama, which suits a widely used Docusaurus plugin/theme pair.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {},
+  "discovered_at": "2026-12-04T02:41:46.333909+00:00",
+  "repo": "PaloAltoNetworks/docusaurus-openapi-docs"
+}

@@ -297,7 +297,7 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "525a1205b29219751d4bbb24c1af7a554e4ccef0"
+      "AGENTS.md": "3f401615758e13594e580bee8d6a2bf3dcc08234"
     },
     "evolution_history": [
       {
@@ -379,6 +379,14 @@
         "vibe_shift": "No shift; the prompt remains focused on single-decision authority, deliberate complexity trade-offs, clear ownership boundaries, and disciplined execution.",
         "summary": "The two versions are textually identical; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints remain unchanged across this revision.",
         "timestamp": "2026-12-02T23:33:07.913817+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "525a1205b29219751d4bbb24c1af7a554e4ccef0",
+        "new_sha": "3f401615758e13594e580bee8d6a2bf3dcc08234",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 8 added and 7 removed non-empty lines (net +2 lines, -48 est. tokens).",
+        "timestamp": "2026-12-04T02:40:38.037292+00:00"
       }
     ]
   },
@@ -485,7 +493,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "b1b1b6762eda0db68c68d3c47543b4cde02e4ab6",
+      "AGENTS.md": "c68e7c78b66688df1ab8c33b024f70c3b35d63eb",
       "CLAUDE.md": "834c8cc8dc41b223133526ddae39c446186a004f"
     },
     "source": "trending",
@@ -519,6 +527,14 @@
         "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
         "summary": "Updated `CLAUDE.md` with 22 added and 34 removed non-empty lines (net -16 lines, -685 est. tokens).",
         "timestamp": "2026-11-28T09:35:46.655393+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "b1b1b6762eda0db68c68d3c47543b4cde02e4ab6",
+        "new_sha": "c68e7c78b66688df1ab8c33b024f70c3b35d63eb",
+        "vibe_shift": "Shifted towards encoding CI-environment edge cases as explicit, reproducible local procedures rather than leaving them to be discovered at failure time.",
+        "summary": "The author added a single, tightly scoped paragraph to the Build & Test section documenting that CI runs package tests with the system clock set ten years ahead, and prescribing the fix (pin the clock to the fixture with `vi.setSystemTime`) plus an exact reproduction command. Everything else — skills guidance, triage policy, build ordering, lint/format tooling, composition validation — is carried over verbatim, so this is an incremental hardening pass rather than a restructure. The change encodes a non-obvious, previously tribal failure mode directly into the rule file so agents can diagnose it without rediscovering it.",
+        "timestamp": "2026-12-04T02:40:31.417429+00:00"
       }
     ]
   },
@@ -624,7 +640,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "dd66f8afa2f93c583c47a6917b55996487148e3c"
+      "AGENTS.md": "1440ee7e7659c861cc51705b5e9a178113f31562"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -649,6 +665,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-23T09:58:31.550519+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "dd66f8afa2f93c583c47a6917b55996487148e3c",
+        "new_sha": "1440ee7e7659c861cc51705b5e9a178113f31562",
+        "vibe_shift": "Shifted toward stricter performance and allocation discipline, with configuration guidance made more concrete and locatable by naming exact constants and packages",
+        "summary": "The author added a new performance-focused rule forbidding value comparison via serialization, extending the existing cost-and-allocation discipline from the Chord section into the general Code Quality rules. The keybinding rule was also made more concrete by naming the exact constants (TUI_KEYBINDINGS, APP_KEYBINDINGS) and their owning packages instead of the older DEFAULT_* names. Everything else, including the conversational style and the Chord v2 style block, is unchanged apart from truncation.",
+        "timestamp": "2026-12-04T02:41:02.345702+00:00"
       }
     ]
   },
@@ -661,8 +685,8 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9a3e46f2dafeb28e60d57beb85efbb3dbcc6f6ba",
-      "CLAUDE.md": "4b0785032f1190b28a376e22ac9af8740a60fa12"
+      "AGENTS.md": "9b8566101b14952f66008b61cca09bce3667eb97",
+      "CLAUDE.md": "fca207813c4c5eb6eae93e9e9eefe910e5a63a32"
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
@@ -695,6 +719,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated CLAUDE.md instructions.",
         "timestamp": "2026-10-31T07:42:16.222179+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9a3e46f2dafeb28e60d57beb85efbb3dbcc6f6ba",
+        "new_sha": "9b8566101b14952f66008b61cca09bce3667eb97",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 8 added and 5 removed non-empty lines (net +6 lines, +333 est. tokens).",
+        "timestamp": "2026-12-04T02:40:58.022702+00:00"
       }
     ]
   },
@@ -1911,7 +1943,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "1c48b9ae49c8032b9591ad1a5737321567f5268c"
+      "AGENTS.md": "ffb55b072533940b3b5413960419653117f76298"
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
@@ -1936,6 +1968,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-23T09:58:28.505389+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "1c48b9ae49c8032b9591ad1a5737321567f5268c",
+        "new_sha": "ffb55b072533940b3b5413960419653117f76298",
+        "vibe_shift": "No shift; the prompt's tone and constraints stayed exactly the same, preserving its strict anti-slop, behavior-focused testing posture.",
+        "summary": "The two versions are textually identical; no rules were added, removed, or reworded. The author's prompt engineering stance on comments, code quality, testing philosophy, PR hygiene, and QA proxy setup remains unchanged. This appears to be a no-op revision rather than a meaningful evolution of the rule file.",
+        "timestamp": "2026-12-04T02:40:51.400726+00:00"
       }
     ]
   },
@@ -2140,7 +2180,7 @@
       "skills/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "4da6c2df0097787149ca51c8c290dcdd0d52eb17",
+      "AGENTS.md": "d382e9f7d753860e2b6fce09c60a74681cdc0ab3",
       "skills/AGENTS.md": "37301ea64c5ea3f09798d3f7e03a81cccf5bf8da"
     },
     "source": "popular_stars",
@@ -2174,6 +2214,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated skills/AGENTS.md instructions.",
         "timestamp": "2026-11-24T11:47:23.033692+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "4da6c2df0097787149ca51c8c290dcdd0d52eb17",
+        "new_sha": "d382e9f7d753860e2b6fce09c60a74681cdc0ab3",
+        "vibe_shift": "Shifted towards stricter structural minimalism, with a narrower canonical entry-point surface and module-shape authority delegated to area-level AGENTS.md files.",
+        "summary": "The two versions are nearly identical, so the change is a surgical tightening of the Project Structure section rather than a rewrite of the philosophy. The author removed `model_tools.py` and `toolsets.py` from the load-bearing entry-point tree, shrinking the canonical map, and added an explicit rule that flat `<stem>_<topic>.py` siblings stay put until touched and that no new ones should be added unless an area AGENTS.md still prescribes one. The net effect is to push module-shape decisions down to the area-level files and keep the root hub from over-specifying the tree.",
+        "timestamp": "2026-12-04T02:40:43.305346+00:00"
       }
     ]
   },
@@ -3646,7 +3694,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c731d14cb0c23ace96a32db47307d5b3eb5fa7b3",
+      "AGENTS.md": "6473b1f0813982d796b17128e3178beaecfcf7e5",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -3664,6 +3712,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-10-29T07:46:15.536505+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "c731d14cb0c23ace96a32db47307d5b3eb5fa7b3",
+        "new_sha": "6473b1f0813982d796b17128e3178beaecfcf7e5",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 74 added and 186 removed non-empty lines (net -108 lines, -1431 est. tokens).",
+        "timestamp": "2026-12-04T02:40:48.323665+00:00"
       }
     ]
   },
@@ -7144,7 +7200,7 @@
       ".github/copilot-instructions.md"
     ],
     "file_shas": {
-      ".github/copilot-instructions.md": "46895e80901cbc473e72ed069c23d70644d7b20c"
+      ".github/copilot-instructions.md": "824c1020bfadd2edbae52419d95a7a598f03d913"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -7152,7 +7208,17 @@
     "discovered_at": "2026-11-26T10:13:24.868229+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/432",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": ".github/copilot-instructions.md",
+        "old_sha": "46895e80901cbc473e72ed069c23d70644d7b20c",
+        "new_sha": "824c1020bfadd2edbae52419d95a7a598f03d913",
+        "vibe_shift": "Shifted toward more precise, case-specific routing of known build pitfalls while reinforcing a fix-first, suppress-narrowly discipline",
+        "summary": "The instructions remain largely identical, with the only substantive change being a new repository-practices bullet that routes LTO-only build problems to dedicated skill and instruction files. This addition encodes a specific, recurring failure mode (GCC 15 -Wstringop-overflow false positives) and prescribes a fix-in-code-first, suppress-only-false-positives policy. The rest of the document is unchanged, indicating targeted refinement rather than a broad rewrite.",
+        "timestamp": "2026-12-04T02:40:13.332973+00:00"
+      }
+    ]
   },
   "lexifina/global-law": {
     "stars": 2305,
@@ -7489,7 +7555,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9ca20148c1f6721d6b52af38ac87f006788e364a",
+      "AGENTS.md": "39a6ae6cfc9b81a87ed9822952323093bd264277",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -7498,7 +7564,17 @@
     "discovered_at": "2026-11-30T10:47:10.854178+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/450",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9ca20148c1f6721d6b52af38ac87f006788e364a",
+        "new_sha": "39a6ae6cfc9b81a87ed9822952323093bd264277",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 3 added and 3 removed non-empty lines (net +0 lines, +36 est. tokens).",
+        "timestamp": "2026-12-04T02:41:11.383038+00:00"
+      }
+    ]
   },
   "simplexai-labs/linger": {
     "stars": 5502,
@@ -7766,6 +7842,54 @@
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-02T23:35:16.340810+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/464",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "walkccc/CLRS": {
+    "stars": 5133,
+    "language": "Markdown",
+    "description": "📚 Solutions to Introduction to Algorithms Third Edition",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {},
+    "source": "code_search",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-04T02:41:34.461585+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/465",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "yanyiwu/nodejieba": {
+    "stars": 3233,
+    "language": "JavaScript",
+    "description": "\"结巴\"中文分词的Node.js版本",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {},
+    "source": "code_search",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Write code, then decide whether the world should see it.",
+    "discovered_at": "2026-12-04T02:41:40.140026+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/466",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "PaloAltoNetworks/docusaurus-openapi-docs": {
+    "stars": 1109,
+    "language": "TypeScript",
+    "description": "🦝 OpenAPI plugin for generating API reference docs in Docusaurus v3.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {},
+    "source": "code_search",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Ship through automated releases, required checks, and regression-aware reviews—not heroics.",
+    "discovered_at": "2026-12-04T02:41:47.118735+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/467",
     "pr_url": null,
     "status": "pending_review"
   }

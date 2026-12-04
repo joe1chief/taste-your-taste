@@ -16,7 +16,7 @@
     ".github/copilot-instructions.md"
   ],
   "file_shas": {
-    ".github/copilot-instructions.md": "46895e80901cbc473e72ed069c23d70644d7b20c"
+    ".github/copilot-instructions.md": "824c1020bfadd2edbae52419d95a7a598f03d913"
   },
   "discovered_at": "2026-11-26T10:13:24.072478+00:00",
   "repo": "openvinotoolkit/openvino"

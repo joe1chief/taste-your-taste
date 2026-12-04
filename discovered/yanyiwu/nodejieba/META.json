@@ -1,0 +1,22 @@
+{
+  "stars": 3233,
+  "language": "JavaScript",
+  "description": "\"结巴\"中文分词的Node.js版本",
+  "url": "https://github.com/yanyiwu/nodejieba",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Write code, then decide whether the world should see it.",
+  "highlights": [
+    "Requires an explicit release/version-publish decision after every code update.",
+    "Forces release reasoning into the final user-facing update.",
+    "Keeps agent instructions extremely small and operationally focused.",
+    "Prioritizes deployment lifecycle awareness over broad coding style rules.",
+    "Acts as a lightweight guardrail against forgotten releases."
+  ],
+  "assessment": "This is a sparse but high-leverage instruction set: it treats release assessment as part of the definition of done rather than an afterthought. The taste is pragmatic and operational, ensuring agents do not silently change code without considering versioning or publication. It is notable for what it omits—no sprawling style guide—and for targeting a real failure mode in maintained libraries.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {},
+  "discovered_at": "2026-12-04T02:41:39.241887+00:00",
+  "repo": "yanyiwu/nodejieba"
+}

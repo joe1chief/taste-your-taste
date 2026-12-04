@@ -1,0 +1,21 @@
+{
+  "stars": 5133,
+  "language": "Markdown",
+  "description": "📚 Solutions to Introduction to Algorithms Third Edition",
+  "url": "https://github.com/walkccc/CLRS",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Solutions to _Introduction to Algorithms_, Third Edition, published at https://walkccc.me/CLRS with MkDocs and Material for MkDocs. Math is rendered client-side by KaTeX (`docs/js/",
+    "`docs/ChapXX/XX.Y.md`: exercises of section XX.Y, one `## XX.Y-Z` heading per exercise.",
+    "`docs/ChapXX/Problems/XX-Z.md`: end-of-chapter problems.",
+    "`mkdocs.yml`: the `nav` lists every page. A new page must be added there."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~829 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {},
+  "discovered_at": "2026-12-04T02:41:33.717463+00:00",
+  "repo": "walkccc/CLRS"
+}
