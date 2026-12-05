@@ -949,7 +949,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "a257e1a84a4f0b6ff6f63307b5be35669eb0f800",
+      "AGENTS.md": "8a226cafa8cad7ef0063597e166d15576f31fb48",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -1047,6 +1047,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-24T11:47:03.993392+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "a257e1a84a4f0b6ff6f63307b5be35669eb0f800",
+        "new_sha": "8a226cafa8cad7ef0063597e166d15576f31fb48",
+        "vibe_shift": "Shifted toward stricter surface-completeness enforcement, expanding the definition of \"mobile\" so agents cannot silently skip a second client implementation.",
+        "summary": "The only substantive edit is in the \"Hit every surface\" checklist: the Clients bullet now names two mobile clients instead of one, explicitly calling out `apps/mobile` (React Native) and `apps/mobile-nitro` (Nitro UI). This reflects the repo growing a second mobile surface and the author closing a gap where an agent could reasonably assume \"mobile\" meant a single React Native app. The rest of the document, including the safety rules and the anti-complexity philosophy, is unchanged.",
+        "timestamp": "2026-12-05T09:56:47.628573+00:00"
       }
     ]
   },
@@ -5866,7 +5874,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "8e584873ee43cd107f9defc6d75a33ad3e9cb970",
+      "AGENTS.md": "bda4793a6cacdd27bbade8b5540c0d6108052910",
       "CLAUDE.md": "de94a199008955c4d56ea58d0e5f90728cec8b3d"
     },
     "source": "popular_stars",
@@ -5875,7 +5883,17 @@
     "discovered_at": "2026-11-13T08:53:28.178090+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/315",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "8e584873ee43cd107f9defc6d75a33ad3e9cb970",
+        "new_sha": "bda4793a6cacdd27bbade8b5540c0d6108052910",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 50 added and 41 removed non-empty lines (net +10 lines, +158 est. tokens).",
+        "timestamp": "2026-12-05T09:56:52.625942+00:00"
+      }
+    ]
   },
   "Automattic/wp-calypso": {
     "stars": 12653,
@@ -6029,7 +6047,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "082f4ffdcd1c406d35f8d514775462b4668a2be6"
+      "AGENTS.md": "3ae66d120fd3db4e6e66667e792d3b688bff8960"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -6037,7 +6055,17 @@
     "discovered_at": "2026-11-15T08:37:13.328852+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/330",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "082f4ffdcd1c406d35f8d514775462b4668a2be6",
+        "new_sha": "3ae66d120fd3db4e6e66667e792d3b688bff8960",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 27 added and 2 removed non-empty lines (net +27 lines, +449 est. tokens).",
+        "timestamp": "2026-12-05T09:56:37.565471+00:00"
+      }
+    ]
   },
   "ag-ui-protocol/ag-ui": {
     "stars": 17484,
@@ -6067,7 +6095,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5e264d609a2c683667d903064c6dfd458246b446"
+      "AGENTS.md": "acf0e3fc889a6949d239a2ef4b752d438d170b57"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -6084,6 +6112,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-25T10:40:52.619911+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5e264d609a2c683667d903064c6dfd458246b446",
+        "new_sha": "acf0e3fc889a6949d239a2ef4b752d438d170b57",
+        "vibe_shift": "Shifted towards broader domain coverage under unchanged strict boundaries — new capability is admitted only by minting a first-class Repo and handler, never by extending existing ones.",
+        "summary": "The only substantive change is the addition of a new asset-evolution domain: a new `EvolutionRepo` row in the repo ownership table and a matching `evolutionHandlers` entry in the handler struct list. The author did not relax or rewrite any existing rule; instead they applied the file's own \"new entity → new domain Repo/handler\" doctrine to a newly introduced feature area. This shows the prompt is being maintained as a living ownership map, where growth is absorbed by extending the domain table rather than by adding exceptions or special cases.",
+        "timestamp": "2026-12-05T09:56:43.607675+00:00"
       }
     ]
   },
@@ -7890,6 +7926,104 @@
     "vibe": "Ship through automated releases, required checks, and regression-aware reviews—not heroics.",
     "discovered_at": "2026-12-04T02:41:47.118735+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/467",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "stars": 3234,
+    "language": "Kotlin",
+    "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9dce940cf8e84d535f5848bb6d935ff5257d8d8e",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-05T09:57:05.051967+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/468",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "BitterSecurity/Decepticon": {
+    "stars": 7388,
+    "language": "Python",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "31bb6575359a1cb49578af4f3e17317b70e95339",
+      "CLAUDE.md": "a424a7f0a29ef83cec4b176c1420e43b0b1dbf2d"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-05T09:57:10.588053+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/469",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "Infisical/infisical": {
+    "stars": 31552,
+    "language": "TypeScript",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "2a76e94a05b1bf7a16bce2f94a20f36fff684a6b",
+      "CLAUDE.md": "971dda2e08ed9187a2323940bdfa33fb300c99f4"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-05T09:57:15.883993+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/470",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "Agenta-AI/agenta": {
+    "stars": 4963,
+    "language": "TypeScript",
+    "description": "Agenta is a workspace where you and your team build agents and automations.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "19e13c8e46b6b0b72fc8dd6893b915ebfd52a23d",
+      "CLAUDE.md": "f6097ac718608b4a0d3f463ea733c1cd6c309cbf"
+    },
+    "source": "popular_stars",
+    "archetype": "Hacker Velocity",
+    "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+    "discovered_at": "2026-12-05T09:57:20.893328+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/471",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "dundee/gdu": {
+    "stars": 6246,
+    "language": "Go",
+    "description": "Fast disk usage analyzer with console interface written in Go",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "45a61594f32eb02df78c408eb02e798ca5a0c6d0"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Don't restate the rules in the prompt — route the agent to the one document that owns them.",
+    "discovered_at": "2026-12-05T09:57:24.661462+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/472",
     "pr_url": null,
     "status": "pending_review"
   }

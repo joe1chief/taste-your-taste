@@ -1,0 +1,24 @@
+{
+  "stars": 6246,
+  "language": "Go",
+  "description": "Fast disk usage analyzer with console interface written in Go",
+  "url": "https://github.com/dundee/gdu",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Don't restate the rules in the prompt — route the agent to the one document that owns them.",
+  "highlights": [
+    "AGENTS.md is a thin router, not a rulebook: it delegates issue tracking, triage labels, and domain docs to dedicated files under docs/agents/.",
+    "Single-context domain model enforced: exactly one CONTEXT.md plus docs/adr/ at the repo root, preventing context sprawl.",
+    "Canonical triage vocabulary is fixed (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix), so agent and human share one label language.",
+    "Tooling is pinned to a concrete interface — GitHub Issues via the gh CLI — rather than leaving the agent to guess at a tracker.",
+    "Zero duplication: each concern has exactly one authoritative document, so updates happen in one place instead of drifting across the instruction file."
+  ],
+  "assessment": "This is a deliberately thin instruction file that treats agent context like code architecture: one owner per concern, no duplicated truth, and stable vocabulary for state transitions. The discipline of pushing detail into docs/agents/ keeps the always-loaded prompt small while still giving the agent authoritative references, which is exactly the right trade-off for a mature 6k-star CLI project. Its only weakness is that it carries no explicit tone or anti-slop constraints, so behavioral guardrails live implicitly in the linked docs rather than being visible at load time.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "45a61594f32eb02df78c408eb02e798ca5a0c6d0"
+  },
+  "discovered_at": "2026-12-05T09:57:24.039580+00:00",
+  "repo": "dundee/gdu"
+}

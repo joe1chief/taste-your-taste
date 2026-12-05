@@ -1,17 +1,312 @@
 {
   "schema_version": 1,
-  "source_sha256": "b2222c36f87675fb11621452a1b5a3a536affb4f4942facc2ae070597817e304",
+  "source_sha256": "4ec56402165d3530130377c34c28a551715b1d1b0614f0a96065e736ef807773",
   "last_scan": {
-    "completed_at": "2026-12-04T02:41:47Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/47253332012"
+    "completed_at": "2026-12-05T09:57:24Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/47506787414"
   },
-  "latest_update": "2026-12-04T02:41:47Z",
+  "latest_update": "2026-12-05T09:57:24Z",
   "counts": {
-    "total": 342,
+    "total": 347,
     "curated": 26,
-    "pending_review": 316
+    "pending_review": 321
   },
   "projects": [
+    {
+      "repo": "dundee/gdu",
+      "status": "pending_review",
+      "stars": 6246,
+      "language": "Go",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Don't restate the rules in the prompt \u2014 route the agent to the one document that owns them.",
+      "file": "AGENTS.md",
+      "highlight": "AGENTS.md is a thin router, not a rulebook: it delegates issue tracking, triage labels, and domain docs to dedicated files under docs/agents/.",
+      "highlights": [
+        "AGENTS.md is a thin router, not a rulebook: it delegates issue tracking, triage labels, and domain docs to dedicated files under docs/agents/.",
+        "Single-context domain model enforced: exactly one CONTEXT.md plus docs/adr/ at the repo root, preventing context sprawl.",
+        "Canonical triage vocabulary is fixed (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix), so agent and human share one label language."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/dundee/gdu/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/dundee/gdu/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/dundee/gdu",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/dundee/gdu",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/472",
+      "discovered_at": "2026-12-05T09:57:24Z",
+      "updated_at": "2026-12-05T09:57:24Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "Agenta-AI/agenta",
+      "status": "pending_review",
+      "stars": 4963,
+      "language": "TypeScript",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Contributor Guide",
+      "highlights": [
+        "Contributor Guide",
+        "This is a monorepo. Agent and contributor instructions are organized in layers so the",
+        "always-loaded set stays small. This root file holds only cross-cutting rules. Area"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/agenta-ai/agenta/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/agenta-ai/agenta/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/agenta-ai/agenta/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/agenta-ai/agenta/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Agenta-AI/agenta",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agenta-ai/agenta",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/471",
+      "discovered_at": "2026-12-05T09:57:20Z",
+      "updated_at": "2026-12-05T09:57:20Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "status": "pending_review",
+      "stars": 31552,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlights": [
+        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+        "Essential Commands",
+        "`make reviewable-api` / `make reviewable-ui` \u2014 lint:fix + type:check (run before PRs). Neither checks [`backend/CODE_QUALITY.md`](backend/CODE_QUALITY.md); review backend changes a"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/infisical/infisical/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/infisical/infisical/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/infisical/infisical/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/infisical/infisical/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Infisical/infisical",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/infisical/infisical",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/470",
+      "discovered_at": "2026-12-05T09:57:15Z",
+      "updated_at": "2026-12-05T09:57:15Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "status": "pending_review",
+      "stars": 7388,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Versioned change tracking",
+      "highlights": [
+        "Versioned change tracking",
+        "The user reported GitHub Actions account billing/spending limits and requires",
+        "local verification. Run applicable checks locally and record actual results and"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/bittersecurity/decepticon/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/bittersecurity/decepticon/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/BitterSecurity/Decepticon",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/469",
+      "discovered_at": "2026-12-05T09:57:10Z",
+      "updated_at": "2026-12-05T09:57:10Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "ravindu644/Droidspaces-OSS",
+      "status": "pending_review",
+      "stars": 3234,
+      "language": "Kotlin",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Instructions for AI coding agents working in this repository. Humans should read",
+      "highlights": [
+        "Instructions for AI coding agents working in this repository. Humans should read",
+        "[CONTRIBUTING.md](./CONTRIBUTING.md), which carries the full inventory of what already",
+        "Droidspaces is a container runtime. Two halves:"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ravindu644/droidspaces-oss/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ravindu644/droidspaces-oss/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ravindu644/droidspaces-oss/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ravindu644/droidspaces-oss/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ravindu644/droidspaces-oss",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/468",
+      "discovered_at": "2026-12-05T09:57:05Z",
+      "updated_at": "2026-12-05T09:57:05Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "tangency-labs/solidcraft",
+      "status": "pending_review",
+      "stars": 16056,
+      "language": "Rust",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "SolidCraft: instructions for agents",
+      "highlights": [
+        "SolidCraft: instructions for agents",
+        "SolidCraft is a clean-room, pure-Rust parametric 3D CAD app (sketch solver, feature timeline, B-rep kernel, an egui UI that agents drive). This file is a router: the hard rules, then the skill to read for your task. Humans: CONTRIBUTING.md.",
+        "Start here"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/tangency-labs/solidcraft/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tangency-labs/solidcraft/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/tangency-labs/solidcraft/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tangency-labs/solidcraft/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/tangency-labs/solidcraft",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tangency-labs/solidcraft",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/315",
+      "discovered_at": "2026-11-13T08:53:28Z",
+      "updated_at": "2026-12-05T09:56:52Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "status": "pending_review",
+      "stars": 24826,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+      "highlights": [
+        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
+        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
+      ],
+      "evolution_count": 12,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pingdotgg/t3code/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
+      "discovered_at": "2026-10-04T07:34:07Z",
+      "updated_at": "2026-12-05T09:56:47Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "Tencent/LoopForge",
+      "status": "pending_review",
+      "stars": 1046,
+      "language": "Go",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md",
+      "highlight": "LoopForge platform",
+      "highlights": [
+        "LoopForge platform",
+        "Preserve the platform architecture; keep deployment-specific adapters isolated. Detailed source synchronization records are maintained locally and are not required for community changes. The original local workflow runtime lives in `local/`; follow `local/AGENTS.md` there. Never copy private deployment files, credentials, staff data, or internal infrastructure into this repository.",
+        "AGENTS.md"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/tencent/loopforge/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tencent/loopforge/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Tencent/LoopForge",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tencent/loopforge",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/332",
+      "discovered_at": "2026-11-15T08:37:17Z",
+      "updated_at": "2026-12-05T09:56:43Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "status": "pending_review",
+      "stars": 56506,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "This repository contains an MCP server and CLI for Chrome DevTools.",
+      "highlights": [
+        "This repository contains an MCP server and CLI for Chrome DevTools.",
+        "Instructions",
+        "Use only scripts from `package.json` to run commands."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chromedevtools/chrome-devtools-mcp",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/330",
+      "discovered_at": "2026-11-15T08:37:13Z",
+      "updated_at": "2026-12-05T09:56:37Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "PaloAltoNetworks/docusaurus-openapi-docs",
       "status": "pending_review",
@@ -1962,36 +2257,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "Tencent/LoopForge",
-      "status": "pending_review",
-      "stars": 1046,
-      "language": "Go",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md",
-      "highlight": "LoopForge platform",
-      "highlights": [
-        "LoopForge platform",
-        "Preserve the platform architecture; keep deployment-specific adapters isolated. Detailed source synchronization records are maintained locally and are not required for community changes. The original local workflow runtime lives in `local/`; follow `local/AGENTS.md` there. Never copy private deployment files, credentials, staff data, or internal infrastructure into this repository.",
-        "AGENTS.md"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/tencent/loopforge/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tencent/loopforge/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/Tencent/LoopForge",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tencent/loopforge",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/332",
-      "discovered_at": "2026-11-15T08:37:17Z",
-      "updated_at": "2026-11-25T10:40:52Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "beenuar/AiSOC",
       "status": "pending_review",
       "stars": 6467,
@@ -2234,36 +2499,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/402",
       "discovered_at": "2026-11-22T09:02:55Z",
       "updated_at": "2026-11-24T11:47:39Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "pingdotgg/t3code",
-      "status": "pending_review",
-      "stars": 24826,
-      "language": "TypeScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-      "highlights": [
-        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
-        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
-      ],
-      "evolution_count": 11,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/pingdotgg/t3code/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/pingdotgg/t3code",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
-      "discovered_at": "2026-10-04T07:34:07Z",
-      "updated_at": "2026-11-24T11:47:03Z",
       "latest_change": "Rules updated"
     },
     {
@@ -4062,36 +4297,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "status": "pending_review",
-      "stars": 56506,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "This repository contains an MCP server and CLI for Chrome DevTools.",
-      "highlights": [
-        "This repository contains an MCP server and CLI for Chrome DevTools.",
-        "Instructions",
-        "Use only scripts from `package.json` to run commands."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chromedevtools/chrome-devtools-mcp",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/330",
-      "discovered_at": "2026-11-15T08:37:13Z",
-      "updated_at": "2026-11-15T08:37:13Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "vllm-project/vllm",
       "status": "pending_review",
       "stars": 94551,
@@ -4374,41 +4579,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/316",
       "discovered_at": "2026-11-13T08:53:30Z",
       "updated_at": "2026-11-13T08:53:30Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "tangency-labs/solidcraft",
-      "status": "pending_review",
-      "stars": 16056,
-      "language": "Rust",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "SolidCraft: instructions for agents",
-      "highlights": [
-        "SolidCraft: instructions for agents",
-        "SolidCraft is a clean-room, pure-Rust parametric 3D CAD app (sketch solver, feature timeline, B-rep kernel, an egui UI that agents drive). This file is a router: the hard rules, then the skill to read for your task. Humans: CONTRIBUTING.md.",
-        "Start here"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/tangency-labs/solidcraft/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tangency-labs/solidcraft/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/tangency-labs/solidcraft/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tangency-labs/solidcraft/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/tangency-labs/solidcraft",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tangency-labs/solidcraft",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/315",
-      "discovered_at": "2026-11-13T08:53:28Z",
-      "updated_at": "2026-11-13T08:53:28Z",
       "latest_change": "New discovery"
     },
     {

@@ -1,0 +1,25 @@
+{
+  "stars": 4963,
+  "language": "TypeScript",
+  "description": "Agenta is a workspace where you and your team build agents and automations.",
+  "url": "https://github.com/Agenta-AI/agenta",
+  "archetype": "Hacker Velocity",
+  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "highlights": [
+    "Contributor Guide",
+    "This is a monorepo. Agent and contributor instructions are organized in layers so the",
+    "always-loaded set stays small. This root file holds only cross-cutting rules. Area",
+    "conventions live in nested `AGENTS.md` files and in skills. See"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2279 est. tokens) codifying hacker velocity guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "19e13c8e46b6b0b72fc8dd6893b915ebfd52a23d",
+    "CLAUDE.md": "f6097ac718608b4a0d3f463ea733c1cd6c309cbf"
+  },
+  "discovered_at": "2026-12-05T09:57:20.273505+00:00",
+  "repo": "Agenta-AI/agenta"
+}

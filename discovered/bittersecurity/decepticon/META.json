@@ -1,0 +1,25 @@
+{
+  "stars": 7388,
+  "language": "Python",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Versioned change tracking",
+    "The user reported GitHub Actions account billing/spending limits and requires",
+    "local verification. Run applicable checks locally and record actual results and",
+    "limitations. Inspect exact-head hosted checks when available; claim CI success"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~937 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "31bb6575359a1cb49578af4f3e17317b70e95339",
+    "CLAUDE.md": "a424a7f0a29ef83cec4b176c1420e43b0b1dbf2d"
+  },
+  "discovered_at": "2026-12-05T09:57:09.466449+00:00",
+  "repo": "BitterSecurity/Decepticon"
+}

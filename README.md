@@ -83,26 +83,26 @@ npx taste-code badge --type tax --output taste-badge.svg
 
 Updated after each completed daily scan. Discoveries and rule changes are automated observations awaiting review; curated labels refer to project selection.
 
-**342 tracked projects** | **26 curated** | **316 pending review**
+**347 tracked projects** | **26 curated** | **321 pending review**
 
-Last completed scan: [2026-12-04 02:41:47 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/47253332012).
+Last completed scan: [2026-12-05 09:57:24 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/47506787414).
 
-Latest content activity: **2026-12-04 02:41:47 UTC**.
+Latest content activity: **2026-12-05 09:57:24 UTC**.
 
 [Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Review discoveries](https://github.com/joe1chief/taste-your-taste/issues?q=is%3Aissue+is%3Aopen+label%3Ataste-discovery)
 
 | Updated (UTC) | Project | Activity | Review status | Rules |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 09:57:24 | [dundee/gdu](https://github.com/dundee/gdu) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/472) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/dundee/gdu) |
+| 2026-12-05 09:57:20 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/471) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agenta-ai/agenta) |
+| 2026-12-05 09:57:15 | [Infisical/infisical](https://github.com/Infisical/infisical) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/470) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/infisical/infisical) |
+| 2026-12-05 09:57:10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/469) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon) |
+| 2026-12-05 09:57:05 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/468) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ravindu644/droidspaces-oss) |
+| 2026-12-05 09:56:52 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/315) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tangency-labs/solidcraft) |
+| 2026-12-05 09:56:47 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/23) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code) |
+| 2026-12-05 09:56:43 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/332) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tencent/loopforge) |
+| 2026-12-05 09:56:37 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/330) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chromedevtools/chrome-devtools-mcp) |
 | 2026-12-04 02:41:47 | [PaloAltoNetworks/docusaurus-openapi-docs](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/467) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paloaltonetworks/docusaurus-openapi-docs) |
-| 2026-12-04 02:41:40 | [yanyiwu/nodejieba](https://github.com/yanyiwu/nodejieba) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/466) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yanyiwu/nodejieba) |
-| 2026-12-04 02:41:34 | [walkccc/CLRS](https://github.com/walkccc/CLRS) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/465) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/walkccc/clrs) |
-| 2026-12-04 02:41:11 | [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/450) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode-rune) |
-| 2026-12-04 02:41:02 | [earendil-works/pi](https://github.com/earendil-works/pi) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/10) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi) |
-| 2026-12-04 02:40:58 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/11) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pbakaus/impeccable) |
-| 2026-12-04 02:40:51 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/66) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/berriai/litellm) |
-| 2026-12-04 02:40:48 | [makecindy/cindy](https://github.com/makecindy/cindy) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/170) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/makecindy/cindy) |
-| 2026-12-04 02:40:43 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/78) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nousresearch/hermes-agent) |
-| 2026-12-04 02:40:38 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | Rules updated | Curated project | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw) |
 <!-- TASTE:LATEST:END -->
 
 ---
