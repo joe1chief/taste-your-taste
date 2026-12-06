@@ -1,0 +1,24 @@
+{
+  "stars": 3372,
+  "language": "TypeScript",
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "url": "https://github.com/ArnasDon/wacrm",
+  "archetype": "Defensive Architect",
+  "vibe": "Trust the installed docs, not your training data.",
+  "highlights": [
+    "Explicitly warns that the local Next.js version diverges from model priors.",
+    "Requires reading `node_modules/next/dist/docs/` before writing code.",
+    "Makes deprecation notices mandatory reading.",
+    "Keeps the instruction surface tiny to avoid diluting the one critical rule."
+  ],
+  "assessment": "This is a sharp, high-leverage guardrail against version-drift hallucinations. By treating the installed package docs as the source of truth, it prevents agents from confidently applying stale Next.js conventions. The minimalism is effective: one clear rule is harder to ignore than a long style guide.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "8bd0e39085d5260e7f8faffcad2fdc45e10aef33",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-06T09:39:14.539628+00:00",
+  "repo": "ArnasDon/wacrm"
+}

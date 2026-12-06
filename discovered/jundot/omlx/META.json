@@ -1,0 +1,23 @@
+{
+  "stars": 24579,
+  "language": "Python",
+  "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+  "url": "https://github.com/jundot/omlx",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Instructions for oMLX",
+    "These rules are for coding agents that work in this repository. The guide for people is [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md). Read it before you open a pull request.",
+    "These rules apply to the lines you add or change. Older code in this repository does not always follow them, and it is not a model to copy.",
+    "`make dev` installs the server, the web UI and the dev tools, then builds the native custom kernels. On a Mac without full Xcode, use `make dev-no-kernels`."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1943 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9d0aa29fc52f70bf46edda67741f88d5db3b6312"
+  },
+  "discovered_at": "2026-12-06T09:39:09.795075+00:00",
+  "repo": "jundot/omlx"
+}

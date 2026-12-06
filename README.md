@@ -83,26 +83,26 @@ npx taste-code badge --type tax --output taste-badge.svg
 
 Updated after each completed daily scan. Discoveries and rule changes are automated observations awaiting review; curated labels refer to project selection.
 
-**347 tracked projects** | **26 curated** | **321 pending review**
+**352 tracked projects** | **26 curated** | **326 pending review**
 
-Last completed scan: [2026-12-05 09:57:24 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/47506787414).
+Last completed scan: [2026-12-06 09:39:31 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/47634168956).
 
-Latest content activity: **2026-12-05 09:57:24 UTC**.
+Latest content activity: **2026-12-06 09:39:31 UTC**.
 
 [Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Review discoveries](https://github.com/joe1chief/taste-your-taste/issues?q=is%3Aissue+is%3Aopen+label%3Ataste-discovery)
 
 | Updated (UTC) | Project | Activity | Review status | Rules |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-05 09:57:24 | [dundee/gdu](https://github.com/dundee/gdu) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/472) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/dundee/gdu) |
-| 2026-12-05 09:57:20 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/471) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agenta-ai/agenta) |
-| 2026-12-05 09:57:15 | [Infisical/infisical](https://github.com/Infisical/infisical) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/470) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/infisical/infisical) |
-| 2026-12-05 09:57:10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/469) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon) |
-| 2026-12-05 09:57:05 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/468) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ravindu644/droidspaces-oss) |
-| 2026-12-05 09:56:52 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/315) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tangency-labs/solidcraft) |
-| 2026-12-05 09:56:47 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/23) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code) |
-| 2026-12-05 09:56:43 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/332) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tencent/loopforge) |
-| 2026-12-05 09:56:37 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/330) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chromedevtools/chrome-devtools-mcp) |
-| 2026-12-04 02:41:47 | [PaloAltoNetworks/docusaurus-openapi-docs](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/467) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paloaltonetworks/docusaurus-openapi-docs) |
+| 2026-12-06 09:39:31 | [metasequoiaime/msime](https://github.com/metasequoiaime/msime) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/477) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metasequoiaime/msime) |
+| 2026-12-06 09:39:25 | [Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/476) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agents365-ai/video-podcast-maker) |
+| 2026-12-06 09:39:20 | [Vonng/ddia](https://github.com/Vonng/ddia) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/475) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vonng/ddia) |
+| 2026-12-06 09:39:15 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/474) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/arnasdon/wacrm) |
+| 2026-12-06 09:39:10 | [jundot/omlx](https://github.com/jundot/omlx) | New discovery | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/473) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jundot/omlx) |
+| 2026-12-06 09:39:03 | [okou-ai/okou](https://github.com/okou-ai/okou) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/225) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/okou-ai/okou) |
+| 2026-12-06 09:38:55 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/240) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paperclipai/paperclip) |
+| 2026-12-06 09:38:49 | [stablyai/orca](https://github.com/stablyai/orca) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/61) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca) |
+| 2026-12-06 09:38:34 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/134) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ggml-org/llama.cpp) |
+| 2026-12-06 09:38:27 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Rules updated | [Pending review](https://github.com/joe1chief/taste-your-taste/issues/338) | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/niko1221/strata) |
 <!-- TASTE:LATEST:END -->
 
 ---

@@ -1791,7 +1791,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5962125f34847cae04f5425dbee9cc43a1e230cf"
+      "AGENTS.md": "be9c0676fe189f70f9ea5143f45828e6da1ab97a"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -1880,6 +1880,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-22T09:00:38.369809+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5962125f34847cae04f5425dbee9cc43a1e230cf",
+        "new_sha": "be9c0676fe189f70f9ea5143f45828e6da1ab97a",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 4 added and 10 removed non-empty lines (net -8 lines, -318 est. tokens).",
+        "timestamp": "2026-12-06T09:38:49.388784+00:00"
       }
     ]
   },
@@ -3152,7 +3160,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "36390a6b4ad6dd96da2557d95bcde4141ea1f553",
+      "AGENTS.md": "eac59136b0e436ac50d933f4a72bd95fa127a951",
       "CLAUDE.md": "302cdeab99cfd3661740427eb97391e7b573bac1"
     },
     "source": "popular_stars",
@@ -3161,7 +3169,17 @@
     "discovered_at": "2026-10-20T06:50:51.293439+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/134",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "36390a6b4ad6dd96da2557d95bcde4141ea1f553",
+        "new_sha": "eac59136b0e436ac50d933f4a72bd95fa127a951",
+        "vibe_shift": "Tightened token economy and anti-slop response brevity.",
+        "summary": "Updated `AGENTS.md` with 91 added and 96 removed non-empty lines (net -1 lines, -34 est. tokens).",
+        "timestamp": "2026-12-06T09:38:34.044633+00:00"
+      }
+    ]
   },
   "systemd/systemd": {
     "stars": 16862,
@@ -4465,7 +4483,7 @@
     ],
     "file_shas": {
       "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
-      "CLAUDE.md": "72b1463e500b69fd99d0abb7243ef63d17bb7f49"
+      "CLAUDE.md": "4a6b2d5be2bc6cf898c87535899f6d06287bf069"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -4473,7 +4491,17 @@
     "discovered_at": "2026-11-01T08:22:37.944732+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/225",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "72b1463e500b69fd99d0abb7243ef63d17bb7f49",
+        "new_sha": "4a6b2d5be2bc6cf898c87535899f6d06287bf069",
+        "vibe_shift": "Shifted toward broader multi-platform coverage with stricter platform-specific ownership and credential-boundary awareness.",
+        "summary": "The rule file evolved by expanding task routing beyond browser and backend surfaces to explicitly cover native iOS and Android development, including platform-specific state ownership and instructions. It also added a credential trust boundary reference and clarified that UI styling guidance applies to the browser app, while renaming the React routing entry to emphasize TypeScript signals. These changes reflect a broader multi-platform architecture and stronger security and ownership boundaries.",
+        "timestamp": "2026-12-06T09:39:03.501817+00:00"
+      }
+    ]
   },
   "rails/rails": {
     "stars": 58853,
@@ -4745,7 +4773,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ee5b95591d2af2f96c1292e0ff890eac9a2bbe8d"
+      "AGENTS.md": "c76d48c0638e4a948fa153f637ae26dff3ec21d5"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -4762,6 +4790,14 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-10T08:56:11.147243+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "ee5b95591d2af2f96c1292e0ff890eac9a2bbe8d",
+        "new_sha": "c76d48c0638e4a948fa153f637ae26dff3ec21d5",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 132 added and 197 removed non-empty lines (net -88 lines, -1340 est. tokens).",
+        "timestamp": "2026-12-06T09:38:55.221798+00:00"
       }
     ]
   },
@@ -6213,7 +6249,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "924af4be737c6c7d31f860b51ea4372cf9bf00f7"
+      "AGENTS.md": "680cea4dd44b4d77f57efb44fa59fda3365b2181"
     },
     "source": "popular_stars",
     "archetype": "Hacker Velocity",
@@ -6221,7 +6257,17 @@
     "discovered_at": "2026-11-16T08:45:51.345545+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/338",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "924af4be737c6c7d31f860b51ea4372cf9bf00f7",
+        "new_sha": "680cea4dd44b4d77f57efb44fa59fda3365b2181",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 13 added and 8 removed non-empty lines (net +5 lines, +198 est. tokens).",
+        "timestamp": "2026-12-06T09:38:27.614775+00:00"
+      }
+    ]
   },
   "acepanel/panel": {
     "stars": 3041,
@@ -8024,6 +8070,99 @@
     "vibe": "Don't restate the rules in the prompt — route the agent to the one document that owns them.",
     "discovered_at": "2026-12-05T09:57:24.661462+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/472",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "jundot/omlx": {
+    "stars": 24579,
+    "language": "Python",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9d0aa29fc52f70bf46edda67741f88d5db3b6312"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-06T09:39:10.425598+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/473",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "ArnasDon/wacrm": {
+    "stars": 3372,
+    "language": "TypeScript",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "8bd0e39085d5260e7f8faffcad2fdc45e10aef33",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Trust the installed docs, not your training data.",
+    "discovered_at": "2026-12-06T09:39:15.315120+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/474",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "Vonng/ddia": {
+    "stars": 24022,
+    "language": "Python",
+    "description": "《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "02ebf448004bbc7d282511a43260df69e5afc269"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Pin the build, fence the publication boundary, and keep every artifact out of Git unless proven necessary.",
+    "discovered_at": "2026-12-06T09:39:20.439125+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/475",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "Agents365-ai/video-podcast-maker": {
+    "stars": 1746,
+    "language": "Python",
+    "description": "Agent skill that turns a topic into a narrated explainer video.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "0ab01a2f4ad552cd2913f41b4861e03518263839"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-06T09:39:25.498294+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/476",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "metasequoiaime/msime": {
+    "stars": 1580,
+    "language": "Rust",
+    "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a49f2d031e86e3986ece54966caaaae7a493a5e7",
+      "CLAUDE.md": "ad5ae4f48e32e7f5300c5847da33017305d5b7d9"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+    "discovered_at": "2026-12-06T09:39:31.328653+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/477",
     "pr_url": null,
     "status": "pending_review"
   }

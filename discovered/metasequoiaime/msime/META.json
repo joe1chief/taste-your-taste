@@ -1,0 +1,25 @@
+{
+  "stars": 1580,
+  "language": "Rust",
+  "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
+  "url": "https://github.com/metasequoiaime/msime",
+  "archetype": "Engineering Craft",
+  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "highlights": [
+    "给在本仓库工作的编码代理的操作约定。架构边界、验证流程和各平台的验证覆盖面在 [ARCHITECTURE.md](docs/ARCHITECTURE.md)，贡献流程在 [CONTRIBUTING.md](.github/CONTRIBUTING.md)——先读那两份，这里只写它们没有覆盖的操作细节。",
+    "只暂存明确列出的路径，不用 `git add -A`。",
+    "一个 issue 一个 PR。 处理 GitHub issue 时，每个 issue 单独一条分支、一个 PR，正文写 `Fixes #N`；只有 issue 要求的行为或平台还有一部分没实现时才写 `Refs #N`，并在正文列出还差什么。没在真机、报告者环境或真实编辑器里验收过不算没做完：缺的验收写进 PR 的验证段，需要报告者复验就在合并后到 issu",
+    "Issue 调查评论要合并发布。 先在本地代码、测试、上游资料和决策笔记中累积证据；同一轮调查只给 issue 发一条总结性评论，写清结论、证据和下一步。已有自己的评论时优先编辑或合并已有评论，不连续追加每条命令、每个搜索结果或中间进度；需要报告者补充时一次列全必要字段，没有新证据不重复催促。机器人转述且没有真人补充的 issue 可按授权关闭，有真人报告或"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4675 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a49f2d031e86e3986ece54966caaaae7a493a5e7",
+    "CLAUDE.md": "ad5ae4f48e32e7f5300c5847da33017305d5b7d9"
+  },
+  "discovered_at": "2026-12-06T09:39:30.685512+00:00",
+  "repo": "metasequoiaime/msime"
+}

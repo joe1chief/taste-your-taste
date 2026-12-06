@@ -1,17 +1,332 @@
 {
   "schema_version": 1,
-  "source_sha256": "4ec56402165d3530130377c34c28a551715b1d1b0614f0a96065e736ef807773",
+  "source_sha256": "d088338cc69a17d90920bfa7cbaa2d567526beb0d00f0067955e669c391da545",
   "last_scan": {
-    "completed_at": "2026-12-05T09:57:24Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/47506787414"
+    "completed_at": "2026-12-06T09:39:31Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/47634168956"
   },
-  "latest_update": "2026-12-05T09:57:24Z",
+  "latest_update": "2026-12-06T09:39:31Z",
   "counts": {
-    "total": 347,
+    "total": 352,
     "curated": 26,
-    "pending_review": 321
+    "pending_review": 326
   },
   "projects": [
+    {
+      "repo": "metasequoiaime/msime",
+      "status": "pending_review",
+      "stars": 1580,
+      "language": "Rust",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "\u7ed9\u5728\u672c\u4ed3\u5e93\u5de5\u4f5c\u7684\u7f16\u7801\u4ee3\u7406\u7684\u64cd\u4f5c\u7ea6\u5b9a\u3002\u67b6\u6784\u8fb9\u754c\u3001\u9a8c\u8bc1\u6d41\u7a0b\u548c\u5404\u5e73\u53f0\u7684\u9a8c\u8bc1\u8986\u76d6\u9762\u5728 [ARCHITECTURE.md](docs/ARCHITECTURE.md)\uff0c\u8d21\u732e\u6d41\u7a0b\u5728 [CONTRIBUTING.md](.github/CONTRIBUTING.md)\u2014\u2014\u5148\u8bfb\u90a3\u4e24\u4efd\uff0c\u8fd9\u91cc\u53ea\u5199\u5b83\u4eec\u6ca1\u6709\u8986\u76d6\u7684\u64cd\u4f5c\u7ec6\u8282\u3002",
+      "highlights": [
+        "\u7ed9\u5728\u672c\u4ed3\u5e93\u5de5\u4f5c\u7684\u7f16\u7801\u4ee3\u7406\u7684\u64cd\u4f5c\u7ea6\u5b9a\u3002\u67b6\u6784\u8fb9\u754c\u3001\u9a8c\u8bc1\u6d41\u7a0b\u548c\u5404\u5e73\u53f0\u7684\u9a8c\u8bc1\u8986\u76d6\u9762\u5728 [ARCHITECTURE.md](docs/ARCHITECTURE.md)\uff0c\u8d21\u732e\u6d41\u7a0b\u5728 [CONTRIBUTING.md](.github/CONTRIBUTING.md)\u2014\u2014\u5148\u8bfb\u90a3\u4e24\u4efd\uff0c\u8fd9\u91cc\u53ea\u5199\u5b83\u4eec\u6ca1\u6709\u8986\u76d6\u7684\u64cd\u4f5c\u7ec6\u8282\u3002",
+        "\u53ea\u6682\u5b58\u660e\u786e\u5217\u51fa\u7684\u8def\u5f84\uff0c\u4e0d\u7528 `git add -A`\u3002",
+        "\u4e00\u4e2a issue \u4e00\u4e2a PR\u3002 \u5904\u7406 GitHub issue \u65f6\uff0c\u6bcf\u4e2a issue \u5355\u72ec\u4e00\u6761\u5206\u652f\u3001\u4e00\u4e2a PR\uff0c\u6b63\u6587\u5199 `Fixes #N`\uff1b\u53ea\u6709 issue \u8981\u6c42\u7684\u884c\u4e3a\u6216\u5e73\u53f0\u8fd8\u6709\u4e00\u90e8\u5206\u6ca1\u5b9e\u73b0\u65f6\u624d\u5199 `Refs #N`\uff0c\u5e76\u5728\u6b63\u6587\u5217\u51fa\u8fd8\u5dee\u4ec0\u4e48\u3002\u6ca1\u5728\u771f\u673a\u3001\u62a5\u544a\u8005\u73af\u5883\u6216\u771f\u5b9e\u7f16\u8f91\u5668\u91cc\u9a8c\u6536\u8fc7\u4e0d\u7b97\u6ca1\u505a\u5b8c\uff1a\u7f3a\u7684\u9a8c\u6536\u5199\u8fdb PR \u7684\u9a8c\u8bc1\u6bb5\uff0c\u9700\u8981\u62a5\u544a\u8005\u590d\u9a8c\u5c31\u5728\u5408\u5e76\u540e\u5230 issu"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/metasequoiaime/msime/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/metasequoiaime/msime/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/metasequoiaime/msime/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/metasequoiaime/msime/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/metasequoiaime/msime",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metasequoiaime/msime",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/477",
+      "discovered_at": "2026-12-06T09:39:31Z",
+      "updated_at": "2026-12-06T09:39:31Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "Agents365-ai/video-podcast-maker",
+      "status": "pending_review",
+      "stars": 1746,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Repository Guidelines",
+      "highlights": [
+        "Repository Guidelines",
+        "Project Structure & Module Organization",
+        "This repository ships one skill, `skills/video-podcast-maker-lite/`: a personal narrated-explainer pipeline (script \u2192 Azure TTS \u2192 Remotion \u2192 MP4)."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/agents365-ai/video-podcast-maker/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/agents365-ai/video-podcast-maker/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Agents365-ai/video-podcast-maker",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agents365-ai/video-podcast-maker",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/476",
+      "discovered_at": "2026-12-06T09:39:25Z",
+      "updated_at": "2026-12-06T09:39:25Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "Vonng/ddia",
+      "status": "pending_review",
+      "stars": 24022,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Pin the build, fence the publication boundary, and keep every artifact out of Git unless proven necessary.",
+      "file": "AGENTS.md",
+      "highlight": "Pins OINK and Hugo versions as a shared CI/local build baseline, while explicitly keeping warnings visible instead of suppressing them.",
+      "highlights": [
+        "Pins OINK and Hugo versions as a shared CI/local build baseline, while explicitly keeping warnings visible instead of suppressing them.",
+        "Defines the six explicit content mounts in hugo.yaml as the publication boundary, separating published editions from translation inputs.",
+        "Preserves URL and edition semantics by separating chapter topic filenames from slugs that retain printed chapter numbers."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/vonng/ddia/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vonng/ddia/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Vonng/ddia",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vonng/ddia",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/475",
+      "discovered_at": "2026-12-06T09:39:20Z",
+      "updated_at": "2026-12-06T09:39:20Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "ArnasDon/wacrm",
+      "status": "pending_review",
+      "stars": 3372,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Trust the installed docs, not your training data.",
+      "file": "AGENTS.md",
+      "highlight": "Explicitly warns that the local Next.js version diverges from model priors.",
+      "highlights": [
+        "Explicitly warns that the local Next.js version diverges from model priors.",
+        "Requires reading `node_modules/next/dist/docs/` before writing code.",
+        "Makes deprecation notices mandatory reading."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/arnasdon/wacrm/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/arnasdon/wacrm/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/ArnasDon/wacrm",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/arnasdon/wacrm",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/474",
+      "discovered_at": "2026-12-06T09:39:15Z",
+      "updated_at": "2026-12-06T09:39:15Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "jundot/omlx",
+      "status": "pending_review",
+      "stars": 24579,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Instructions for oMLX",
+      "highlights": [
+        "Instructions for oMLX",
+        "These rules are for coding agents that work in this repository. The guide for people is [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md). Read it before you open a pull request.",
+        "These rules apply to the lines you add or change. Older code in this repository does not always follow them, and it is not a model to copy."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/jundot/omlx/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/jundot/omlx/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/jundot/omlx",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jundot/omlx",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/473",
+      "discovered_at": "2026-12-06T09:39:10Z",
+      "updated_at": "2026-12-06T09:39:10Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "okou-ai/okou",
+      "status": "pending_review",
+      "stars": 1162,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Project Guidelines",
+      "highlights": [
+        "Project Guidelines",
+        "`AGENTS.md` links to this file. Keep shared instructions here and load detailed",
+        "guidance only for the surface being changed."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/okou-ai/okou/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/okou-ai/okou/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/okou-ai/okou/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/okou-ai/okou/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/okou-ai/okou",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/okou-ai/okou",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/225",
+      "discovered_at": "2026-11-01T08:22:37Z",
+      "updated_at": "2026-12-06T09:39:03Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "status": "pending_review",
+      "stars": 110622,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "Guidance for human and AI contributors working in this repository.",
+        "1. Purpose"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/paperclipai/paperclip/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/paperclipai/paperclip/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/paperclipai/paperclip",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paperclipai/paperclip",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/240",
+      "discovered_at": "2026-11-03T08:49:19Z",
+      "updated_at": "2026-12-06T09:38:55Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "stablyai/orca",
+      "status": "pending_review",
+      "stars": 88175,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+      "highlights": [
+        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
+        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
+      ],
+      "evolution_count": 11,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/stablyai/orca/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/stablyai/orca",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
+      "discovered_at": "2026-10-09T08:09:37Z",
+      "updated_at": "2026-12-06T09:38:49Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "status": "pending_review",
+      "stars": 131761,
+      "language": "C++",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Instructions for llama.cpp",
+      "highlights": [
+        "Instructions for llama.cpp",
+        "> [!IMPORTANT]",
+        "> AI-generated code is allowed. What is **not** allowed is submitting code you do not understand. You are 100% responsible for every line, however it was produced."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ggml-org/llama.cpp/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ggml-org/llama.cpp/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ggml-org/llama.cpp",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/134",
+      "discovered_at": "2026-10-20T06:50:51Z",
+      "updated_at": "2026-12-06T09:38:34Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "status": "pending_review",
+      "stars": 44664,
+      "language": "C++",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "Version 0.2.15, engine 0.1.60. The public model families are",
+        "Qwen3.8-Flash-Next and Qwen3.6-35B-A3B. Read **[docs/AI_REFERENCE.md](docs/AI_REFERENCE.md)** for model availability, APIs, hardware limits and"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/niko1221/strata/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/niko1221/strata/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Niko1221/Strata",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/niko1221/strata",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/338",
+      "discovered_at": "2026-11-16T08:45:51Z",
+      "updated_at": "2026-12-06T09:38:27Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "dundee/gdu",
       "status": "pending_review",
@@ -2857,36 +3172,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "stablyai/orca",
-      "status": "pending_review",
-      "stars": 88175,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-      "highlights": [
-        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
-        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
-      ],
-      "evolution_count": 10,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/stablyai/orca/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/stablyai/orca",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
-      "discovered_at": "2026-10-09T08:09:37Z",
-      "updated_at": "2026-11-22T09:00:38Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "backnotprop/plannotator",
       "status": "pending_review",
       "stars": 10590,
@@ -4197,36 +4482,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "Niko1221/Strata",
-      "status": "pending_review",
-      "stars": 44664,
-      "language": "C++",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "Version 0.2.15, engine 0.1.60. The public model families are",
-        "Qwen3.8-Flash-Next and Qwen3.6-35B-A3B. Read **[docs/AI_REFERENCE.md](docs/AI_REFERENCE.md)** for model availability, APIs, hardware limits and"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/niko1221/strata/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/niko1221/strata/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/Niko1221/Strata",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/niko1221/strata",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/338",
-      "discovered_at": "2026-11-16T08:45:51Z",
-      "updated_at": "2026-11-16T08:45:51Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "rddmwmddr/android-ad-cleaner",
       "status": "pending_review",
       "stars": 8079,
@@ -5069,36 +5324,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/52",
       "discovered_at": "2026-10-08T08:09:36Z",
       "updated_at": "2026-11-10T08:56:21Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "paperclipai/paperclip",
-      "status": "pending_review",
-      "stars": 110622,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "Guidance for human and AI contributors working in this repository.",
-        "1. Purpose"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/paperclipai/paperclip/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/paperclipai/paperclip/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/paperclipai/paperclip",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paperclipai/paperclip",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/240",
-      "discovered_at": "2026-11-03T08:49:19Z",
-      "updated_at": "2026-11-10T08:56:11Z",
       "latest_change": "Rules updated"
     },
     {
@@ -6339,41 +6564,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/227",
       "discovered_at": "2026-11-01T08:22:49Z",
       "updated_at": "2026-11-01T08:22:49Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "okou-ai/okou",
-      "status": "pending_review",
-      "stars": 1162,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Project Guidelines",
-      "highlights": [
-        "Project Guidelines",
-        "`AGENTS.md` links to this file. Keep shared instructions here and load detailed",
-        "guidance only for the surface being changed."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/okou-ai/okou/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/okou-ai/okou/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/okou-ai/okou/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/okou-ai/okou/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/okou-ai/okou",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/okou-ai/okou",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/225",
-      "discovered_at": "2026-11-01T08:22:37Z",
-      "updated_at": "2026-11-01T08:22:37Z",
       "latest_change": "New discovery"
     },
     {
@@ -8060,41 +8250,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/135",
       "discovered_at": "2026-10-20T06:50:59Z",
       "updated_at": "2026-10-20T06:50:59Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "ggml-org/llama.cpp",
-      "status": "pending_review",
-      "stars": 131761,
-      "language": "C++",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Instructions for llama.cpp",
-      "highlights": [
-        "Instructions for llama.cpp",
-        "> [!IMPORTANT]",
-        "> AI-generated code is allowed. What is **not** allowed is submitting code you do not understand. You are 100% responsible for every line, however it was produced."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/ggml-org/llama.cpp/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/ggml-org/llama.cpp/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/ggml-org/llama.cpp",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ggml-org/llama.cpp",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/134",
-      "discovered_at": "2026-10-20T06:50:51Z",
-      "updated_at": "2026-10-20T06:50:51Z",
       "latest_change": "New discovery"
     },
     {

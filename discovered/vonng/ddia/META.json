@@ -1,0 +1,24 @@
+{
+  "stars": 24022,
+  "language": "Python",
+  "description": "《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译",
+  "url": "https://github.com/Vonng/ddia",
+  "archetype": "Defensive Architect",
+  "vibe": "Pin the build, fence the publication boundary, and keep every artifact out of Git unless proven necessary.",
+  "highlights": [
+    "Pins OINK and Hugo versions as a shared CI/local build baseline, while explicitly keeping warnings visible instead of suppressing them.",
+    "Defines the six explicit content mounts in hugo.yaml as the publication boundary, separating published editions from translation inputs.",
+    "Preserves URL and edition semantics by separating chapter topic filenames from slugs that retain printed chapter numbers.",
+    "Protects legacy /v1_tw/ redirects and machine-readable addresses with dedicated validation guidance.",
+    "Establishes strict Git hygiene for build artifacts, binaries, datasets, and generated files, including pre-download ignore checks and user confirmation for ambiguous cases."
+  ],
+  "assessment": "This file shows strong defensive engineering taste: it treats a documentation site as a multi-edition publishing system with explicit invariants, reproducible builds, and stable public URLs. The constraints are concrete and operational, covering build baselines, content boundaries, legacy redirects, and Git object hygiene. The cautious tone is appropriate because accidental drift or large-file commits would be costly and hard to reverse.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "02ebf448004bbc7d282511a43260df69e5afc269"
+  },
+  "discovered_at": "2026-12-06T09:39:19.860513+00:00",
+  "repo": "Vonng/ddia"
+}

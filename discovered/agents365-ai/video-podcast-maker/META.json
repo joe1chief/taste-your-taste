@@ -1,0 +1,23 @@
+{
+  "stars": 1746,
+  "language": "Python",
+  "description": "Agent skill that turns a topic into a narrated explainer video.",
+  "url": "https://github.com/Agents365-ai/video-podcast-maker",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Repository Guidelines",
+    "Project Structure & Module Organization",
+    "This repository ships one skill, `skills/video-podcast-maker-lite/`: a personal narrated-explainer pipeline (script → Azure TTS → Remotion → MP4).",
+    "`SKILL.md`: the workflow, the composition contract, and the iteration rules."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~822 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "0ab01a2f4ad552cd2913f41b4861e03518263839"
+  },
+  "discovered_at": "2026-12-06T09:39:24.826445+00:00",
+  "repo": "Agents365-ai/video-podcast-maker"
+}
