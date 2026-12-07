@@ -1,0 +1,24 @@
+{
+  "stars": 3720,
+  "language": "C++",
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "url": "https://github.com/jesdga95/basalt",
+  "archetype": "Engineering Craft",
+  "vibe": "Design the whole system, prove every number, and never ship unasked-for tools.",
+  "highlights": [
+    "Architecture-first rule: design the end state and reuse existing model logic before writing code.",
+    "Evidence discipline: sanity-check results, flag odd numbers with suspected causes, and require verifiable ABBA/KLD run evidence.",
+    "PR hygiene: check open issues and PRs to prevent duplicates, avoid amends and force-pushes, and use rebase-and-merge.",
+    "Permission boundaries: no pushing or publishing without user approval, and no building tools nobody requested.",
+    "Read-before-answer rule: verify code, docs, and existing results before stating facts about Basalt."
+  ],
+  "assessment": "This is a mature, low-ego rule set: it front-loads architecture and reuse, then enforces evidence and PR hygiene so agent speed does not create duplicate work or unverifiable claims. The explicit bans on force-pushes, unapproved publishing, and speculative tooling are strong anti-slop guardrails for a performance-sensitive CUDA project.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "ff4184cf4cfba9d0ed075f6b1780db6229b7a25b"
+  },
+  "discovered_at": "2026-12-07T10:43:19.213739+00:00",
+  "repo": "jesdga95/basalt"
+}

@@ -1,0 +1,26 @@
+{
+  "stars": 13261,
+  "language": "TypeScript",
+  "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+  "url": "https://github.com/l0ng-ai/openidea",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship nothing you can't prove: hard crate boundaries, one action per behaviour, and a screenshot or a failing test for every claim.",
+  "highlights": [
+    "A per-change-type evidence table in 'How it was verified' — bug fixes need a test that fails before and passes after, UI changes need before/after screenshots in every touched theme, perf changes need before/after numbers on the same machine.",
+    "Enforced architectural seams: `src-tauri/` is glue only with no domain logic, frontend features never import each other and talk via actions/contributions/services, and crates never reach into another crate's internals.",
+    "Single-source-of-truth codegen discipline: commands are declared once with `#[command(trust = …)]` and the Tauri adapter, server handler and `src/bindings.ts` are all derived — the generated file is never hand-edited.",
+    "Design-system policing down to the pixel: CSS Modules + tokens only, no hex literals in components, no emoji (inline SVG from `src/ui/icons.tsx`), real `<button>`/`<input>`, `aria-label` on icon buttons, `--space-*` 4px grid.",
+    "Mechanical guardrails instead of prose: `textCatalog.test.ts` forces every string into both `en.json` and `zh.json`, and `webkitCompatibility.test.ts` bans lookbehind regexes in frontend code."
+  ],
+  "assessment": "This is a rare instruction file that converts taste into checkable gates rather than exhortations — the evidence table maps each class of change to the exact artifact a reviewer can accept without re-running the world, which kills 'trust me, it works' PRs. The layering rules (glue-only `src-tauri`, mutually isolated features, one-domain-per-crate) are stated as invariants with named enforcement points, so the architecture survives contributor churn. It also respects scope discipline: unclear product decisions get `needs-decision` and a stop, and layout/navigation changes require a maintainer before code is written.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9f68262444aae8d3a74e1b6ac553834f5fba09dd",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-07T10:43:31.311115+00:00",
+  "repo": "l0ng-ai/openidea"
+}

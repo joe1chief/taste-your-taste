@@ -1,0 +1,27 @@
+{
+  "stars": 39240,
+  "language": "TypeScript",
+  "description": "The headless rich text editor framework for web artisans.",
+  "url": "https://github.com/ueberdosis/tiptap",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "Headless rich text editor toolkit built on ProseMirror. A monorepo of small packages: a framework-agnostic core and extensions, plus React and Vue bindings.",
+    "Published packages live in `packages/*`. `demos/` is a Vite app used as playground and as the target for e2e tests. All scripts are in the root `package.json`.",
+    "Small, single-purpose diffs. Ask the user to review.",
+    "Use the [autonomous-coding skill](.agents/skills/autonomous-coding/SKILL.md) for implementation requests, including bug fixes, features, and refactors, even when the user does not "
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3254 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "0899f80860fc5e1c1d771bbf47ff91ee77249132",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+    ".github/copilot-instructions.md": "70eaf575d3031a9ba2106421cb5a6a67c4f06579"
+  },
+  "discovered_at": "2026-12-07T10:43:43.558086+00:00",
+  "repo": "ueberdosis/tiptap"
+}

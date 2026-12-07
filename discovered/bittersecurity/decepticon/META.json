@@ -17,8 +17,7 @@
     "CLAUDE.md"
   ],
   "file_shas": {
-    "AGENTS.md": "31bb6575359a1cb49578af4f3e17317b70e95339",
-    "CLAUDE.md": "a424a7f0a29ef83cec4b176c1420e43b0b1dbf2d"
+    "AGENTS.md": "f021a14bf25184a7b52df0198c3233b213e899c1"
   },
   "discovered_at": "2026-12-05T09:57:09.466449+00:00",
   "repo": "BitterSecurity/Decepticon"

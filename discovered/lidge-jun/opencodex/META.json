@@ -1,0 +1,23 @@
+{
+  "stars": 18900,
+  "language": "TypeScript",
+  "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+  "url": "https://github.com/lidge-jun/opencodex",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Guidance for AI agents (and humans) working on or reviewing this repository.",
+    "What this project is",
+    "opencodex (`ocx`) is a universal provider proxy for OpenAI Codex and Claude Code:",
+    "one local proxy that lets Codex CLI/App/SDK and Claude Code use many LLM"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~7522 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "5e005afb0c17926501ebedbda5573bafd0022519"
+  },
+  "discovered_at": "2026-12-07T10:43:37.141976+00:00",
+  "repo": "lidge-jun/opencodex"
+}

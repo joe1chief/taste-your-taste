@@ -6336,7 +6336,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "f1f567f349da27b9db3933ebb4fd8a0c364ea2a0",
+      "AGENTS.md": "5effe6d23ff61918895821d902ce0b6616e9591b",
       "CLAUDE.md": "3959513407423e88db72a74fe398c9ff237e67e9",
       "GEMINI.md": "d86436b3b9826d21539ad4212b46f3be23fb4707",
       ".github/copilot-instructions.md": "c15e223256bd94cdbfa0ee39b80d2bc12c875059"
@@ -6356,6 +6356,14 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 93 added and 442 removed non-empty lines (net -434 lines, -18603 est. tokens).",
         "timestamp": "2026-11-30T10:47:05.445686+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "f1f567f349da27b9db3933ebb4fd8a0c364ea2a0",
+        "new_sha": "5effe6d23ff61918895821d902ce0b6616e9591b",
+        "vibe_shift": "No shift detected; the prompt remains anchored on strict source-of-truth provenance and anti-fabrication constraints.",
+        "summary": "The two versions are identical across the entire provided excerpt, from the Data Contract through the Source-of-Truth Boundary and into the Auto-memory scope section. No rules were added, removed, reworded, or reordered in the visible text. The author's prompt engineering taste and constraints appear unchanged in this snapshot.",
+        "timestamp": "2026-12-07T10:43:04.887449+00:00"
       }
     ]
   },
@@ -6613,7 +6621,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9cd5f246e721167e8afa3a65d356d04552ef36d1",
+      "AGENTS.md": "608e1e29b59f94c6c11a22388313b313e7e7525f",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -6622,7 +6630,17 @@
     "discovered_at": "2026-11-19T09:39:17.367135+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/370",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9cd5f246e721167e8afa3a65d356d04552ef36d1",
+        "new_sha": "608e1e29b59f94c6c11a22388313b313e7e7525f",
+        "vibe_shift": "No shift; the prompt remains unchanged with the same architectural boundaries and command reference.",
+        "summary": "The two versions are identical; no textual differences were detected between the previous and new AGENTS.md content. The author made no changes to commands, stack, layout, console guidance, or library boundaries in this revision.",
+        "timestamp": "2026-12-07T10:42:56.157169+00:00"
+      }
+    ]
   },
   "n8n-io/n8n": {
     "stars": 211318,
@@ -8004,8 +8022,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "31bb6575359a1cb49578af4f3e17317b70e95339",
-      "CLAUDE.md": "a424a7f0a29ef83cec4b176c1420e43b0b1dbf2d"
+      "AGENTS.md": "f021a14bf25184a7b52df0198c3233b213e899c1"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -8013,7 +8030,17 @@
     "discovered_at": "2026-12-05T09:57:10.588053+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/469",
     "pr_url": null,
-    "status": "pending_review"
+    "status": "pending_review",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "31bb6575359a1cb49578af4f3e17317b70e95339",
+        "new_sha": "f021a14bf25184a7b52df0198c3233b213e899c1",
+        "vibe_shift": "Shifted from mandatory Entire tooling integration toward conditional, operator-scoped Entire usage with explicit GitHub protections.",
+        "summary": "The prompt moved from unconditional Entire integration to conditional, operator-scoped usage by removing the embedded agent-guide include and softening mandatory mirror/gate language. It preserves GitHub review protections while clarifying that Entire-specific requirements apply only when Entire is enabled locally. The Brain no-egress rule is also scoped explicitly to the operator's environment.",
+        "timestamp": "2026-12-07T10:42:49.821969+00:00"
+      }
+    ]
   },
   "Infisical/infisical": {
     "stars": 31552,
@@ -8163,6 +8190,102 @@
     "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
     "discovered_at": "2026-12-06T09:39:31.328653+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/477",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "jesdga95/basalt": {
+    "stars": 3720,
+    "language": "C++",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "ff4184cf4cfba9d0ed075f6b1780db6229b7a25b"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Design the whole system, prove every number, and never ship unasked-for tools.",
+    "discovered_at": "2026-12-07T10:43:19.998085+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/478",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "RinDig/icm-architect": {
+    "stars": 7828,
+    "language": "Python",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "files": [
+      "SKILL.md"
+    ],
+    "file_shas": {
+      "SKILL.md": "32b876a5fa8da689bc86582ec1dbf022008f34c0"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-07T10:43:25.750952+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/479",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "l0ng-ai/openidea": {
+    "stars": 13261,
+    "language": "TypeScript",
+    "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9f68262444aae8d3a74e1b6ac553834f5fba09dd",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Ship nothing you can't prove: hard crate boundaries, one action per behaviour, and a screenshot or a failing test for every claim.",
+    "discovered_at": "2026-12-07T10:43:32.255669+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/480",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "lidge-jun/opencodex": {
+    "stars": 18900,
+    "language": "TypeScript",
+    "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "5e005afb0c17926501ebedbda5573bafd0022519"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-07T10:43:38.133735+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/481",
+    "pr_url": null,
+    "status": "pending_review"
+  },
+  "ueberdosis/tiptap": {
+    "stars": 39240,
+    "language": "TypeScript",
+    "description": "The headless rich text editor framework for web artisans.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "0899f80860fc5e1c1d771bbf47ff91ee77249132",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      ".github/copilot-instructions.md": "70eaf575d3031a9ba2106421cb5a6a67c4f06579"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-07T10:43:44.668059+00:00",
+    "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/482",
     "pr_url": null,
     "status": "pending_review"
   }
