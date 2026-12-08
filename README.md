@@ -1,8 +1,10 @@
 <div align="center">
 
 <picture>
-  <img src="assets/almanac/masthead.svg" alt="Taste Your Taste. Code generation is cheap. Taste is rare." width="960">
+  <img src="assets/almanac/masthead.svg" alt="Taste Your Taste: an archive of coding-agent rules and engineering practice." width="960">
 </picture>
+
+<sub><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> (Planche VI). Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>. Internet Archive Book Images / Countway Library of Medicine. Wikimedia Commons records no known copyright restrictions.</sub>
 
 <p align="center">
   <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml"><img src="assets/almanac/radar.svg" alt="Daily Radar"></a>
@@ -12,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="./taste-dna.svg" alt="Developer Code DNA Wrapped Card Preview" width="540">
+  <img src="./taste-dna.svg" alt="Heuristic Code DNA profile" width="540">
 </p>
 
 <p align="center">
@@ -26,31 +28,31 @@
 </p>
 
 ```bash
-# 🧬 Code DNA Wrapped: Scan local Git history -> Master Similarity + personal CLAUDE.md:
+# Analyze local Git history and draft agent rules
 npx taste-code dna --write --svg taste-dna.svg
 
-# Slop Tax Receipt: Itemize annual wasted USD & Iced Americanos:
+# Estimate annual prompt overhead
 npx taste-code tax CLAUDE.md --turns 150 --svg taste-tax.svg
 
-# 🧙 Interactive 10-Second Setup Wizard (DNA Auto-Scan or Manual):
+# Interactive setup:
 npx taste-code init
 
-# 🍸 Instant Vibe Stacking (Lego Bricks across 11 agent formats):
+# Combine a style and tone:
 npx taste-code blend --style antfu --tone karpathy --target copilot
 
-# 🧠 One-Command Modular Agent Skill Installer:
+# Install a skill:
 npx taste-code skill add karpathy-guidelines --agent claude
 
-# ✅ CI Quality Gate & Secret-Leak Audit:
+# CI Quality Gate & Secret-Leak Audit:
 npx taste-code check CLAUDE.md --min-score 75
 
-# 💧 Slop Tax Evader & Token Compactor (Zero Rule Loss):
+# Preview and apply rule edits:
 npx taste-code prune CLAUDE.md --write
 
-# ⚖️ Engineering Philosophy Comparator (Antfu vs Karpathy):
+# Engineering Philosophy Comparator (Antfu vs Karpathy):
 npx taste-code diff antfu karpathy
 
-# 🌶️ Savage Linus Torvalds Taste Roast Critic:
+# Review rules with Taste Roast:
 npx taste-code roast CLAUDE.md
 
 # Developer Taste Dossier and Micro-Badge:
@@ -69,50 +71,33 @@ Updated after each completed daily scan. Radar discoveries are added directly af
 
 **357 tracked projects** | **26 curated** | **331 automatically indexed**
 
-Last completed scan: [2026-12-07 10:43:44 UTC](https://github.com/joe1chief/taste-your-taste/actions/runs/47802802856).
+Last completed scan: [`2026-12-07 10:43:44 UTC`](https://github.com/joe1chief/taste-your-taste/actions/runs/47802802856).
 
-Latest content activity: **2026-12-07 10:43:44 UTC**.
+Latest content activity: `2026-12-07 10:43:44 UTC`.
 
 [Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Browse discovery archives](./discovered/)
 
 | Updated (UTC) | Project | Activity | Collection | Rules |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-07 10:43:44 | [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ueberdosis/tiptap) |
-| 2026-12-07 10:43:38 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lidge-jun/opencodex) |
-| 2026-12-07 10:43:32 | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/l0ng-ai/openidea) |
-| 2026-12-07 10:43:25 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rindig/icm-architect) |
-| 2026-12-07 10:43:19 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jesdga95/basalt) |
-| 2026-12-07 10:43:04 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops) |
-| 2026-12-07 10:42:56 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite) |
-| 2026-12-07 10:42:49 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon) |
-| 2026-12-06 09:39:31 | [metasequoiaime/msime](https://github.com/metasequoiaime/msime) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metasequoiaime/msime) |
-| 2026-12-06 09:39:25 | [Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agents365-ai/video-podcast-maker) |
+| `2026-12-07 10:43:44` | [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ueberdosis/tiptap) |
+| `2026-12-07 10:43:38` | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lidge-jun/opencodex) |
+| `2026-12-07 10:43:32` | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/l0ng-ai/openidea) |
+| `2026-12-07 10:43:25` | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rindig/icm-architect) |
+| `2026-12-07 10:43:19` | [jesdga95/basalt](https://github.com/jesdga95/basalt) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jesdga95/basalt) |
+| `2026-12-07 10:43:04` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops) |
+| `2026-12-07 10:42:56` | [appwrite/appwrite](https://github.com/appwrite/appwrite) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite) |
+| `2026-12-07 10:42:49` | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon) |
+| `2026-12-06 09:39:31` | [metasequoiaime/msime](https://github.com/metasequoiaime/msime) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metasequoiaime/msime) |
+| `2026-12-06 09:39:25` | [Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agents365-ai/video-podcast-maker) |
 <!-- TASTE:LATEST:END -->
 
 ---
 
-## 📖 The Manifesto
+## About the almanac
 
-In the pre-AI era, developers loved exploring the `.dotfiles` (`.zshrc`, `.vimrc`, `tmux.conf`) of legendary hackers to see how they tuned their tools.
+Taste Your Taste records how open-source teams instruct their coding agents. It archives source rules with provenance and keeps automatically indexed Radar discoveries distinct from the manually selected collection.
 
-In the **Vibe Coding** era, human programmers don't write every line of syntax by hand. Instead, **developer taste** is captured in the behavioral guardrails, engineering constraints, and architectural temperaments we impart to our AI agents:
-
-* How do world-class teams prevent AI slop (verbose apologies, gratuitous mocks, boilerplate)?
-* How do high-velocity solo developers force AI to produce concise, elegant diffs?
-* How do infrastructure projects like NVIDIA, Stripe, and tidyverse instruct Claude Code and Cursor?
-
-**`taste-your-taste`** is an end-to-end, LLM-first developer ecosystem:
-1. 🧬 **`taste dna` (Code Genome & Wrapped Sequencer)**: Offline local scanner inspecting your recent 100 Git commits, function lengths, type strictness, dependency count, and test ratio to output a Spotify-Wrapped style Master Similarity report (`74% Karpathy + 19% Antfu + 7% Night Owl`), 4-axis Code Genotype (`STPZ`), SVG card, and a reverse-engineered `CLAUDE.md` tailored to your own coding habits.
-2. 🧾 **`taste tax` (AI Slop Tax Receipt)**: Converts abstract prompt bloat into a serrated letterpress-style receipt SVG (CLI & Web) itemizing annual USD wasted on `"Please / Kindly"`, `"Write clean code"` platitudes, and apologies across 150 daily turns — complete with an Iced Americano index (`$5/cup`).
-3. 🛠️ **`taste` CLI & `taste init` Wizard**: Zero-dependency Lego-brick stacking tool across 11 agent formats, with DNA auto-scan built directly into `taste init`.
-4. 💧 **`taste prune` (Slop Tax Evader)**: Eliminates polite filler and corporate platitudes while preserving 100% of test runners and invariants, reporting exact annual USD and coffees saved.
-5. ⚖️ **`taste diff` (Philosophy Comparator)**: Side-by-side comparative analysis contrasting conflicting engineering temperaments (e.g., Antfu vs Karpathy).
-6. 🌶️ **Taste Roast Critic & `taste check` Gate**: Linus Torvalds-inspired critic plus deterministic CI quality & secret-leak gate.
-7. 🪪 **`taste card` & `taste badge`**: Editorial profile dossiers (`540x220`) and two-segment micro-badges (`28px` high) with deterministic hex signatures.
-8. 🏛️ **Curated Projects & `skills/`**: Authentic configs from 26+ star projects plus 7 installable `SKILL.md` playbooks.
-9. 📡 **Autonomous LLM Radar & [Interactive Web Gallery](https://joe1chief.github.io/taste-your-taste/)**: Daily GitHub Trending monitor plus browser-based Code DNA Wrapped Sequencer, Slop Tax Receipt Studio, and 300+ indexed repositories.
-
----
+The CLI and gallery help you inspect rules, compare instruction styles, and estimate prompt overhead under stated assumptions. Code DNA scores are heuristic profiles, not measures of engineering quality.
 
 ## Repository Architecture
 
@@ -134,9 +119,9 @@ See [the archive guide](./curated/) for the curated collection and the previous 
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
-### 0a. 🧬 Developer Code DNA & Wrapped Sequencer (`taste dna`)
+### 0a. Developer Code DNA & Wrapped Sequencer (`taste dna`)
 Most repositories do not yet have a `CLAUDE.md` — or copy-paste generic templates that fight the author's real coding habits. **`taste dna`** scans your repository **100% locally with zero network calls** (up to 100 recent Git commits, median function length, runtime dependency count, type strictness, test ratio, and directory depth):
 
 ```bash
@@ -150,11 +135,11 @@ npx taste-code dna --write --svg taste-dna.svg
 * **Master Similarity Mix (100% Normalized)**: Computes your top 3 developer archetypes — e.g. `74% Karpathy (Single-File Minimalist) + 19% Antfu (Strict Type Purist) + 7% Night Owl (2AM Velocity Hacker)`.
 * **4-Axis Code Genotype (MBTI)**: Assigns a deterministic 4-letter genotype (`STPZ`, `ATPE`, `SDVZ`, etc.) across *Surgical vs Architectural*, *Type/Invariant-Strict vs Dynamic*, *Proof-Driven vs Velocity*, and *Zero-Dep Stdlib vs Ecosystem*.
 * **Personal `CLAUDE.md` Synthesis**: Generates a zero-slop operational contract matching your exact language, naming convention, median function length, and test runner so AI agents write code indistinguishable from yours.
-* **Serverless Embed API**: `https://taste-your-taste.vercel.app/api/dna?user=yourname&g1=karpathy&p1=74&g2=antfu&p2=19&g3=goblin&theme=cyber`
+* **Serverless Embed API**: `https://taste-your-taste.vercel.app/api/dna?user=yourname&g1=karpathy&p1=74&g2=antfu&p2=19&g3=goblin&theme=almanac`
 
 ---
 
-### 0b. 🧾 Archival AI Slop Tax Receipt (`taste tax`)
+### 0b. Archival AI Slop Tax Receipt (`taste tax`)
 Agent rule files are re-injected into the LLM context window on **every turn and tool step**. Abstract "token savings percentages" don't hurt — an itemized **Annual AI Slop Tax Receipt** does.
 
 ```bash
@@ -168,12 +153,12 @@ npx taste-code tax CLAUDE.md --turns 150 --theme paper --svg taste-tax-paper.svg
 
 * **Itemized Prompt Offenses**: Breaks down annual wasted USD across `POLITENESS TAX` (`Please / Kindly`), `PLATITUDE FLUFF` (`"Write clean code"`), `APOLOGY & MANNERS TAX`, `ROLEPLAY PREAMBLE TAX`, and `HEDGING & WAFFLE TAX`.
 * **Iced Americano Index**: Converts wasted context budget into cups of `$5.00` Iced Americanos (`$153.70/yr = 31 Iced Americanos`) across `opus`, `sonnet`, `gpt4o`, or `deepseek` pricing and `--devs <teamSize>`.
-* **1-Click Tax Evasion**: Run `npx taste-code prune CLAUDE.md --write` (or click **⚡ 1-Click Evade Tax** in the Web Gallery) to drop your annual Slop Tax to `$0.00/yr` (`CERTIFIED TAX-EXEMPT`).
-* **Serverless Embed API**: `https://taste-your-taste.vercel.app/api/tax?turns=150&polite=48.20&fluff=71.50&apology=34.00&theme=cyber`
+* **Preview proposed edits**: Run `npx taste-code prune CLAUDE.md --write` after reviewing the output of `npx taste-code prune CLAUDE.md`. The receipt is an estimate, not a billing record.
+* **Serverless Embed API**: `https://taste-your-taste.vercel.app/api/tax?turns=150&polite=48.20&fluff=71.50&apology=34.00&theme=almanac`
 
 ---
 
-### 1. 🧙 Interactive Setup Wizard (`taste init`)
+### 1. Interactive Setup Wizard (`taste init`)
 Configure your project in 10 seconds through an interactive terminal interface:
 ```bash
 npx taste-code init
@@ -185,7 +170,7 @@ The wizard guides you through selecting:
 
 ---
 
-### 2. 🍸 Taste Stacking Engine (`taste add` & `taste blend`)
+### 2. Taste Stacking Engine (`taste add` & `taste blend`)
 Copy-pasting someone else's 300-line prompt is clumsy and brittle. **`taste`** breaks master developer styles and agent tones into atomic, composable Lego bricks.
 
 ```bash
@@ -222,7 +207,7 @@ The CLI manages rules using non-destructive block boundaries (`<!-- TASTE:STYLE:
 
 ---
 
-### 2b. 🧠 Agent Skills Installer & CI Quality Gate (`taste skill` & `taste check`)
+### 2b. Agent Skills Installer & CI Quality Gate (`taste skill` & `taste check`)
 Install curated `SKILL.md` playbooks directly into your coding agent's skill folder and enforce prompt hygiene in CI:
 
 ```bash
@@ -239,7 +224,7 @@ npx taste-code check CLAUDE.md --min-score 75 --max-tokens 3500
 
 ---
 
-### 3. 💧 Token Compactor: `taste prune`
+### 3. Token Compactor: `taste prune`
 Agent instructions (`CLAUDE.md`, `.cursorrules`, `AGENTS.md`) are injected into the LLM context on **every single prompt or turn**. Verbose corporate platitudes, excessive politeness, and conversational slop silently inflate your API bills and dilute the model's attention.
 
 **`taste prune`** strips conversational filler and tautological fluff while **preserving 100% of functional engineering commands, linters, and architectural invariants**:
@@ -252,15 +237,15 @@ npx taste-code prune CLAUDE.md
 npx taste-code prune CLAUDE.md --write --backup
 ```
 
-#### What It De-slops:
-* 📉 **Politeness Tax**: Removes *"Please"*, *"Kindly"*, *"If you make a mistake apologize immediately"*.
-* 🧽 **Tautological Fluff**: Cuts *"Always write clean, readable code and follow all best practices"*.
-* 🛡️ **Zero Loss of Invariants**: Strictly preserves testing commands (`npm test`, `pytest`), linter commands (`eslint --fix`), and negative constraints (`never introduce 'any'`).
-* ⚡ **Context Economy**: Reduces instruction token overhead by **30% to 70%**.
+#### What the compactor checks
+* **Politeness Tax**: Removes *"Please"*, *"Kindly"*, *"If you make a mistake apologize immediately"*.
+* **Generic instructions**: Cuts *"Always write clean, readable code and follow all best practices"*.
+* **Zero Loss of Invariants**: Strictly preserves testing commands (`npm test`, `pytest`), linter commands (`eslint --fix`), and negative constraints (`never introduce 'any'`).
+* **Context economy**: Reports estimated token savings for the given input.
 
 ---
 
-### 4. ⚖️ Taste Philosophy Differ: `taste diff`
+### 4. Taste Philosophy Differ: `taste diff`
 Engineering cultures collide. Should an agent be an obsessive TypeScript perfectionist, or a single-file raw PyTorch hacker?
 
 **`taste diff`** runs an architectural and philosophical contrast between two flavors or existing files:
@@ -275,26 +260,26 @@ npx taste-code diff CLAUDE.md .cursorrules
 
 #### Sample Output:
 ```text
-┌─ ⚡ TASTE PHILOSOPHY DIFF ─────────────────────────────────────────────────────────────────────────┐
-│ 🥊 Comparing: antfu vs karpathy                                                               │
+┌─ TASTE PHILOSOPHY DIFF ─────────────────────────────────────────────────────────────────────────┐
+│ Comparing: antfu vs karpathy                                                               │
 │                                                                                               │
-│ 💥 The Philosophy Clash:                                                                      │
+│ The Philosophy Clash:                                                                      │
 │   antfu demands rigorous type safety, modular packages, and modern ESM tooling.               │
 │   karpathy prioritizes raw readability, single-file scripts, zero unnecessary dependencies,   │
 │   and immediate algorithmic transparency over formal abstractions.                            │
 │                                                                                               │
-│ 🔍 Key Contrasts:                                                                             │
+│ Key Contrasts:                                                                             │
 │   • antfu enforces strict TypeScript compilation and automated linting.                      │
 │   • karpathy favors flat script simplicity and zero dependency overhead.                      │
 │                                                                                               │
-│ 🎯 When to choose antfu: Multi-package TS libraries, production enterprise codebases.          │
-│ 🎯 When to choose karpathy: Machine learning experiments, proof-of-concepts, hackathons.      │
+│ When to choose antfu: Multi-package TS libraries, production enterprise codebases.          │
+│ When to choose karpathy: Machine learning experiments, proof-of-concepts, hackathons.      │
 └───────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### 5. 🌶️ Taste Roast: LLM-Driven Linus Torvalds Critique
+### 5. Taste Roast: LLM-Driven Linus Torvalds Critique
 How good are your agent instructions? Are you paying Anthropic or OpenAI to generate verbose corporate apologies?
 
 Run the **Taste Roast**:
@@ -302,40 +287,40 @@ Run the **Taste Roast**:
 npx taste-code roast [path/to/CLAUDE.md]
 ```
 
-#### What It Audits (Powered by LLM):
-* 🧠 **LLM Semantic Evaluation**: Evaluates constraints, actionable commands, and token economics.
-* 📉 **Fluff & Platitude Index**: Detects useless corporate clichés (*"write clean code"*, *"strive for excellence"*, *"be helpful"*).
-* 💸 **Politeness Tax**: Calculates token budget wasted on polite greetings and apologies (*"please"*, *"kindly"*, *"sorry"*).
-* 🛡️ **Negative Armor**: Verifies whether you gave the AI explicit boundaries (*"never"*, *"do not"*, *"prohibit"*).
-* ⚙️ **Verifiable Tooling**: Checks whether the agent was given exact test/linter commands to verify its output.
-* 💯 **Taste Score (0-100)**: From `CRIMINAL TOXIC WASTE` to `CHEF'S TASTE`.
+#### What the review checks
+* **LLM Semantic Evaluation**: Evaluates constraints, actionable commands, and token economics.
+* **Generic instruction patterns**: Detects useless corporate clichés (*"write clean code"*, *"strive for excellence"*, *"be helpful"*).
+* **Politeness Tax**: Calculates token budget wasted on polite greetings and apologies (*"please"*, *"kindly"*, *"sorry"*).
+* **Negative Armor**: Verifies whether you gave the AI explicit boundaries (*"never"*, *"do not"*, *"prohibit"*).
+* **Verifiable Tooling**: Checks whether the agent was given exact test/linter commands to verify its output.
+* **Taste Score (0-100)**: Heuristic score; not a measured quality guarantee.
 
 #### Sample Output:
 ```text
-┌─ 🌶️ TASTE ROAST REPORT ────────────────────────────────────────────────────────────────────────┐
+┌─ TASTE ROAST REPORT ────────────────────────────────────────────────────────────────────────┐
 │ Target File: CLAUDE.md                                                                        │
-│ Lines: 7  |  Tokens: ~61  |  Words: 45  |  Engine: 🧠 LLM Reasoning                            │
+│ Lines: 7  |  Tokens: ~61  |  Words: 45  |  Engine: LLM Reasoning                            │
 │                                                                                               │
 │ Taste Score: 12 / 100 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░]                                        │
 │ Verdict:     CRIMINAL TOXIC WASTE                                                             │
 │                                                                                               │
-│ 🔥 Sins & Pathology Detected:                                                                 │
-│   ❌ Zero specificity — 'clean code' is undefined and unmeasurable                            │
-│   ❌ 'Be helpful' is a vibe, not an operational instruction                                  │
-│   ❌ No output contract or verifiable testing commands                                       │
+│ Sins & Pathology Detected:                                                                 │
+│   Zero specificity — 'clean code' is undefined and unmeasurable                            │
+│   'Be helpful' is a vibe, not an operational instruction                                  │
+│   No output contract or verifiable testing commands                                       │
 │                                                                                               │
-│ 🎙️ Linus Torvalds Roasts Your Taste:                                                         │
+│ Linus Torvalds Roasts Your Taste:                                                         │
 │   "This isn't a code review, it's a fortune cookie. 'Write clean code' is what every         │
 │    professor says before assigning homework they won't grade."                                │
 │                                                                                               │
-│ 💊 Remedy & Prescription:                                                                     │
+│ Remedy & Prescription:                                                                     │
 │   Run npx taste-code blend --style minimalist --tone terse to replace fluff with discipline. │
 └───────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### 6. 🪪 Developer Taste Dossier & Micro-Badge: `taste card` & `taste badge`
+### 6. Developer Taste Dossier & Micro-Badge: `taste card` & `taste badge`
 Showcase your developer taste DNA directly on your GitHub Profile README, project documentation, or website with archival SVG dossiers and two-segment micro-badges. The editorial almanac is the default; pass `--theme cyber` to opt into the legacy HUD.
 
 #### 1. Editorial Taste Dossier (540x220)
@@ -349,16 +334,16 @@ npx taste-code card --user yourname --output taste-card.svg
 npx taste-code card --user yourname --theme matrix --output taste-card.svg
 ```
 
-#### 2. Sleek Vector Micro-Badge (28px Pill)
+#### 2. Two-segment SVG badge (28 px)
 For repository headers, status badges, and minimal profile headers:
 ```bash
-# Generate Taste Score Badge ([ 🍷 TASTE | 94/100 · Chef's Taste ])
+# Generate Taste Score Badge ([ TASTE | 94/100 · Chef's Taste ])
 npx taste-code badge --type score --output taste-badge.svg
 
-# Generate Taste DNA Badge ([ 🍷 TASTE DNA | antfu + karpathy ])
+# Generate Taste DNA Badge ([ TASTE DNA | antfu + karpathy ])
 npx taste-code badge --type dna --output taste-badge.svg
 
-# Generate Archetype Badge ([ 🛡️ ARCHETYPE | Defensive Architect ])
+# Generate Archetype Badge ([ ARCHETYPE | Defensive Architect ])
 npx taste-code badge --type archetype --output taste-badge.svg
 ```
 
@@ -366,7 +351,7 @@ npx taste-code badge --type archetype --output taste-badge.svg
 Embed real-time SVG cards and badges directly using the serverless API:
 ```markdown
 <!-- Full HUD Profile Card -->
-[![My Developer Taste](https://taste-your-taste.vercel.app/api/card?user=antfu&style=antfu&tone=linus&score=96&theme=cyber)](https://github.com/joe1chief/taste-your-taste)
+[![My Developer Taste](https://taste-your-taste.vercel.app/api/card?user=antfu&style=antfu&tone=linus&score=96&theme=almanac)](https://github.com/joe1chief/taste-your-taste)
 
 <!-- Vector Micro-Badge -->
 [![My Taste Badge](https://taste-your-taste.vercel.app/api/badge?type=score&score=96)](https://github.com/joe1chief/taste-your-taste)
@@ -386,42 +371,42 @@ Embed real-time SVG cards and badges directly using the serverless API:
 
 ---
 
-## 🏛️ Star Open-Source Projects (Top-Level Directories)
+## Curated open-source projects
 
 Each open-source project is directly accessible as a first-level directory in the repository:
 
 | Project Directory | Source Repository | Stars | Language | Taste Archetype | Key Philosophy & Invariants |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| [📁 `openclaw/`](./curated/openclaw) | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐️ 390.8k | Rust / C | **Defensive Architect** | One owner per responsibility, proof scoped, and zero blind retries. |
-| [📁 `andrej-karpathy-skills/`](./curated/andrej-karpathy-skills) | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | ⭐️ 216.0k | Python | **Anti-Slop Minimalist** | Karpathy workflow: single-file scripts, stdlib-first, zero dependency bloat, runnable code. |
-| [📁 `ponytail/`](./curated/ponytail) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐️ 148.7k | JavaScript | **Engineering Craft** | "Lazy senior dev mode: the best code is the code you never wrote." Minimal abstractions. |
-| [📁 `VoiceStudio/`](./curated/VoiceStudio) | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | ⭐️ 49.8k | Python / Electron | **Anti-Slop Minimalist** | Strict token economy: 1-line status updates max, electron desktop only, direct git diffs. |
-| [📁 `agentsmd/`](./curated/agentsmd) | [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | ⭐️ 24.7k | Specification | **Pragmatic Taste** | The open standard specification for guiding coding agents with explicit build & test contracts. |
-| [📁 `open-saas/`](./curated/open-saas) | [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | ⭐️ 16.0k | TypeScript / React | **Engineering Craft** | Modern full-stack SaaS boilerplate; strict package boundaries; production-ready TypeScript. |
-| [📁 `nvidia-openshell/`](./curated/nvidia-openshell) | [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | ⭐️ 11.6k | Rust | **Anti-Slop Minimalist** | Injected on every prompt; strictly prohibits unsolicited restructuring or stylistic churn. |
-| [📁 `securego-gosec/`](./curated/securego-gosec) | [securego/gosec](https://github.com/securego/gosec) | ⭐️ 8.9k | Go | **Defensive Architect** | AST walking invariants, rule ID stability, and deterministic test invocation. |
-| [📁 `claude-token-efficient/`](./curated/claude-token-efficient) | [claude-token-efficient](https://github.com/drona23/claude-token-efficient) | ⭐️ 6.1k | Markdown | **Anti-Slop Minimalist** | Extreme token reduction; eliminates all conversational preamble; pure diff responses. |
-| [📁 `devin-cursorrules/`](./curated/devin-cursorrules) | [grapeot/devin.cursorrules](https://github.com/grapeot/devin.cursorrules) | ⭐️ 5.9k | Rules | **Hacker Velocity** | Autonomous self-debugging loops, automated verification, diff-first execution. |
-| [📁 `gravity/`](./curated/gravity) | [marcobambini/gravity](https://github.com/marcobambini/gravity) | ⭐️ 4.6k | C | **Defensive Architect** | Memory safety invariants in C, zero memory leak tolerance, strict Valgrind testing. |
-| [📁 `rtags/`](./curated/rtags) | [Andersbakken/rtags](https://github.com/Andersbakken/rtags) | ⭐️ 1.8k | C / C++ | **Defensive Architect** | Notes for future LLM sessions: persistent symbol database, client/server protocol, zero regression. |
-| [📁 `keras-cv-attention-models/`](./curated/keras-cv-attention-models) | [keras_cv_attention_models](https://github.com/leondgarse/keras_cv_attention_models) | ⭐️ 1.7k | Python | **Hacker Velocity** | `black -l 160`, single-line multi-assignments, compact procedural clarity, thin wrapper pattern. |
-| [📁 `graphframes/`](./curated/graphframes) | [graphframes/graphframes](https://github.com/graphframes/graphframes) | ⭐️ 1.2k | Scala / Java | **Engineering Craft** | Mission-critical Apache Spark codebase rules: strict backward compatibility, zero regressions. |
-| [📁 `cbmc/`](./curated/cbmc) | [diffblue/cbmc](https://github.com/diffblue/cbmc) | ⭐️ 1.1k | C / C++ | **Defensive Architect** | 28k-char comprehensive AI coding assistant guide: SAT/SMT verification invariants, GOTO pipeline. |
-| [📁 `tidyverse-readr/`](./curated/tidyverse-readr) | [tidyverse/readr](https://github.com/tidyverse/readr) | ⭐️ 1.1k | R / C++ | **Defensive Architect** | Boundary between Edition 2 (lazy parsing) and Edition 1 (eager C++ parser). |
-| [📁 `claude-red/`](./curated/claude-red) | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | ⭐️ 7.1k | Security / Shell | **Defensive Architect** | Offensive AI red-teaming skills: API security abuse, secret leak audits, exploit simulation. |
-| [📁 `awesome-design-skills/`](./curated/awesome-design-skills) | [awesome-design-skills](https://github.com/bergside/awesome-design-skills) | ⭐️ 2.9k | Design / Tokens | **Engineering Craft** | Agentic UI design skills, design system tokens, typography scales, layout guardrails. |
-| [📁 `sepia-skills/`](./curated/sepia-skills) | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | ⭐️ 2.9k | Writing / Rules | **Anti-Slop Minimalist** | De-AI Hemingway writing skill: strips corporate synthetic filler and platitudes from agent output. |
-| [📁 `claude-osint/`](./curated/claude-osint) | [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) | ⭐️ 2.7k | Shell / Python | **Hacker Velocity** | Autonomous open-source intelligence gathering skill, cloud footprint discovery. |
-| [📁 `markit/`](./curated/markit) | [shift-labs-ai/markit](https://github.com/shift-labs-ai/markit) | ⭐️ 1.3k | TypeScript / MD | **Engineering Craft** | Document to markdown converter skill: transforms complex PDFs and HTML into clean LLM context. |
-| [📁 `repo-task-proof-loop/`](./curated/repo-task-proof-loop) | [repo-task-proof-loop](https://github.com/DenisSergeevitch/repo-task-proof-loop) | ⭐️ 732 | Specification | **Defensive Architect** | Spec-driven task proof loop with autonomous subagent spawning and exit verification. |
-| [📁 `prismer/`](./curated/prismer) | [Prismer-AI/Prismer](https://github.com/Prismer-AI/Prismer) | ⭐️ 800+ | Python / PyTorch | **Pragmatic Taste** | Multi-modal vision-language architecture, PyTorch distributed training guardrails. |
-| [📁 `stripe-java/`](./curated/stripe-java) | [stripe/stripe-java](https://github.com/stripe/stripe-java) | ⭐️ 600+ | Java | **Engineering Craft** | Exact `just` test runners, Spotless formatting commands, and HTTP abstraction map. |
-| [📁 `browser-operator/`](./curated/browser-operator) | [browser-operator-core](https://github.com/BrowserOperator/browser-operator-core) | ⭐️ 510+ | TypeScript / Python | **Hacker Velocity** | Headless browser control invariants, DOM extraction resilience, zero flakiness. |
-| [📁 `rust-on-nails/`](./curated/rust-on-nails) | [purton-tech/rust-on-nails](https://github.com/purton-tech/rust-on-nails) | ⭐️ 444 | Rust | **Hacker Velocity** | Multi-agent separation: documentation agent, CLI agent, architecture boundary validation. |
+| [`openclaw/`](./curated/openclaw) | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐390.8k | Rust / C | **Defensive Architect** | One owner per responsibility, proof scoped, and zero blind retries. |
+| [`andrej-karpathy-skills/`](./curated/andrej-karpathy-skills) | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | ⭐216.0k | Python | **Anti-Slop Minimalist** | Karpathy workflow: single-file scripts, stdlib-first, zero dependency bloat, runnable code. |
+| [`ponytail/`](./curated/ponytail) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐148.7k | JavaScript | **Engineering Craft** | "Lazy senior dev mode: the best code is the code you never wrote." Minimal abstractions. |
+| [`VoiceStudio/`](./curated/VoiceStudio) | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | ⭐49.8k | Python / Electron | **Anti-Slop Minimalist** | Strict token economy: 1-line status updates max, electron desktop only, direct git diffs. |
+| [`agentsmd/`](./curated/agentsmd) | [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | ⭐24.7k | Specification | **Pragmatic Taste** | The open standard specification for guiding coding agents with explicit build & test contracts. |
+| [`open-saas/`](./curated/open-saas) | [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | ⭐16.0k | TypeScript / React | **Engineering Craft** | Modern full-stack SaaS boilerplate; strict package boundaries; production-ready TypeScript. |
+| [`nvidia-openshell/`](./curated/nvidia-openshell) | [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | ⭐11.6k | Rust | **Anti-Slop Minimalist** | Injected on every prompt; strictly prohibits unsolicited restructuring or stylistic churn. |
+| [`securego-gosec/`](./curated/securego-gosec) | [securego/gosec](https://github.com/securego/gosec) | ⭐8.9k | Go | **Defensive Architect** | AST walking invariants, rule ID stability, and deterministic test invocation. |
+| [`claude-token-efficient/`](./curated/claude-token-efficient) | [claude-token-efficient](https://github.com/drona23/claude-token-efficient) | ⭐6.1k | Markdown | **Anti-Slop Minimalist** | Extreme token reduction; eliminates all conversational preamble; pure diff responses. |
+| [`devin-cursorrules/`](./curated/devin-cursorrules) | [grapeot/devin.cursorrules](https://github.com/grapeot/devin.cursorrules) | ⭐5.9k | Rules | **Hacker Velocity** | Autonomous self-debugging loops, automated verification, diff-first execution. |
+| [`gravity/`](./curated/gravity) | [marcobambini/gravity](https://github.com/marcobambini/gravity) | ⭐4.6k | C | **Defensive Architect** | Memory safety invariants in C, zero memory leak tolerance, strict Valgrind testing. |
+| [`rtags/`](./curated/rtags) | [Andersbakken/rtags](https://github.com/Andersbakken/rtags) | ⭐1.8k | C / C++ | **Defensive Architect** | Notes for future LLM sessions: persistent symbol database, client/server protocol, zero regression. |
+| [`keras-cv-attention-models/`](./curated/keras-cv-attention-models) | [keras_cv_attention_models](https://github.com/leondgarse/keras_cv_attention_models) | ⭐1.7k | Python | **Hacker Velocity** | `black -l 160`, single-line multi-assignments, compact procedural clarity, thin wrapper pattern. |
+| [`graphframes/`](./curated/graphframes) | [graphframes/graphframes](https://github.com/graphframes/graphframes) | ⭐1.2k | Scala / Java | **Engineering Craft** | Mission-critical Apache Spark codebase rules: strict backward compatibility, zero regressions. |
+| [`cbmc/`](./curated/cbmc) | [diffblue/cbmc](https://github.com/diffblue/cbmc) | ⭐1.1k | C / C++ | **Defensive Architect** | 28k-char comprehensive AI coding assistant guide: SAT/SMT verification invariants, GOTO pipeline. |
+| [`tidyverse-readr/`](./curated/tidyverse-readr) | [tidyverse/readr](https://github.com/tidyverse/readr) | ⭐1.1k | R / C++ | **Defensive Architect** | Boundary between Edition 2 (lazy parsing) and Edition 1 (eager C++ parser). |
+| [`claude-red/`](./curated/claude-red) | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | ⭐7.1k | Security / Shell | **Defensive Architect** | Offensive AI red-teaming skills: API security abuse, secret leak audits, exploit simulation. |
+| [`awesome-design-skills/`](./curated/awesome-design-skills) | [awesome-design-skills](https://github.com/bergside/awesome-design-skills) | ⭐2.9k | Design / Tokens | **Engineering Craft** | Agentic UI design skills, design system tokens, typography scales, layout guardrails. |
+| [`sepia-skills/`](./curated/sepia-skills) | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | ⭐2.9k | Writing / Rules | **Anti-Slop Minimalist** | De-AI Hemingway writing skill: strips corporate synthetic filler and platitudes from agent output. |
+| [`claude-osint/`](./curated/claude-osint) | [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) | ⭐2.7k | Shell / Python | **Hacker Velocity** | Autonomous open-source intelligence gathering skill, cloud footprint discovery. |
+| [`markit/`](./curated/markit) | [shift-labs-ai/markit](https://github.com/shift-labs-ai/markit) | ⭐1.3k | TypeScript / MD | **Engineering Craft** | Document to markdown converter skill: transforms complex PDFs and HTML into clean LLM context. |
+| [`repo-task-proof-loop/`](./curated/repo-task-proof-loop) | [repo-task-proof-loop](https://github.com/DenisSergeevitch/repo-task-proof-loop) | ⭐732 | Specification | **Defensive Architect** | Spec-driven task proof loop with autonomous subagent spawning and exit verification. |
+| [`prismer/`](./curated/prismer) | [Prismer-AI/Prismer](https://github.com/Prismer-AI/Prismer) | ⭐800+ | Python / PyTorch | **Pragmatic Taste** | Multi-modal vision-language architecture, PyTorch distributed training guardrails. |
+| [`stripe-java/`](./curated/stripe-java) | [stripe/stripe-java](https://github.com/stripe/stripe-java) | ⭐600+ | Java | **Engineering Craft** | Exact `just` test runners, Spotless formatting commands, and HTTP abstraction map. |
+| [`browser-operator/`](./curated/browser-operator) | [browser-operator-core](https://github.com/BrowserOperator/browser-operator-core) | ⭐510+ | TypeScript / Python | **Hacker Velocity** | Headless browser control invariants, DOM extraction resilience, zero flakiness. |
+| [`rust-on-nails/`](./curated/rust-on-nails) | [purton-tech/rust-on-nails](https://github.com/purton-tech/rust-on-nails) | ⭐444 | Rust | **Hacker Velocity** | Multi-agent separation: documentation agent, CLI agent, architecture boundary validation. |
 
 ---
 
-## 🧠 Curated Agent Skills Library ([`skills/`](./skills))
+## Curated Agent Skills Library ([`skills/`](./skills))
 
 In addition to whole-repository rules (`CLAUDE.md`, `AGENTS.md`), modern AI coding agents (Claude Code, Google Antigravity, Cursor 2.0, Codex) support specialized **Agent Skills** (`SKILL.md`) — self-contained behavioral playbooks that can be dynamically loaded into context when needed.
 
@@ -429,39 +414,39 @@ All modular skills are indexed in [`skills/`](./skills):
 
 | Modular Skill | Direct Path | Source | Capability |
 | :--- | :--- | :---: | :--- |
-| **`karpathy-guidelines`** | [`skills/karpathy-guidelines/`](./skills/karpathy-guidelines/SKILL.md) | ⭐️ 216k | Andrej Karpathy's guidelines: simplicity first, surgical diffs, no speculative code. |
-| **`offensive-ai-security`** | [`skills/offensive-ai-security/`](./skills/offensive-ai-security/SKILL.md) | ⭐️ 7.1k | Red-teaming and defensive audits: secrets scanning, attack surface analysis. |
-| **`agentic-design`** | [`skills/agentic-design/`](./skills/agentic-design/SKILL.md) | ⭐️ 2.9k | Generative UI & token architectures for web applications. |
-| **`sepia-hemingway`** | [`skills/sepia-hemingway/`](./skills/sepia-hemingway/SKILL.md) | ⭐️ 2.9k | De-AI humanized writing: strips apologies, corporate fluff, and synthetic sycophancy. |
-| **`claude-osint`** | [`skills/claude-osint/`](./skills/claude-osint/SKILL.md) | ⭐️ 2.7k | Open-source intelligence: cloud recon, public DNS & asset mapping. |
-| **`markit`** | [`skills/markit/`](./skills/markit/SKILL.md) | ⭐️ 1.3k | Turns messy HTML, PDFs, and rich media into clean LLM markdown context. |
-| **`repo-task-proof-loop`** | [`skills/repo-task-proof-loop/`](./skills/repo-task-proof-loop/SKILL.md) | ⭐️ 732 | Spec-driven task proof loop with autonomous subagent spawning and exit gates. |
+| **`karpathy-guidelines`** | [`skills/karpathy-guidelines/`](./skills/karpathy-guidelines/SKILL.md) | ⭐216k | Andrej Karpathy's guidelines: simplicity first, surgical diffs, no speculative code. |
+| **`offensive-ai-security`** | [`skills/offensive-ai-security/`](./skills/offensive-ai-security/SKILL.md) | ⭐7.1k | Red-teaming and defensive audits: secrets scanning, attack surface analysis. |
+| **`agentic-design`** | [`skills/agentic-design/`](./skills/agentic-design/SKILL.md) | ⭐2.9k | Generative UI & token architectures for web applications. |
+| **`sepia-hemingway`** | [`skills/sepia-hemingway/`](./skills/sepia-hemingway/SKILL.md) | ⭐2.9k | De-AI humanized writing: strips apologies, corporate fluff, and synthetic sycophancy. |
+| **`claude-osint`** | [`skills/claude-osint/`](./skills/claude-osint/SKILL.md) | ⭐2.7k | Open-source intelligence: cloud recon, public DNS & asset mapping. |
+| **`markit`** | [`skills/markit/`](./skills/markit/SKILL.md) | ⭐1.3k | Turns messy HTML, PDFs, and rich media into clean LLM markdown context. |
+| **`repo-task-proof-loop`** | [`skills/repo-task-proof-loop/`](./skills/repo-task-proof-loop/SKILL.md) | ⭐732 | Spec-driven task proof loop with autonomous subagent spawning and exit gates. |
 
-#### 💡 How to Load Skills into Your AI Coding Agent:
+#### How to Load Skills into Your AI Coding Agent:
 * **Claude Code**: Direct Claude to read any skill: `@skills/karpathy-guidelines/SKILL.md` or copy it into `.claude/skills/`.
 * **Google Antigravity**: Place the skill in `.gemini/skills/` or reference via agent directives.
 * **Cursor & Codex**: Reference `skills/<skill-name>/SKILL.md` in prompt context or `.cursorrules`.
 
 ---
 
-## 📡 The Autonomous LLM Radar
+## Daily Radar
 
 Powered by **GitHub Actions** and [`scripts/radar.py`](./scripts/radar.py), this repository monitors trending open-source projects daily using large language models instead of rigid regex heuristics:
 
 ```mermaid
 flowchart LR
-    A["🔥 GitHub Trending & High-Star Repos (⭐️ >= 1000)"] --> B["🤖 GitHub Actions (Daily Cron)"]
-    B --> C["🔍 scripts/radar.py Engine"]
+    A["GitHub Trending & High-Star Repos (⭐>= 1000)"] --> B["GitHub Actions (Daily Cron)"]
+    B --> C["scripts/radar.py Engine"]
     C --> D{"Taste Files Found?"}
-    D -- Yes --> E["🧠 LLM Architectural & Taste Assessment"]
-    E --> F["📬 Archive Rules & Index Discovery"]
-    F --> G["📡 Rebuild README Activity & Gallery Catalog"]
-    G --> I["🌐 Publish Gallery to GitHub Pages"]
+    D -- Yes --> E["LLM Architectural & Taste Assessment"]
+    E --> F["Archive Rules & Index Discovery"]
+    F --> G["Rebuild README Activity & Gallery Catalog"]
+    G --> I["Publish Gallery to GitHub Pages"]
     D -- No --> G
 ```
 
-* **Strict Quality Gate**: Only captures repositories that are **either on GitHub Trending** (Daily/Weekly) or **have ⭐️ 1,000+ Stars** (rejecting personal/low-impact repos).
-* **⚡ Prompt Evolution Tracking**: Stores Git Blob SHAs to detect when authors iterate or revise their prompts. When authors change their rules, Radar records the update and the new archived snapshot without opening an issue.
+* **Strict Quality Gate**: Only captures repositories that are **either on GitHub Trending** (Daily/Weekly) or **have ⭐1,000+ Stars** (rejecting personal/low-impact repos).
+* **Prompt Evolution Tracking**: Stores Git Blob SHAs to detect when authors iterate or revise their prompts. When authors change their rules, Radar records the update and the new archived snapshot without opening an issue.
 * **Optional PR staging (`--create-pr`)**: Only when explicitly requested, Radar also opens a draft pull request. The daily workflow does not use this option.
 * **Isolated Archives**: New radar imports live in `discovered/<owner>/<repo>/`, with `META.json` verifying repository ownership before every write. Upstream file paths are preserved. The `curated/` collection and `skills/` are not overwritten; evolution can read historical archives only when their metadata matches. The recovered `mattpocock/skills` import is in [`discovered/mattpocock/skills/`](./discovered/mattpocock/skills).
 * **Daily Visible Updates**: Every completed scan regenerates the masthead counts, latest-activity section above, and `docs/catalog.json`, commits them with the archives, and explicitly publishes the gallery. Discoveries appear immediately after source checks. No review issue or approval step is required; curated snapshots remain unchanged. The scan timestamp advances even when no new projects are found.
@@ -470,11 +455,11 @@ flowchart LR
 
 * **Pages Setup**: Select **Settings > Pages > Source > GitHub Actions** once, then run the **Publish Gallery** workflow or push a gallery change to `main`. Radar calls the same publisher after its own commit, since a `GITHUB_TOKEN` push does not trigger another Pages build. Preview locally with `python3 -m http.server 8000 --directory docs`.
 * **Regression Tests**: Run `python3 -m unittest discover -s test -p "test_*.py"` for Radar and catalog coverage, `node --test test/gallery.test.js` for gallery filters, and `npm test` for the CLI suite.
-* **Zero Spam**: History is tracked in `data/seen_repos.json` to prevent duplicates.
+* **History**: `data/seen_repos.json` records repository identity and prior changes.
 
 ---
 
-## ⚙️ Configuration & Security
+## Configuration & Security
 
 Both the **`taste` CLI** and **Radar Engine** natively leverage OpenAI-compatible LLM endpoints:
 
@@ -485,20 +470,24 @@ export OPENAI_BASE_URL="https://api.openai.com/v1"
 export LLM_MODEL="gpt-4o-mini"
 ```
 
-### Security & Privacy Guarantees:
-* **Zero Credential Leaks**: API keys are never stored, printed, logged, or bundled.
+### Security and privacy
+* **API credentials**: Pass keys through the environment rather than placing them in a rule file or command history. Inspect input for private data before opting into a remote provider.
 * **Offline Deterministic Fallback**: If no API key is provided or the network is unavailable, all CLI commands (`prune`, `diff`, `roast`, `card`) fall back to deterministic local heuristic analyzers without crashing.
-* **Zero Runtime Dependencies**: The entire CLI runs directly on native Node.js standard libraries.
+* **CLI runtime**: Uses the Node.js standard library.
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
-1. **Suggest a project manually**: Click [**✨ Submit a Developer Taste**](https://github.com/joe1chief/taste-your-taste/issues/new?template=taste_submission.yml).
-2. **Submit a Taste Lego Brick**: Add a new style or tone to `registry/styles/` or `registry/tones/` and submit a Pull Request!
+1. **Suggest a project manually**: Click [**Suggest a repository**](https://github.com/joe1chief/taste-your-taste/issues/new?template=taste_submission.yml).
+2. **Submit a style or tone**: Add a new style or tone to `registry/styles/` or `registry/tones/` and submit a pull request.
 
 ---
 
-## 📄 License
+## License
 
 Distributed under the [MIT License](./LICENSE). All curated taste files and skill playbooks remain the copyright of their respective authors under their original open-source licenses.
+
+---
+
+<p><img src="docs/assets/ex-libris.svg" alt="" width="24" height="24"> <code>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</code></p>

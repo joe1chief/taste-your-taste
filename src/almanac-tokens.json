@@ -14,14 +14,29 @@
     "accent-slate": "#4f6b9b",
     "accent-slate-soft": "#e8edf5",
     "accent-rubric": "#8b2635",
-    "status-curated-bg": "#141b34",
-    "status-curated-ink": "#faf9f5",
-    "status-pending-bg": "#f3f1ea",
-    "status-pending-ink": "#525866"
+    "border-grid": "#eceae2",
+    "status-active-bg": "#141b34",
+    "status-active-ink": "#faf9f5",
+    "status-muted-bg": "#f3f1ea",
+    "status-muted-ink": "#525866"
   },
   "fonts": {
-    "serif": "Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif",
-    "mono": "'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
-    "sans": "Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    "serif": "\"Newsreader\", \"Source Serif 4\", \"Noto Serif SC\", Georgia, \"Songti SC\", serif",
+    "sans": "\"Inter\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"PingFang SC\", sans-serif",
+    "mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+  },
+  "layout": {
+    "measure-prose": "66ch",
+    "measure-plate": "820px",
+    "measure-grid": "1184px",
+    "ease-out": "cubic-bezier(0.23, 1, 0.32, 1)",
+    "ease-in-out": "cubic-bezier(0.77, 0, 0.175, 1)",
+    "ease-ink": "ease",
+    "dur-instant": "0ms",
+    "dur-micro": "120ms",
+    "dur-ui": "180ms",
+    "dur-panel": "260ms",
+    "dur-panel-exit": "200ms",
+    "dur-plate": "520ms"
   }
 }

@@ -50,6 +50,15 @@ test('default and explicit almanac renderers are deterministic and use shared to
   }
 });
 
+test('default DNA uses grid, dash and endpoint markers for category estimates', () => {
+  const svg = generateDnaCardSvg({ author: 'test' });
+  assert.match(svg, /HEURISTIC SIMILARITY BY ARCHETYPE/);
+  assert.ok(svg.includes(palette['border-grid']));
+  assert.match(svg, /<circle[^>]* r="3"/);
+  assert.match(svg, /stroke-dasharray="3 3"/);
+  assert.doesNotMatch(svg, /polyline|bezier/);
+});
+
 test('slop tax zero-item and tax-free rendering retains the exempt message', () => {
   const svg = generateTaxReceiptSvg({
     ...report, totalAnnualUsd: 0, totalWastedTokens: 0, icedAmericanos: 0, taxFree: true, items: [],
