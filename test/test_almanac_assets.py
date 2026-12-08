@@ -110,5 +110,30 @@ class AlmanacAssetTests(unittest.TestCase):
                 assert len(figures) == 4 and len({figure.get("y") for figure in figures}) == 1
                 assert 'lining-nums tabular-nums' in raw
                 assert '.name { font:400 66px' in raw
-                assert '.deck { font:italic 20px' in raw and 'fill:#4a4e54' in raw
+                assert '.deck { font:italic 19px' in raw and 'fill:#4a4e54' in raw
                 assert svg.find("s:rect", ns).get("stroke") == "#ddd9d0"
+
+    def test_mounted_previews_and_readme_hygiene(self):
+        import re
+
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertNotIn("⭐", readme)
+        self.assertNotRegex(readme, r"\x60\d{4}-\d{2}-\d{2} \d{2}:")
+        assets = list((ROOT / "assets/almanac").glob("*.svg")) + list(ROOT.glob("taste-*.svg"))
+        self.assertEqual(len(assets), 10)
+        for path in assets:
+            with self.subTest(path=path.name):
+                raw = path.read_text(encoding="utf-8")
+                svg = ET.fromstring(raw)
+                self.assertRegex(svg.tag, r"}svg$")
+                self.assertNotRegex(raw, r"(?i)#(?:141b34|4f6b9b|8b2635|14171f|eef2f8|e8edf5|dddad0)|ex[- ]libris|reticle")
+                self.assertIn(path.relative_to(ROOT).as_posix(), readme)
+                if path.stem not in ("taste-tax",):
+                    self.assertTrue(any(node.get("stroke") == "#ddd9d0" and node.get("rx") == "2"
+                                        for node in svg.findall("{*}rect")))
+                if path.stem in ("web", "license", "radar", "npm", "taste-badge"):
+                    self.assertIn("#eaf1f8", raw)
+                    self.assertRegex(raw, r'<text[^>]+fill="#181619"')
+                if path.stem.startswith("masthead"):
+                    self.assertRegex(raw, r"\.meta \{ font:500 11px [^}]+fill:#626971")
+                    self.assertIn("feComponentTransfer", raw)

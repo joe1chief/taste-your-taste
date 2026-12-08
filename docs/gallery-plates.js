@@ -13,19 +13,19 @@ window.GalleryPlates = (() => {
   const colors = () => ({
     paper: select('bg-page'), surface: select('bg-surface'), plate: select('bg-plate'), ink: select('ink-primary'),
     soft: select('ink-secondary'), muted: select('ink-muted'), axis: select('ink-muted'), grid: select('border-grid'), line: select('border-hairline'), inner: select('border-grid'), navy: select('accent-cobalt'),
-    slate: select('accent-steel'), cobaltVivid: select('accent-cobalt-vivid'), coral: select('accent-coral'), plum: select('accent-plum'), stamp: select('bg-plate-plum'), rubric: select('accent-terracotta'),
+    slate: select('accent-steel'), cobaltVivid: select('accent-cobalt-vivid'), coral: select('accent-coral'), plum: select('accent-plum'), plumWash: select('bg-plate-plum'), terraWash: select('bg-plate-terra'), rubric: select('accent-terracotta'),
     mono: select('font-mono'), serif: select('font-serif'), lining: select('font-lining'),
   });
-  const rect = (x, y, w, h, fill, stroke = 'none') =>
-    `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${stroke}"/>`;
+  const rect = (x, y, w, h, fill, stroke = 'none', radius = 0) =>
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}"${radius ? ` rx="${radius}"` : ''} fill="${fill}" stroke="${stroke}"/>`;
   const rule = (x1, y1, x2, y2, color, dash = '') =>
     `<path d="M${x1} ${y1}H${x2}V${y2}" fill="none" stroke="${color}"${dash ? ' stroke-dasharray="3 3"' : ''}/>`;
   const text = (p, x, y, value, opts = {}) =>
     `<text x="${x}" y="${y}" font-family="${escape(opts.lining ? p.lining : opts.serif ? p.serif : p.mono)}" font-size="${opts.size ?? 11}" fill="${opts.color ?? p.ink}" text-anchor="${opts.anchor ?? 'start'}"${opts.bold || opts.serif ? ' font-weight="500"' : ''}>${escape(value)}</text>`;
   const svg = (label, width, height, content) =>
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(label)}"><title>${escape(label)}</title><style>text{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}</style>${content}</svg>`;
-  const frame = (p, w, h) => rect(.5, .5, w - 1, h - 1, p.paper, p.line) +
-    rect(5.5, 5.5, w - 11, h - 11, 'none', p.inner);
+  const frame = (p, w, h, inner = 'none') => rect(.5, .5, w - 1, h - 1, p.paper, p.line, 2) +
+    rect(5.5, 5.5, w - 11, h - 11, inner, p.inner);
 
   function dna(profile) {
     const p = colors();
@@ -78,13 +78,13 @@ window.GalleryPlates = (() => {
     }).join('');
     return svg('Letterpress Slop Tax receipt',w,h,
       rect(0,0,w,h,p.plate) + `<polygon points="${zigzag(20,11,w-40,h-30,24,5)}" fill="${p.paper}" stroke="${p.line}"/>` +
-      text(p,220,38,'AI Slop Tax Receipt',{serif:true,size:25,anchor:'middle'}) +
+      text(p,220,38,'AI Slop Tax Receipt',{size:24,anchor:'middle'}) +
       text(p,220,55,'BUREAU OF CONTEXT WINDOW ECONOMICS',{anchor:'middle',size:9,color:p.soft}) +
       rule(43,66,397,66,p.line,'dash') + text(p,43,82,'QTY   TAXABLE PROMPT OFFENSE',{color:p.soft,size:10}) +
       text(p,397,82,'USD / YR',{anchor:'end',size:10,color:p.soft}) + entries +
       text(p,43,ruleY+14,`PROMPT CONTEXT: ${num(report.totalWastedTokens)} / ${num(report.originalTokens)} TOKENS`,{size:9,color:p.soft}) +
       text(p,43,ruleY+32,`ANNUAL CONTEXT INJECTIONS: ${num(report.annualInjections).toLocaleString('en-US')}`,{size:9,color:p.soft}) +
-      rect(43,ruleY+44,354,63,'none',stamp)+rect(47,ruleY+48,346,55,'none',stamp) +
+      rect(43,ruleY+44,354,63,report.taxFree ? p.plate : p.terraWash,stamp)+rect(47,ruleY+48,346,55,'none',stamp) +
       text(p,55,ruleY+66,'ANNUAL SLOP TAX',{color:stamp,bold:true}) +
       text(p,386,ruleY+85,usd(report.totalAnnualUsd)+'/YR',{anchor:'end',serif:true,size:29,color:stamp,lining:true}) +
       text(p,43,ruleY+126,report.taxFree ? 'TAX-EXEMPT' : `EQUIVALENT TO ${num(report.icedAmericanos)} ICED AMERICANOS`,{color:p.soft,size:9}) +
@@ -95,29 +95,31 @@ window.GalleryPlates = (() => {
   function card(user, style, tone, archetype, rawScore) {
     const p=colors(), score=Math.max(0,Math.min(100,num(rawScore)));
     const dial = [44,52,60].map(r => `<circle cx="439" cy="123" r="${r}" fill="none" stroke="${p.line}"/>`).join('');
-    const arc = `<circle cx="439" cy="123" r="52" fill="none" stroke="${p.navy}" stroke-width="4" pathLength="100" stroke-dasharray="${score} 100" transform="rotate(-90 439 123)"/>`;
+    const arc = `<circle cx="439" cy="123" r="52" fill="none" stroke="${p.cobaltVivid}" stroke-width="4" pathLength="100" stroke-dasharray="${score} 100" transform="rotate(-90 439 123)"/>`;
     const ticks=Array.from({length:20},(_,i)=>{
       const a=i*Math.PI/10; const point=r=>[439+Math.cos(a)*r,123+Math.sin(a)*r].map(v=>v.toFixed(1)).join(' ');
       return `<path d="M${point(57)}L${point(59)}" stroke="${p.slate}"/>`;
     }).join('');
-    return svg('Editorial Taste Dossier',540,220,frame(p,540,220) +
+    return svg('Editorial Taste Dossier',540,220,frame(p,540,220,p.surface) +
       text(p,24,35,'TASTE DOSSIER // @'+clip(user || 'developer',28),{bold:true,color:p.navy}) +
       text(p,516,35,'SPECIMEN',{anchor:'end',size:9,color:p.soft}) + rule(24,45,516,45,p.line) +
       text(p,24,91,clip(archetype,25),{serif:true,size:28}) +
       text(p,24,113,'DEVELOPER STYLE PROFILE',{color:p.soft,size:9}) +
-      rect(24,132,147,25,p.stamp,p.line) + text(p,32,148,'--style '+clip(style,15),{size:10,color:p.navy}) +
-      rect(179,132,147,25,p.stamp,p.line) + text(p,187,148,'--tone '+clip(tone,15),{size:10,color:p.navy}) +
+      rect(24,132,147,25,p.plumWash,p.line) + text(p,32,148,'--style '+clip(style,15),{size:10,color:p.plum}) +
+      rect(179,132,147,25,p.plumWash,p.line) + text(p,187,148,'--tone '+clip(tone,15),{size:10,color:p.plum}) +
       dial+arc+ticks+text(p,439,129,score,{lining:true,size:27,anchor:'middle',color:p.navy}) +
       text(p,439,146,'/ 100',{size:8,anchor:'middle',color:p.soft}) +
       rule(24,188,516,188,p.line) + text(p,24,205,'TASTE-YOUR-TASTE / ARCHIVAL ALMANAC',{size:9,color:p.soft}));
   }
 
-  function badge(label, value, caution) {
-    const p=colors(), key=String(label), val=clip(value,48);
+  function badge(label, value) {
+    const p=colors(), key=String(label).toUpperCase(), val=clip(value,48);
     const keyWidth=key.length*7+22, width=keyWidth+Array.from(val).length*7+22;
     return svg(`${key}: ${val}`,width,29,
-      rect(.5,.5,width-1,28,p.stamp,p.line) + rect(1,1,keyWidth,27,p.navy) +
-      text(p,10,18,key,{bold:true,color:p.paper}) + text(p,keyWidth+11,18,val,{bold:true,color:caution?p.rubric:p.plum}));
+      rect(.5,.5,width-1,28,p.plate,'none',2) +
+      `<path d="M${keyWidth + .5} .5H2.5a2 2 0 0 0-2 2v24a2 2 0 0 0 2 2H${keyWidth + .5}Z" fill="${p.navy}"/>` +
+      rect(.5,.5,width-1,28,'none',p.line,2) +
+      text(p,10,18,key,{bold:true,color:p.paper}) + text(p,keyWidth+11,18,val,{bold:true,color:p.ink}));
   }
   return { dna, tax, card, badge };
 })();

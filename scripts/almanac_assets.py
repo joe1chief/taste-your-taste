@@ -85,7 +85,7 @@ def masthead(tokens, engraving, metrics, *, compact=False):
         grid = (366, 183, 568, 73)
         border = "M10 10h940v280H10zM346 22v256"
         name_size = 66
-        meta_size = 10
+        meta_size = 11
         content = '''
 <text x="378" y="57" class="meta">DEVELOPER ALMANAC · DAILY RADAR</text>
 <text x="378" y="126" class="name">Taste Your Taste</text>
@@ -98,7 +98,7 @@ def masthead(tokens, engraving, metrics, *, compact=False):
         f'<g transform="translate({gx + (i % columns) * cw} {gy + (i // columns) * ch})" '
         f'data-metric="{label.lower().replace(" ", "-")}">'
         f'<text x="12" y="{27 if compact else 35}" class="figure">{value:,}</text>'
-        f'<text x="{99 if compact else 12}" y="{27 if compact else 55}" class="meta">{label}</text></g>'
+        f'<text x="{86 if compact else 12}" y="{27 if compact else 55}" class="meta">{label}</text></g>'
         for i, (value, label) in enumerate(metrics)
     )
     divisions = "".join(f"M{gx + i * cw} {gy}v{gh}" for i in range(1, columns))
@@ -114,12 +114,12 @@ def masthead(tokens, engraving, metrics, *, compact=False):
 <title id="title">Taste Your Taste</title>
 <desc id="desc">An archive of coding-agent rules and engineering practice. {metric_description(metrics)}.</desc>
 <style>
-  .meta {{ font:500 {meta_size}px {f["mono"]}; letter-spacing:.07em; fill:{p["ink-secondary"]}; }}
-  .figure {{ font:400 29px {f["lining"]}; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:{p["accent-cobalt"]}; }}
+  .meta {{ font:500 {meta_size}px {f["mono"]}; letter-spacing:.07em; fill:{p["ink-muted"]}; }}
+  .figure {{ font:400 29px {f["lining"]}; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:{p["ink-primary"]}; }}
   .name {{ font:400 {name_size}px {f["serif"]}; letter-spacing:-.02em; fill:{p["ink-primary"]}; }}
-  .deck {{ font:italic {17 if compact else 20}px {f["serif"]}; letter-spacing:-.008em; fill:{p["ink-secondary"]}; }}
+  .deck {{ font:italic {16 if compact else 19}px {f["serif"]}; letter-spacing:-.008em; fill:{p["ink-secondary"]}; }}
 </style>
-<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" fill="{p["bg-page"]}" stroke="{p["border-hairline"]}"/>
+<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="2" fill="{p["bg-page"]}" stroke="{p["border-hairline"]}"/>
 <path d="{border}" fill="none" stroke="{p["border-grid"]}"/>
 <svg x="{px}" y="{py}" width="{pw}" height="{ph}" viewBox="0 0 310 226" aria-hidden="true">{drawing}</svg>
 {caption}
@@ -138,12 +138,12 @@ def badge(tokens, key, value):
     width = split + right
     family = escape(f["mono"], quote=True)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="26" viewBox="0 0 {width} 26" role="img" aria-label="{escape(key)}: {escape(value)}">
-<rect width="{width}" height="26" fill="{p["bg-plate-plum"]}"/>
-<rect width="{split}" height="26" fill="{p["accent-cobalt"]}"/>
-<rect x=".5" y=".5" width="{width - 1}" height="25" fill="none" stroke="{p["border-hairline"]}"/>
+<rect x=".5" y=".5" width="{width - 1}" height="25" rx="2" fill="{p["bg-plate"]}"/>
+<path d="M{split} .5H2.5a2 2 0 0 0-2 2v21a2 2 0 0 0 2 2H{split}Z" fill="{p["accent-cobalt"]}"/>
+<rect x=".5" y=".5" width="{width - 1}" height="25" rx="2" fill="none" stroke="{p["border-hairline"]}"/>
 <g font-family="{family}" font-size="10" font-weight="600" letter-spacing=".35" style='font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1'>
 <text x="10" y="17" fill="{p["bg-page"]}">{escape(key)}</text>
-<text x="{split + 10}" y="17" fill="{p["accent-plum"]}">{escape(value)}</text>
+<text x="{split + 10}" y="17" fill="{p["ink-primary"]}">{escape(value)}</text>
 </g></svg>
 '''
 

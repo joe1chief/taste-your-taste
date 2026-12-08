@@ -1336,7 +1336,7 @@
         label = 'LINUS ROAST'; value = `${rating.title} [${rating.tier.replace('TIER::', '')}]`; accentColor = rating.color;
       }
 
-      if (themeKey === 'almanac') return GalleryPlates.badge(label, value, (type === 'tax' || type === 'slop') && score < 80);
+      if (themeKey === 'almanac') return GalleryPlates.badge(label, value);
       const labelWidth = Math.round(label.length * 6.9 + 36);
       const valueWidth = Math.round(value.length * 6.85 + 52);
       const totalWidth = labelWidth + valueWidth;
