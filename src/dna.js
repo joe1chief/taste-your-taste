@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { THEMES, computeHexSig } = require('./card');
-const { isEditorial, renderDna } = require('./editorial-svg');
+const { NUMERALS, isEditorial, renderDna } = require('./editorial-svg');
 
 const IGNORED_DIRS = new Set([
   '.git',
@@ -754,6 +754,7 @@ function generateDnaCardSvg(profile, options = {}) {
   </defs>
 
   <style>
+    text { ${NUMERALS} }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; }
   </style>

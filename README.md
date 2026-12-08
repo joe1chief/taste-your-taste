@@ -1,68 +1,29 @@
-<div align="center">
-
-<picture>
-  <img src="assets/almanac/masthead.svg" alt="Taste Your Taste: an archive of coding-agent rules and engineering practice." width="960">
-</picture>
-
-<sub><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> (Planche VI). Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>. Internet Archive Book Images / Countway Library of Medicine. Wikimedia Commons records no known copyright restrictions.</sub>
+<!-- TASTE:COVER:START -->
+<p align="center">
+  <picture>
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e6f42c537a4d1906">
+    <img src="assets/almanac/masthead.svg?v=cb9a71ba6a6b925d" alt="Taste Your Taste: 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="960">
+  </picture>
+</p>
+<!-- TASTE:COVER:END -->
 
 <p align="center">
-  <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml"><img src="assets/almanac/radar.svg" alt="Daily Radar"></a>
-  <a href="https://joe1chief.github.io/taste-your-taste/"><img src="assets/almanac/web.svg" alt="Web gallery"></a>
-  <a href="https://www.npmjs.com/package/taste-code"><img src="assets/almanac/npm.svg" alt="npm: taste-code"></a>
-  <a href="./LICENSE"><img src="assets/almanac/license.svg" alt="MIT license"></a>
+  <strong>Plate 01.</strong> <a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104"><em>Traité élémentaire de chimie</em>, Planche VI (1789)</a>.<br>
+  Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>.<br>
+  <small>Scan: Internet Archive Book Images / Countway Library of Medicine. No known copyright restrictions, per Wikimedia Commons.</small>
 </p>
 
-<p align="center">
-  <img src="./taste-dna.svg" alt="Heuristic Code DNA profile" width="540">
-</p>
+[Browse the Gallery](https://joe1chief.github.io/taste-your-taste/) · [Install the CLI](https://www.npmjs.com/package/taste-code) · [Curated projects](#curated-open-source-projects)
 
-<p align="center">
-  <img src="./taste-tax.svg" alt="Editorial AI Slop Tax Receipt Preview" width="420">
-</p>
+The cover shares the Gallery catalog and is rebuilt after Radar updates.
 
-<p align="center">
-  <img src="./taste-card.svg" alt="Editorial Developer Taste Dossier Preview" width="540">
-  <br><br>
-  <img src="./taste-badge.svg" alt="Editorial Developer Taste Micro-Badge Preview">
-</p>
+## Quick start
 
 ```bash
-# Analyze local Git history and draft agent rules
-npx taste-code dna --write --svg taste-dna.svg
-
-# Estimate annual prompt overhead
-npx taste-code tax CLAUDE.md --turns 150 --svg taste-tax.svg
-
-# Interactive setup:
 npx taste-code init
-
-# Combine a style and tone:
-npx taste-code blend --style antfu --tone karpathy --target copilot
-
-# Install a skill:
-npx taste-code skill add karpathy-guidelines --agent claude
-
-# CI Quality Gate & Secret-Leak Audit:
-npx taste-code check CLAUDE.md --min-score 75
-
-# Preview and apply rule edits:
-npx taste-code prune CLAUDE.md --write
-
-# Engineering Philosophy Comparator (Antfu vs Karpathy):
-npx taste-code diff antfu karpathy
-
-# Review rules with Taste Roast:
-npx taste-code roast CLAUDE.md
-
-# Developer Taste Dossier and Micro-Badge:
-npx taste-code card --user yourname --output taste-card.svg
-npx taste-code badge --type tax --output taste-badge.svg
 ```
 
-</div>
-
----
+See [CLI commands and examples](#key-features) or [daily Radar activity](#latest-radar-activity).
 
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
@@ -490,4 +451,4 @@ Distributed under the [MIT License](./LICENSE). All curated taste files and skil
 
 ---
 
-<p><img src="docs/assets/ex-libris.svg" alt="" width="24" height="24"> <code>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</code></p>
+<p><code>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</code></p>

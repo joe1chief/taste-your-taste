@@ -5,6 +5,7 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 
+from scripts.almanac_assets import COVER_END, COVER_START, DESKTOP_COVER, MOBILE_COVER
 from scripts.build_catalog import END, START, generate
 
 
@@ -12,32 +13,56 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class AlmanacAssetTests(unittest.TestCase):
-    def test_radar_rebuild_refreshes_counts_and_preserves_masthead_markup(self):
+    def test_radar_rebuild_updates_both_first_image_variants_and_their_cache_keys(self):
+        from hashlib import sha256
+
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            for name in ("src/almanac-tokens.json", "docs/assets/taste-engraving.svg", "docs/assets/ex-libris.svg"):
+            for name in ("src/almanac-tokens.json", "docs/assets/taste-engraving.svg"):
                 target = root / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(ROOT / name, target)
             (root / "data").mkdir()
-            path = root / "data/seen_repos.json"
-            path.write_text(json.dumps({"demo/repo": {"status": "pending_review"}}), encoding="utf-8")
-            masthead = '<img src="assets/almanac/masthead.svg" alt="Almanac">'
-            (root / "README.md").write_text(f"{masthead}\n{START}\n{END}\n", encoding="utf-8")
+            state = root / "data/seen_repos.json"
+            state.write_text(json.dumps({"demo/repo": {"status": "curated"}}), encoding="utf-8")
+            readme = root / "README.md"
+            readme.write_text(f"{COVER_START}\n{COVER_END}\nBeyond cover\n{START}\n{END}\n", encoding="utf-8")
             gallery = root / "docs/index.html"
             gallery.write_text("Hand-maintained Gallery", encoding="utf-8")
+
+            def receipt(counts):
+                markdown = readme.read_text(encoding="utf-8")
+                head = markdown.split(COVER_END)[0]
+                assert head.count("<picture>") == 1 and markdown.count("Beyond cover") == 1
+                assert "masthead-compact.svg" in head
+                assert counts in head
+                cover = {}
+                for path in (DESKTOP_COVER, MOBILE_COVER):
+                    raw = (root / path).read_bytes()
+                    svg = ET.fromstring(raw)
+                    digest = sha256(raw).hexdigest()[:16]
+                    assert f"{path}?v={digest}" in head
+                    assert counts in svg.find("{http://www.w3.org/2000/svg}desc").text
+                    cover[path] = raw
+                return cover
+
             generate(root)
-            output = root / "assets/almanac/masthead.svg"
-            assert "1 tracked projects" in output.read_text(encoding="utf-8")
-            db = json.loads(path.read_text(encoding="utf-8"))
-            db["demo/other"] = {"status": "curated"}
-            path.write_text(json.dumps(db), encoding="utf-8")
+            first = receipt("1 tracked project, 1 curated, 0 radar discoveries, 0 skill playbooks")
+            db = json.loads(state.read_text(encoding="utf-8"))
+            db["demo/other"] = {"status": "discovered"}
+            state.write_text(json.dumps(db), encoding="utf-8")
+            skill = root / "skills/sample/SKILL.md"
+            skill.parent.mkdir(parents=True)
+            skill.write_text("# Sample", encoding="utf-8")
+            run = "https://github.com/joe1chief/taste-your-taste/actions/runs/1234"
+            catalog = generate(root, record_scan=True, run_url=run)
+            after = receipt("2 tracked projects, 1 curated, 1 Radar discovery, 1 skill playbook")
+            assert all(after[k] != first[k] for k in after)
+            assert catalog["counts"] == {"total": 2, "curated": 1, "discovered": 1}
+            assert len(catalog["skills"]) == 1
             generate(root)
+            assert receipt("2 tracked projects, 1 curated, 1 Radar discovery, 1 skill playbook") == after
             generate(root, check=True)
-            picture = output.read_text(encoding="utf-8")
-            ET.fromstring(picture)
-            assert "2 tracked projects, 1 curated, 1 Radar discoveries" in picture
-            assert masthead in (root / "README.md").read_text(encoding="utf-8")
             assert gallery.read_text(encoding="utf-8") == "Hand-maintained Gallery"
 
     def test_gallery_css_and_print_assets_use_canonical_tokens(self):
@@ -50,7 +75,7 @@ class AlmanacAssetTests(unittest.TestCase):
         assert '"Noto Serif SC"' in tokens["fonts"]["serif"]
         assert '"Noto Sans SC"' in tokens["fonts"]["sans"]
         gallery = (ROOT / "docs/index.html").read_text(encoding="utf-8")
-        assert 'rel="icon" type="image/svg+xml" href="assets/ex-libris.svg"' in gallery
+        assert "ex-libris.svg" not in gallery
         assert 'ARCHIVAL EDITION · REV 2026.12' in gallery
         stylesheet = (ROOT / "docs/gallery-almanac.css").read_text(encoding="utf-8")
         assert 'size: A4; margin: 16mm 18mm;' in stylesheet
@@ -62,3 +87,28 @@ class AlmanacAssetTests(unittest.TestCase):
             if path.name == "masthead.svg":
                 assert "TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789" in raw
                 assert "data:image/jpeg;base64," in raw
+
+    def test_masthead_keeps_original_scan_and_flush_lining_figures(self):
+        from base64 import b64decode
+        from hashlib import sha256
+
+        ns = {"s": "http://www.w3.org/2000/svg"}
+        for path in (DESKTOP_COVER, MOBILE_COVER, "docs/assets/taste-engraving.svg"):
+            raw = (ROOT / path).read_text(encoding="utf-8")
+            svg = ET.fromstring(raw)
+            rasters = svg.findall(".//s:image", ns)
+            assert len(rasters) == 1, path
+            href = rasters[0].get("href")
+            assert href.startswith("data:image/jpeg;base64,")
+            assert sha256(b64decode(href.split(",", 1)[1], validate=True)).hexdigest() == (
+                "42387198d9119a25e74dca613ab995ed4d2f24f1724155b86c5821ad24e5b1d0"
+            )
+            assert any(crop.get("viewBox") == "24 14 912 570" for crop in svg.findall(".//s:svg", ns))
+            assert "ex-libris" not in raw.lower()
+            if path.endswith("masthead.svg"):
+                figures = [node for node in svg.findall(".//s:text", ns) if node.get("class") == "figure"]
+                assert len(figures) == 4 and len({figure.get("y") for figure in figures}) == 1
+                assert 'lining-nums tabular-nums' in raw
+                assert '.name { font:400 66px' in raw
+                assert '.deck { font:italic 20px' in raw and 'fill:#4a4e54' in raw
+                assert svg.find("s:rect", ns).get("stroke") == "#ddd9d0"

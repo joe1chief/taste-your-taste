@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="110" height="26" viewBox="0 0 110 26" role="img" aria-label="RADAR: DAILY">
-<rect width="110" height="26" fill="#e8edf5"/>
-<rect width="55" height="26" fill="#141b34"/>
-<rect x=".5" y=".5" width="109" height="25" fill="none" stroke="#dddad0"/>
-<g font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing=".35">
+<rect width="110" height="26" fill="#f1eef4"/>
+<rect width="55" height="26" fill="#1b4d89"/>
+<rect x=".5" y=".5" width="109" height="25" fill="none" stroke="#ddd9d0"/>
+<g font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing=".35" style='font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1'>
 <text x="10" y="17" fill="#faf9f5">RADAR</text>
-<text x="65" y="17" fill="#14171f">DAILY</text>
+<text x="65" y="17" fill="#5c4c69">DAILY</text>
 </g></svg>

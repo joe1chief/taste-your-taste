@@ -8,7 +8,7 @@
 const fs = require('fs');
 const path = require('path');
 const { analyzeContentDeterministic } = require('./roaster');
-const { isEditorial, renderCard, renderBadge } = require('./editorial-svg');
+const { NUMERALS, isEditorial, renderCard, renderBadge } = require('./editorial-svg');
 
 function escapeXml(unsafe) {
   return String(unsafe)
@@ -347,6 +347,7 @@ function generateCardSvg(options = {}) {
   </defs>
 
   <style>
+    text { ${NUMERALS} }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; }
     .chrome-path { font-size: 11px; font-weight: 600; fill: #94a3b8; }
@@ -600,6 +601,7 @@ function generateBadgeSvg(options = {}) {
   </defs>
 
   <style>
+    text { ${NUMERALS} }
     .b-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
     .b-key { font-size: 10.2px; font-weight: 800; fill: #e2e8f0; letter-spacing: 0.7px; }
     .b-val { font-size: 10.8px; font-weight: 700; fill: ${accentColor}; }

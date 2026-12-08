@@ -12,25 +12,25 @@ window.GalleryPlates = (() => {
   const select = key => getComputedStyle(document.documentElement).getPropertyValue(`--${key}`).trim();
   const colors = () => ({
     paper: select('bg-page'), surface: select('bg-surface'), plate: select('bg-plate'), ink: select('ink-primary'),
-    soft: select('ink-secondary'), muted: select('ink-muted'), axis: select('ink-muted-aa'), grid: select('border-grid'), line: select('border-hairline'), navy: select('accent-navy'),
-    slate: select('accent-slate'), stamp: select('accent-slate-soft'), rubric: select('accent-rubric'),
-    mono: select('font-mono'), serif: select('font-serif'),
+    soft: select('ink-secondary'), muted: select('ink-muted'), axis: select('ink-muted'), grid: select('border-grid'), line: select('border-hairline'), inner: select('border-grid'), navy: select('accent-cobalt'),
+    slate: select('accent-steel'), cobaltVivid: select('accent-cobalt-vivid'), coral: select('accent-coral'), plum: select('accent-plum'), stamp: select('bg-plate-plum'), rubric: select('accent-terracotta'),
+    mono: select('font-mono'), serif: select('font-serif'), lining: select('font-lining'),
   });
   const rect = (x, y, w, h, fill, stroke = 'none') =>
     `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${stroke}"/>`;
   const rule = (x1, y1, x2, y2, color, dash = '') =>
     `<path d="M${x1} ${y1}H${x2}V${y2}" fill="none" stroke="${color}"${dash ? ' stroke-dasharray="3 3"' : ''}/>`;
   const text = (p, x, y, value, opts = {}) =>
-    `<text x="${x}" y="${y}" font-family="${escape(opts.serif ? p.serif : p.mono)}" font-size="${opts.size ?? 11}" fill="${opts.color ?? p.ink}" text-anchor="${opts.anchor ?? 'start'}"${opts.bold || opts.serif ? ' font-weight="500"' : ''}>${escape(value)}</text>`;
+    `<text x="${x}" y="${y}" font-family="${escape(opts.lining ? p.lining : opts.serif ? p.serif : p.mono)}" font-size="${opts.size ?? 11}" fill="${opts.color ?? p.ink}" text-anchor="${opts.anchor ?? 'start'}"${opts.bold || opts.serif ? ' font-weight="500"' : ''}>${escape(value)}</text>`;
   const svg = (label, width, height, content) =>
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(label)}"><title>${escape(label)}</title><style>text{font-variant-numeric:tabular-nums}</style>${content}</svg>`;
-  const frame = (p, w, h) => rect(0, 0, w, h, p.paper) +
-    rect(5.5, 5.5, w - 11, h - 11, 'none', p.navy) + rect(9.5, 9.5, w - 19, h - 19, 'none', p.line);
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(label)}"><title>${escape(label)}</title><style>text{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}</style>${content}</svg>`;
+  const frame = (p, w, h) => rect(.5, .5, w - 1, h - 1, p.paper, p.line) +
+    rect(5.5, 5.5, w - 11, h - 11, 'none', p.inner);
 
   function dna(profile) {
     const p = colors();
     const genes = profile.genes ?? [];
-    const tone = [p.navy, p.slate, p.muted];
+    const tone = [p.cobaltVivid, p.coral, p.plum];
     const plotX = 154, plotEnd = 457;
     const grid = [0, 25, 50, 75, 100].map(n => {
       const x = plotX + (plotEnd - plotX) * n / 100;
@@ -86,7 +86,7 @@ window.GalleryPlates = (() => {
       text(p,43,ruleY+32,`ANNUAL CONTEXT INJECTIONS: ${num(report.annualInjections).toLocaleString('en-US')}`,{size:9,color:p.soft}) +
       rect(43,ruleY+44,354,63,'none',stamp)+rect(47,ruleY+48,346,55,'none',stamp) +
       text(p,55,ruleY+66,'ANNUAL SLOP TAX',{color:stamp,bold:true}) +
-      text(p,386,ruleY+85,usd(report.totalAnnualUsd)+'/YR',{anchor:'end',serif:true,size:29,color:stamp}) +
+      text(p,386,ruleY+85,usd(report.totalAnnualUsd)+'/YR',{anchor:'end',serif:true,size:29,color:stamp,lining:true}) +
       text(p,43,ruleY+126,report.taxFree ? 'TAX-EXEMPT' : `EQUIVALENT TO ${num(report.icedAmericanos)} ICED AMERICANOS`,{color:p.soft,size:9}) +
       barcode(68,ruleY+139,304,26,String(num(report.totalWastedTokens)),p.ink)+
       text(p,220,ruleY+181,'TASTE-YOUR-TASTE',{size:9,anchor:'middle',color:p.soft}));
@@ -107,7 +107,7 @@ window.GalleryPlates = (() => {
       text(p,24,113,'DEVELOPER STYLE PROFILE',{color:p.soft,size:9}) +
       rect(24,132,147,25,p.stamp,p.line) + text(p,32,148,'--style '+clip(style,15),{size:10,color:p.navy}) +
       rect(179,132,147,25,p.stamp,p.line) + text(p,187,148,'--tone '+clip(tone,15),{size:10,color:p.navy}) +
-      dial+arc+ticks+text(p,439,129,score,{serif:true,size:27,anchor:'middle',color:p.navy}) +
+      dial+arc+ticks+text(p,439,129,score,{lining:true,size:27,anchor:'middle',color:p.navy}) +
       text(p,439,146,'/ 100',{size:8,anchor:'middle',color:p.soft}) +
       rule(24,188,516,188,p.line) + text(p,24,205,'TASTE-YOUR-TASTE / ARCHIVAL ALMANAC',{size:9,color:p.soft}));
   }
@@ -117,7 +117,7 @@ window.GalleryPlates = (() => {
     const keyWidth=key.length*7+22, width=keyWidth+Array.from(val).length*7+22;
     return svg(`${key}: ${val}`,width,29,
       rect(.5,.5,width-1,28,p.stamp,p.line) + rect(1,1,keyWidth,27,p.navy) +
-      text(p,10,18,key,{bold:true,color:p.paper}) + text(p,keyWidth+11,18,val,{bold:true,color:caution?p.rubric:p.navy}));
+      text(p,10,18,key,{bold:true,color:p.paper}) + text(p,keyWidth+11,18,val,{bold:true,color:caution?p.rubric:p.plum}));
   }
   return { dna, tax, card, badge };
 })();
