@@ -12,8 +12,8 @@ window.GalleryPlates = (() => {
   const select = key => getComputedStyle(document.documentElement).getPropertyValue(`--${key}`).trim();
   const colors = () => ({
     paper: select('bg-page'), surface: select('bg-surface'), plate: select('bg-plate'), ink: select('ink-primary'),
-    soft: select('ink-secondary'), muted: select('ink-muted'), axis: select('ink-muted-aa'), grid: select('border-grid'), line: select('border-hairline'), inner: select('border-inner'), navy: select('accent-navy'),
-    slate: select('accent-slate'), stamp: select('accent-slate-soft'), rubric: select('accent-rubric'),
+    soft: select('ink-secondary'), muted: select('ink-muted'), axis: select('ink-muted'), grid: select('border-grid'), line: select('border-hairline'), inner: select('border-grid'), navy: select('accent-cobalt'),
+    slate: select('accent-steel'), cobaltVivid: select('accent-cobalt-vivid'), coral: select('accent-coral'), plum: select('accent-plum'), stamp: select('bg-plate-plum'), rubric: select('accent-terracotta'),
     mono: select('font-mono'), serif: select('font-serif'), lining: select('font-lining'),
   });
   const rect = (x, y, w, h, fill, stroke = 'none') =>
@@ -30,7 +30,7 @@ window.GalleryPlates = (() => {
   function dna(profile) {
     const p = colors();
     const genes = profile.genes ?? [];
-    const tone = [p.navy, p.slate, p.muted];
+    const tone = [p.cobaltVivid, p.coral, p.plum];
     const plotX = 154, plotEnd = 457;
     const grid = [0, 25, 50, 75, 100].map(n => {
       const x = plotX + (plotEnd - plotX) * n / 100;
@@ -117,7 +117,7 @@ window.GalleryPlates = (() => {
     const keyWidth=key.length*7+22, width=keyWidth+Array.from(val).length*7+22;
     return svg(`${key}: ${val}`,width,29,
       rect(.5,.5,width-1,28,p.stamp,p.line) + rect(1,1,keyWidth,27,p.navy) +
-      text(p,10,18,key,{bold:true,color:p.paper}) + text(p,keyWidth+11,18,val,{bold:true,color:caution?p.rubric:p.navy}));
+      text(p,10,18,key,{bold:true,color:p.paper}) + text(p,keyWidth+11,18,val,{bold:true,color:caution?p.rubric:p.plum}));
   }
   return { dna, tax, card, badge };
 })();

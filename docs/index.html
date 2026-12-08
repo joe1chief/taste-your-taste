@@ -11,8 +11,8 @@
       theme: { extend: { colors: {
         paper: 'var(--bg-page)', surface: 'var(--bg-surface)', subtle: 'var(--bg-subtle)',
         plate: 'var(--bg-plate)', ink: 'var(--ink-primary)', copy: 'var(--ink-secondary)',
-        muted: 'var(--ink-muted-aa)', line: 'var(--border-hairline)', navy: 'var(--accent-navy)',
-        slate: 'var(--accent-slate)', stamp: 'var(--accent-slate-soft)', rubric: 'var(--accent-rubric)',
+        muted: 'var(--ink-muted)', line: 'var(--border-hairline)', navy: 'var(--accent-cobalt)',
+        slate: 'var(--accent-steel)', alert: 'var(--status-alert-bg)', stamp: 'var(--bg-plate-plum)', rubric: 'var(--accent-terracotta)',
       } } }
     };
   </script>
@@ -425,7 +425,7 @@
         </p>
 
         <div class="flex space-x-3 mb-4">
-          <button type="button" onclick="loadSample('slop')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-subtle border border-rubric text-rubric  ">
+          <button type="button" onclick="loadSample('slop')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-alert border border-rubric text-rubric  ">
             Load generic rule example
           </button>
           <button type="button" onclick="loadSample('taste')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">
@@ -443,7 +443,7 @@
           <div class="border border-rubric rounded-sm bg-paper p-6 font-mono text-sm ">
             <div class="flex justify-between items-center border-b border-line pb-3 mb-4">
               <span class="text-rubric font-bold">TASTE ROAST REPORT</span>
-              <span id="roast-score-badge" class="px-3 py-0.5 rounded-sm font-bold text-xs bg-subtle border border-rubric text-rubric">SCORE: 15/100</span>
+              <span id="roast-score-badge" class="px-3 py-0.5 rounded-sm font-bold text-xs bg-alert border border-rubric text-rubric">SCORE: 15/100</span>
             </div>
             <div class="mb-4">
               <span class="text-copy">Verdict:</span>
@@ -593,7 +593,7 @@
         <div class="flex flex-wrap items-center gap-2">
           <button type="button" onclick="copyModalContent()" class="px-3 py-1.5 rounded-sm bg-navy  text-ink text-xs font-mono">Copy Prompt</button>
           <button type="button" onclick="sendModalToSandbox('tax')" class="px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  text-xs font-mono">Audit Slop Tax</button>
-          <button type="button" onclick="sendModalToSandbox('roast')" class="px-3 py-1.5 rounded-sm bg-subtle border border-rubric text-rubric  text-xs font-mono">Roast Prompt</button>
+          <button type="button" onclick="sendModalToSandbox('roast')" class="px-3 py-1.5 rounded-sm bg-alert border border-rubric text-rubric  text-xs font-mono">Roast Prompt</button>
         </div>
       </div>
       <pre id="modal-rule-content" class="p-6 overflow-auto text-xs font-mono text-ink leading-relaxed whitespace-pre-wrap flex-grow bg-paper"></pre>

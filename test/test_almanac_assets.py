@@ -85,5 +85,5 @@ class AlmanacAssetTests(unittest.TestCase):
                 assert len(figures) == 4 and len({figure.get("y") for figure in figures}) == 1
                 assert 'lining-nums tabular-nums' in raw
                 assert '.name { font:400 66px' in raw
-                assert '.deck { font:italic 20px' in raw and 'fill:#4b5563' in raw
-                assert svg.find("s:rect", ns).get("stroke") == "#dddad0"
+                assert '.deck { font:italic 20px' in raw and 'fill:#4a4e54' in raw
+                assert svg.find("s:rect", ns).get("stroke") == "#ddd9d0"

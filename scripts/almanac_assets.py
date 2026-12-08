@@ -20,7 +20,7 @@ def masthead(tokens, engraving, counts):
                (counts["discovered"], "RADAR DISCOVERIES"), (11, "AGENT FORMATS")]
     ledger = "\n".join(
         f'<g transform="translate({366 + i * 142} 0)">'
-        f'<path d="M0 183v73" stroke="{p["border-inner"]}"/>'
+        f'<path d="M0 183v73" stroke="{p["border-grid"]}"/>'
         f'<text x="12" y="218" class="figure">{value:,}</text>'
         f'<text x="12" y="238" class="meta">{label}</text></g>'
         for i, (value, label) in enumerate(metrics)
@@ -30,12 +30,12 @@ def masthead(tokens, engraving, counts):
 <desc id="desc">An archive of coding-agent rules and engineering practice. {counts["total"]:,} tracked projects, {counts["curated"]:,} curated, {counts["discovered"]:,} Radar discoveries, 11 agent formats.</desc>
 <style>
   .meta {{ font:500 10px {f["mono"]}; letter-spacing:.07em; fill:{p["ink-secondary"]}; }}
-  .figure {{ font:400 29px {f["lining"]}; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:{p["accent-navy"]}; }}
+  .figure {{ font:400 29px {f["lining"]}; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:{p["accent-cobalt"]}; }}
   .name {{ font:400 66px {f["serif"]}; letter-spacing:-.02em; fill:{p["ink-primary"]}; }}
   .deck {{ font:italic 20px {f["serif"]}; letter-spacing:-.008em; fill:{p["ink-secondary"]}; }}
 </style>
 <rect x=".5" y=".5" width="959" height="299" fill="{p["bg-page"]}" stroke="{p["border-hairline"]}"/>
-<path d="M10 10h940v280H10zM346 22v256" fill="none" stroke="{p["border-inner"]}"/>
+<path d="M10 10h940v280H10zM346 22v256" fill="none" stroke="{p["border-grid"]}"/>
 <svg x="25" y="28" width="302" height="220" viewBox="0 0 310 226" aria-hidden="true">{drawing}</svg>
 <text x="25" y="276" class="meta" style="font-size:9px">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</text>
 <text x="378" y="57" class="meta">DEVELOPER ALMANAC · DAILY RADAR</text>
@@ -53,12 +53,12 @@ def badge(tokens, key, value):
     width = split + right
     family = escape(f["mono"], quote=True)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="26" viewBox="0 0 {width} 26" role="img" aria-label="{escape(key)}: {escape(value)}">
-<rect width="{width}" height="26" fill="{p["accent-slate-soft"]}"/>
-<rect width="{split}" height="26" fill="{p["accent-navy"]}"/>
+<rect width="{width}" height="26" fill="{p["bg-plate-plum"]}"/>
+<rect width="{split}" height="26" fill="{p["accent-cobalt"]}"/>
 <rect x=".5" y=".5" width="{width - 1}" height="25" fill="none" stroke="{p["border-hairline"]}"/>
 <g font-family="{family}" font-size="10" font-weight="600" letter-spacing=".35" style='font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1'>
 <text x="10" y="17" fill="{p["bg-page"]}">{escape(key)}</text>
-<text x="{split + 10}" y="17" fill="{p["ink-primary"]}">{escape(value)}</text>
+<text x="{split + 10}" y="17" fill="{p["accent-plum"]}">{escape(value)}</text>
 </g></svg>
 '''
 

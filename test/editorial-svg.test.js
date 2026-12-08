@@ -25,7 +25,7 @@ function audit(svg) {
   assert.match(svg, /^<svg /);
   assert.match(svg, /data-theme="almanac"/);
   assert.match(svg, /<title>/);
-  assert.ok(svg.includes(palette['accent-navy']));
+  assert.ok(svg.includes(palette['accent-cobalt']));
   assert.doesNotMatch(svg, /feDropShadow|feGaussianBlur|linearGradient|radialGradient/);
   assert.doesNotMatch(svg, /fill="undefined"|NaN/);
 }
@@ -66,7 +66,7 @@ test('slop tax zero-item and tax-free rendering retains the exempt message', () 
   audit(svg);
   assert.match(svg, /CERTIFIED TAX-EXEMPT/);
   assert.match(svg, /\$0\.00\/YR/);
-  assert.ok(!svg.includes(palette['accent-rubric']));
+  assert.ok(!svg.includes(palette['accent-terracotta']));
 });
 
 test('serverless endpoints default to almanac and keep explicit legacy themes', () => {
@@ -104,7 +104,27 @@ test('KPI figures use lining glyphs and editorial frames use archival hairlines'
     const figure = [...svg.matchAll(/<text\b([^>]*)>([^<]*)<\/text>/g)].find(([, , label]) => value.test(label));
     assert.ok(figure && /Times New Roman.*Liberation Serif/.test(figure[1]), String(value));
   }
-  assert.match(dna, /<rect x="0\.5" y="0\.5"[^>]*stroke="#dddad0"/);
-  assert.match(dna, /<rect x="5\.5" y="5\.5"[^>]*stroke="#e6e3da"/);
-  assert.match(tax, /<polygon [^>]*stroke="#dddad0"/);
+  assert.match(dna, /<rect x="0\.5" y="0\.5"[^>]*stroke="#ddd9d0"/);
+  assert.match(dna, /<rect x="5\.5" y="5\.5"[^>]*stroke="#ece9e2"/);
+  assert.match(tax, /<polygon [^>]*stroke="#ddd9d0"/);
+});
+
+test('v2.2 uses text-safe inks on real paper, badge and alert surfaces', () => {
+  const luminance = (key) => palette[key].slice(1).match(/../g)
+    .map(hex => parseInt(hex, 16) / 255)
+    .map(s => s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4)
+    .reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i], 0);
+  for (const [ink, paper] of [
+    ['ink-primary', 'bg-page'], ['ink-secondary', 'bg-page'], ['ink-muted', 'bg-plate'],
+    ['accent-cobalt', 'bg-page'], ['accent-steel', 'bg-plate'], ['accent-plum', 'bg-plate-plum'],
+    ['accent-terracotta', 'bg-plate-plum'], ['status-alert-ink', 'status-alert-bg'],
+  ]) {
+    const [lo, hi] = [luminance(ink), luminance(paper)].sort((a, b) => a - b);
+    assert.ok((hi + 0.05) / (lo + 0.05) >= 4.5, ink + ' on ' + paper);
+  }
+  const svg = generateDnaCardSvg({ author: 'contrast check' });
+  assert.match(svg, /stroke="#2470c4"/);
+  assert.match(svg, /stroke="#cf6b5b"/);
+  assert.match(svg, /stroke="#5c4c69"[^>]+stroke-dasharray/);
+  assert.doesNotMatch(svg, /<text[^>]+fill="#(?:cf6b5b|6b9bb3|edb70f)"/i);
 });

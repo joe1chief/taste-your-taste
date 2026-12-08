@@ -3,17 +3,16 @@ const { palette, fonts } = require('./almanac-tokens');
 
 const INK = palette['ink-primary'];
 const MUTED = palette['ink-secondary'];
-const NAVY = palette['accent-navy'];
-const SLATE = palette['accent-slate'];
+const NAVY = palette['accent-cobalt'];
+const SLATE = palette['accent-steel'];
 const GRID = palette['border-grid'];
-const AXIS = palette['ink-muted'];
-const AXIS_TEXT = palette['ink-muted-aa'];
+const AXIS_TEXT = palette['ink-muted'];
 const HAIR = palette['border-hairline'];
-const INNER = palette['border-inner'];
+const INNER = palette['border-grid'];
 const NUMERALS = 'font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1';
 const PLATE = palette['bg-plate'];
 const PAPER = palette['bg-page'];
-const RUBRIC = palette['accent-rubric'];
+const RUBRIC = palette['accent-terracotta'];
 
 const escape = (value) => Array.from(String(value ?? '')).filter((ch) => {
   const cp = ch.codePointAt(0);
@@ -48,7 +47,7 @@ const currency = (value) => `$${Number(value || 0).toFixed(2)}`;
 
 function renderDna(profile) {
   const { author, repoName, genotype, mbtiTitle, chronotype, genes, commits, depsLabel, fnLoc, testPct, signature } = profile;
-  const colors = [NAVY, SLATE, AXIS];
+  const colors = [palette['accent-cobalt-vivid'], palette['accent-coral'], palette['accent-plum']];
   const plotX = 154, plotEnd = 456;
   const grid = [0, 25, 50, 75, 100].flatMap(n => {
     const x = plotX + (plotEnd - plotX) * n / 100;
@@ -173,9 +172,9 @@ function renderBadge({ label, value }) {
   const valueW = Math.ceil(Math.max(56, Array.from(value).reduce((w, ch) => w + (ch.codePointAt(0) > 0xff ? 13 : 7.2), 18)));
   return asset(labelW + valueW, 28, `${label}: ${value}`, [
     outline(.5, .5, labelW, 27, NAVY, HAIR),
-    outline(labelW + .5, .5, valueW - 1, 27, palette['accent-slate-soft'], HAIR),
+    outline(labelW + .5, .5, valueW - 1, 27, palette['bg-plate-plum'], HAIR),
     text(labelW / 2, 18, label, { size: 11, color: PAPER, anchor: 'middle', weight: 600, width: labelW - 12 }),
-    text(labelW + valueW / 2, 18, value, { size: 11, color: INK, anchor: 'middle', width: valueW - 12 }),
+    text(labelW + valueW / 2, 18, value, { size: 11, color: palette['accent-plum'], anchor: 'middle', width: valueW - 12 }),
   ]);
 }
 
