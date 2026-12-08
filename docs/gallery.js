@@ -379,6 +379,24 @@
   sourceButton?.addEventListener('click', () => showRuleMode(false));
   let previewSelection = 0;
 
+  let markdownPromise;
+  function loadMarkdown() {
+    const script = path => new Promise((resolve, reject) => {
+      const node = document.createElement('script');
+      node.src = new URL(path, document.baseURI);
+      node.onload = resolve;
+      node.onerror = () => { node.remove(); reject(new Error('Reading view could not load')); };
+      document.head.append(node);
+    });
+    if (!markdownPromise) {
+      markdownPromise = (root.markdownit ? Promise.resolve() : script('vendor/markdown-it-15.0.3.min.js'))
+        .then(() => script('rule-markdown.js?v=1'))
+        .then(() => root.RuleMarkdown)
+        .catch(() => { markdownPromise = null; return null; });
+    }
+    return markdownPromise;
+  }
+
   async function openRulePreview(title, files, trigger) {
     const modal = document.getElementById('rule-preview-modal');
     const titleEl = document.getElementById('modal-repo-title');
@@ -423,14 +441,18 @@
 
       try {
         const safeUrl = rawGithubLink(chosen.raw_url);
+        const markdown = /\.(?:md|markdown)$/i.test(chosen.path || chosen.name || '');
+        const reading = markdown ? loadMarkdown() : null;
         const resp = await fetch(safeUrl);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const text = await resp.text();
         if (selection !== previewSelection) return;
         activeModalContent = text;
         codeEl.textContent = text;
-        if (/\.(?:md|markdown)$/i.test(chosen.path || chosen.name || '')) {
-          const rendered = root.RuleMarkdown?.render(document, text, safeUrl);
+        if (markdown) {
+          const renderer = await reading;
+          if (selection !== previewSelection) return;
+          const rendered = renderer?.render(document, text, safeUrl);
           if (rendered) {
             const sheet = element('article', 'rule-reading-sheet');
             sheet.append(rendered);

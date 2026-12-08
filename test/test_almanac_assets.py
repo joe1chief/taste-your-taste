@@ -158,3 +158,12 @@ class AlmanacAssetTests(unittest.TestCase):
             svg = ET.parse(ROOT / path).getroot()
             self.assertEqual((svg.get("width"), svg.get("height")), (width, height))
         self.assertLessEqual(sum(int(width) for _, width, _ in tags), 344)
+
+    def test_gallery_engraving_matches_its_source_manifest(self):
+        from hashlib import sha256
+
+        manifest = (ROOT / "scripts/gallery-engraving.sha256").read_text().splitlines()
+        paths = ["docs/assets/taste-engraving.svg", "docs/assets/taste-engraving.webp"]
+        self.assertEqual([f"{sha256((ROOT / path).read_bytes()).hexdigest()}  {path}" for path in paths], manifest)
+        webp = (ROOT / paths[1]).read_bytes()
+        self.assertEqual((webp[:4], webp[8:12]), (b"RIFF", b"WEBP"))
