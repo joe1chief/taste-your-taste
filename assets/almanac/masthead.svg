@@ -2,12 +2,12 @@
 <title id="title">Taste Your Taste</title>
 <desc id="desc">An archive of coding-agent rules and engineering practice. 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks.</desc>
 <style>
-  .meta { font:500 10px "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:.07em; fill:#4a4e54; }
-  .figure { font:400 29px "Times New Roman", "Liberation Serif", "IBM Plex Mono", serif; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:#1b4d89; }
+  .meta { font:500 11px "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:.07em; fill:#626971; }
+  .figure { font:400 29px "Times New Roman", "Liberation Serif", "IBM Plex Mono", serif; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:#181619; }
   .name { font:400 66px "Newsreader", "Source Serif 4", "Noto Serif SC", Georgia, "Songti SC", serif; letter-spacing:-.02em; fill:#181619; }
-  .deck { font:italic 20px "Newsreader", "Source Serif 4", "Noto Serif SC", Georgia, "Songti SC", serif; letter-spacing:-.008em; fill:#4a4e54; }
+  .deck { font:italic 19px "Newsreader", "Source Serif 4", "Noto Serif SC", Georgia, "Songti SC", serif; letter-spacing:-.008em; fill:#4a4e54; }
 </style>
-<rect x=".5" y=".5" width="959" height="299" fill="#faf9f5" stroke="#ddd9d0"/>
+<rect x=".5" y=".5" width="959" height="299" rx="2" fill="#faf9f5" stroke="#ddd9d0"/>
 <path d="M10 10h940v280H10zM346 22v256" fill="none" stroke="#ece9e2"/>
 <svg x="25" y="28" width="302" height="220" viewBox="0 0 310 226" aria-hidden="true">
 <!-- Wikimedia Commons oldid 900301104; Internet Archive Book Images, 960 × 599 rendition.
@@ -17,8 +17,14 @@
      This removes the printed frame without cutting the top figure numbers or bottom scale. -->
 <defs>
   <filter id="taste-plate-ink" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1">
-    <!-- Paper luminance >= 200/255 is transparent; dark ink ramps to archival cobalt. -->
-    <feColorMatrix type="matrix" values="0 0 0 0 0.10588  0 0 0 0 0.30196  0 0 0 0 0.53725  -.3763 -1.2661 -.1278 0 1.3884"/>
+    <!-- Luminance drives a Deep Cobalt (#1b4d89) to Steel Beam (#6b9bb3)
+         ink ramp. Paper at or above ~208/255 is transparent on the cobalt mat. -->
+    <feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0  .2126 .7152 .0722 0 0  .2126 .7152 .0722 0 0  -.56339 -1.89528 -.19133 1 1.1625"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".10588 .10588 .24314 .41961 .41961"/>
+      <feFuncG type="table" tableValues=".30196 .30196 .42353 .60784 .60784"/>
+      <feFuncB type="table" tableValues=".53725 .53725 .61961 .70196 .70196"/>
+    </feComponentTransfer>
   </filter>
 </defs>
 <rect width="310" height="226" fill="#eaf1f8"/>

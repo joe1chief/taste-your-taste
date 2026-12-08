@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e6f42c537a4d1906">
-    <img src="assets/almanac/masthead.svg?v=cb9a71ba6a6b925d" alt="Taste Your Taste: 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="960">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=46611b46ac84b71b">
+    <img src="assets/almanac/masthead.svg?v=5a6268a895282a5b" alt="Taste Your Taste: 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="960">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -13,7 +13,12 @@
   <small>Scan: Internet Archive Book Images / Countway Library of Medicine. No known copyright restrictions, per Wikimedia Commons.</small>
 </p>
 
-[Browse the Gallery](https://joe1chief.github.io/taste-your-taste/) · [Install the CLI](https://www.npmjs.com/package/taste-code) · [Curated projects](#curated-open-source-projects)
+[![Web: Gallery](assets/almanac/web.svg)](https://joe1chief.github.io/taste-your-taste/)
+[![Radar: Daily](assets/almanac/radar.svg)](#latest-radar-activity)
+[![npm: taste-code](assets/almanac/npm.svg)](https://www.npmjs.com/package/taste-code)
+[![License: MIT](assets/almanac/license.svg)](./LICENSE)
+
+[Curated projects](#curated-open-source-projects)
 
 The cover shares the Gallery catalog and is rebuilt after Radar updates.
 
@@ -32,24 +37,24 @@ Updated after each completed daily scan. Radar discoveries are added directly af
 
 **357 tracked projects** | **26 curated** | **331 automatically indexed**
 
-Last completed scan: [`2026-12-07 10:43:44 UTC`](https://github.com/joe1chief/taste-your-taste/actions/runs/47802802856).
+Last completed scan: [`2026-12-07T10:43:44Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/47802802856).
 
-Latest content activity: `2026-12-07 10:43:44 UTC`.
+Latest content activity: `2026-12-07T10:43:44Z`.
 
 [Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Browse discovery archives](./discovered/)
 
 | Updated (UTC) | Project | Activity | Collection | Rules |
 | :--- | :--- | :--- | :--- | :--- |
-| `2026-12-07 10:43:44` | [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ueberdosis/tiptap) |
-| `2026-12-07 10:43:38` | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lidge-jun/opencodex) |
-| `2026-12-07 10:43:32` | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/l0ng-ai/openidea) |
-| `2026-12-07 10:43:25` | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rindig/icm-architect) |
-| `2026-12-07 10:43:19` | [jesdga95/basalt](https://github.com/jesdga95/basalt) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jesdga95/basalt) |
-| `2026-12-07 10:43:04` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops) |
-| `2026-12-07 10:42:56` | [appwrite/appwrite](https://github.com/appwrite/appwrite) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite) |
-| `2026-12-07 10:42:49` | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon) |
-| `2026-12-06 09:39:31` | [metasequoiaime/msime](https://github.com/metasequoiaime/msime) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metasequoiaime/msime) |
-| `2026-12-06 09:39:25` | [Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agents365-ai/video-podcast-maker) |
+| `2026-12-07T10:43:44Z` | [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ueberdosis/tiptap) |
+| `2026-12-07T10:43:38Z` | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lidge-jun/opencodex) |
+| `2026-12-07T10:43:32Z` | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/l0ng-ai/openidea) |
+| `2026-12-07T10:43:25Z` | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rindig/icm-architect) |
+| `2026-12-07T10:43:19Z` | [jesdga95/basalt](https://github.com/jesdga95/basalt) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jesdga95/basalt) |
+| `2026-12-07T10:43:04Z` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops) |
+| `2026-12-07T10:42:56Z` | [appwrite/appwrite](https://github.com/appwrite/appwrite) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite) |
+| `2026-12-07T10:42:49Z` | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Rules updated | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon) |
+| `2026-12-06T09:39:31Z` | [metasequoiaime/msime](https://github.com/metasequoiaime/msime) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metasequoiaime/msime) |
+| `2026-12-06T09:39:25Z` | [Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | New discovery | Radar discovery | [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agents365-ai/video-podcast-maker) |
 <!-- TASTE:LATEST:END -->
 
 ---
@@ -93,6 +98,8 @@ npx taste-code dna
 npx taste-code dna --write --svg taste-dna.svg
 ```
 
+![Illustrative developer Code DNA specimen](./taste-dna.svg)
+
 * **Master Similarity Mix (100% Normalized)**: Computes your top 3 developer archetypes — e.g. `74% Karpathy (Single-File Minimalist) + 19% Antfu (Strict Type Purist) + 7% Night Owl (2AM Velocity Hacker)`.
 * **4-Axis Code Genotype (MBTI)**: Assigns a deterministic 4-letter genotype (`STPZ`, `ATPE`, `SDVZ`, etc.) across *Surgical vs Architectural*, *Type/Invariant-Strict vs Dynamic*, *Proof-Driven vs Velocity*, and *Zero-Dep Stdlib vs Ecosystem*.
 * **Personal `CLAUDE.md` Synthesis**: Generates a zero-slop operational contract matching your exact language, naming convention, median function length, and test runner so AI agents write code indistinguishable from yours.
@@ -111,6 +118,8 @@ npx taste-code tax CLAUDE.md --turns 150
 npx taste-code tax CLAUDE.md --turns 150 --svg taste-tax.svg
 npx taste-code tax CLAUDE.md --turns 150 --theme paper --svg taste-tax-paper.svg
 ```
+
+![Illustrative annual Slop Tax receipt](./taste-tax.svg)
 
 * **Itemized Prompt Offenses**: Breaks down annual wasted USD across `POLITENESS TAX` (`Please / Kindly`), `PLATITUDE FLUFF` (`"Write clean code"`), `APOLOGY & MANNERS TAX`, `ROLEPLAY PREAMBLE TAX`, and `HEDGING & WAFFLE TAX`.
 * **Iced Americano Index**: Converts wasted context budget into cups of `$5.00` Iced Americanos (`$153.70/yr = 31 Iced Americanos`) across `opus`, `sonnet`, `gpt4o`, or `deepseek` pricing and `--devs <teamSize>`.
@@ -285,7 +294,7 @@ npx taste-code roast [path/to/CLAUDE.md]
 Showcase your developer taste DNA directly on your GitHub Profile README, project documentation, or website with archival SVG dossiers and two-segment micro-badges. The editorial almanac is the default; pass `--theme cyber` to opt into the legacy HUD.
 
 #### 1. Editorial Taste Dossier (540x220)
-Features a Unix terminal chrome bar with blinking cursor, deterministic FNV-1a hex signature (`SIG:0x...`), pure-vector geometric archetype emblems, circuit-linked `--style` / `--tone` pipeline chips, 10-segment telemetry equalizer bars, concentric degree-tick reactor gauge, executable CLI footer, and 7 colorways (`cyber`, `matrix`, `tron`, `dracula`, `midnight`, `sunset`, `noir`):
+The default dossier pairs a precision score dial with style and tone chips, a deterministic signature (`SIG:0x...`), and a reproducible CLI command. Legacy themes retain the terminal HUD.
 
 ```bash
 # Generate a local taste-card.svg with the default editorial almanac
@@ -294,6 +303,8 @@ npx taste-code card --user yourname --output taste-card.svg
 # Generate with Matrix Emerald hacker theme
 npx taste-code card --user yourname --theme matrix --output taste-card.svg
 ```
+
+![Illustrative developer taste dossier](./taste-card.svg)
 
 #### 2. Two-segment SVG badge (28 px)
 For repository headers, status badges, and minimal profile headers:
@@ -307,6 +318,8 @@ npx taste-code badge --type dna --output taste-badge.svg
 # Generate Archetype Badge ([ ARCHETYPE | Defensive Architect ])
 npx taste-code badge --type archetype --output taste-badge.svg
 ```
+
+![Illustrative two-segment Slop Tax badge](./taste-badge.svg)
 
 #### 3. Live Dynamic Serverless HTTP API
 Embed real-time SVG cards and badges directly using the serverless API:
@@ -338,32 +351,32 @@ Each open-source project is directly accessible as a first-level directory in th
 
 | Project Directory | Source Repository | Stars | Language | Taste Archetype | Key Philosophy & Invariants |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| [`openclaw/`](./curated/openclaw) | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐390.8k | Rust / C | **Defensive Architect** | One owner per responsibility, proof scoped, and zero blind retries. |
-| [`andrej-karpathy-skills/`](./curated/andrej-karpathy-skills) | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | ⭐216.0k | Python | **Anti-Slop Minimalist** | Karpathy workflow: single-file scripts, stdlib-first, zero dependency bloat, runnable code. |
-| [`ponytail/`](./curated/ponytail) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐148.7k | JavaScript | **Engineering Craft** | "Lazy senior dev mode: the best code is the code you never wrote." Minimal abstractions. |
-| [`VoiceStudio/`](./curated/VoiceStudio) | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | ⭐49.8k | Python / Electron | **Anti-Slop Minimalist** | Strict token economy: 1-line status updates max, electron desktop only, direct git diffs. |
-| [`agentsmd/`](./curated/agentsmd) | [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | ⭐24.7k | Specification | **Pragmatic Taste** | The open standard specification for guiding coding agents with explicit build & test contracts. |
-| [`open-saas/`](./curated/open-saas) | [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | ⭐16.0k | TypeScript / React | **Engineering Craft** | Modern full-stack SaaS boilerplate; strict package boundaries; production-ready TypeScript. |
-| [`nvidia-openshell/`](./curated/nvidia-openshell) | [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | ⭐11.6k | Rust | **Anti-Slop Minimalist** | Injected on every prompt; strictly prohibits unsolicited restructuring or stylistic churn. |
-| [`securego-gosec/`](./curated/securego-gosec) | [securego/gosec](https://github.com/securego/gosec) | ⭐8.9k | Go | **Defensive Architect** | AST walking invariants, rule ID stability, and deterministic test invocation. |
-| [`claude-token-efficient/`](./curated/claude-token-efficient) | [claude-token-efficient](https://github.com/drona23/claude-token-efficient) | ⭐6.1k | Markdown | **Anti-Slop Minimalist** | Extreme token reduction; eliminates all conversational preamble; pure diff responses. |
-| [`devin-cursorrules/`](./curated/devin-cursorrules) | [grapeot/devin.cursorrules](https://github.com/grapeot/devin.cursorrules) | ⭐5.9k | Rules | **Hacker Velocity** | Autonomous self-debugging loops, automated verification, diff-first execution. |
-| [`gravity/`](./curated/gravity) | [marcobambini/gravity](https://github.com/marcobambini/gravity) | ⭐4.6k | C | **Defensive Architect** | Memory safety invariants in C, zero memory leak tolerance, strict Valgrind testing. |
-| [`rtags/`](./curated/rtags) | [Andersbakken/rtags](https://github.com/Andersbakken/rtags) | ⭐1.8k | C / C++ | **Defensive Architect** | Notes for future LLM sessions: persistent symbol database, client/server protocol, zero regression. |
-| [`keras-cv-attention-models/`](./curated/keras-cv-attention-models) | [keras_cv_attention_models](https://github.com/leondgarse/keras_cv_attention_models) | ⭐1.7k | Python | **Hacker Velocity** | `black -l 160`, single-line multi-assignments, compact procedural clarity, thin wrapper pattern. |
-| [`graphframes/`](./curated/graphframes) | [graphframes/graphframes](https://github.com/graphframes/graphframes) | ⭐1.2k | Scala / Java | **Engineering Craft** | Mission-critical Apache Spark codebase rules: strict backward compatibility, zero regressions. |
-| [`cbmc/`](./curated/cbmc) | [diffblue/cbmc](https://github.com/diffblue/cbmc) | ⭐1.1k | C / C++ | **Defensive Architect** | 28k-char comprehensive AI coding assistant guide: SAT/SMT verification invariants, GOTO pipeline. |
-| [`tidyverse-readr/`](./curated/tidyverse-readr) | [tidyverse/readr](https://github.com/tidyverse/readr) | ⭐1.1k | R / C++ | **Defensive Architect** | Boundary between Edition 2 (lazy parsing) and Edition 1 (eager C++ parser). |
-| [`claude-red/`](./curated/claude-red) | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | ⭐7.1k | Security / Shell | **Defensive Architect** | Offensive AI red-teaming skills: API security abuse, secret leak audits, exploit simulation. |
-| [`awesome-design-skills/`](./curated/awesome-design-skills) | [awesome-design-skills](https://github.com/bergside/awesome-design-skills) | ⭐2.9k | Design / Tokens | **Engineering Craft** | Agentic UI design skills, design system tokens, typography scales, layout guardrails. |
-| [`sepia-skills/`](./curated/sepia-skills) | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | ⭐2.9k | Writing / Rules | **Anti-Slop Minimalist** | De-AI Hemingway writing skill: strips corporate synthetic filler and platitudes from agent output. |
-| [`claude-osint/`](./curated/claude-osint) | [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) | ⭐2.7k | Shell / Python | **Hacker Velocity** | Autonomous open-source intelligence gathering skill, cloud footprint discovery. |
-| [`markit/`](./curated/markit) | [shift-labs-ai/markit](https://github.com/shift-labs-ai/markit) | ⭐1.3k | TypeScript / MD | **Engineering Craft** | Document to markdown converter skill: transforms complex PDFs and HTML into clean LLM context. |
-| [`repo-task-proof-loop/`](./curated/repo-task-proof-loop) | [repo-task-proof-loop](https://github.com/DenisSergeevitch/repo-task-proof-loop) | ⭐732 | Specification | **Defensive Architect** | Spec-driven task proof loop with autonomous subagent spawning and exit verification. |
-| [`prismer/`](./curated/prismer) | [Prismer-AI/Prismer](https://github.com/Prismer-AI/Prismer) | ⭐800+ | Python / PyTorch | **Pragmatic Taste** | Multi-modal vision-language architecture, PyTorch distributed training guardrails. |
-| [`stripe-java/`](./curated/stripe-java) | [stripe/stripe-java](https://github.com/stripe/stripe-java) | ⭐600+ | Java | **Engineering Craft** | Exact `just` test runners, Spotless formatting commands, and HTTP abstraction map. |
-| [`browser-operator/`](./curated/browser-operator) | [browser-operator-core](https://github.com/BrowserOperator/browser-operator-core) | ⭐510+ | TypeScript / Python | **Hacker Velocity** | Headless browser control invariants, DOM extraction resilience, zero flakiness. |
-| [`rust-on-nails/`](./curated/rust-on-nails) | [purton-tech/rust-on-nails](https://github.com/purton-tech/rust-on-nails) | ⭐444 | Rust | **Hacker Velocity** | Multi-agent separation: documentation agent, CLI agent, architecture boundary validation. |
+| [`openclaw/`](./curated/openclaw) | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 390.8k | Rust / C | **Defensive Architect** | One owner per responsibility, proof scoped, and zero blind retries. |
+| [`andrej-karpathy-skills/`](./curated/andrej-karpathy-skills) | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 216.0k | Python | **Anti-Slop Minimalist** | Karpathy workflow: single-file scripts, stdlib-first, zero dependency bloat, runnable code. |
+| [`ponytail/`](./curated/ponytail) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 148.7k | JavaScript | **Engineering Craft** | "Lazy senior dev mode: the best code is the code you never wrote." Minimal abstractions. |
+| [`VoiceStudio/`](./curated/VoiceStudio) | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 49.8k | Python / Electron | **Anti-Slop Minimalist** | Strict token economy: 1-line status updates max, electron desktop only, direct git diffs. |
+| [`agentsmd/`](./curated/agentsmd) | [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 24.7k | Specification | **Pragmatic Taste** | The open standard specification for guiding coding agents with explicit build & test contracts. |
+| [`open-saas/`](./curated/open-saas) | [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16.0k | TypeScript / React | **Engineering Craft** | Modern full-stack SaaS boilerplate; strict package boundaries; production-ready TypeScript. |
+| [`nvidia-openshell/`](./curated/nvidia-openshell) | [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | 11.6k | Rust | **Anti-Slop Minimalist** | Injected on every prompt; strictly prohibits unsolicited restructuring or stylistic churn. |
+| [`securego-gosec/`](./curated/securego-gosec) | [securego/gosec](https://github.com/securego/gosec) | 8.9k | Go | **Defensive Architect** | AST walking invariants, rule ID stability, and deterministic test invocation. |
+| [`claude-token-efficient/`](./curated/claude-token-efficient) | [claude-token-efficient](https://github.com/drona23/claude-token-efficient) | 6.1k | Markdown | **Anti-Slop Minimalist** | Extreme token reduction; eliminates all conversational preamble; pure diff responses. |
+| [`devin-cursorrules/`](./curated/devin-cursorrules) | [grapeot/devin.cursorrules](https://github.com/grapeot/devin.cursorrules) | 5.9k | Rules | **Hacker Velocity** | Autonomous self-debugging loops, automated verification, diff-first execution. |
+| [`gravity/`](./curated/gravity) | [marcobambini/gravity](https://github.com/marcobambini/gravity) | 4.6k | C | **Defensive Architect** | Memory safety invariants in C, zero memory leak tolerance, strict Valgrind testing. |
+| [`rtags/`](./curated/rtags) | [Andersbakken/rtags](https://github.com/Andersbakken/rtags) | 1.8k | C / C++ | **Defensive Architect** | Notes for future LLM sessions: persistent symbol database, client/server protocol, zero regression. |
+| [`keras-cv-attention-models/`](./curated/keras-cv-attention-models) | [keras_cv_attention_models](https://github.com/leondgarse/keras_cv_attention_models) | 1.7k | Python | **Hacker Velocity** | `black -l 160`, single-line multi-assignments, compact procedural clarity, thin wrapper pattern. |
+| [`graphframes/`](./curated/graphframes) | [graphframes/graphframes](https://github.com/graphframes/graphframes) | 1.2k | Scala / Java | **Engineering Craft** | Mission-critical Apache Spark codebase rules: strict backward compatibility, zero regressions. |
+| [`cbmc/`](./curated/cbmc) | [diffblue/cbmc](https://github.com/diffblue/cbmc) | 1.1k | C / C++ | **Defensive Architect** | 28k-char comprehensive AI coding assistant guide: SAT/SMT verification invariants, GOTO pipeline. |
+| [`tidyverse-readr/`](./curated/tidyverse-readr) | [tidyverse/readr](https://github.com/tidyverse/readr) | 1.1k | R / C++ | **Defensive Architect** | Boundary between Edition 2 (lazy parsing) and Edition 1 (eager C++ parser). |
+| [`claude-red/`](./curated/claude-red) | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 7.1k | Security / Shell | **Defensive Architect** | Offensive AI red-teaming skills: API security abuse, secret leak audits, exploit simulation. |
+| [`awesome-design-skills/`](./curated/awesome-design-skills) | [awesome-design-skills](https://github.com/bergside/awesome-design-skills) | 2.9k | Design / Tokens | **Engineering Craft** | Agentic UI design skills, design system tokens, typography scales, layout guardrails. |
+| [`sepia-skills/`](./curated/sepia-skills) | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 2.9k | Writing / Rules | **Anti-Slop Minimalist** | De-AI Hemingway writing skill: strips corporate synthetic filler and platitudes from agent output. |
+| [`claude-osint/`](./curated/claude-osint) | [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) | 2.7k | Shell / Python | **Hacker Velocity** | Autonomous open-source intelligence gathering skill, cloud footprint discovery. |
+| [`markit/`](./curated/markit) | [shift-labs-ai/markit](https://github.com/shift-labs-ai/markit) | 1.3k | TypeScript / MD | **Engineering Craft** | Document to markdown converter skill: transforms complex PDFs and HTML into clean LLM context. |
+| [`repo-task-proof-loop/`](./curated/repo-task-proof-loop) | [repo-task-proof-loop](https://github.com/DenisSergeevitch/repo-task-proof-loop) | 732 | Specification | **Defensive Architect** | Spec-driven task proof loop with autonomous subagent spawning and exit verification. |
+| [`prismer/`](./curated/prismer) | [Prismer-AI/Prismer](https://github.com/Prismer-AI/Prismer) | 800+ | Python / PyTorch | **Pragmatic Taste** | Multi-modal vision-language architecture, PyTorch distributed training guardrails. |
+| [`stripe-java/`](./curated/stripe-java) | [stripe/stripe-java](https://github.com/stripe/stripe-java) | 600+ | Java | **Engineering Craft** | Exact `just` test runners, Spotless formatting commands, and HTTP abstraction map. |
+| [`browser-operator/`](./curated/browser-operator) | [browser-operator-core](https://github.com/BrowserOperator/browser-operator-core) | 510+ | TypeScript / Python | **Hacker Velocity** | Headless browser control invariants, DOM extraction resilience, zero flakiness. |
+| [`rust-on-nails/`](./curated/rust-on-nails) | [purton-tech/rust-on-nails](https://github.com/purton-tech/rust-on-nails) | 444 | Rust | **Hacker Velocity** | Multi-agent separation: documentation agent, CLI agent, architecture boundary validation. |
 
 ---
 
@@ -375,13 +388,13 @@ All modular skills are indexed in [`skills/`](./skills):
 
 | Modular Skill | Direct Path | Source | Capability |
 | :--- | :--- | :---: | :--- |
-| **`karpathy-guidelines`** | [`skills/karpathy-guidelines/`](./skills/karpathy-guidelines/SKILL.md) | ⭐216k | Andrej Karpathy's guidelines: simplicity first, surgical diffs, no speculative code. |
-| **`offensive-ai-security`** | [`skills/offensive-ai-security/`](./skills/offensive-ai-security/SKILL.md) | ⭐7.1k | Red-teaming and defensive audits: secrets scanning, attack surface analysis. |
-| **`agentic-design`** | [`skills/agentic-design/`](./skills/agentic-design/SKILL.md) | ⭐2.9k | Generative UI & token architectures for web applications. |
-| **`sepia-hemingway`** | [`skills/sepia-hemingway/`](./skills/sepia-hemingway/SKILL.md) | ⭐2.9k | De-AI humanized writing: strips apologies, corporate fluff, and synthetic sycophancy. |
-| **`claude-osint`** | [`skills/claude-osint/`](./skills/claude-osint/SKILL.md) | ⭐2.7k | Open-source intelligence: cloud recon, public DNS & asset mapping. |
-| **`markit`** | [`skills/markit/`](./skills/markit/SKILL.md) | ⭐1.3k | Turns messy HTML, PDFs, and rich media into clean LLM markdown context. |
-| **`repo-task-proof-loop`** | [`skills/repo-task-proof-loop/`](./skills/repo-task-proof-loop/SKILL.md) | ⭐732 | Spec-driven task proof loop with autonomous subagent spawning and exit gates. |
+| **`karpathy-guidelines`** | [`skills/karpathy-guidelines/`](./skills/karpathy-guidelines/SKILL.md) | 216k | Andrej Karpathy's guidelines: simplicity first, surgical diffs, no speculative code. |
+| **`offensive-ai-security`** | [`skills/offensive-ai-security/`](./skills/offensive-ai-security/SKILL.md) | 7.1k | Red-teaming and defensive audits: secrets scanning, attack surface analysis. |
+| **`agentic-design`** | [`skills/agentic-design/`](./skills/agentic-design/SKILL.md) | 2.9k | Generative UI & token architectures for web applications. |
+| **`sepia-hemingway`** | [`skills/sepia-hemingway/`](./skills/sepia-hemingway/SKILL.md) | 2.9k | De-AI humanized writing: strips apologies, corporate fluff, and synthetic sycophancy. |
+| **`claude-osint`** | [`skills/claude-osint/`](./skills/claude-osint/SKILL.md) | 2.7k | Open-source intelligence: cloud recon, public DNS & asset mapping. |
+| **`markit`** | [`skills/markit/`](./skills/markit/SKILL.md) | 1.3k | Turns messy HTML, PDFs, and rich media into clean LLM markdown context. |
+| **`repo-task-proof-loop`** | [`skills/repo-task-proof-loop/`](./skills/repo-task-proof-loop/SKILL.md) | 732 | Spec-driven task proof loop with autonomous subagent spawning and exit gates. |
 
 #### How to Load Skills into Your AI Coding Agent:
 * **Claude Code**: Direct Claude to read any skill: `@skills/karpathy-guidelines/SKILL.md` or copy it into `.claude/skills/`.
@@ -396,7 +409,7 @@ Powered by **GitHub Actions** and [`scripts/radar.py`](./scripts/radar.py), this
 
 ```mermaid
 flowchart LR
-    A["GitHub Trending & High-Star Repos (⭐>= 1000)"] --> B["GitHub Actions (Daily Cron)"]
+    A["GitHub Trending & High-Star Repos (>= 1000)"] --> B["GitHub Actions (Daily Cron)"]
     B --> C["scripts/radar.py Engine"]
     C --> D{"Taste Files Found?"}
     D -- Yes --> E["LLM Architectural & Taste Assessment"]
@@ -406,7 +419,7 @@ flowchart LR
     D -- No --> G
 ```
 
-* **Strict Quality Gate**: Only captures repositories that are **either on GitHub Trending** (Daily/Weekly) or **have ⭐1,000+ Stars** (rejecting personal/low-impact repos).
+* **Strict Quality Gate**: Only captures repositories that are **either on GitHub Trending** (Daily/Weekly) or **have 1,000+ Stars** (rejecting personal/low-impact repos).
 * **Prompt Evolution Tracking**: Stores Git Blob SHAs to detect when authors iterate or revise their prompts. When authors change their rules, Radar records the update and the new archived snapshot without opening an issue.
 * **Optional PR staging (`--create-pr`)**: Only when explicitly requested, Radar also opens a draft pull request. The daily workflow does not use this option.
 * **Isolated Archives**: New radar imports live in `discovered/<owner>/<repo>/`, with `META.json` verifying repository ownership before every write. Upstream file paths are preserved. The `curated/` collection and `skills/` are not overwritten; evolution can read historical archives only when their metadata matches. The recovered `mattpocock/skills` import is in [`discovered/mattpocock/skills/`](./discovered/mattpocock/skills).

@@ -7,8 +7,14 @@
      This removes the printed frame without cutting the top figure numbers or bottom scale. -->
 <defs>
   <filter id="taste-plate-ink" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1">
-    <!-- Paper luminance >= 200/255 is transparent; dark ink ramps to archival cobalt. -->
-    <feColorMatrix type="matrix" values="0 0 0 0 0.10588  0 0 0 0 0.30196  0 0 0 0 0.53725  -.3763 -1.2661 -.1278 0 1.3884"/>
+    <!-- Luminance drives a Deep Cobalt (#1b4d89) to Steel Beam (#6b9bb3)
+         ink ramp. Paper at or above ~208/255 is transparent on the cobalt mat. -->
+    <feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0  .2126 .7152 .0722 0 0  .2126 .7152 .0722 0 0  -.56339 -1.89528 -.19133 1 1.1625"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".10588 .10588 .24314 .41961 .41961"/>
+      <feFuncG type="table" tableValues=".30196 .30196 .42353 .60784 .60784"/>
+      <feFuncB type="table" tableValues=".53725 .53725 .61961 .70196 .70196"/>
+    </feComponentTransfer>
   </filter>
 </defs>
 <rect width="310" height="226" fill="#eaf1f8"/>

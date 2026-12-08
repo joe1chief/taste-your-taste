@@ -2,7 +2,7 @@
 const { palette, fonts } = require('./almanac-tokens');
 
 const INK = palette['ink-primary'];
-const MUTED = palette['ink-secondary'];
+const MUTED = palette['ink-muted'];
 const NAVY = palette['accent-cobalt'];
 const SLATE = palette['accent-steel'];
 const GRID = palette['border-grid'];
@@ -12,6 +12,9 @@ const INNER = palette['border-grid'];
 const NUMERALS = 'font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1';
 const PLATE = palette['bg-plate'];
 const PAPER = palette['bg-page'];
+const WHITE = palette['bg-surface'];
+const PLUM = palette['accent-plum'];
+const PLUM_WASH = palette['bg-plate-plum'];
 const RUBRIC = palette['accent-terracotta'];
 
 const escape = (value) => Array.from(String(value ?? '')).filter((ch) => {
@@ -20,8 +23,8 @@ const escape = (value) => Array.from(String(value ?? '')).filter((ch) => {
     || (cp >= 32 && cp <= 0xd7ff) || (cp >= 0xe000 && cp <= 0xfffd) || cp >= 0x10000;
 }).join('').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const outline = (x, y, w, h, fill = 'none', border = HAIR) =>
-  `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${border}"/>`;
+const outline = (x, y, w, h, fill = 'none', border = HAIR, radius = 0) =>
+  `<rect x="${x}" y="${y}" width="${w}" height="${h}"${radius ? ` rx="${radius}"` : ''} fill="${fill}" stroke="${border}"/>`;
 const rule = (x1, y1, x2, y2, color = HAIR, extra = '') =>
   `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}"${extra}/>`;
 const text = (x, y, value, { size = 11, font = 'mono', color = INK, anchor = 'start', weight = 500, width } = {}) => {
@@ -41,7 +44,7 @@ const asset = (w, h, title, body) => `<svg xmlns="http://www.w3.org/2000/svg" wi
   <style>text{${NUMERALS}}</style>
   ${body.filter(Boolean).join('\n  ')}
 </svg>`;
-const frame = (w, h) => [outline(.5, .5, w - 1, h - 1, PAPER), outline(5.5, 5.5, w - 11, h - 11, 'none', INNER)];
+const frame = (w, h, inner = 'none') => [outline(.5, .5, w - 1, h - 1, PAPER, HAIR, 2), outline(5.5, 5.5, w - 11, h - 11, inner, INNER)];
 const isEditorial = (theme) => !theme || ['almanac', 'editorial'].includes(String(theme).toLowerCase());
 const currency = (value) => `$${Number(value || 0).toFixed(2)}`;
 
@@ -98,7 +101,7 @@ function renderTax(report, { signature, paperPoints, barcode }) {
   const details = items.map((item, i) => {
     const y = 152 + 38 * i;
     return [
-      text(44, y, `${item.count}x`, { color: NAVY, width: 26 }),
+      text(44, y, `${item.count}x`, { width: 26 }),
       text(80, y, item.label, { size: 11, weight: 600, width: 208 }),
       text(396, y, currency(item.annualUsd), { anchor: 'end', weight: 600, width: 99 }),
       text(80, y + 15, `${item.hint} (~${item.wastedTokens} tok/turn)`, { size: 9, color: MUTED, width: 312 }),
@@ -107,19 +110,19 @@ function renderTax(report, { signature, paperPoints, barcode }) {
   const dash = ' stroke-dasharray="4 3"';
   return asset(440, h, `AI Slop Tax receipt for ${report.targetName}`, [
     `<polygon points="${paperPoints}" fill="${PAPER}" stroke="${HAIR}"/>`,
-    text(220, 52, 'AI Slop Tax Receipt', { size: 29, font: 'lining', color: NAVY, anchor: 'middle', width: 345 }),
+    text(220, 52, 'AI Slop Tax Receipt', { size: 25, anchor: 'middle', width: 345 }),
     text(220, 68, 'BUREAU OF CONTEXT WINDOW ECONOMICS', { size: 9, color: MUTED, anchor: 'middle' }),
-    text(220, 85, `FILE: ${report.targetName} · #TX-${signature}`, { size: 10, color: NAVY, anchor: 'middle', width: 348 }),
+    text(220, 85, `FILE: ${report.targetName} · #TX-${signature}`, { size: 10, color: MUTED, anchor: 'middle', width: 348 }),
     text(220, 102, billing, { size: 9, color: MUTED, anchor: 'middle', width: 345 }),
-    rule(42, 112, 398, 112, HAIR, dash), text(44, 128, 'QTY   TAXABLE PROMPT OFFENSE', { size: 9, color: NAVY }),
-    text(396, 128, 'USD / YR', { size: 9, color: NAVY, anchor: 'end' }),
+    rule(42, 112, 398, 112, HAIR, dash), text(44, 128, 'QTY   TAXABLE PROMPT OFFENSE', { size: 9 }),
+    text(396, 128, 'USD / YR', { size: 9, anchor: 'end' }),
     rule(42, 135, 398, 135, HAIR, dash), ...details,
     rule(42, end, 398, end, HAIR, dash),
     text(44, end + 22, 'PROMPT CONTEXT OVERHEAD', { size: 9, color: MUTED }),
     text(396, end + 22, `${report.totalWastedTokens} / ${report.originalTokens} TOK (${report.wastePercent}%)`, { size: 9, anchor: 'end', width: 185 }),
     text(44, end + 40, 'ANNUAL CONTEXT INJECTIONS', { size: 9, color: MUTED }),
     text(396, end + 40, `${Number(report.annualInjections).toLocaleString('en-US')}x / YR`, { size: 9, anchor: 'end', width: 155 }),
-    outline(42, end + 53, 356, 62, 'none', totalColor), outline(46, end + 57, 348, 54, 'none', totalColor),
+    outline(42, end + 53, 356, 62, report.taxFree ? PLATE : palette['bg-plate-terra'], totalColor), outline(46, end + 57, 348, 54, 'none', totalColor),
     text(56, end + 80, 'ANNUAL SLOP TAX', { size: 10, color: totalColor, weight: 600 }),
     text(384, end + 86, `${currency(report.totalAnnualUsd)}/YR`, { size: 24, font: 'lining', anchor: 'end', color: totalColor, width: 200 }),
     text(56, end + 102, report.taxFree ? '0 CUPS WASTED // CERTIFIED TAX-EXEMPT' : `ENOUGH FOR ${report.icedAmericanos} ICED AMERICANOS ($5/CUP)`, { size: 8.5, color: MUTED, width: 320 }),
@@ -139,7 +142,7 @@ function renderCard({ user, style, tone, archetype, score, rating, signature, ta
       (441 + 54 * Math.sin(angle)).toFixed(2), (108 - 54 * Math.cos(angle)).toFixed(2), SLATE);
   });
   return asset(540, 220, `Editorial taste dossier for @${user}`, [
-    ...frame(540, 220),
+    ...frame(540, 220, WHITE),
     text(22, 26, `TASTE DOSSIER // @${user}`, { size: 11, color: NAVY, weight: 600, width: 315 }),
     text(431, 26, `SIG:0x${signature}`, { size: 9, color: MUTED, anchor: 'end', width: 88 }),
     outline(442, 12, 76, 20, PLATE, NAVY),
@@ -147,9 +150,9 @@ function renderCard({ user, style, tone, archetype, score, rating, signature, ta
     rule(22, 39, 518, 39, NAVY), rule(352, 51, 352, 181),
     text(22, 61, 'ARCHETYPE', { size: 9, color: SLATE }),
     text(22, 88, archetype, { size: 25, font: 'serif', color: NAVY, weight: 600, width: 315 }),
-    outline(22, 104, 154, 25, PLATE), outline(184, 104, 154, 25, PLATE),
-    text(32, 121, `--style ${style}`, { size: 10, color: NAVY, width: 135 }),
-    text(194, 121, `--tone ${tone}`, { size: 10, color: NAVY, width: 135 }),
+    outline(22, 104, 154, 25, PLUM_WASH), outline(184, 104, 154, 25, PLUM_WASH),
+    text(32, 121, `--style ${style}`, { size: 10, color: PLUM, width: 135 }),
+    text(194, 121, `--tone ${tone}`, { size: 10, color: PLUM, width: 135 }),
     rule(22, 142, 338, 142),
     text(22, 159, taxLabel, { size: 9, color: MUTED, width: 143 }),
     text(338, 159, `DIFF-FIRST CONTRACT · ${rating.tier}`, { size: 9, color: MUTED, anchor: 'end', width: 164 }),
@@ -157,7 +160,7 @@ function renderCard({ user, style, tone, archetype, score, rating, signature, ta
     `<circle cx="441" cy="108" r="54" fill="${PLATE}" stroke="${HAIR}"/>`,
     ...dial,
     `<circle cx="441" cy="108" r="42" fill="${PAPER}" stroke="${HAIR}"/>`,
-    `<circle cx="441" cy="108" r="42" fill="none" stroke="${NAVY}" stroke-width="3" stroke-dasharray="${(score / 100 * circumference).toFixed(2)} ${circumference.toFixed(2)}" transform="rotate(-90 441 108)"/>`,
+    `<circle cx="441" cy="108" r="42" fill="none" stroke="${palette['accent-cobalt-vivid']}" stroke-width="3" stroke-dasharray="${(score / 100 * circumference).toFixed(2)} ${circumference.toFixed(2)}" transform="rotate(-90 441 108)"/>`,
     text(441, 114, score, { size: 29, font: 'lining', color: NAVY, anchor: 'middle' }),
     text(441, 130, '/ 100', { size: 9, color: MUTED, anchor: 'middle' }),
     text(441, 178, rating.title.toUpperCase(), { size: 9, color: NAVY, anchor: 'middle', width: 136 }),
@@ -170,11 +173,14 @@ function renderCard({ user, style, tone, archetype, score, rating, signature, ta
 function renderBadge({ label, value }) {
   const labelW = Math.max(70, label.length * 8 + 18);
   const valueW = Math.ceil(Math.max(56, Array.from(value).reduce((w, ch) => w + (ch.codePointAt(0) > 0xff ? 13 : 7.2), 18)));
-  return asset(labelW + valueW, 28, `${label}: ${value}`, [
-    outline(.5, .5, labelW, 27, NAVY, HAIR),
-    outline(labelW + .5, .5, valueW - 1, 27, palette['bg-plate-plum'], HAIR),
-    text(labelW / 2, 18, label, { size: 11, color: PAPER, anchor: 'middle', weight: 600, width: labelW - 12 }),
-    text(labelW + valueW / 2, 18, value, { size: 11, color: palette['accent-plum'], anchor: 'middle', width: valueW - 12 }),
+  const width = labelW + valueW;
+  const split = labelW + .5;
+  return asset(width, 28, `${label}: ${value}`, [
+    outline(.5, .5, width - 1, 27, PLATE, 'none', 2),
+    `<path d="M${split} .5H2.5a2 2 0 0 0-2 2v23a2 2 0 0 0 2 2H${split}Z" fill="${NAVY}"/>`,
+    outline(.5, .5, width - 1, 27, 'none', HAIR, 2),
+    text(labelW / 2, 18, label.toUpperCase(), { size: 11, color: PAPER, anchor: 'middle', weight: 600, width: labelW - 12 }),
+    text(labelW + valueW / 2, 18, value, { size: 11, anchor: 'middle', width: valueW - 12 }),
   ]);
 }
 

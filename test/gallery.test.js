@@ -104,3 +104,30 @@ test('client DNA sequencer computes 100% normalized master mix and personal CLAU
   assert.ok(dna.synthesizedRules.includes('TASTE:DNA:'));
   assert.ok(dna.synthesizedRules.includes('pytest -q'));
 });
+
+test('gallery studio shares the editorial surfaces of the CLI and API', () => {
+  const fs = require('node:fs');
+  const vm = require('node:vm');
+  const { fonts, palette } = require('../src/almanac-tokens');
+  const context = {
+    window: {}, document: { documentElement: {} },
+    getComputedStyle: () => ({ getPropertyValue: name => name.startsWith('--font-')
+      ? fonts[name.slice(7)] : palette[name.slice(2)] }),
+  };
+  vm.runInNewContext(fs.readFileSync(require.resolve('../docs/gallery-plates.js'), 'utf8'), context);
+  const { dna, tax, card, badge } = context.window.GalleryPlates;
+  const specimen = dna({ author: 'sample', genes: [52, 25, 23].map(percent => ({ name: 'sample', percent })) });
+  const receipt = tax({ items: [], totalAnnualUsd: 3.5 }, () => '0,0 1,1', () => '');
+  const dossier = card('sample', 'one', 'two', 'Minimalist', 96);
+  const micro = badge('taste', '96/100');
+  for (const svg of [specimen, receipt, dossier, micro]) {
+    assert.match(svg, /lining-nums tabular-nums/);
+    assert.doesNotMatch(svg, /ex[- ]libris|reticle|Gradient/i);
+  }
+  assert.match(specimen, /rx="2" fill="#faf9f5" stroke="#ddd9d0"/);
+  assert.match(receipt, /fill="#faf0ed" stroke="#b54b3c"/);
+  assert.match(dossier, /fill="#f1eef4" stroke="#ddd9d0"/);
+  assert.match(dossier, /stroke="#2470c4" stroke-width="4"/);
+  assert.match(micro, /rx="2" fill="#eaf1f8"/);
+  assert.match(micro, /fill="#181619"[^>]*>96\/100/);
+});

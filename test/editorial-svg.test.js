@@ -128,3 +128,19 @@ test('v2.2 uses text-safe inks on real paper, badge and alert surfaces', () => {
   assert.match(svg, /stroke="#5c4c69"[^>]+stroke-dasharray/);
   assert.doesNotMatch(svg, /<text[^>]+fill="#(?:cf6b5b|6b9bb3|edb70f)"/i);
 });
+
+test('receipt, dossier and badge use the specified v2.2 surfaces', () => {
+  const receipt = generateTaxReceiptSvg(report);
+  const dossier = generateCardSvg({ score: 96 });
+  const badge = generateBadgeSvg({ type: 'tax', taxUsd: 0 });
+  assert.match(receipt, /fill="#faf0ed" stroke="#b54b3c"/);
+  assert.match(receipt, /stroke="#ddd9d0" stroke-dasharray="4 3"/);
+  assert.match(receipt, /<g transform="translate\(70,\d+\)"[^>]*>.*fill="#181619"/s);
+  assert.match(dossier, /rx="2" fill="#faf9f5" stroke="#ddd9d0"/);
+  assert.match(dossier, /fill="#ffffff" stroke="#ece9e2"/);
+  assert.match(dossier, /fill="#f1eef4" stroke="#ddd9d0"/);
+  assert.match(dossier, /fill="#5c4c69"[^>]+>--style /);
+  assert.match(dossier, /stroke="#2470c4" stroke-width="3"/);
+  assert.match(badge, /rx="2" fill="#eaf1f8"/);
+  assert.match(badge, /fill="#181619"[^>]*>\$0\.00/);
+});
