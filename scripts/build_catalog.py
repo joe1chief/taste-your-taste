@@ -9,6 +9,11 @@ from pathlib import Path
 import re
 from urllib.parse import quote
 
+if __package__:
+    from .almanac_assets import render_assets
+else:
+    from almanac_assets import render_assets
+
 
 REPOSITORY = "joe1chief/taste-your-taste"
 GITHUB = f"https://github.com/{REPOSITORY}"
@@ -232,6 +237,7 @@ def generate(root, check=False, record_scan=False, run_url=None):
         root / "docs/catalog.json": json.dumps(catalog, indent=2, ensure_ascii=True) + "\n",
         root / "README.md": update_readme((root / "README.md").read_text(encoding="utf-8"), catalog),
     }
+    outputs.update(render_assets(root, catalog["counts"]))
     if record_scan:
         outputs[state_path] = json.dumps(scan, indent=2) + "\n"
     stale = [path for path, content in outputs.items() if not path.exists() or path.read_text(encoding="utf-8") != content]

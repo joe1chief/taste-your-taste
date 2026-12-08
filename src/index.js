@@ -39,8 +39,8 @@ ${c.bold('CURATION & STACKING COMMANDS:')}
   ${c.yellow('skill')} ${c.dim('<list|add|show> [name]')}         Browse and install modular SKILL.md agent playbooks
   ${c.yellow('prune')} ${c.dim('[file] [--write]')}                 Eliminate slop tax & compact prompt with zero rule loss
   ${c.yellow('diff')} ${c.dim('<tasteA> <tasteB>')}                 Compare engineering philosophies and constraints
-  ${c.yellow('card')} ${c.dim('[--user <name>] [--theme <name>]')}  Generate Geek Telemetry Profile HUD Card SVG (540x220)
-  ${c.yellow('badge')} ${c.dim('[--type <score|dna|tax|roast>]')}   Generate Cyber Slash Micro-Badge SVG (28px)
+  ${c.yellow('card')} ${c.dim('[--user <name>] [--theme <name>]')}  Generate Editorial Taste Dossier SVG (540x220)
+  ${c.yellow('badge')} ${c.dim('[--type <score|dna|tax|roast>]')}   Generate Editorial Micro-Badge SVG (28px)
 
 ${c.bold('TARGET FORMATS (--target, -t):')}
   ${c.cyan('claude')} (CLAUDE.md), ${c.cyan('dotclaude')} (.claude/CLAUDE.md), ${c.cyan('agents')} (AGENTS.md),
@@ -62,7 +62,7 @@ function handleDna(args) {
   let write = false;
   let targetOption = null;
   let svgPath = null;
-  let theme = 'cyber';
+  let theme = 'almanac';
   let user = null;
   let asJson = false;
 
@@ -183,7 +183,7 @@ function handleTax(args) {
   let model = 'opus';
   let devs = 1;
   let svgPath = null;
-  let theme = 'cyber';
+  let theme = 'almanac';
   let asJson = false;
 
   for (let i = 0; i < args.length; i++) {
@@ -271,7 +271,7 @@ function handleTax(args) {
       : `  ${c.yellow('💊 Evade Tax Now:')} ${c.cyan(`npx taste-code prune ${rel} --write`)}`,
     renderedSvgPath
       ? `  ${c.green('✔')} Receipt SVG exported to: ${c.cyan(path.relative(process.cwd(), renderedSvgPath) || renderedSvgPath)}`
-      : `  ${c.dim('Tip: Add')} ${c.cyan('--svg taste-tax.svg')} ${c.dim('(or --theme paper) to export a shareable Receipt SVG!')}`,
+      : `  ${c.dim('Tip: Add')} ${c.cyan('--svg taste-tax.svg')} ${c.dim('(or --theme cyber / paper) to export a Receipt SVG!')}`,
   ];
 
   console.log(box('🧾 CYBER SUPERMARKET SLOP TAX RECEIPT', receiptLines.join('\n'), report.taxFree ? '\x1b[32m' : '\x1b[31m'));
@@ -684,7 +684,7 @@ function handleCard(args) {
   let outputPath = 'taste-card.svg';
   let style = 'antfu';
   let tone = 'karpathy';
-  let theme = 'cyber';
+  let theme = 'almanac';
   let targetFile = null;
 
   for (let i = 0; i < args.length; i++) {
@@ -767,7 +767,7 @@ function handleBadge(args) {
   let style = null;
   let tone = null;
   let type = 'score';
-  let theme = 'cyber';
+  let theme = 'almanac';
   let archetype = 'Anti-Slop Minimalist';
   let targetFile = null;
 

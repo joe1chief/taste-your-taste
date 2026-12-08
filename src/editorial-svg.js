@@ -1,0 +1,179 @@
+/** Dependency-free SVG renderers for the default archival editorial theme. */
+const { palette, fonts } = require('./almanac-tokens');
+
+const INK = palette['ink-primary'];
+const MUTED = palette['ink-secondary'];
+const NAVY = palette['accent-navy'];
+const SLATE = palette['accent-slate'];
+const HAIR = palette['border-hairline'];
+const PLATE = palette['bg-plate'];
+const PAPER = palette['bg-page'];
+const RUBRIC = palette['accent-rubric'];
+
+const escape = (value) => Array.from(String(value ?? '')).filter((ch) => {
+  const cp = ch.codePointAt(0);
+  return cp === 9 || cp === 10 || cp === 13
+    || (cp >= 32 && cp <= 0xd7ff) || (cp >= 0xe000 && cp <= 0xfffd) || cp >= 0x10000;
+}).join('').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+const outline = (x, y, w, h, fill = 'none', border = HAIR) =>
+  `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${border}"/>`;
+const rule = (x1, y1, x2, y2, color = HAIR, extra = '') =>
+  `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}"${extra}/>`;
+const text = (x, y, value, { size = 11, font = 'mono', color = INK, anchor = 'start', weight = 500, width } = {}) => {
+  const str = String(value ?? '—').replace(/\s+/g, ' ').trim();
+  const estimate = Array.from(str).reduce((sum, ch) => {
+    if (ch.codePointAt(0) > 0xff) return sum + 1.12;
+    if (font === 'mono') return sum + 0.64;
+    if ('MW'.includes(ch)) return sum + 0.96;
+    if ('il .:/'.includes(ch)) return sum + 0.34;
+    return sum + (ch === ch.toUpperCase() ? 0.76 : 0.57);
+  }, 0) * size;
+  const fit = width && estimate > width ? ` textLength="${width}" lengthAdjust="spacingAndGlyphs"` : '';
+  return `<text x="${x}" y="${y}" font-family="${escape(fonts[font])}" font-size="${size}" font-weight="${weight}" fill="${color}" text-anchor="${anchor}"${fit}>${escape(str)}</text>`;
+};
+const asset = (w, h, title, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${escape(title)}" data-theme="almanac">
+  <title>${escape(title)}</title>
+  ${body.filter(Boolean).join('\n  ')}
+</svg>`;
+const frame = (w, h) => [outline(.5, .5, w - 1, h - 1, PAPER, NAVY), outline(5.5, 5.5, w - 11, h - 11)];
+const isEditorial = (theme) => !theme || ['almanac', 'editorial'].includes(String(theme).toLowerCase());
+const currency = (value) => `$${Number(value || 0).toFixed(2)}`;
+
+function renderDna(profile) {
+  const { author, repoName, genotype, mbtiTitle, chronotype, genes, commits, depsLabel, fnLoc, testPct, signature } = profile;
+  const colors = [NAVY, SLATE, '#94a3b8'];
+  const selected = genes.slice(0, 3);
+  const parts = selected.map((g) => Math.max(0, Number(g.percent) || 0));
+  const sum = parts.reduce((subtotal, p) => subtotal + p, 0);
+  let start = 22;
+  const segments = parts.map((value, i) => {
+    const segW = sum ? 496 * value / sum : 0;
+    const markup = outline(start.toFixed(2), 126, segW.toFixed(2), 12, colors[i], 'none');
+    start += segW;
+    return markup;
+  });
+  const ticks = Array.from({ length: 21 }, (_, i) => rule(22 + 24.8 * i, 140, 22 + 24.8 * i, i % 5 === 0 ? 149 : 145, SLATE));
+  const people = selected.map((g, i) => {
+    const y = 169 + i * 19;
+    return [
+      outline(23, y - 8, 7, 7, colors[i], 'none'),
+      text(41, y, `${g.percent}%`, { color: NAVY, width: 43 }),
+      text(96, y, g.name || g.id, { size: 14, font: 'serif', weight: 600, width: 130 }),
+      text(240, y, g.tagline || '—', { color: MUTED, width: 275 }),
+    ].join('\n  ');
+  });
+  const stats = [['COMMITS', commits], ['DEPS', depsLabel], ['FN LOC', fnLoc], ['TESTS', testPct]].map(([label, v], i) => {
+    const x = 22 + 124 * i;
+    return [
+      i ? rule(x, 225, x, 272) : '',
+      text(x + 62, 241, label, { size: 9, anchor: 'middle', color: MUTED }),
+      text(x + 62, 261, v, { size: 18, font: 'serif', color: NAVY, anchor: 'middle', width: 115 }),
+    ].join('\n  ');
+  });
+  return asset(540, 310, `Developer Code DNA specimen for @${author}`, [
+    ...frame(540, 310),
+    text(22, 25, 'SPECIMEN 01 // CODE GENOME WRAPPED', { size: 10, color: NAVY, weight: 600, width: 320 }),
+    text(518, 25, `GENOME:0x${signature}`, { size: 9, color: MUTED, anchor: 'end' }),
+    rule(22, 34, 518, 34, NAVY),
+    text(22, 66, genotype, { size: 30, font: 'serif', color: NAVY, width: 96 }),
+    text(132, 58, `@${author} / ${repoName}`, { size: 17, font: 'serif', weight: 600, width: 385 }),
+    text(132, 76, mbtiTitle, { size: 10, color: MUTED, width: 385 }),
+    text(132, 94, chronotype, { size: 9, color: MUTED, width: 385 }),
+    text(22, 117, 'MASTER DEVELOPER SIMILARITY', { size: 9, color: NAVY, weight: 600 }),
+    outline(22, 126, 496, 12, PLATE, 'none'), ...segments, ...ticks, ...people,
+    outline(22, 225, 496, 47, PLATE), ...stats, rule(22, 282, 518, 282),
+    text(22, 296, 'npx taste-code dna --write', { size: 10, color: NAVY }),
+  ]);
+}
+
+function renderTax(report, { signature, paperPoints, barcode }) {
+  const items = report.items;
+  const h = 400 + items.length * 38;
+  const end = 140 + items.length * 38;
+  const billing = `${report.turnsPerDay} TURNS/DAY × ${report.stepsPerTurn} STEPS${report.teamSize > 1 ? ` × ${report.teamSize} DEVS` : ''} (${String(report.model?.id || 'AGENT').toUpperCase()})`;
+  const totalColor = report.taxFree ? NAVY : RUBRIC;
+  const details = items.map((item, i) => {
+    const y = 152 + 38 * i;
+    return [
+      text(44, y, `${item.count}x`, { color: NAVY, width: 26 }),
+      text(80, y, item.label, { size: 11, weight: 600, width: 208 }),
+      text(396, y, currency(item.annualUsd), { anchor: 'end', weight: 600, width: 99 }),
+      text(80, y + 15, `${item.hint} (~${item.wastedTokens} tok/turn)`, { size: 9, color: MUTED, width: 312 }),
+    ].join('\n  ');
+  });
+  const dash = ' stroke-dasharray="4 3"';
+  return asset(440, h, `AI Slop Tax receipt for ${report.targetName}`, [
+    `<polygon points="${paperPoints}" fill="${PAPER}" stroke="${NAVY}"/>`,
+    text(220, 52, 'AI Slop Tax Receipt', { size: 29, font: 'serif', color: NAVY, anchor: 'middle', width: 345 }),
+    text(220, 68, 'BUREAU OF CONTEXT WINDOW ECONOMICS', { size: 9, color: MUTED, anchor: 'middle' }),
+    text(220, 85, `FILE: ${report.targetName} · #TX-${signature}`, { size: 10, color: NAVY, anchor: 'middle', width: 348 }),
+    text(220, 102, billing, { size: 9, color: MUTED, anchor: 'middle', width: 345 }),
+    rule(42, 112, 398, 112, '#c8c4b8', dash), text(44, 128, 'QTY   TAXABLE PROMPT OFFENSE', { size: 9, color: NAVY }),
+    text(396, 128, 'USD / YR', { size: 9, color: NAVY, anchor: 'end' }),
+    rule(42, 135, 398, 135, '#c8c4b8', dash), ...details,
+    rule(42, end, 398, end, '#c8c4b8', dash),
+    text(44, end + 22, 'PROMPT CONTEXT OVERHEAD', { size: 9, color: MUTED }),
+    text(396, end + 22, `${report.totalWastedTokens} / ${report.originalTokens} TOK (${report.wastePercent}%)`, { size: 9, anchor: 'end', width: 185 }),
+    text(44, end + 40, 'ANNUAL CONTEXT INJECTIONS', { size: 9, color: MUTED }),
+    text(396, end + 40, `${Number(report.annualInjections).toLocaleString('en-US')}x / YR`, { size: 9, anchor: 'end', width: 155 }),
+    outline(42, end + 53, 356, 62, 'none', totalColor), outline(46, end + 57, 348, 54, 'none', totalColor),
+    text(56, end + 80, 'ANNUAL SLOP TAX', { size: 10, color: totalColor, weight: 600 }),
+    text(384, end + 86, `${currency(report.totalAnnualUsd)}/YR`, { size: 24, font: 'serif', anchor: 'end', color: totalColor, width: 200 }),
+    text(56, end + 102, report.taxFree ? '0 CUPS WASTED // CERTIFIED TAX-EXEMPT' : `ENOUGH FOR ${report.icedAmericanos} ICED AMERICANOS ($5/CUP)`, { size: 8.5, color: MUTED, width: 320 }),
+    rule(42, end + 132, 398, end + 132, '#c8c4b8', dash),
+    text(220, end + 150, report.taxFree ? 'ZERO SLOP // CHEF CERTIFIED' : 'EVADE TAX: npx taste-code prune -w', { size: 10, color: NAVY, anchor: 'middle' }),
+    `<g transform="translate(70,${end + 163})" aria-hidden="true">${barcode}</g>`,
+    text(220, end + 207, `TASTE-YOUR-TASTE // ${signature}`, { size: 9, color: MUTED, anchor: 'middle' }),
+  ]);
+}
+
+function renderCard({ user, style, tone, archetype, score, rating, signature, taxLabel, demo }) {
+  const circumference = 2 * Math.PI * 42;
+  const dial = Array.from({ length: 40 }, (_, i) => {
+    const angle = i * Math.PI / 20;
+    const r = i % 5 ? 49 : 46;
+    return rule((441 + r * Math.sin(angle)).toFixed(2), (108 - r * Math.cos(angle)).toFixed(2),
+      (441 + 54 * Math.sin(angle)).toFixed(2), (108 - 54 * Math.cos(angle)).toFixed(2), SLATE);
+  });
+  return asset(540, 220, `Editorial taste dossier for @${user}`, [
+    ...frame(540, 220),
+    text(22, 26, `TASTE DOSSIER // @${user}`, { size: 11, color: NAVY, weight: 600, width: 315 }),
+    text(431, 26, `SIG:0x${signature}`, { size: 9, color: MUTED, anchor: 'end', width: 88 }),
+    outline(442, 12, 76, 20, PLATE, NAVY),
+    text(480, 26, demo ? 'SPECIMEN' : 'VERIFIED', { color: NAVY, anchor: 'middle', size: 9 }),
+    rule(22, 39, 518, 39, NAVY), rule(352, 51, 352, 181),
+    text(22, 61, 'ARCHETYPE', { size: 9, color: SLATE }),
+    text(22, 88, archetype, { size: 25, font: 'serif', color: NAVY, weight: 600, width: 315 }),
+    outline(22, 104, 154, 25, PLATE), outline(184, 104, 154, 25, PLATE),
+    text(32, 121, `--style ${style}`, { size: 10, color: NAVY, width: 135 }),
+    text(194, 121, `--tone ${tone}`, { size: 10, color: NAVY, width: 135 }),
+    rule(22, 142, 338, 142),
+    text(22, 159, taxLabel, { size: 9, color: MUTED, width: 143 }),
+    text(338, 159, `DIFF-FIRST CONTRACT · ${rating.tier}`, { size: 9, color: MUTED, anchor: 'end', width: 164 }),
+    text(22, 175, `npx taste-code blend --style ${style} --tone ${tone}`, { size: 9, color: NAVY, width: 315 }),
+    `<circle cx="441" cy="108" r="54" fill="${PLATE}" stroke="${HAIR}"/>`,
+    ...dial,
+    `<circle cx="441" cy="108" r="42" fill="${PAPER}" stroke="${HAIR}"/>`,
+    `<circle cx="441" cy="108" r="42" fill="none" stroke="${NAVY}" stroke-width="3" stroke-dasharray="${(score / 100 * circumference).toFixed(2)} ${circumference.toFixed(2)}" transform="rotate(-90 441 108)"/>`,
+    text(441, 114, score, { size: 29, font: 'serif', color: NAVY, anchor: 'middle' }),
+    text(441, 130, '/ 100', { size: 9, color: MUTED, anchor: 'middle' }),
+    text(441, 178, rating.title.toUpperCase(), { size: 9, color: NAVY, anchor: 'middle', width: 136 }),
+    rule(22, 190, 518, 190, NAVY),
+    text(22, 204, 'TASTE YOUR TASTE', { size: 9, color: NAVY, weight: 600 }),
+    text(518, 204, 'EDITORIAL DOSSIER', { size: 9, color: MUTED, anchor: 'end' }),
+  ]);
+}
+
+function renderBadge({ label, value }) {
+  const labelW = Math.max(70, label.length * 8 + 18);
+  const valueW = Math.ceil(Math.max(56, Array.from(value).reduce((w, ch) => w + (ch.codePointAt(0) > 0xff ? 13 : 7.2), 18)));
+  return asset(labelW + valueW, 28, `${label}: ${value}`, [
+    outline(.5, .5, labelW, 27, NAVY, NAVY),
+    outline(labelW + .5, .5, valueW - 1, 27, PLATE, NAVY),
+    text(labelW / 2, 18, label, { size: 11, color: PAPER, anchor: 'middle', weight: 600, width: labelW - 12 }),
+    text(labelW + valueW / 2, 18, value, { size: 11, color: NAVY, anchor: 'middle', width: valueW - 12 }),
+  ]);
+}
+
+module.exports = { isEditorial, renderDna, renderTax, renderCard, renderBadge };

@@ -1,77 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="514" viewBox="0 0 440 514" fill="none" role="img" aria-label="AI Slop Tax Receipt: $153.70 per year">
-  <defs>
-    <filter id="paperShadow" x="-10%" y="-5%" width="120%" height="112%">
-      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.55"/>
-    </filter>
-  </defs>
-
-  <style>
-    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
-  </style>
-
-  <!-- Backdrop -->
-  <rect width="440" height="514" rx="16" fill="#05070e"/>
-
-  <!-- Serrated Thermal Paper Body -->
-  <polygon points="22.0,18 38.5,25 55.0,18 71.5,25 88.0,18 104.5,25 121.0,18 137.5,25 154.0,18 170.5,25 187.0,18 203.5,25 220.0,18 236.5,25 253.0,18 269.5,25 286.0,18 302.5,25 319.0,18 335.5,25 352.0,18 368.5,25 385.0,18 401.5,25 418.0,18 418.0,496 401.5,489 385.0,496 368.5,489 352.0,496 335.5,489 319.0,496 302.5,489 286.0,496 269.5,489 253.0,496 236.5,489 220.0,496 203.5,489 187.0,496 170.5,489 154.0,496 137.5,489 121.0,496 104.5,489 88.0,496 71.5,489 55.0,496 38.5,489 22.0,496" fill="#0a0f1d" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1.2" filter="url(#paperShadow)"/>
-
-  <!-- Receipt Header -->
-  <g transform="translate(220, 52)">
-    <text x="0" y="0" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#f8fafc" letter-spacing="1.2">AI SLOP TAX RECEIPT</text>
-    <text x="0" y="17" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#94a3b8">BUREAU OF CONTEXT WINDOW ECONOMICS</text>
-    <text x="0" y="33" text-anchor="middle" class="mono" font-size="9" fill="#22d3ee">FILE: CLAUDE.md  •  #TX-7FA7AA</text>
-    <text x="0" y="47" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">150 TURNS/DAY x 3 STEPS (OPUS)</text>
-  </g>
-
-  <line x1="42" y1="112" x2="398" y2="112" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>
-  <text x="44" y="128" class="mono" font-size="9" font-weight="700" fill="#94a3b8">QTY  TAXABLE PROMPT OFFENSE</text>
-  <text x="396" y="128" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#94a3b8">USD / YR</text>
-  <line x1="42" y1="136" x2="398" y2="136" stroke="#334155" stroke-width="1" stroke-dasharray="2 3"/>
-
-  <!-- Line Items -->
-  <g transform="translate(44, 148)">
-      <text x="0" y="13" class="mono" font-size="11" font-weight="800" fill="#f43f5e">06x</text>
-      <text x="32" y="13" class="mono" font-size="11" font-weight="700" fill="#f8fafc">POLITENESS TAX</text>
-      <text x="352" y="13" text-anchor="end" class="mono" font-size="11.5" font-weight="800" fill="#f8fafc">$48.20</text>
-      <text x="32" y="27" class="mono" font-size="9" fill="#94a3b8">&quot;please / kindly&quot; x6 (~20 tok/turn)</text>
-    </g>
-  <g transform="translate(44, 186)">
-      <text x="0" y="13" class="mono" font-size="11" font-weight="800" fill="#f43f5e">03x</text>
-      <text x="32" y="13" class="mono" font-size="11" font-weight="700" fill="#f8fafc">PLATITUDE FLUFF</text>
-      <text x="352" y="13" text-anchor="end" class="mono" font-size="11.5" font-weight="800" fill="#f8fafc">$71.50</text>
-      <text x="32" y="27" class="mono" font-size="9" fill="#94a3b8">&quot;write clean code&quot; x3 (~29 tok/turn)</text>
-    </g>
-  <g transform="translate(44, 224)">
-      <text x="0" y="13" class="mono" font-size="11" font-weight="800" fill="#f43f5e">02x</text>
-      <text x="32" y="13" class="mono" font-size="11" font-weight="700" fill="#f8fafc">APOLOGY &amp; MANNERS TAX</text>
-      <text x="352" y="13" text-anchor="end" class="mono" font-size="11.5" font-weight="800" fill="#f8fafc">$34.00</text>
-      <text x="32" y="27" class="mono" font-size="9" fill="#94a3b8">&quot;apologize / friendly&quot; x2 (~13 tok/turn)</text>
-    </g>
-
-  <!-- Totals Section -->
-  <g transform="translate(42, 272)">
-    <line x1="0" y1="0" x2="356" y2="0" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 3"/>
-
-    <text x="2" y="19" class="mono" font-size="9.5" font-weight="600" fill="#94a3b8">PROMPT CONTEXT OVERHEAD</text>
-    <text x="354" y="19" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#f8fafc">62 / 168 TOK (36.9%)</text>
-
-    <text x="2" y="35" class="mono" font-size="9.5" font-weight="600" fill="#94a3b8">ANNUAL CONTEXT INJECTIONS</text>
-    <text x="354" y="35" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#f8fafc">164,250x / YR</text>
-
-    <!-- Grand Total Highlight Box -->
-    <rect x="0" y="48" width="356" height="58" rx="7" fill="rgba(244, 63, 94, 0.14)" stroke="#f43f5e" stroke-width="1.5"/>
-    <text x="14" y="71" class="mono" font-size="10.5" font-weight="800" fill="#f43f5e">ANNUAL SLOP TAX</text>
-    <text x="342" y="75" text-anchor="end" class="mono" font-size="22" font-weight="800" fill="#f43f5e">$153.70<tspan font-size="10.5">/YR</tspan></text>
-    <text x="14" y="94" class="mono" font-size="9.5" font-weight="700" fill="#f8fafc">ENOUGH FOR 31 ICED AMERICANOS ($5/CUP)</text>
-
-    <!-- Remedy Stamp -->
-    <rect x="0" y="118" width="356" height="26" rx="5" fill="#0c1324" stroke="#22d3ee" stroke-opacity="0.55"/>
-    <text x="178" y="135" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#22d3ee">EVADE TAX: npx taste-code prune -w</text>
-
-    <!-- Deterministic 1D Barcode -->
-    <g transform="translate(28, 156)">
-      <rect x="0.0" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="4.0" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="8.0" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="12.6" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="18.5" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="24.7" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="29.3" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="32.7" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="37.3" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="41.3" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="45.3" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="49.9" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="55.8" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="62.0" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="66.6" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="70.0" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="74.6" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="78.6" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="82.6" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="87.2" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="93.1" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="99.3" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="103.9" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="107.3" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="111.9" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="115.9" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="119.9" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="124.5" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="130.4" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="136.6" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="141.2" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="144.6" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="149.2" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="153.2" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="157.2" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="161.8" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="167.7" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="173.9" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="178.5" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="181.9" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="186.5" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="190.5" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="194.5" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="199.1" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="205.0" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="211.2" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="215.8" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="219.2" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="223.8" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="227.8" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="231.8" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="236.4" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="242.3" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="248.5" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="253.1" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="256.5" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="261.1" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="265.1" y="0" width="1.5" height="30" fill="#cbd5e1"/><rect x="269.1" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="273.7" y="0" width="3.4" height="30" fill="#cbd5e1"/><rect x="279.6" y="0" width="2.8" height="30" fill="#cbd5e1"/><rect x="285.8" y="0" width="1.2" height="30" fill="#cbd5e1"/><rect x="290.4" y="0" width="1.8" height="30" fill="#cbd5e1"/><rect x="293.8" y="0" width="1.2" height="30" fill="#cbd5e1"/>
-      <text x="150" y="42" text-anchor="middle" class="mono" font-size="8.5" letter-spacing="2" fill="#94a3b8">TASTE-YOUR-TASTE // 7FA7AA</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="514" viewBox="0 0 440 514" role="img" aria-label="AI Slop Tax receipt for CLAUDE.md (example)" data-theme="almanac">
+  <title>AI Slop Tax receipt for CLAUDE.md (example)</title>
+  <polygon points="22.0,18 38.5,25 55.0,18 71.5,25 88.0,18 104.5,25 121.0,18 137.5,25 154.0,18 170.5,25 187.0,18 203.5,25 220.0,18 236.5,25 253.0,18 269.5,25 286.0,18 302.5,25 319.0,18 335.5,25 352.0,18 368.5,25 385.0,18 401.5,25 418.0,18 418.0,496 401.5,489 385.0,496 368.5,489 352.0,496 335.5,489 319.0,496 302.5,489 286.0,496 269.5,489 253.0,496 236.5,489 220.0,496 203.5,489 187.0,496 170.5,489 154.0,496 137.5,489 121.0,496 104.5,489 88.0,496 71.5,489 55.0,496 38.5,489 22.0,496" fill="#faf9f5" stroke="#141b34"/>
+  <text x="220" y="52" font-family="Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="29" font-weight="500" fill="#141b34" text-anchor="middle">AI Slop Tax Receipt</text>
+  <text x="220" y="68" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">BUREAU OF CONTEXT WINDOW ECONOMICS</text>
+  <text x="220" y="85" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="middle">FILE: CLAUDE.md (example) · #TX-3DEF21</text>
+  <text x="220" y="102" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">150 TURNS/DAY × 3 STEPS (OPUS)</text>
+  <line x1="42" y1="112" x2="398" y2="112" stroke="#c8c4b8" stroke-dasharray="4 3"/>
+  <text x="44" y="128" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="start">QTY TAXABLE PROMPT OFFENSE</text>
+  <text x="396" y="128" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="end">USD / YR</text>
+  <line x1="42" y1="135" x2="398" y2="135" stroke="#c8c4b8" stroke-dasharray="4 3"/>
+  <text x="44" y="152" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#141b34" text-anchor="start">6x</text>
+  <text x="80" y="152" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#14171f" text-anchor="start">POLITENESS TAX</text>
+  <text x="396" y="152" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#14171f" text-anchor="end">$48.20</text>
+  <text x="80" y="167" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="start">&quot;please / kindly&quot; x6 (~20 tok/turn)</text>
+  <text x="44" y="190" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#141b34" text-anchor="start">3x</text>
+  <text x="80" y="190" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#14171f" text-anchor="start">PLATITUDE FLUFF</text>
+  <text x="396" y="190" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#14171f" text-anchor="end">$71.50</text>
+  <text x="80" y="205" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="start">&quot;write clean code&quot; x3 (~29 tok/turn)</text>
+  <text x="44" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#141b34" text-anchor="start">2x</text>
+  <text x="80" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#14171f" text-anchor="start">APOLOGY &amp; MANNERS TAX</text>
+  <text x="396" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#14171f" text-anchor="end">$34.00</text>
+  <text x="80" y="243" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="start">&quot;apologize / friendly&quot; x2 (~13 tok/turn)</text>
+  <line x1="42" y1="254" x2="398" y2="254" stroke="#c8c4b8" stroke-dasharray="4 3"/>
+  <text x="44" y="276" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="start">PROMPT CONTEXT OVERHEAD</text>
+  <text x="396" y="276" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#14171f" text-anchor="end">62 / 168 TOK (36.9%)</text>
+  <text x="44" y="294" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="start">ANNUAL CONTEXT INJECTIONS</text>
+  <text x="396" y="294" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#14171f" text-anchor="end">164,250x / YR</text>
+  <rect x="42" y="307" width="356" height="62" fill="none" stroke="#8b2635"/>
+  <rect x="46" y="311" width="348" height="54" fill="none" stroke="#8b2635"/>
+  <text x="56" y="334" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#8b2635" text-anchor="start">ANNUAL SLOP TAX</text>
+  <text x="384" y="340" font-family="Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="24" font-weight="500" fill="#8b2635" text-anchor="end">$153.70/YR</text>
+  <text x="56" y="356" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="500" fill="#4b5563" text-anchor="start">ENOUGH FOR 31 ICED AMERICANOS ($5/CUP)</text>
+  <line x1="42" y1="386" x2="398" y2="386" stroke="#c8c4b8" stroke-dasharray="4 3"/>
+  <text x="220" y="404" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="middle">EVADE TAX: npx taste-code prune -w</text>
+  <g transform="translate(70,417)" aria-hidden="true"><rect x="0.0" y="0" width="1.2" height="30" fill="#14171f"/><rect x="2.8" y="0" width="2.8" height="30" fill="#14171f"/><rect x="9.0" y="0" width="1.5" height="30" fill="#14171f"/><rect x="12.1" y="0" width="1.2" height="30" fill="#14171f"/><rect x="15.8" y="0" width="1.2" height="30" fill="#14171f"/><rect x="20.4" y="0" width="1.2" height="30" fill="#14171f"/><rect x="24.1" y="0" width="1.8" height="30" fill="#14171f"/><rect x="27.5" y="0" width="1.2" height="30" fill="#14171f"/><rect x="32.1" y="0" width="1.2" height="30" fill="#14171f"/><rect x="34.9" y="0" width="2.8" height="30" fill="#14171f"/><rect x="41.1" y="0" width="1.5" height="30" fill="#14171f"/><rect x="44.2" y="0" width="1.2" height="30" fill="#14171f"/><rect x="47.9" y="0" width="1.2" height="30" fill="#14171f"/><rect x="52.5" y="0" width="1.2" height="30" fill="#14171f"/><rect x="56.2" y="0" width="1.8" height="30" fill="#14171f"/><rect x="59.6" y="0" width="1.2" height="30" fill="#14171f"/><rect x="64.2" y="0" width="1.2" height="30" fill="#14171f"/><rect x="67.0" y="0" width="2.8" height="30" fill="#14171f"/><rect x="73.2" y="0" width="1.5" height="30" fill="#14171f"/><rect x="76.3" y="0" width="1.2" height="30" fill="#14171f"/><rect x="80.0" y="0" width="1.2" height="30" fill="#14171f"/><rect x="84.6" y="0" width="1.2" height="30" fill="#14171f"/><rect x="88.3" y="0" width="1.8" height="30" fill="#14171f"/><rect x="91.7" y="0" width="1.2" height="30" fill="#14171f"/><rect x="96.3" y="0" width="1.2" height="30" fill="#14171f"/><rect x="99.1" y="0" width="2.8" height="30" fill="#14171f"/><rect x="105.3" y="0" width="1.5" height="30" fill="#14171f"/><rect x="108.4" y="0" width="1.2" height="30" fill="#14171f"/><rect x="112.1" y="0" width="1.2" height="30" fill="#14171f"/><rect x="116.7" y="0" width="1.2" height="30" fill="#14171f"/><rect x="120.4" y="0" width="1.8" height="30" fill="#14171f"/><rect x="123.8" y="0" width="1.2" height="30" fill="#14171f"/><rect x="128.4" y="0" width="1.2" height="30" fill="#14171f"/><rect x="131.2" y="0" width="2.8" height="30" fill="#14171f"/><rect x="137.4" y="0" width="1.5" height="30" fill="#14171f"/><rect x="140.5" y="0" width="1.2" height="30" fill="#14171f"/><rect x="144.2" y="0" width="1.2" height="30" fill="#14171f"/><rect x="148.8" y="0" width="1.2" height="30" fill="#14171f"/><rect x="152.5" y="0" width="1.8" height="30" fill="#14171f"/><rect x="155.9" y="0" width="1.2" height="30" fill="#14171f"/><rect x="160.5" y="0" width="1.2" height="30" fill="#14171f"/><rect x="163.3" y="0" width="2.8" height="30" fill="#14171f"/><rect x="169.5" y="0" width="1.5" height="30" fill="#14171f"/><rect x="172.6" y="0" width="1.2" height="30" fill="#14171f"/><rect x="176.3" y="0" width="1.2" height="30" fill="#14171f"/><rect x="180.9" y="0" width="1.2" height="30" fill="#14171f"/><rect x="184.6" y="0" width="1.8" height="30" fill="#14171f"/><rect x="188.0" y="0" width="1.2" height="30" fill="#14171f"/><rect x="192.6" y="0" width="1.2" height="30" fill="#14171f"/><rect x="195.4" y="0" width="2.8" height="30" fill="#14171f"/><rect x="201.6" y="0" width="1.5" height="30" fill="#14171f"/><rect x="204.7" y="0" width="1.2" height="30" fill="#14171f"/><rect x="208.4" y="0" width="1.2" height="30" fill="#14171f"/><rect x="213.0" y="0" width="1.2" height="30" fill="#14171f"/><rect x="216.7" y="0" width="1.8" height="30" fill="#14171f"/><rect x="220.1" y="0" width="1.2" height="30" fill="#14171f"/><rect x="224.7" y="0" width="1.2" height="30" fill="#14171f"/><rect x="227.5" y="0" width="2.8" height="30" fill="#14171f"/><rect x="233.7" y="0" width="1.5" height="30" fill="#14171f"/><rect x="236.8" y="0" width="1.2" height="30" fill="#14171f"/><rect x="240.5" y="0" width="1.2" height="30" fill="#14171f"/><rect x="245.1" y="0" width="1.2" height="30" fill="#14171f"/><rect x="248.8" y="0" width="1.8" height="30" fill="#14171f"/><rect x="252.2" y="0" width="1.2" height="30" fill="#14171f"/><rect x="256.8" y="0" width="1.2" height="30" fill="#14171f"/><rect x="259.6" y="0" width="2.8" height="30" fill="#14171f"/><rect x="265.8" y="0" width="1.5" height="30" fill="#14171f"/><rect x="268.9" y="0" width="1.2" height="30" fill="#14171f"/><rect x="272.6" y="0" width="1.2" height="30" fill="#14171f"/><rect x="277.2" y="0" width="1.2" height="30" fill="#14171f"/><rect x="280.9" y="0" width="1.8" height="30" fill="#14171f"/><rect x="284.3" y="0" width="1.2" height="30" fill="#14171f"/><rect x="288.9" y="0" width="1.2" height="30" fill="#14171f"/><rect x="291.7" y="0" width="2.8" height="30" fill="#14171f"/></g>
+  <text x="220" y="461" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">TASTE-YOUR-TASTE // 3DEF21</text>
 </svg>

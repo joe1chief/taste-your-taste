@@ -370,8 +370,8 @@
       const chosen = validFiles[idx];
       Array.from(tabsEl.children).forEach((btn, i) => {
         btn.className = i === idx
-          ? 'px-3 py-1 rounded-lg text-xs font-mono bg-pink-600 text-white'
-          : 'px-3 py-1 rounded-lg text-xs font-mono bg-gray-800 text-gray-300 hover:bg-gray-700';
+          ? 'px-3 py-1 rounded-sm text-xs font-mono bg-navy text-ink'
+          : 'px-3 py-1 rounded-sm text-xs font-mono bg-subtle text-copy hover:bg-subtle';
       });
       codeEl.textContent = `Loading ${chosen.name}...`;
       metaEl.textContent = chosen.path || chosen.name;
@@ -460,43 +460,44 @@
     }
 
     if (!page.items.length) {
-      grid.append(element('p', 'col-span-full py-12 text-center text-gray-400', 'No projects match these filters.'));
+      grid.append(element('p', 'col-span-full py-12 text-center text-copy', 'No projects match these filters.'));
       return;
     }
 
     for (const item of page.items) {
-      const card = element('article', 'bg-gray-900 border border-gray-800 hover:border-pink-500/50 rounded-2xl p-6 transition flex flex-col shadow-xl');
+      const card = element('article', 'bg-surface border border-line hover:border-navy rounded-sm p-6 transition flex flex-col ');
       const curated = item.status === 'curated';
       const badges = element('div', 'flex flex-wrap items-center gap-2 mb-3');
+      badges.classList.add('project-stamps');
       badges.append(element('span', curated
-        ? 'text-xs px-2 py-0.5 rounded border border-emerald-700 bg-emerald-950/40 text-emerald-300'
-        : 'text-xs px-2 py-0.5 rounded border border-amber-700 bg-amber-950/40 text-amber-300', curated ? 'Curated' : 'Pending review'));
-      badges.append(element('span', 'text-xs font-mono text-gray-400', `★ ${item.stars.toLocaleString('en-US')}`));
+        ? 'curated-stamp'
+        : 'pending-stamp', curated ? 'Curated' : 'Pending review'));
+      badges.append(element('span', 'text-xs font-mono text-copy', `★ ${item.stars.toLocaleString('en-US')}`));
       if (item.evolution_count > 0) {
-        badges.append(element('span', 'text-xs px-2 py-0.5 rounded bg-purple-950/50 border border-purple-800 text-purple-300 font-mono', `⚡ ${item.evolution_count}x evolved`));
+        badges.append(element('span', 'text-xs px-2 py-0.5 rounded-sm bg-stamp border border-navy text-navy font-mono', `${item.evolution_count} revisions`));
       }
       card.append(badges);
 
-      card.append(link(item.repo, item.source_url, 'text-lg font-bold text-white hover:text-pink-400 mb-1.5 break-words'));
-      card.append(element('p', 'text-xs text-pink-300 mb-3 font-medium', `${item.archetype} • ${item.language}`));
-      card.append(element('p', 'text-sm text-gray-300 mb-3 break-words', item.vibe));
-      card.append(element('p', 'text-xs font-mono text-indigo-300/90 mb-2 break-words', `📄 ${item.file}`));
-      card.append(element('p', 'text-xs text-gray-400 mb-4 line-clamp-2', item.highlight));
+      card.append(link(item.repo, item.source_url, 'project-title mb-1.5 break-words'));
+      card.append(element('p', 'text-xs text-navy mb-3 font-medium', `${item.archetype} • ${item.language}`));
+      card.append(element('p', 'text-sm text-copy mb-3 break-words', item.vibe));
+      card.append(element('p', 'text-xs font-mono text-navy mb-2 break-words', item.file));
+      card.append(element('p', 'text-xs text-copy mb-4 line-clamp-2', item.highlight));
 
-      const footer = element('div', 'mt-auto border-t border-gray-800 pt-3');
-      footer.append(element('p', 'text-xs text-gray-500 mb-3', item.updated_at
+      const footer = element('div', 'mt-auto border-t border-line pt-3');
+      footer.append(element('p', 'text-xs text-muted mb-3', item.updated_at
         ? `${item.latest_change}: ${dateText(item.updated_at)}` : 'Maintainer-selected project'));
 
-      const links = element('div', 'flex flex-wrap items-center gap-3 text-xs text-pink-300');
+      const links = element('div', 'flex flex-wrap items-center gap-3 text-xs text-navy');
       if (Array.isArray(item.raw_files) && item.raw_files.length > 0) {
-        const previewBtn = element('button', 'px-2.5 py-1 rounded-lg bg-pink-950/60 border border-pink-700/80 text-pink-200 hover:bg-pink-900 font-mono transition', '👁 Preview rules');
+        const previewBtn = element('button', 'px-2.5 py-1 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp font-mono transition', 'Preview rules');
         previewBtn.type = 'button';
         previewBtn.addEventListener('click', () => openRulePreview(item.repo, item.raw_files));
         links.append(previewBtn);
       }
-      links.append(link(item.archive_url ? 'Archive' : 'Source', item.archive_url || item.source_url, 'hover:text-white underline'));
-      if (item.curated_url && item.curated_url !== item.archive_url) links.append(link('Curated dir', item.curated_url, 'hover:text-white underline'));
-      if (item.issue_url && !curated) links.append(link('Issue', item.issue_url, 'hover:text-white underline'));
+      links.append(link(item.archive_url ? 'Archive' : 'Source', item.archive_url || item.source_url, 'hover:text-ink underline'));
+      if (item.curated_url && item.curated_url !== item.archive_url) links.append(link('Curated dir', item.curated_url, 'hover:text-ink underline'));
+      if (item.issue_url && !curated) links.append(link('Issue', item.issue_url, 'hover:text-ink underline'));
       footer.append(links);
       card.append(footer);
       grid.append(card);
@@ -527,8 +528,8 @@
     filters.replaceChildren();
     for (const value of ['all', ...new Set(catalog.projects.map(item => item.archetype).sort())]) {
       const button = element('button', value === currentArchetype
-        ? 'px-3 py-1.5 rounded-lg text-xs font-medium bg-pink-900/50 border border-pink-600 text-pink-200'
-        : 'px-3 py-1.5 rounded-lg text-xs font-medium bg-gray-900 border border-gray-800 text-gray-400 hover:text-gray-200', value === 'all' ? 'All styles' : value);
+        ? 'px-3 py-1.5 rounded-sm text-xs font-medium bg-navy border border-navy'
+        : 'px-3 py-1.5 rounded-sm text-xs font-medium bg-surface border border-line text-copy hover:text-ink', value === 'all' ? 'All styles' : value);
       button.type = 'button';
       button.setAttribute('aria-pressed', String(value === currentArchetype));
       button.addEventListener('click', () => {
@@ -549,26 +550,26 @@
     grid.replaceChildren();
 
     if (!skills.length) {
-      grid.append(element('p', 'col-span-full text-center text-gray-400 py-8', 'No modular skills indexed.'));
+      grid.append(element('p', 'col-span-full text-center text-copy py-8', 'No modular skills indexed.'));
       return;
     }
 
     for (const sk of skills) {
-      const card = element('article', 'bg-gray-900 border border-gray-800 hover:border-indigo-500/60 rounded-2xl p-6 flex flex-col shadow-xl transition');
+      const card = element('article', 'bg-surface border border-line hover:border-navy rounded-sm p-6 flex flex-col  transition');
       const header = element('div', 'flex items-center justify-between gap-2 mb-3');
-      header.append(element('span', 'text-xs font-mono px-2.5 py-0.5 rounded bg-indigo-950/70 border border-indigo-700 text-indigo-300', 'SKILL.md'));
-      header.append(link('View on GitHub', sk.url, 'text-xs text-gray-400 hover:text-white underline'));
+      header.append(element('span', 'text-xs font-mono px-2.5 py-0.5 rounded-sm bg-stamp border border-navy text-navy', 'SKILL.md'));
+      header.append(link('View on GitHub', sk.url, 'text-xs text-copy hover:text-ink underline'));
       card.append(header);
 
-      card.append(element('h3', 'text-lg font-bold text-white font-mono mb-2', sk.id));
-      card.append(element('p', 'text-sm text-gray-300 mb-5 flex-grow', sk.description));
+      card.append(element('h3', 'text-lg font-bold text-ink font-mono mb-2', sk.id));
+      card.append(element('p', 'text-sm text-copy mb-5 flex-grow', sk.description));
 
       const cmd = `npx taste-code skill add ${sk.id}${targetAgent !== 'claude' ? ` --agent ${targetAgent}` : ''}`;
-      const cmdBox = element('div', 'bg-gray-950 border border-gray-800 rounded-xl px-3 py-2.5 font-mono text-xs text-pink-300 mb-3 break-all', cmd);
+      const cmdBox = element('div', 'bg-paper border border-line rounded-sm px-3 py-2.5 font-mono text-xs text-navy mb-3 break-all', cmd);
       card.append(cmdBox);
 
       const actions = element('div', 'flex items-center gap-3');
-      const copyBtn = element('button', 'flex-1 py-2 rounded-lg bg-pink-600 hover:bg-pink-500 text-white text-xs font-semibold transition', 'Copy Install Cmd');
+      const copyBtn = element('button', 'flex-1 py-2 rounded-sm bg-navy hover:bg-navy text-ink text-xs font-semibold transition', 'Copy Install Cmd');
       copyBtn.type = 'button';
       copyBtn.addEventListener('click', () => {
         navigator.clipboard.writeText(cmd);
@@ -577,7 +578,7 @@
       actions.append(copyBtn);
 
       if (sk.raw_url) {
-        const prevBtn = element('button', 'px-3 py-2 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-200 text-xs font-mono transition', 'Preview');
+        const prevBtn = element('button', 'px-3 py-2 rounded-sm bg-subtle hover:bg-subtle text-ink text-xs font-mono transition', 'Preview');
         prevBtn.type = 'button';
         prevBtn.addEventListener('click', () => openRulePreview(`skills/${sk.id}`, [{ name: 'SKILL.md', path: sk.path, raw_url: sk.raw_url }]));
         actions.append(prevBtn);
@@ -596,10 +597,14 @@
       catalog = await response.json();
       if (catalog.schema_version !== 1 || !Array.isArray(catalog.projects)) throw new Error('Unsupported catalog');
       status.textContent = `${catalog.counts.total} projects • ${catalog.counts.curated} curated • ${catalog.counts.pending_review} pending review`;
+      for (const [id, count] of [['hero-count-total', catalog.counts.total], ['hero-count-curated', catalog.counts.curated], ['hero-count-pending', catalog.counts.pending_review]]) {
+        const metric = document.getElementById(id);
+        if (metric) metric.textContent = Number(count).toLocaleString('en-US');
+      }
       const scan = document.getElementById('scan-status');
       scan.replaceChildren();
       if (catalog.last_scan) {
-        scan.append(link(`Last completed scan: ${dateText(catalog.last_scan.completed_at)}`, catalog.last_scan.run_url, 'underline hover:text-white'));
+        scan.append(link(`Last completed scan: ${dateText(catalog.last_scan.completed_at)}`, catalog.last_scan.run_url, 'underline hover:text-ink'));
       } else {
         scan.textContent = 'Scan timestamps will be recorded from the next Radar run.';
       }

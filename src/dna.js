@@ -12,6 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { THEMES, computeHexSig } = require('./card');
+const { isEditorial, renderDna } = require('./editorial-svg');
 
 const IGNORED_DIRS = new Set([
   '.git',
@@ -696,16 +697,27 @@ function generateDnaCardSvg(profile, options = {}) {
 
   const sig = computeHexSig(`${author}:${genotype}:${genes.map((g) => `${g.id}${g.percent}`).join('-')}`);
 
+  const commits = profile.git ? profile.git.commitCount : 100;
+  const depsLabel = profile.code && profile.code.hasZeroDeps ? '0 (STDLIB)' : String(profile.code ? profile.code.runtimeDeps : 0);
+  const fnLoc = profile.code ? profile.code.medianFnLoc : 22;
+  const testPct = profile.code ? `${Math.round(profile.code.testRatio * 100)}%` : '25%';
+
+  if (isEditorial(options.theme)) {
+    return renderDna({
+      author: String(profile.author || 'developer').replace(/^@/, '').slice(0, 22),
+      repoName: String(profile.repoName || 'repository').slice(0, 24),
+      genotype: profile.genotype || 'STPZ',
+      mbtiTitle: profile.mbtiTitle || 'INTJ-A // Surgical Purist',
+      chronotype: profile.chronotype || 'Chronotype not recorded',
+      genes, commits, depsLabel, fnLoc, testPct, signature: sig,
+    });
+  }
+
   // Stacked 496px genome bar
   const totalBarW = 496;
   const w0 = Math.max(24, Math.round((genes[0].percent / 100) * totalBarW));
   const w1 = Math.max(18, Math.round((genes[1].percent / 100) * totalBarW));
   const w2 = Math.max(12, totalBarW - w0 - w1);
-
-  const commits = profile.git ? profile.git.commitCount : 100;
-  const depsLabel = profile.code && profile.code.hasZeroDeps ? '0 (STDLIB)' : String(profile.code ? profile.code.runtimeDeps : 0);
-  const fnLoc = profile.code ? profile.code.medianFnLoc : 22;
-  const testPct = profile.code ? `${Math.round(profile.code.testRatio * 100)}%` : '25%';
 
   const geneRowsSvg = genes
     .map((g, idx) => {

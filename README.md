@@ -1,30 +1,14 @@
 <div align="center">
 
-# 🍷 Taste Your Taste
-### *Autonomous Developer Taste Curation & Vibe Stacking Engine for AI Agents*
-
-**CLAUDE.md • AGENTS.md • .cursor/rules/*.mdc • copilot-instructions.md • .windsurfrules • GEMINI.md • SKILL.md**
-
-<p align="center">
-  <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml">
-    <img src="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml/badge.svg" alt="Taste Radar Status">
-  </a>
-  <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/taste-roast.yml">
-    <img src="https://img.shields.io/badge/taste--tested%20by-Linus%20Torvalds-f43f5e?style=for-the-badge&logo=linux&logoColor=white" alt="Taste Tested">
-  </a>
-  <a href="https://www.npmjs.com/package/taste-code">
-    <img src="https://img.shields.io/badge/npm-taste--code-8b5cf6?style=for-the-badge&logo=npm&logoColor=white" alt="npm package">
-  </a>
-  <a href="https://github.com/joe1chief/taste-your-taste/stargazers">
-    <img src="https://img.shields.io/github/stars/joe1chief/taste-your-taste?style=for-the-badge&color=eab308&logo=github" alt="GitHub Stars">
-  </a>
-  <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge" alt="License">
-  </a>
-</p>
+<picture>
+  <img src="assets/almanac/masthead.svg" alt="Taste Your Taste. Code generation is cheap. Taste is rare." width="960">
+</picture>
 
 <p align="center">
-  <b>"Code generation is cheap. Taste is rare."</b>
+  <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml"><img src="assets/almanac/radar.svg" alt="Daily Radar"></a>
+  <a href="https://joe1chief.github.io/taste-your-taste/"><img src="assets/almanac/web.svg" alt="Web gallery"></a>
+  <a href="https://www.npmjs.com/package/taste-code"><img src="assets/almanac/npm.svg" alt="npm: taste-code"></a>
+  <a href="./LICENSE"><img src="assets/almanac/license.svg" alt="MIT license"></a>
 </p>
 
 <p align="center">
@@ -32,20 +16,20 @@
 </p>
 
 <p align="center">
-  <img src="./taste-tax.svg" alt="Cyber AI Slop Tax Receipt Preview" width="420">
+  <img src="./taste-tax.svg" alt="Editorial AI Slop Tax Receipt Preview" width="420">
 </p>
 
 <p align="center">
-  <img src="./taste-card.svg" alt="Developer Taste Telemetry HUD Card Preview" width="540">
+  <img src="./taste-card.svg" alt="Editorial Developer Taste Dossier Preview" width="540">
   <br><br>
-  <img src="./taste-badge.svg" alt="Developer Taste Cyber Micro-Badge Preview">
+  <img src="./taste-badge.svg" alt="Editorial Developer Taste Micro-Badge Preview">
 </p>
 
 ```bash
 # 🧬 Code DNA Wrapped: Scan local Git history -> Master Similarity + personal CLAUDE.md:
 npx taste-code dna --write --svg taste-dna.svg
 
-# 🧾 Cyber AI Slop Tax Receipt: Itemize annual wasted USD & Iced Americanos:
+# Slop Tax Receipt: Itemize annual wasted USD & Iced Americanos:
 npx taste-code tax CLAUDE.md --turns 150 --svg taste-tax.svg
 
 # 🧙 Interactive 10-Second Setup Wizard (DNA Auto-Scan or Manual):
@@ -69,8 +53,8 @@ npx taste-code diff antfu karpathy
 # 🌶️ Savage Linus Torvalds Taste Roast Critic:
 npx taste-code roast CLAUDE.md
 
-# 🪪 Dynamic GitHub Profile Taste HUD Card & Cyber Badge:
-npx taste-code card --user yourname --theme cyber --output taste-card.svg
+# Developer Taste Dossier and Micro-Badge:
+npx taste-code card --user yourname --output taste-card.svg
 npx taste-code badge --type tax --output taste-badge.svg
 ```
 
@@ -119,14 +103,14 @@ In the **Vibe Coding** era, human programmers don't write every line of syntax b
 
 **`taste-your-taste`** is an end-to-end, LLM-first developer ecosystem:
 1. 🧬 **`taste dna` (Code Genome & Wrapped Sequencer)**: Offline local scanner inspecting your recent 100 Git commits, function lengths, type strictness, dependency count, and test ratio to output a Spotify-Wrapped style Master Similarity report (`74% Karpathy + 19% Antfu + 7% Night Owl`), 4-axis Code Genotype (`STPZ`), SVG card, and a reverse-engineered `CLAUDE.md` tailored to your own coding habits.
-2. 🧾 **`taste tax` (Cyber AI Slop Tax Receipt)**: Converts abstract prompt bloat into a serrated Cyber Supermarket Thermal Receipt SVG (CLI & Web) itemizing annual USD wasted on `"Please / Kindly"`, `"Write clean code"` platitudes, and apologies across 150 daily turns — complete with an Iced Americano index (`$5/cup`).
+2. 🧾 **`taste tax` (AI Slop Tax Receipt)**: Converts abstract prompt bloat into a serrated letterpress-style receipt SVG (CLI & Web) itemizing annual USD wasted on `"Please / Kindly"`, `"Write clean code"` platitudes, and apologies across 150 daily turns — complete with an Iced Americano index (`$5/cup`).
 3. 🛠️ **`taste` CLI & `taste init` Wizard**: Zero-dependency Lego-brick stacking tool across 11 agent formats, with DNA auto-scan built directly into `taste init`.
 4. 💧 **`taste prune` (Slop Tax Evader)**: Eliminates polite filler and corporate platitudes while preserving 100% of test runners and invariants, reporting exact annual USD and coffees saved.
 5. ⚖️ **`taste diff` (Philosophy Comparator)**: Side-by-side comparative analysis contrasting conflicting engineering temperaments (e.g., Antfu vs Karpathy).
 6. 🌶️ **Taste Roast Critic & `taste check` Gate**: Linus Torvalds-inspired critic plus deterministic CI quality & secret-leak gate.
-7. 🪪 **`taste card` & `taste badge`**: Geek Telemetry HUD profile cards (`540x220`) and cyber micro-badges (`28px` pill) with deterministic hex signatures.
+7. 🪪 **`taste card` & `taste badge`**: Editorial profile dossiers (`540x220`) and two-segment micro-badges (`28px` high) with deterministic hex signatures.
 8. 🏛️ **Top-Level Open-Source Directories & `skills/`**: Authentic configs from 26+ star projects plus 7 installable `SKILL.md` playbooks.
-9. 📡 **Autonomous LLM Radar & [Interactive Web Gallery](https://joe1chief.github.io/taste-your-taste/)**: Daily GitHub Trending monitor plus browser-based Code DNA Wrapped Sequencer, Cyber Slop Tax Receipt Studio, and 300+ indexed repositories.
+9. 📡 **Autonomous LLM Radar & [Interactive Web Gallery](https://joe1chief.github.io/taste-your-taste/)**: Daily GitHub Trending monitor plus browser-based Code DNA Wrapped Sequencer, Slop Tax Receipt Studio, and 300+ indexed repositories.
 
 ---
 
@@ -217,14 +201,14 @@ npx taste-code dna --write --svg taste-dna.svg
 
 ---
 
-### 0b. 🧾 Cyber Supermarket AI Slop Tax Receipt (`taste tax`)
+### 0b. 🧾 Archival AI Slop Tax Receipt (`taste tax`)
 Agent rule files are re-injected into the LLM context window on **every turn and tool step**. Abstract "token savings percentages" don't hurt — an itemized **Annual AI Slop Tax Receipt** does.
 
 ```bash
 # Audit CLAUDE.md at 150 agent turns/day and print terminal receipt
 npx taste-code tax CLAUDE.md --turns 150
 
-# Export serrated Cyber Neon or Classic Thermal Paper Receipt SVG
+# Export the default letterpress receipt or opt in to the legacy paper theme
 npx taste-code tax CLAUDE.md --turns 150 --svg taste-tax.svg
 npx taste-code tax CLAUDE.md --turns 150 --theme paper --svg taste-tax-paper.svg
 ```
@@ -398,15 +382,15 @@ npx taste-code roast [path/to/CLAUDE.md]
 
 ---
 
-### 6. 🪪 Dynamic Profile Taste HUD Card & Micro-Badge: `taste card` & `taste badge`
-Showcase your developer taste DNA directly on your GitHub Profile README, project documentation, or website with dynamic, dark-mode SVG HUD vector cards and sleek micro-badges.
+### 6. 🪪 Developer Taste Dossier & Micro-Badge: `taste card` & `taste badge`
+Showcase your developer taste DNA directly on your GitHub Profile README, project documentation, or website with archival SVG dossiers and two-segment micro-badges. The editorial almanac is the default; pass `--theme cyber` to opt into the legacy HUD.
 
-#### 1. Geek Telemetry Terminal HUD Card (540x220)
+#### 1. Editorial Taste Dossier (540x220)
 Features a Unix terminal chrome bar with blinking cursor, deterministic FNV-1a hex signature (`SIG:0x...`), pure-vector geometric archetype emblems, circuit-linked `--style` / `--tone` pipeline chips, 10-segment telemetry equalizer bars, concentric degree-tick reactor gauge, executable CLI footer, and 7 colorways (`cyber`, `matrix`, `tron`, `dracula`, `midnight`, `sunset`, `noir`):
 
 ```bash
-# Generate local taste-card.svg with default Cyberpunk Rose theme
-npx taste-code card --user yourname --theme cyber --output taste-card.svg
+# Generate a local taste-card.svg with the default editorial almanac
+npx taste-code card --user yourname --output taste-card.svg
 
 # Generate with Matrix Emerald hacker theme
 npx taste-code card --user yourname --theme matrix --output taste-card.svg
@@ -443,8 +427,8 @@ Embed real-time SVG cards and badges directly using the serverless API:
 | `tone` | `karpathy` | Active persona / agent tone |
 | `archetype` | `Anti-Slop Minimalist` | Architectural archetype (Defensive Architect, Hacker Velocity, etc.) |
 | `score` | `94` | Taste score (0 - 100) |
-| `theme` | `cyber` | HUD colorway: `cyber`, `matrix`, `tron`, `dracula`, `midnight`, `sunset`, `noir` |
-| `type` | `card` | Display format: `card` (540x220 HUD) or `badge` (28px cyber pill) |
+| `theme` | `almanac` | Editorial default or legacy colorway: `cyber`, `matrix`, `tron`, `dracula`, `midnight`, `sunset`, `noir` |
+| `type` | `card` | Display format: `card` (540x220 dossier) or `badge` (28px high) |
 | `badgeType`| `score` | Micro-badge type: `score`, `dna`, `archetype`, `slop`, `roast` |
 
 ---
@@ -528,8 +512,10 @@ flowchart LR
 * **⚡ Prompt Evolution Tracking**: Stores Git Blob SHAs to detect when authors iterate or revise their prompts. When an author updates their rules, Radar detects the diff and triggers an evolution report issue!
 * **🚀 Automated PR Staging (`--create-pr`)**: Optionally creates git branches and automated Pull Requests to stage newly discovered tastes straight into the repository.
 * **Isolated Archives**: New radar imports live in `discovered/<owner>/<repo>/`, with `META.json` verifying repository ownership before every write. Upstream file paths are preserved. Existing curated top-level directories and `skills/` remain unchanged; evolution can read historical archives only when their metadata matches. The recovered `mattpocock/skills` import is in [`discovered/mattpocock/skills/`](./discovered/mattpocock/skills).
-* **Daily Visible Updates**: Every completed scan regenerates the latest-activity section above and `docs/catalog.json`, commits them with the archives, and explicitly publishes the gallery. Pending discoveries appear immediately with their review status; curated snapshots remain unchanged. The scan timestamp advances even when no new projects are found.
+* **Daily Visible Updates**: Every completed scan regenerates the masthead counts, latest-activity section above, and `docs/catalog.json`, commits them with the archives, and explicitly publishes the gallery. Pending discoveries appear immediately with their review status; curated snapshots remain unchanged. The scan timestamp advances even when no new projects are found.
 * **Rebuild Locally**: Run `python3 scripts/build_catalog.py`. Use `python3 scripts/build_catalog.py --check` to detect stale generated files. Only run `--record-scan --run-url <workflow-run-url>` immediately after a completed Radar scan; local rebuilds retain the existing scan evidence.
+* **Almanac assets**: The palette and font stacks live in `src/almanac-tokens.json`. Run `python3 scripts/build_catalog.py` to regenerate the README masthead, stamps, and gallery tokens. Run `node scripts/generate_editorial_previews.js` to regenerate the four deterministic CLI examples. The previews are illustrative, not live developer scores or billing records.
+
 * **Pages Setup**: Select **Settings > Pages > Source > GitHub Actions** once, then run the **Publish Gallery** workflow or push a gallery change to `main`. Radar calls the same publisher after its own commit, since a `GITHUB_TOKEN` push does not trigger another Pages build. Preview locally with `python3 -m http.server 8000 --directory docs`.
 * **Regression Tests**: Run `python3 -m unittest discover -s test -p "test_*.py"` for Radar and catalog coverage, `node --test test/gallery.test.js` for gallery filters, and `npm test` for the CLI suite.
 * **Zero Spam**: History is tracked in `data/seen_repos.json` to prevent duplicates.
