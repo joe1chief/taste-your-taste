@@ -1,0 +1,24 @@
+{
+  "stars": 82157,
+  "language": "Python",
+  "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+  "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "archetype": "Engineering Craft",
+  "vibe": "Build every black box by hand, then gate the curriculum like production code.",
+  "highlights": [
+    "The 'Build It / Use It' spine forces learners to implement backprop, tokenizers, attention, and agent loops from raw math before touching production libraries.",
+    "A strict dependency allowlist and stdlib-first policy keep lessons portable and educationally transparent across Python, TypeScript, Rust, Julia, and Go.",
+    "The lesson contract is machine-checkable: exact frontmatter, exactly six quiz questions in a 1 pre / 3 check / 2 post shape, and zero-indexed answers.",
+    "Quiz bias checks prevent correct options from being guessable by length, with baseline tracking and rebalancing scripts for legacy questions.",
+    "Formatting rules are unusually specific: Mermaid or SVG only for diagrams, language tags on every fenced code block, and no committed generated files."
+  ],
+  "assessment": "This file treats a large curriculum as a product with invariants, not a loose collection of tutorials. The combination of original implementations, stdlib-first dependencies, schema-enforced quizzes, and automated bias checks protects pedagogical integrity across 542 lessons. It also balances rigor with reviewer ergonomics through judgment-based commit sizing and mandatory resolution of review-bot threads.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "47fdd88e2cff13289d18768b7a0bb94a48f35924"
+  },
+  "discovered_at": "2026-12-08T12:34:05.082278+00:00",
+  "repo": "rohitg00/ai-engineering-from-scratch"
+}

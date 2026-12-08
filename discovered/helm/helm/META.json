@@ -1,0 +1,23 @@
+{
+  "stars": 30650,
+  "language": "Go",
+  "description": "The Kubernetes Package Manager",
+  "url": "https://github.com/helm/helm",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Helm is a package manager for Kubernetes written in Go. It enables users to define, install, and upgrade complex Kubernetes applications using charts.",
+    "This document provides an overview of the codebase structure, development guidelines, and key patterns for contributors.",
+    "The codebase supports both an SDK for advanced users, and a CLI for direct end user usage.",
+    "The project currently supports Helm v3 and Helm v4 versions, based on the `dev-v3` and `main` branches respectively."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~954 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a2e192f743992791de6a0d40ee7ef4814411bcc8"
+  },
+  "discovered_at": "2026-12-08T12:33:55.825161+00:00",
+  "repo": "helm/helm"
+}

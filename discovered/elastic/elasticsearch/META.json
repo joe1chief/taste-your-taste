@@ -1,0 +1,25 @@
+{
+  "stars": 79007,
+  "language": "Java",
+  "description": "Free and Open Source, Distributed, RESTful Search Engine",
+  "url": "https://github.com/elastic/elasticsearch",
+  "archetype": "Defensive Architect",
+  "vibe": "Build like a distributed-systems adult: prove it with tests, release every resource, and never grant a permission 'just in case'.",
+  "highlights": [
+    "Strong preference for real classes over mocks/stubs in tests, with documented justification when mocks are unavoidable.",
+    "Least-privilege entitlement policy: no speculative entitlements, and every `WithoutEntitlements` use needs a comment explaining why the failure is spurious.",
+    "Explicit liveness invariants: listeners must complete and resources such as file handles, ref-counts, circuit breakers, and pooled memory must be released.",
+    "Formatting and control-flow discipline: no wildcard imports, no unnecessary fully qualified names, and no `default` branch for expected switch cases.",
+    "Cost-aware test infrastructure guidance: prefer OSS/minimal distributions over `usesDefaultDistribution` unless the feature genuinely requires the default distribution."
+  ],
+  "assessment": "This file reflects hard-won distributed-systems judgment rather than generic style advice. It encodes correctness invariants around resource lifecycle, testing realism, dependency hygiene, and least-privilege entitlements, which are exactly the areas where large search engines accumulate subtle production failures. The tone is firm but pragmatic, giving contributors concrete commands and rules while preserving architectural intent.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a4ed6fb1bb579ad00d030839b9a949e44cfb86fd",
+    "CLAUDE.md": "eef4bd20cf972fc2f3c7405fdae3fdcff80e59d4"
+  },
+  "discovered_at": "2026-12-08T12:34:10.176397+00:00",
+  "repo": "elastic/elasticsearch"
+}

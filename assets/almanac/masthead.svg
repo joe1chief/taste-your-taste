@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
 <title id="title">Taste Your Taste</title>
-<desc id="desc">An archive of coding-agent rules and engineering practice. 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks.</desc>
+<desc id="desc">An archive of coding-agent rules and engineering practice. 362 tracked projects, 26 curated, 336 radar discoveries, 7 skill playbooks.</desc>
 <style>
   .meta { font:500 11px "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:.07em; fill:#626971; }
   .figure { font:400 29px "Times New Roman", "Liberation Serif", "IBM Plex Mono", serif; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:#181619; }
@@ -41,8 +41,8 @@
 <text x="378" y="158" class="deck">An archive of coding-agent rules and engineering practice.</text>
 <rect x="366" y="183" width="568" height="73" fill="#ffffff" stroke="#ddd9d0"/>
 <path d="M508 183v73M650 183v73M792 183v73" fill="none" stroke="#ece9e2"/>
-<g transform="translate(366 183)" data-metric="tracked-projects"><text x="12" y="35" class="figure">357</text><text x="12" y="55" class="meta">TRACKED PROJECTS</text></g>
+<g transform="translate(366 183)" data-metric="tracked-projects"><text x="12" y="35" class="figure">362</text><text x="12" y="55" class="meta">TRACKED PROJECTS</text></g>
 <g transform="translate(508 183)" data-metric="curated"><text x="12" y="35" class="figure">26</text><text x="12" y="55" class="meta">CURATED</text></g>
-<g transform="translate(650 183)" data-metric="radar-discoveries"><text x="12" y="35" class="figure">331</text><text x="12" y="55" class="meta">RADAR DISCOVERIES</text></g>
+<g transform="translate(650 183)" data-metric="radar-discoveries"><text x="12" y="35" class="figure">336</text><text x="12" y="55" class="meta">RADAR DISCOVERIES</text></g>
 <g transform="translate(792 183)" data-metric="skill-playbooks"><text x="12" y="35" class="figure">7</text><text x="12" y="55" class="meta">SKILL PLAYBOOKS</text></g>
 </svg>

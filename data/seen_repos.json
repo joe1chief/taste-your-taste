@@ -533,7 +533,7 @@
         "old_sha": "b1b1b6762eda0db68c68d3c47543b4cde02e4ab6",
         "new_sha": "c68e7c78b66688df1ab8c33b024f70c3b35d63eb",
         "vibe_shift": "Shifted towards encoding CI-environment edge cases as explicit, reproducible local procedures rather than leaving them to be discovered at failure time.",
-        "summary": "The author added a single, tightly scoped paragraph to the Build & Test section documenting that CI runs package tests with the system clock set ten years ahead, and prescribing the fix (pin the clock to the fixture with `vi.setSystemTime`) plus an exact reproduction command. Everything else \u2014 skills guidance, triage policy, build ordering, lint/format tooling, composition validation \u2014 is carried over verbatim, so this is an incremental hardening pass rather than a restructure. The change encodes a non-obvious, previously tribal failure mode directly into the rule file so agents can diagnose it without rediscovering it.",
+        "summary": "The author added a single, tightly scoped paragraph to the Build & Test section documenting that CI runs package tests with the system clock set ten years ahead, and prescribing the fix (pin the clock to the fixture with `vi.setSystemTime`) plus an exact reproduction command. Everything else — skills guidance, triage policy, build ordering, lint/format tooling, composition validation — is carried over verbatim, so this is an incremental hardening pass rather than a restructure. The change encodes a non-obvious, previously tribal failure mode directly into the rule file so agents can diagnose it without rediscovering it.",
         "timestamp": "2026-12-04T02:40:31.417429+00:00"
       }
     ]
@@ -577,7 +577,7 @@
   "colbymchenry/codegraph": {
     "stars": 72688,
     "language": "C",
-    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
+    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -616,7 +616,7 @@
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
-    "vibe": "Treat every PR as a reputation bet \u2014 if you can't prove a real human felt the pain, don't submit it.",
+    "vibe": "Treat every PR as a reputation bet — if you can't prove a real human felt the pain, don't submit it.",
     "discovered_at": "2026-10-02T07:43:33.712527+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/9",
     "pr_url": null,
@@ -753,7 +753,7 @@
   "weapp-tailwindcss/weapp-tailwindcss": {
     "stars": 1863,
     "language": "TypeScript",
-    "description": "Bring Tailwind CSS to every platform! \u628a Tailwind CSS \u7684\u539f\u5b50\u5316\u5f00\u53d1\u4f53\u9a8c\u5e26\u5230\u5168\u7aef\uff01",
+    "description": "Bring Tailwind CSS to every platform! 把 Tailwind CSS 的原子化开发体验带到全端！",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -773,7 +773,7 @@
   "Panniantong/Agent-Reach": {
     "stars": 89031,
     "language": "Python",
-    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "files": [
       "CLAUDE.md"
     ],
@@ -782,7 +782,7 @@
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
-    "vibe": "Glue, don't rewrite \u2014 route cleanly, test everything, and never touch upstream code.",
+    "vibe": "Glue, don't rewrite — route cleanly, test everything, and never touch upstream code.",
     "discovered_at": "2026-10-03T07:17:02.316115+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/16",
     "pr_url": null,
@@ -791,7 +791,7 @@
   "JuliusBrussee/caveman": {
     "stars": 109218,
     "language": "Go",
-    "description": "\ud83e\udea8 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+    "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -802,7 +802,7 @@
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
-    "vibe": "Why use many token when few token do trick \u2014 but route every repo like a paranoid monorepo architect.",
+    "vibe": "Why use many token when few token do trick — but route every repo like a paranoid monorepo architect.",
     "discovered_at": "2026-10-03T07:17:08.156394+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/17",
     "pr_url": null,
@@ -1061,7 +1061,7 @@
   "thedotmack/claude-mem": {
     "stars": 95736,
     "language": "TypeScript",
-    "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+    "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
     "files": [
       "CLAUDE.md"
     ],
@@ -1097,7 +1097,7 @@
   "cloudflare/cloudflare-os": {
     "stars": 10657,
     "language": "TypeScript",
-    "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems.",
+    "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
     "files": [
       "AGENTS.md"
     ],
@@ -1238,7 +1238,7 @@
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
-    "vibe": "One file to rule them all \u2014 read the guide or don't bother.",
+    "vibe": "One file to rule them all — read the guide or don't bother.",
     "discovered_at": "2026-10-05T07:53:42.098914+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/29",
     "pr_url": null,
@@ -1321,7 +1321,7 @@
   "DuarteSantos8/openGym": {
     "stars": 4643,
     "language": "JavaScript",
-    "description": "Self-hosted gym & body-weight tracker \u2014 plan routines, log workouts (supersets, warm-ups, cardio), see which muscles are trained, fatigued or detrained, import from FitNotes/Strong/Hevy, passkey login. Your data, your server.",
+    "description": "Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets, warm-ups, cardio), see which muscles are trained, fatigued or detrained, import from FitNotes/Strong/Hevy, passkey login. Your data, your server.",
     "files": [
       "CLAUDE.md"
     ],
@@ -1357,7 +1357,7 @@
   "daangn/stackflow": {
     "stars": 1026,
     "language": "TypeScript",
-    "description": "\ud83e\uddf1 Mobile-first stack navigator framework with composable plugin system",
+    "description": "🧱 Mobile-first stack navigator framework with composable plugin system",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -1377,7 +1377,7 @@
   "cloudflare/workers-sdk": {
     "stars": 4605,
     "language": "TypeScript",
-    "description": "\u26c5\ufe0f Home to Wrangler, the CLI for Cloudflare Workers\u00ae",
+    "description": "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -1406,7 +1406,7 @@
     },
     "source": "popular_stars",
     "archetype": "Pragmatic Systems",
-    "vibe": "One package per PR, no blank issues, no scanning the whole manifests tree \u2014 keep it surgical.",
+    "vibe": "One package per PR, no blank issues, no scanning the whole manifests tree — keep it surgical.",
     "discovered_at": "2026-10-06T08:18:27.878015+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/40",
     "pr_url": null,
@@ -1597,7 +1597,7 @@
   "chthollyphile/folia-major": {
     "stars": 3715,
     "language": "TypeScript",
-    "description": "\u4e13\u6ce8\u4e8e\u7eda\u4e3d\u7684\u6b4c\u8bcd\u52a8\u753b\u6548\u679c\u7684\u672c\u5730\u97f3\u4e50/navidrome/\u7b2c\u4e09\u65b9\u591a\u5e73\u53f0\u5728\u7ebf\u97f3\u4e50\u64ad\u653e\u5668",
+    "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -1716,7 +1716,7 @@
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
-    "vibe": "If you didn't run it, don't paste it \u2014 and if you did, paste only that.",
+    "vibe": "If you didn't run it, don't paste it — and if you did, paste only that.",
     "discovered_at": "2026-10-08T08:09:57.049270+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/54",
     "pr_url": null,
@@ -1734,7 +1734,7 @@
     },
     "source": "popular_stars",
     "archetype": "Engineering Craft",
-    "vibe": "Reuse ruthlessly, type precisely, comment sparingly \u2014 let the code speak.",
+    "vibe": "Reuse ruthlessly, type precisely, comment sparingly — let the code speak.",
     "discovered_at": "2026-10-08T08:10:03.837986+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/55",
     "pr_url": null,
@@ -1754,7 +1754,7 @@
     },
     "source": "trending",
     "archetype": "Engineering Craft",
-    "vibe": "Readable code is a form of respect\u2014for the next human and the next agent.",
+    "vibe": "Readable code is a form of respect—for the next human and the next agent.",
     "discovered_at": "2026-10-09T08:09:19.634402+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/59",
     "pr_url": null,
@@ -1925,7 +1925,7 @@
     },
     "source": "popular_stars",
     "archetype": "Pragmatic Systems",
-    "vibe": "Trust the source tree, not the prose \u2014 and never let an agent touch dist/ or hand-edit a snapshot.",
+    "vibe": "Trust the source tree, not the prose — and never let an agent touch dist/ or hand-edit a snapshot.",
     "discovered_at": "2026-10-09T08:09:52.127557+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/63",
     "pr_url": null,
@@ -2009,7 +2009,7 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Never crash, never panic, never copy \u2014 build a clean-room InDesign killer with paranoid Rust discipline.",
+    "vibe": "Never crash, never panic, never copy — build a clean-room InDesign killer with paranoid Rust discipline.",
     "discovered_at": "2026-10-10T07:54:02.246841+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/67",
     "pr_url": null,
@@ -2027,7 +2027,7 @@
     },
     "source": "popular_stars",
     "archetype": "Pragmatic Systems",
-    "vibe": "Merge at the entity, not the line \u2014 and make every refusal explain itself.",
+    "vibe": "Merge at the entity, not the line — and make every refusal explain itself.",
     "discovered_at": "2026-10-10T07:54:09.135720+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/68",
     "pr_url": null,
@@ -2054,7 +2054,7 @@
   "hugohe3/ppt-master": {
     "stars": 59832,
     "language": "Python",
-    "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
+    "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -2112,7 +2112,7 @@
   "huggingface/transformers": {
     "stars": 167415,
     "language": "Python",
-    "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -2150,7 +2150,7 @@
   "melgarafael/DeskcommCRM": {
     "stars": 4530,
     "language": "TypeScript",
-    "description": "Open-source AI sales OS \u2014 self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
+    "description": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -2434,7 +2434,7 @@
   "wzh4869/AppPorts": {
     "stars": 2121,
     "language": "Swift",
-    "description": "\ud83d\udce6 A macOS utility to seamlessly migrate applications to external storage and reclaim local disk space.\u3010\u4e00\u6b3e macOS \u5de5\u5177\uff0c\u65e0\u7f1d\u8fc1\u79fb\u5e94\u7528\u5230\u5916\u90e8\u5b58\u50a8\u5e76\u81ea\u52a8\u5efa\u7acb\u94fe\u63a5\uff0c\u91ca\u653e\u5b9d\u8d35\u7684\u672c\u5730\u7a7a\u95f4\u3011",
+    "description": "📦 A macOS utility to seamlessly migrate applications to external storage and reclaim local disk space.【一款 macOS 工具，无缝迁移应用到外部存储并自动建立链接，释放宝贵的本地空间】",
     "files": [
       "CLAUDE.md"
     ],
@@ -2463,7 +2463,7 @@
     },
     "source": "popular_stars",
     "archetype": "Pragmatic Systems",
-    "vibe": "One toolchain, one bug, one PR \u2014 no improvisation allowed.",
+    "vibe": "One toolchain, one bug, one PR — no improvisation allowed.",
     "discovered_at": "2026-10-14T06:55:35.503193+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/92",
     "pr_url": null,
@@ -2535,7 +2535,7 @@
     },
     "source": "trending",
     "archetype": "Engineering Craft",
-    "vibe": "Comments are a budget, not a diary \u2014 spend them only on what the code cannot say.",
+    "vibe": "Comments are a budget, not a diary — spend them only on what the code cannot say.",
     "discovered_at": "2026-10-15T06:42:16.999217+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/98",
     "pr_url": null,
@@ -2572,7 +2572,7 @@
   "zerx-lab/FluxDown": {
     "stars": 4490,
     "language": "Rust",
-    "description": "Rust \u9a71\u52a8\u7684\u591a\u534f\u8bae\u4e0b\u8f7d\u7ba1\u7406\u5668\uff0c\u652f\u6301 HTTP/FTP/BitTorrent \u78c1\u529b\u94fe\u63a5\u53ca HLS/DASH \u6d41\u5a92\u4f53\uff0c\u667a\u80fd\u591a\u7ebf\u7a0b\u52a0\u901f\u4e0e\u6d4f\u89c8\u5668\u65e0\u7f1d\u96c6\u6210\u3002\u7cbe\u7f8e\u754c\u9762\uff0c\u6781\u81f4\u6027\u80fd\uff0c\u6c38\u4e45\u514d\u8d39\uff0c\u96f6\u5e7f\u544a\u3002",
+    "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
     "files": [
       "AGENTS.md"
     ],
@@ -2581,7 +2581,7 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "One Rust engine, many hosts, zero drift \u2014 every invariant is a contract, every contract has a coordinate.",
+    "vibe": "One Rust engine, many hosts, zero drift — every invariant is a contract, every contract has a coordinate.",
     "discovered_at": "2026-10-15T06:42:30.986999+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/100",
     "pr_url": null,
@@ -2590,7 +2590,7 @@
   "ruvnet/ruflo": {
     "stars": 75278,
     "language": "TypeScript",
-    "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
     "files": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -2598,12 +2598,12 @@
     ],
     "file_shas": {
       "AGENTS.md": "68590f47c3a5cd47a0599548bf16ac7e4d0655b9",
-      "CLAUDE.md": "e7c222c224a31bd03b404cb9042b391be1b7cb5e",
+      "CLAUDE.md": "ca64d65f0609610e28debee01c772ab1cb302c03",
       "SKILL.md": "b41415aafb2ca8c073edad92b0bd4f46d231c9a4"
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
-    "vibe": "Orchestration is a ledger, execution is your job \u2014 never confuse the two.",
+    "vibe": "Orchestration is a ledger, execution is your job — never confuse the two.",
     "discovered_at": "2026-10-16T06:33:37.774758+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/104",
     "pr_url": null,
@@ -2616,6 +2616,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated CLAUDE.md instructions.",
         "timestamp": "2026-10-20T06:50:15.650688+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "e7c222c224a31bd03b404cb9042b391be1b7cb5e",
+        "new_sha": "ca64d65f0609610e28debee01c772ab1cb302c03",
+        "vibe_shift": "No shift detected; the prompt remains anchored on strict behavioral guardrails, governed implementation, and anti-drift swarm coordination.",
+        "summary": "The two versions of CLAUDE.md are byte-for-byte identical in the provided content; no rules, sections, or constraints were added, removed, or reworded. The author's prompt engineering taste and constraint set remain unchanged between these snapshots. Any apparent evolution is absent, suggesting this is a no-op revision or a truncated diff.",
+        "key_changes": [
+          "Added: Bash(\"npx ruflo@latest memory store --namespace collaboration --key 'task-context' --value '[task description]'\")",
+          "Added: npx ruflo@latest memory store --namespace collaboration --key \"design-decisions\" --value \"...\"",
+          "Added: npx ruflo@latest memory search --namespace collaboration --query \"authentication patterns\"",
+          "Added: npx ruflo@latest memory retrieve --namespace collaboration --key \"security-findings\"",
+          "Removed: Bash(\"npx claude-flow@v3alpha memory store --namespace collaboration --key 'task-context' --value '[task description]'\")",
+          "Removed: npx claude-flow@v3alpha memory store --namespace collaboration --key \"design-decisions\" --value \"...\""
+        ],
+        "timestamp": "2026-12-08T12:33:38.889911+00:00"
       }
     ]
   },
@@ -2633,7 +2649,7 @@
     },
     "source": "trending",
     "archetype": "Defensive Architect",
-    "vibe": "One path, no defaults, no hidden state \u2014 production inference is a contract, not a convenience.",
+    "vibe": "One path, no defaults, no hidden state — production inference is a contract, not a convenience.",
     "discovered_at": "2026-10-16T06:33:43.527152+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/105",
     "pr_url": null,
@@ -2651,7 +2667,7 @@
     },
     "source": "trending",
     "archetype": "Engineering Craft",
-    "vibe": "Honest numbers, scoped builds, and field reports \u2014 no slop, no speculation, no silent workarounds.",
+    "vibe": "Honest numbers, scoped builds, and field reports — no slop, no speculation, no silent workarounds.",
     "discovered_at": "2026-10-16T06:33:48.958277+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/106",
     "pr_url": null,
@@ -2792,7 +2808,7 @@
   "HeyPuter/puter": {
     "stars": 43773,
     "language": "TypeScript",
-    "description": "\ud83c\udf10 The Internet Computer! Free, Open-Source, and Self-Hostable.",
+    "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -2812,7 +2828,7 @@
   "Homebrew/homebrew-core": {
     "stars": 15627,
     "language": "Ruby",
-    "description": "\ud83c\udf7b Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
+    "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -2823,7 +2839,7 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Ship one formula, one commit, one PR \u2014 and never let the AI speak for the human.",
+    "vibe": "Ship one formula, one commit, one PR — and never let the AI speak for the human.",
     "discovered_at": "2026-10-17T06:23:09.933074+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/115",
     "pr_url": null,
@@ -2900,7 +2916,7 @@
         "old_sha": "18f9020f2b085a51dc056e5640c605fa96c2947b",
         "new_sha": "66dd0879cd3526e7c96ad40d5a3d2539f7e5521f",
         "vibe_shift": "Shifted toward stricter process enforcement and narrower, more auditable changes with explicit tooling guardrails",
-        "summary": "The author added two new operational sections\u2014Live Desktop Diagnostics and Pull Requests\u2014that encode hard-won workflow knowledge into explicit guardrails. Commit/PR title rules were tightened to forbid multi-package scopes, and PR hygiene now demands template fidelity, issue linkage, and single-purpose diffs. The style guide itself is unchanged, so the evolution is about process discipline rather than code taste.",
+        "summary": "The author added two new operational sections—Live Desktop Diagnostics and Pull Requests—that encode hard-won workflow knowledge into explicit guardrails. Commit/PR title rules were tightened to forbid multi-package scopes, and PR hygiene now demands template fidelity, issue linkage, and single-purpose diffs. The style guide itself is unchanged, so the evolution is about process discipline rather than code taste.",
         "timestamp": "2026-12-02T23:33:38.319277+00:00"
       }
     ]
@@ -2955,7 +2971,7 @@
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
-    "vibe": "Surgical, dependency-averse, and allergic to AI slop\u2014fix the narrowest path, delete the rest.",
+    "vibe": "Surgical, dependency-averse, and allergic to AI slop—fix the narrowest path, delete the rest.",
     "discovered_at": "2026-10-19T07:06:03.301894+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/124",
     "pr_url": null,
@@ -3031,7 +3047,7 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "A router, not a manual \u2014 every rule here exists because its violation already caused damage.",
+    "vibe": "A router, not a manual — every rule here exists because its violation already caused damage.",
     "discovered_at": "2026-10-19T07:06:20.735279+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/127",
     "pr_url": null,
@@ -3393,7 +3409,7 @@
         "file": "CLAUDE.md",
         "old_sha": "a0326ce72fd474938a153527e42ac809cb739a91",
         "new_sha": "bd7c18b90461806e78a834c5c5f4dccbdc1af3b0",
-        "vibe_shift": "No shift \u2014 the prompt is unchanged.",
+        "vibe_shift": "No shift — the prompt is unchanged.",
         "summary": "The two versions are identical; no rules, commands, or gotchas were added, removed, or reworded. The author made no detectable prompt engineering changes in this revision, so the file's constraints and taste signals remain exactly as before.",
         "timestamp": "2026-11-30T10:46:57.896749+00:00"
       }
@@ -3450,7 +3466,7 @@
   "omnigent-ai/omnigent": {
     "stars": 10976,
     "language": "Python",
-    "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents \u2014 swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+    "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -3488,7 +3504,7 @@
   "luongnv89/claude-howto": {
     "stars": 43509,
     "language": "Python",
-    "description": "A visual, example-driven guide to Claude Code \u2014 from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+    "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
     "files": [
       "CLAUDE.md"
     ],
@@ -3506,7 +3522,7 @@
   "LUC4N3X/Levyra-deepsound": {
     "stars": 1146,
     "language": "Kotlin",
-    "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music \u266b",
+    "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -3574,12 +3590,12 @@
   "nodejs/node": {
     "stars": 122970,
     "language": "JavaScript",
-    "description": "Node.js JavaScript runtime \u2728\ud83d\udc22\ud83d\ude80\u2728",
+    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
     "files": [
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "0e00d2fc5496242333d9ae532ed8e3305c9ea32b"
+      "AGENTS.md": "1bad55ba223abcbacec09a75f1a9a7f842aaf76f"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -3587,7 +3603,22 @@
     "discovered_at": "2026-10-24T06:40:12.146035+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/163",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "0e00d2fc5496242333d9ae532ed8e3305c9ea32b",
+        "new_sha": "1bad55ba223abcbacec09a75f1a9a7f842aaf76f",
+        "vibe_shift": "Shifted from mandatory AI-attribution disclosure toward lighter-touch attribution while retaining strict human-accountability and anti-automation boundaries.",
+        "summary": "The policy removed the mandatory `Assisted-by` disclosure requirement and deleted the related prohibition on promotional commit messages for commercial AI tools. The rest of the human-oversight, testing, sign-off, and enforcement framework remains unchanged. This simplifies attribution while preserving strict accountability for human contributors.",
+        "key_changes": [
+          "Removed the requirement that AI assistance be acknowledged using the `Assisted-by: <agent name>` annotation.",
+          "Removed the prohibition on using commit messages to promote for-profit AI tools or commercial brands.",
+          "Removed the clarification that a single `Assisted-by` annotation is permitted disclosure rather than promotion."
+        ],
+        "timestamp": "2026-12-08T12:33:44.651221+00:00"
+      }
+    ]
   },
   "yetone/magpie": {
     "stars": 20364,
@@ -3694,7 +3725,7 @@
   "pollen-robotics/microduck": {
     "stars": 11155,
     "language": "Rust",
-    "description": "A Tiny biped duck robot \ud83e\udd86",
+    "description": "A Tiny biped duck robot 🦆",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -3714,7 +3745,7 @@
   "makecindy/cindy": {
     "stars": 4272,
     "language": "TypeScript",
-    "description": "Consider it done. The open-source AI agent that works out of the box \u00b7 \u60f3\u5230\uff0c\u5c31\u80fd\u505a\u5230\u3002\u5f00\u6e90\u3001\u5f00\u7bb1\u5373\u7528\u7684 AI Agent\u3002",
+    "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -3808,7 +3839,7 @@
   "JetBrains/thinkrail": {
     "stars": 2091,
     "language": "TypeScript",
-    "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work \u2014 The Vibe You Need",
+    "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -3960,7 +3991,7 @@
   "gitroomhq/postiz-app": {
     "stars": 38679,
     "language": "TypeScript",
-    "description": "\ud83d\udce8 The ultimate agentic social media scheduling tool \ud83e\udd16",
+    "description": "📨 The ultimate agentic social media scheduling tool 🤖",
     "files": [
       "CLAUDE.md"
     ],
@@ -3978,7 +4009,7 @@
   "alchaincyf/huashu-design": {
     "stars": 27285,
     "language": "HTML",
-    "description": "Huashu Design 3.0 \u00b7 \u5728 agent \u91cc\u6253\u4e00\u53e5\u8bdd\uff0c\u62ff\u56de\u80fd\u4ea4\u4ed8\u7684\u8bbe\u8ba1\uff1a\u7f51\u9875 / App \u539f\u578b / \u53ef\u7f16\u8f91 PPTX / \u52a8\u753b / \u4fe1\u606f\u56fe \u00b7 \u516d\u4e2a\u5019\u9009\u6311\u4e09\u4e2a\u65b9\u5411 \u00b7 84 \u79cd\u5e26\u6837\u5f20\u7684\u98ce\u683c\u5e93 \u00b7 \u8d8a\u7528\u8d8a\u61c2\u4f60\u7684\u5916\u89c2\u8d26\u672c\u4e0e\u8bbe\u8ba1\u4f53\u68c0 \u00b7 HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+    "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
     "files": [
       "SKILL.md"
     ],
@@ -4016,7 +4047,7 @@
   "web-infra-dev/rspack": {
     "stars": 12957,
     "language": "Rust",
-    "description": "Fast Rust-based bundler for the web with a modernized webpack API \ud83e\udd80",
+    "description": "Fast Rust-based bundler for the web with a modernized webpack API 🦀",
     "files": [
       "AGENTS.md",
       ".agents/SKILLS.md"
@@ -4114,7 +4145,7 @@
   "databendlabs/databend": {
     "stars": 9485,
     "language": "Rust",
-    "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  \u2014 rebuilt from scratch. Unified architecture on your S3.",
+    "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
     "files": [
       "AGENTS.md"
     ],
@@ -4152,7 +4183,7 @@
   "macro-inc/macro": {
     "stars": 5576,
     "language": "Rust",
-    "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM \u2014 @-linked together with shared AI memory.",
+    "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -4202,7 +4233,7 @@
   "ruvnet/RuView": {
     "stars": 101318,
     "language": "Rust",
-    "description": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a single pixel of video.",
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -4290,7 +4321,7 @@
   "Donchitos/Claude-Code-Game-Studios": {
     "stars": 29669,
     "language": "Shell",
-    "description": "Turn Claude Code into a full game dev studio \u2014 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+    "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
     "files": [
       "CLAUDE.md"
     ],
@@ -4386,7 +4417,7 @@
   "MervinPraison/PraisonAI": {
     "stars": 9309,
     "language": "Python",
-    "description": "PraisonAI \ud83e\udd9e \u2014 Hire a 24/7 AI Workforce. Stop writing boilerplate and start shipping autonomous self-improving agents that research, plan, code, and execute tasks. Deployed in 5 lines of code with built-in memory, RAG, and support for 100+ LLMs.",
+    "description": "PraisonAI 🦞 — Hire a 24/7 AI Workforce. Stop writing boilerplate and start shipping autonomous self-improving agents that research, plan, code, and execute tasks. Deployed in 5 lines of code with built-in memory, RAG, and support for 100+ LLMs.",
     "files": [
       "AGENTS.md"
     ],
@@ -4458,7 +4489,7 @@
   "THU-MAIC/OpenMAIC": {
     "stars": 42309,
     "language": "TypeScript",
-    "description": "Open Multi-Agent Interactive Classroom \u2014 Get an immersive, multi-agent learning experience in just one click",
+    "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
     "files": [
       "AGENTS.md"
     ],
@@ -4476,7 +4507,7 @@
   "okou-ai/okou": {
     "stars": 1162,
     "language": "TypeScript",
-    "description": "Okou connects to the tools your team already uses and does the work \u2014 across marketing, sales, engineering, and operations, under your control.",
+    "description": "Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -4590,7 +4621,7 @@
   "kornia/kornia": {
     "stars": 11935,
     "language": "Python",
-    "description": "\ud83d\udc0d Geometric Computer Vision Library for Spatial AI",
+    "description": "🐍 Geometric Computer Vision Library for Spatial AI",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -4804,7 +4835,7 @@
   "eatmoreduck/boss-zhipin-scraper": {
     "stars": 1690,
     "language": "Python",
-    "description": "Boss\u76f4\u8058\u722c\u866b / BOSS\u76f4\u8058\u804c\u4f4d\u6570\u636e\u6293\u53d6\u5de5\u5177\uff0c\u57fa\u4e8e Chrome CDP \u534f\u8bae\u590d\u7528\u771f\u5b9e\u767b\u5f55\u6001\uff0c\u7ed5\u8fc7\u5b57\u4f53\u53cd\u722c\uff0c\u8f93\u51fa\u660e\u6587\u85aa\u8d44 JSON/CSV + \u85aa\u8d44\u6280\u80fd\u5206\u6790\u3002A Chrome-CDP-based BOSS Zhipin job scraper/crawler.",
+    "description": "Boss直聘爬虫 / BOSS直聘职位数据抓取工具，基于 Chrome CDP 协议复用真实登录态，绕过字体反爬，输出明文薪资 JSON/CSV + 薪资技能分析。A Chrome-CDP-based BOSS Zhipin job scraper/crawler.",
     "files": [
       "AGENTS.md",
       "SKILL.md"
@@ -4872,7 +4903,7 @@
   "Usagi-org/ai-goofish-monitor": {
     "stars": 16884,
     "language": "Python",
-    "description": "\u57fa\u4e8e Playwright \u548cAI\u5b9e\u73b0\u7684\u95f2\u9c7c\u591a\u4efb\u52a1\u5b9e\u65f6/\u5b9a\u65f6\u76d1\u63a7\u4e0e\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff0c\u914d\u5907\u4e86\u529f\u80fd\u5b8c\u5584\u7684\u540e\u53f0\u7ba1\u7406UI\u3002\u5e2e\u52a9\u7528\u6237\u4ece\u95f2\u9c7c\u6d77\u91cf\u5546\u54c1\u4e2d\uff0c\u627e\u5230\u5fc3\u4eea\u4ea7\u54c1\u3002",
+    "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -4892,7 +4923,7 @@
   "PostHog/posthog": {
     "stars": 40632,
     "language": "Python",
-    "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools \u2013 AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more \u2013 capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+    "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
     "files": [
       ".cursorrules",
       "AGENTS.md",
@@ -4972,7 +5003,7 @@
   "github/spec-kit": {
     "stars": 147545,
     "language": "Python",
-    "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
+    "description": "💫 Toolkit to help you get started with SDD or any other process!",
     "files": [
       "AGENTS.md"
     ],
@@ -4990,7 +5021,7 @@
   "The-PR-Agent/pr-agent": {
     "stars": 14941,
     "language": "Python",
-    "description": "\ud83d\ude80 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
+    "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
     "files": [
       "AGENTS.md"
     ],
@@ -5152,7 +5183,7 @@
   "zed-industries/zed": {
     "stars": 93894,
     "language": "Rust",
-    "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -5190,7 +5221,7 @@
   "angular/angular": {
     "stars": 101435,
     "language": "TypeScript",
-    "description": "Deliver web apps with confidence \ud83d\ude80",
+    "description": "Deliver web apps with confidence 🚀",
     "files": [
       "AGENTS.md"
     ],
@@ -5348,7 +5379,7 @@
   "ranxianglei/billion-context": {
     "stars": 4763,
     "language": "TypeScript",
-    "description": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .\u4e0a\u4e0b\u6587\u538b\u7f29\u63d2\u4ef6\uff0c\u6708\u7ea7\u957f\u4f1a\u8bdd\u4f1a\u8bdd\uff0c \u517c\u987e\u5c0f\u7a97\u53e3(100k\u4e0a\u4e0b\u6587\u8db3\u77e3)\u7701token(\u77015\u500dtoken) . billion-context is all you need",
+    "description": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
     "files": [
       "AGENTS.md"
     ],
@@ -5462,7 +5493,7 @@
   "dataease/SQLBot": {
     "stars": 7131,
     "language": "JavaScript",
-    "description": "\ud83d\udd25 \u57fa\u4e8e\u5927\u6a21\u578b\u548c RAG \u7684\u667a\u80fd\u95ee\u6570\u7cfb\u7edf\uff0c\u5bf9\u8bdd\u5f0f\u6570\u636e\u5206\u6790\u795e\u5668\u3002Text-to-SQL Generation via LLMs using RAG.",
+    "description": "🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -5522,7 +5553,7 @@
   "ZhuLinsen/daily_stock_analysis": {
     "stars": 69348,
     "language": "Python",
-    "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md",
@@ -5584,7 +5615,7 @@
   "AtomicBot-ai/Atomic-Chat": {
     "stars": 1972,
     "language": "TypeScript",
-    "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally \u2014 private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V",
+    "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V",
     "files": [
       "AGENTS.md"
     ],
@@ -5884,7 +5915,7 @@
   "kortix-ai/CompanyOS": {
     "stars": 20676,
     "language": "TypeScript",
-    "description": "Kortix CompanyOS \u2013 the open-source operating system for your company. Multiplayer AI agents, your company as code, sovereign on your infrastructure or ours.",
+    "description": "Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your company as code, sovereign on your infrastructure or ours.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -6032,7 +6063,7 @@
   "tradermonty/claude-trading-skills": {
     "stars": 4333,
     "language": "Python",
-    "description": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
     "files": [
       "CLAUDE.md"
     ],
@@ -6153,8 +6184,8 @@
         "file": "AGENTS.md",
         "old_sha": "5e264d609a2c683667d903064c6dfd458246b446",
         "new_sha": "acf0e3fc889a6949d239a2ef4b752d438d170b57",
-        "vibe_shift": "Shifted towards broader domain coverage under unchanged strict boundaries \u2014 new capability is admitted only by minting a first-class Repo and handler, never by extending existing ones.",
-        "summary": "The only substantive change is the addition of a new asset-evolution domain: a new `EvolutionRepo` row in the repo ownership table and a matching `evolutionHandlers` entry in the handler struct list. The author did not relax or rewrite any existing rule; instead they applied the file's own \"new entity \u2192 new domain Repo/handler\" doctrine to a newly introduced feature area. This shows the prompt is being maintained as a living ownership map, where growth is absorbed by extending the domain table rather than by adding exceptions or special cases.",
+        "vibe_shift": "Shifted towards broader domain coverage under unchanged strict boundaries — new capability is admitted only by minting a first-class Repo and handler, never by extending existing ones.",
+        "summary": "The only substantive change is the addition of a new asset-evolution domain: a new `EvolutionRepo` row in the repo ownership table and a matching `evolutionHandlers` entry in the handler struct list. The author did not relax or rewrite any existing rule; instead they applied the file's own \"new entity → new domain Repo/handler\" doctrine to a newly introduced feature area. This shows the prompt is being maintained as a living ownership map, where growth is absorbed by extending the domain table rather than by adding exceptions or special cases.",
         "timestamp": "2026-12-05T09:56:43.607675+00:00"
       }
     ]
@@ -6162,7 +6193,7 @@
   "rddmwmddr/android-ad-cleaner": {
     "stars": 8079,
     "language": "Python",
-    "description": "\u5173\u6389\u56fd\u4ea7\u5b89\u5353\u624b\u673a\u7cfb\u7edf\u91cc\u7684\u5e7f\u544a\u3001\u70ed\u641c\u3001\u8d44\u8baf\u63a8\u8350\u548c\u8425\u9500\u63a8\u9001\u3002\u4e0d root\uff0c\u53ef\u8fd8\u539f\uff0c\u652f\u6301 AI \u667a\u80fd\u4f53\u4e00\u952e\u6267\u884c\u3002",
+    "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -6182,7 +6213,7 @@
   "nexu-io/openmotion": {
     "stars": 9974,
     "language": "TypeScript",
-    "description": "The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK \u00b7 Motion.md \u00b7 Images, Video, Music & Voice.",
+    "description": "The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -6272,7 +6303,7 @@
   "acepanel/panel": {
     "stars": 3041,
     "language": "Go",
-    "description": "\u26a1 AcePanel - Enterprise server operation and maintenance management panel",
+    "description": "⚡ AcePanel - Enterprise server operation and maintenance management panel",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -6434,7 +6465,7 @@
         "file": "AGENTS.md",
         "old_sha": "0d39e31d526a7649a7e81ad21344719468d25c36",
         "new_sha": "08fee2a439c6c32ba144ec3e000fa9ffcac8cd7d",
-        "vibe_shift": "No shift \u2014 the prompt remains unchanged, preserving the same host-agnostic, slash-command-first, changelog-disciplined stance.",
+        "vibe_shift": "No shift — the prompt remains unchanged, preserving the same host-agnostic, slash-command-first, changelog-disciplined stance.",
         "summary": "The two versions are byte-for-byte identical in the provided content, with no added, removed, or reworded rules. No detectable evolution in prompt engineering taste or constraints occurred between them. The file remains a stable, host-agnostic Agent Skills orientation document with the same structure, commands, and changelog discipline.",
         "timestamp": "2026-12-01T18:17:36.479148+00:00"
       }
@@ -6797,7 +6828,7 @@
   "XiaoYouChR/Ghost-Downloader-3": {
     "stars": 13224,
     "language": "Python",
-    "description": "The only downloader you need. \u4e0b\u8f7d\u5668\u7684\u96c6\u5927\u6210\u8005\u3002",
+    "description": "The only downloader you need. 下载器的集大成者。",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -6817,7 +6848,7 @@
   "zhouxiaoka/autoclip": {
     "stars": 12428,
     "language": "Python",
-    "description": "AutoClip\uff5c\u4e00\u4e2a\u94fe\u63a5\uff0c\u4e00\u952e\u51fa\u7247\u3002\u5f00\u6e90 AI \u89c6\u9891\u526a\u8f91\u684c\u9762\u5de5\u5177\uff0c\u5c06\u64ad\u5ba2\u3001\u8bbf\u8c08\u3001\u8bfe\u7a0b\u7b49\u957f\u89c6\u9891\u81ea\u52a8\u526a\u6210\u77ed\u89c6\u9891\uff0c\u751f\u6210\u5b57\u5e55\u3001\u5c01\u9762\u548c\u53d1\u5e03\u6587\u6848\uff0c\u9002\u914d\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001TikTok\u3001Reels \u4e0e YouTube Shorts\u3002Open-source AI video clipping & content repurposing.",
+    "description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -6865,7 +6896,7 @@
   "HD838A/remote-mic-app": {
     "stars": 3073,
     "language": "Swift",
-    "description": "\u65e0\u7ebf\u9ea6\uff08SayAll.app\uff09\uff1a\u652f\u6301\u5c0f\u7c73\u84dd\u7259\u9065\u63a7\u5668 2 \u548c 2 Pro\uff0c\u53d8\u6210 Mac \u8bed\u97f3\u8f93\u5165\u8bbe\u5907",
+    "description": "无线麦（SayAll.app）：支持小米蓝牙遥控器 2 和 2 Pro，变成 Mac 语音输入设备",
     "files": [
       "AGENTS.md"
     ],
@@ -6939,7 +6970,7 @@
   "loopx-project/loopx": {
     "stars": 6740,
     "language": "Python",
-    "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes\u2014from local SQLite to team scale.",
+    "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -6977,7 +7008,7 @@
   "ccch1mneyyy/dsh-Go": {
     "stars": 29861,
     "language": "Dart",
-    "description": "dsh-go \u2014 DeepSeek Harness \u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002",
+    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -7027,7 +7058,7 @@
   "Homebrew/homebrew-cask": {
     "stars": 22317,
     "language": "Ruby",
-    "description": "\ud83c\udf7b Default casks (upstream binary packages) for the package manager for everywhere",
+    "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -7067,7 +7098,7 @@
   "multica-ai/multica": {
     "stars": 57425,
     "language": "Go",
-    "description": "Make humans and AI agents work as one team \u2014 open-source and self-hostable.",
+    "description": "Make humans and AI agents work as one team — open-source and self-hostable.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -7295,7 +7326,7 @@
   "openvinotoolkit/openvino": {
     "stars": 12725,
     "language": "C++",
-    "description": "OpenVINO\u2122 is an open source toolkit for optimizing and deploying AI inference",
+    "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
     "files": [
       ".github/copilot-instructions.md"
     ],
@@ -7362,7 +7393,7 @@
   "BotHarness/DeepSeekBot": {
     "stars": 1062,
     "language": "TypeScript",
-    "description": "Open-source GrokBot alternative built on DeepSeek Harness. Build your personal bot team: multiple personal agents with persistent memory, identities and permissions, extensible through DSH plugins.\uff5c\u57fa\u4e8e DeepSeek Harness \u7684\u5f00\u6e90 GrokBot \u5e73\u66ff\uff1a\u6709\u957f\u671f\u8bb0\u5fc6\u7684\u4e2a\u4eba AI Bot \u56e2\u961f\uff0c\u652f\u6301\u591a Bot \u534f\u4f5c\u3001\u8eab\u4efd\u6743\u9650\u4e0e\u63d2\u4ef6\u751f\u6001\u6269\u5c55\u3002MIT.",
+    "description": "Open-source GrokBot alternative built on DeepSeek Harness. Build your personal bot team: multiple personal agents with persistent memory, identities and permissions, extensible through DSH plugins.｜基于 DeepSeek Harness 的开源 GrokBot 平替：有长期记忆的个人 AI Bot 团队，支持多 Bot 协作、身份权限与插件生态扩展。MIT.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -7418,7 +7449,7 @@
   "tw93/Mole": {
     "stars": 76389,
     "language": "Shell",
-    "description": "\ud83d\udc39 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+    "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
     "files": [
       "AGENTS.md"
     ],
@@ -7454,7 +7485,7 @@
   "misakano7545/workbuddy2api-panel": {
     "stars": 1543,
     "language": "Go",
-    "description": "\u628a\u817e\u8bafWorkBuddy\u8d26\u53f7\u53d8\u6210 OpenAI \u517c\u5bb9 API \u7684\u591a\u8d26\u53f7\u7f51\u5173\uff0c\u540c\u65f6\u81ea\u52a8\u5b8c\u6210\u4efb\u52a1\u4e2d\u5fc3\u5168\u90e8\u4efb\u52a1\uff0c\u9644 Web \u7ba1\u7406\u9762\u677f\uff08\u8d26\u53f7\u6c60\u53ef\u89c6\u5316 / \u79ef\u5206\u4efb\u52a1 / \u914d\u7f6e\u70ed\u66f4\u65b0\uff09\u3002\u57fa\u4e8e Sliverkiss/workbuddy2api \u7684\u589e\u5f3a\u5206\u652f",
+    "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
     "files": [
       "AGENTS.md"
     ],
@@ -7510,7 +7541,7 @@
   "Ebony-Vinyl/dsh-our-free-model": {
     "stars": 89508,
     "language": "JavaScript",
-    "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
     "files": [
       "AGENTS.md"
     ],
@@ -7566,7 +7597,7 @@
   "moeru-ai/airi": {
     "stars": 51880,
     "language": "TypeScript",
-    "description": "\ud83d\udc96\ud83e\uddf8 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
+    "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
     "files": [
       "AGENTS.md",
       ".github/copilot-instructions.md"
@@ -7679,7 +7710,7 @@
   "simplexai-labs/linger": {
     "stars": 5502,
     "language": "TypeScript",
-    "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech\u2019s grip on AI by bringing powerful local AI to everyday computers through efficient model\u2013harness co-design, so everyone can run their own.",
+    "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
     "files": [
       "AGENTS.md",
       "skills/AGENTS.md"
@@ -7717,7 +7748,7 @@
   "langfuse/langfuse": {
     "stars": 38004,
     "language": "TypeScript",
-    "description": "\ud83e\udea2 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "files": [
       "AGENTS.md",
       ".agents/AGENTS.md"
@@ -7746,7 +7777,7 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Correctness is the only gate that matters \u2014 and since no formatter runs here, the reviewer is the compiler.",
+    "vibe": "Correctness is the only gate that matters — and since no formatter runs here, the reviewer is the compiler.",
     "discovered_at": "2026-11-30T10:47:50.840168+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/454",
     "pr_url": null,
@@ -7795,7 +7826,7 @@
   "can1357/oh-my-pi": {
     "stars": 40291,
     "language": "TypeScript",
-    "description": "\u2325 Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
     "files": [
       "AGENTS.md"
     ],
@@ -7804,7 +7835,7 @@
     },
     "source": "popular_stars",
     "archetype": "Engineering Craft",
-    "vibe": "There is exactly one sanctioned way to do everything \u2014 if you're writing a new helper, you've already lost.",
+    "vibe": "There is exactly one sanctioned way to do everything — if you're writing a new helper, you've already lost.",
     "discovered_at": "2026-12-01T18:18:14.173006+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/457",
     "pr_url": null,
@@ -7912,7 +7943,7 @@
   "usestrix/strix": {
     "stars": 78749,
     "language": "Python",
-    "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
+    "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
     "files": [
       "AGENTS.md"
     ],
@@ -7948,7 +7979,7 @@
   "walkccc/CLRS": {
     "stars": 5133,
     "language": "Markdown",
-    "description": "\ud83d\udcda Solutions to Introduction to Algorithms Third Edition",
+    "description": "📚 Solutions to Introduction to Algorithms Third Edition",
     "files": [
       "AGENTS.md"
     ],
@@ -7964,7 +7995,7 @@
   "yanyiwu/nodejieba": {
     "stars": 3233,
     "language": "JavaScript",
-    "description": "\"\u7ed3\u5df4\"\u4e2d\u6587\u5206\u8bcd\u7684Node.js\u7248\u672c",
+    "description": "\"结巴\"中文分词的Node.js版本",
     "files": [
       "AGENTS.md"
     ],
@@ -7980,14 +8011,14 @@
   "PaloAltoNetworks/docusaurus-openapi-docs": {
     "stars": 1109,
     "language": "TypeScript",
-    "description": "\ud83e\udd9d OpenAPI plugin for generating API reference docs in Docusaurus v3.",
+    "description": "🦝 OpenAPI plugin for generating API reference docs in Docusaurus v3.",
     "files": [
       "AGENTS.md"
     ],
     "file_shas": {},
     "source": "code_search",
     "archetype": "Pragmatic Systems",
-    "vibe": "Ship through automated releases, required checks, and regression-aware reviews\u2014not heroics.",
+    "vibe": "Ship through automated releases, required checks, and regression-aware reviews—not heroics.",
     "discovered_at": "2026-12-04T02:41:47.118735+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/467",
     "pr_url": null,
@@ -8094,7 +8125,7 @@
     },
     "source": "popular_stars",
     "archetype": "Pragmatic Systems",
-    "vibe": "Don't restate the rules in the prompt \u2014 route the agent to the one document that owns them.",
+    "vibe": "Don't restate the rules in the prompt — route the agent to the one document that owns them.",
     "discovered_at": "2026-12-05T09:57:24.661462+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/472",
     "pr_url": null,
@@ -8103,7 +8134,7 @@
   "jundot/omlx": {
     "stars": 24579,
     "language": "Python",
-    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "files": [
       "AGENTS.md"
     ],
@@ -8121,7 +8152,7 @@
   "ArnasDon/wacrm": {
     "stars": 3372,
     "language": "TypeScript",
-    "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "files": [
       "AGENTS.md"
     ],
@@ -8140,7 +8171,7 @@
   "Vonng/ddia": {
     "stars": 24022,
     "language": "Python",
-    "description": "\u300aDesigning Data-Intensive Application\u300bDDIA \u7b2c\u4e00\u7248 / \u7b2c\u4e8c\u7248 \u4e2d\u6587\u7ffb\u8bd1",
+    "description": "《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译",
     "files": [
       "AGENTS.md"
     ],
@@ -8176,7 +8207,7 @@
   "metasequoiaime/msime": {
     "stars": 1580,
     "language": "Rust",
-    "description": "\u4e0b\u4e00\u4ee3\u8de8\u5e73\u53f0\u6c34\u6749\u8f93\u5165\u6cd5\uff08MSIME\uff09\uff1a\u9762\u5411 Android\u3001iOS\u3001macOS\u3001Linux\u3001Windows \u4e0e HarmonyOS \u7684\u591a\u5e73\u53f0\u4e2d\u6587\u8f93\u5165\u6cd5\uff0c\u4f7f\u7528\u5171\u4eab\u8f93\u5165\u5f15\u64ce\u4e0e\u5404\u5e73\u53f0\u539f\u751f\u5bbf\u4e3b\u3002",
+    "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -8232,7 +8263,7 @@
   "l0ng-ai/openidea": {
     "stars": 13261,
     "language": "TypeScript",
-    "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA\u2013style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+    "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
     "files": [
       "AGENTS.md",
       "CLAUDE.md"
@@ -8252,7 +8283,7 @@
   "lidge-jun/opencodex": {
     "stars": 18900,
     "language": "TypeScript",
-    "description": "Universal provider proxy for OpenAI Codex & Claude Code \u2014 use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama\u2026) with Codex CLI, App, SDK, and Claude Code",
+    "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
     "files": [
       "AGENTS.md"
     ],
@@ -8286,6 +8317,94 @@
     "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
     "discovered_at": "2026-12-07T10:43:44.668059+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/482",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "helm/helm": {
+    "stars": 30650,
+    "language": "Go",
+    "description": "The Kubernetes Package Manager",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a2e192f743992791de6a0d40ee7ef4814411bcc8"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-08T12:33:55.825561+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "fluxcd/flux2": {
+    "stars": 8604,
+    "language": "Go",
+    "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9fe1a1b669dc893d3afd84e2bcbfa8f910a38232"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-08T12:34:00.365037+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+    "stars": 82157,
+    "language": "Python",
+    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "47fdd88e2cff13289d18768b7a0bb94a48f35924"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Build every black box by hand, then gate the curriculum like production code.",
+    "discovered_at": "2026-12-08T12:34:05.082702+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "elastic/elasticsearch": {
+    "stars": 79007,
+    "language": "Java",
+    "description": "Free and Open Source, Distributed, RESTful Search Engine",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a4ed6fb1bb579ad00d030839b9a949e44cfb86fd",
+      "CLAUDE.md": "eef4bd20cf972fc2f3c7405fdae3fdcff80e59d4"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Build like a distributed-systems adult: prove it with tests, release every resource, and never grant a permission 'just in case'.",
+    "discovered_at": "2026-12-08T12:34:10.176771+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "magnitudedev/magnitude": {
+    "stars": 12428,
+    "language": "Rust",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9354d8e04fd63885153a2f92a0a0a255a1cffa52",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Build the root-cause structure, eliminate duplicate authority, and make invalid states impossible before you measure anything.",
+    "discovered_at": "2026-12-08T12:34:13.896598+00:00",
     "pr_url": null,
     "status": "discovered"
   }

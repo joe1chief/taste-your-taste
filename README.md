@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=bca38e8c5307bc3a">
-    <img src="assets/almanac/masthead.svg?v=6abe3e90a420bed0" alt="Taste Your Taste: 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=4e1f232fd63cc7d8">
+    <img src="assets/almanac/masthead.svg?v=47b8d5368cf8d081" alt="Taste Your Taste: 362 tracked projects, 26 curated, 336 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -26,15 +26,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-07T10:43:44Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/47802802856)
+Last completed scan: [`2026-12-08T12:34:13Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48060852633)
 
-`2026-12-07` UTC
+`2026-12-08` UTC
 
-- `ueberdosis/tiptap` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ueberdosis/tiptap)
-- `lidge-jun/opencodex` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lidge-jun/opencodex)
-- `l0ng-ai/openidea` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/l0ng-ai/openidea)
-- `RinDig/icm-architect` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rindig/icm-architect)
-- `jesdga95/basalt` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jesdga95/basalt)
+- `magnitudedev/magnitude` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/magnitudedev/magnitude)
+- `elastic/elasticsearch` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elastic/elasticsearch)
+- `rohitg00/ai-engineering-from-scratch` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rohitg00/ai-engineering-from-scratch)
+- `fluxcd/flux2` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fluxcd/flux2)
+- `helm/helm` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/helm/helm)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

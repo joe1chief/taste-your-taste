@@ -1,0 +1,23 @@
+{
+  "stars": 8604,
+  "language": "Go",
+  "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+  "url": "https://github.com/fluxcd/flux2",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Guidance for AI coding assistants working in `fluxcd/flux2`. Read this file before making changes.",
+    "Contribution workflow for AI agents",
+    "These rules come from [`fluxcd/flux2/CONTRIBUTING.md`](https://github.com/fluxcd/flux2/blob/main/CONTRIBUTING.md) and apply to every Flux repository.",
+    "Do not add `Signed-off-by` or `Co-authored-by` trailers with your agent name. Only a human can legally certify the DCO."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3574 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9fe1a1b669dc893d3afd84e2bcbfa8f910a38232"
+  },
+  "discovered_at": "2026-12-08T12:34:00.364661+00:00",
+  "repo": "fluxcd/flux2"
+}

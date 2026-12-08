@@ -1,0 +1,26 @@
+{
+  "stars": 12428,
+  "language": "Rust",
+  "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "archetype": "Engineering Craft",
+  "vibe": "Build the root-cause structure, eliminate duplicate authority, and make invalid states impossible before you measure anything.",
+  "highlights": [
+    "Widest-first problem solving: fix the root cause and the class of issues, not the observed symptom.",
+    "Minimal entropy: one owner per responsibility, no competing implementations, and every abstraction must earn its existence.",
+    "Correct by construction: invariants belong in types, ownership, logic, and control flow rather than validation layers.",
+    "Strict upgrade: every change must be equal or better on correctness, performance, and cleanliness; trade-offs are presumed avoidable.",
+    "Measurement discipline: run hardware checks only to decide, use the cheapest sufficient check, and validate correctness before timing."
+  ],
+  "assessment": "This file expresses unusually strong systems taste: it rejects local patches, duplicate authorities, and ceremonial validation in favor of structural correctness and single ownership. The strict-upgrade rule is notable because it treats most trade-offs as unresolved engineering problems rather than acceptable compromises. The measurement ladder keeps hardware work purposeful and prevents expensive benchmarking from becoming a substitute for reasoning.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9354d8e04fd63885153a2f92a0a0a255a1cffa52",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-08T12:34:13.896139+00:00",
+  "repo": "magnitudedev/magnitude"
+}

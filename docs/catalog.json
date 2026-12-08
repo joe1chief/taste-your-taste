@@ -1,17 +1,242 @@
 {
   "schema_version": 2,
-  "source_sha256": "e69c87b23456606e5875809ce6be7f2315235fb7f376c3ccb4917210b55802a0",
+  "source_sha256": "9ee85133114ae4972b1a36c93bf548582a2dd98cfa2604eb6af52c0cb6eb4794",
   "last_scan": {
-    "completed_at": "2026-12-07T10:43:44Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/47802802856"
+    "completed_at": "2026-12-08T12:34:13Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48060852633"
   },
-  "latest_update": "2026-12-07T10:43:44Z",
+  "latest_update": "2026-12-08T12:34:13Z",
   "counts": {
-    "total": 357,
+    "total": 362,
     "curated": 26,
-    "discovered": 331
+    "discovered": 336
   },
   "projects": [
+    {
+      "repo": "magnitudedev/magnitude",
+      "status": "discovered",
+      "stars": 12428,
+      "language": "Rust",
+      "archetype": "Engineering Craft",
+      "vibe": "Build the root-cause structure, eliminate duplicate authority, and make invalid states impossible before you measure anything.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Widest-first problem solving: fix the root cause and the class of issues, not the observed symptom.",
+      "highlights": [
+        "Widest-first problem solving: fix the root cause and the class of issues, not the observed symptom.",
+        "Minimal entropy: one owner per responsibility, no competing implementations, and every abstraction must earn its existence.",
+        "Correct by construction: invariants belong in types, ownership, logic, and control flow rather than validation layers."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/magnitudedev/magnitude/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/magnitudedev/magnitude/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/magnitudedev/magnitude/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/magnitudedev/magnitude/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/magnitudedev/magnitude",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-08T12:34:13Z",
+      "updated_at": "2026-12-08T12:34:13Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "elastic/elasticsearch",
+      "status": "discovered",
+      "stars": 79007,
+      "language": "Java",
+      "archetype": "Defensive Architect",
+      "vibe": "Build like a distributed-systems adult: prove it with tests, release every resource, and never grant a permission 'just in case'.",
+      "file": "AGENTS.md",
+      "highlight": "Strong preference for real classes over mocks/stubs in tests, with documented justification when mocks are unavoidable.",
+      "highlights": [
+        "Strong preference for real classes over mocks/stubs in tests, with documented justification when mocks are unavoidable.",
+        "Least-privilege entitlement policy: no speculative entitlements, and every `WithoutEntitlements` use needs a comment explaining why the failure is spurious.",
+        "Explicit liveness invariants: listeners must complete and resources such as file handles, ref-counts, circuit breakers, and pooled memory must be released."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/elastic/elasticsearch/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/elastic/elasticsearch/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/elastic/elasticsearch",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elastic/elasticsearch",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-08T12:34:10Z",
+      "updated_at": "2026-12-08T12:34:10Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "status": "discovered",
+      "stars": 82157,
+      "language": "Python",
+      "archetype": "Engineering Craft",
+      "vibe": "Build every black box by hand, then gate the curriculum like production code.",
+      "file": "AGENTS.md",
+      "highlight": "The 'Build It / Use It' spine forces learners to implement backprop, tokenizers, attention, and agent loops from raw math before touching production libraries.",
+      "highlights": [
+        "The 'Build It / Use It' spine forces learners to implement backprop, tokenizers, attention, and agent loops from raw math before touching production libraries.",
+        "A strict dependency allowlist and stdlib-first policy keep lessons portable and educationally transparent across Python, TypeScript, Rust, Julia, and Go.",
+        "The lesson contract is machine-checkable: exact frontmatter, exactly six quiz questions in a 1 pre / 3 check / 2 post shape, and zero-indexed answers."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/rohitg00/ai-engineering-from-scratch/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/rohitg00/ai-engineering-from-scratch/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rohitg00/ai-engineering-from-scratch",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-08T12:34:05Z",
+      "updated_at": "2026-12-08T12:34:05Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "fluxcd/flux2",
+      "status": "discovered",
+      "stars": 8604,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Guidance for AI coding assistants working in `fluxcd/flux2`. Read this file before making changes.",
+      "highlights": [
+        "Guidance for AI coding assistants working in `fluxcd/flux2`. Read this file before making changes.",
+        "Contribution workflow for AI agents",
+        "These rules come from [`fluxcd/flux2/CONTRIBUTING.md`](https://github.com/fluxcd/flux2/blob/main/CONTRIBUTING.md) and apply to every Flux repository."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/fluxcd/flux2/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/fluxcd/flux2/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/fluxcd/flux2",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fluxcd/flux2",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-08T12:34:00Z",
+      "updated_at": "2026-12-08T12:34:00Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "helm/helm",
+      "status": "discovered",
+      "stars": 30650,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Helm is a package manager for Kubernetes written in Go. It enables users to define, install, and upgrade complex Kubernetes applications using charts.",
+      "highlights": [
+        "Helm is a package manager for Kubernetes written in Go. It enables users to define, install, and upgrade complex Kubernetes applications using charts.",
+        "This document provides an overview of the codebase structure, development guidelines, and key patterns for contributors.",
+        "The codebase supports both an SDK for advanced users, and a CLI for direct end user usage."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/helm/helm/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/helm/helm/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/helm/helm",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/helm/helm",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-08T12:33:55Z",
+      "updated_at": "2026-12-08T12:33:55Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "nodejs/node",
+      "status": "discovered",
+      "stars": 122970,
+      "language": "JavaScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md",
+      "highlight": "Agents and Automated Tools",
+      "highlights": [
+        "Agents and Automated Tools",
+        "This document outlines rules and requirements for AI automation agents and automated",
+        "tooling that interact with the Node.js project."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nodejs/node/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/nodejs/node",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nodejs/node",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/163",
+      "discovered_at": "2026-10-24T06:40:12Z",
+      "updated_at": "2026-12-08T12:33:44Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "status": "discovered",
+      "stars": 75278,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Orchestration is a ledger, execution is your job \u2014 never confuse the two.",
+      "file": "AGENTS.md, CLAUDE.md, SKILL.md",
+      "highlight": "Hard separation of concerns: claude-flow is a coordination ledger, Codex is the executor that writes code and runs commands.",
+      "highlights": [
+        "Hard separation of concerns: claude-flow is a coordination ledger, Codex is the executor that writes code and runs commands.",
+        "Explicit anti-pattern warnings: never stop after calling claude-flow; immediately continue with your own work.",
+        "Policy-governed workflow with hard invariants: never run two writers in one worktree, delegation only reduces capabilities, policy denial cancels dependent work."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ruvnet/ruflo/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ruvnet/ruflo/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ruvnet/ruflo/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ruvnet/ruflo/CLAUDE.md"
+        },
+        {
+          "name": "SKILL.md",
+          "path": "discovered/ruvnet/ruflo/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ruvnet/ruflo/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/ruvnet/ruflo",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ruvnet/ruflo",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/104",
+      "discovered_at": "2026-10-16T06:33:37Z",
+      "updated_at": "2026-12-08T12:33:38Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "ueberdosis/tiptap",
       "status": "discovered",
@@ -7973,36 +8198,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "nodejs/node",
-      "status": "discovered",
-      "stars": 122970,
-      "language": "JavaScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md",
-      "highlight": "Agents and Automated Tools",
-      "highlights": [
-        "Agents and Automated Tools",
-        "This document outlines rules and requirements for AI automation agents and automated",
-        "tooling that interact with the Node.js project."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nodejs/node/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/nodejs/node",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nodejs/node",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/163",
-      "discovered_at": "2026-10-24T06:40:12Z",
-      "updated_at": "2026-10-24T06:40:12Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "NVIDIA/OpenShell",
       "status": "curated",
       "stars": 11600,
@@ -8451,46 +8646,6 @@
       "discovered_at": "2026-10-20T06:50:37Z",
       "updated_at": "2026-10-20T06:50:37Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "ruvnet/ruflo",
-      "status": "discovered",
-      "stars": 75278,
-      "language": "TypeScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Orchestration is a ledger, execution is your job \u2014 never confuse the two.",
-      "file": "AGENTS.md, CLAUDE.md, SKILL.md",
-      "highlight": "Hard separation of concerns: claude-flow is a coordination ledger, Codex is the executor that writes code and runs commands.",
-      "highlights": [
-        "Hard separation of concerns: claude-flow is a coordination ledger, Codex is the executor that writes code and runs commands.",
-        "Explicit anti-pattern warnings: never stop after calling claude-flow; immediately continue with your own work.",
-        "Policy-governed workflow with hard invariants: never run two writers in one worktree, delegation only reduces capabilities, policy denial cancels dependent work."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/ruvnet/ruflo/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ruvnet/ruflo/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/ruvnet/ruflo/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ruvnet/ruflo/CLAUDE.md"
-        },
-        {
-          "name": "SKILL.md",
-          "path": "discovered/ruvnet/ruflo/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ruvnet/ruflo/SKILL.md"
-        }
-      ],
-      "source_url": "https://github.com/ruvnet/ruflo",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ruvnet/ruflo",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/104",
-      "discovered_at": "2026-10-16T06:33:37Z",
-      "updated_at": "2026-10-20T06:50:15Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "MadsLorentzen/ai-job-search",
