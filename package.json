@@ -8,7 +8,8 @@
     "taste-code": "./bin/taste.js"
   },
   "scripts": {
-    "test": "node test/cli.test.js && node --test test/editorial-svg.test.js"
+    "test": "node test/cli.test.js && node --test test/editorial-svg.test.js",
+    "build:gallery-css": "tailwindcss -c tailwind.gallery.config.cjs -i scripts/gallery-tailwind.css -o docs/gallery-utilities.css --minify"
   },
   "files": [
     "bin",
@@ -45,5 +46,8 @@
   "homepage": "https://joe1chief.github.io/taste-your-taste/",
   "engines": {
     "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.19"
   }
 }

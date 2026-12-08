@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@400;500&display=swap');
-
 html { color-scheme: light; }
 body { background: var(--bg-page); color: var(--ink-primary); font-family: var(--font-sans); }
 h1, h2, h3, .project-title { font-family: var(--font-serif); }

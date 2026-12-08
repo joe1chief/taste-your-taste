@@ -15,6 +15,8 @@ on:
       - 'assets/almanac/**'
       - 'README.md'
       - 'package.json'
+      - 'package-lock.json'
+      - 'tailwind.gallery.config.cjs'
       - '.github/workflows/tests.yml'
       - '.github/workflows/radar.yml'
       - '.github/workflows/pages.yml'
@@ -33,6 +35,8 @@ on:
       - 'assets/almanac/**'
       - 'README.md'
       - 'package.json'
+      - 'package-lock.json'
+      - 'tailwind.gallery.config.cjs'
       - '.github/workflows/tests.yml'
       - '.github/workflows/radar.yml'
       - '.github/workflows/pages.yml'
@@ -55,6 +59,11 @@ jobs:
         run: python3 -m unittest discover -s test -p "test_*.py"
       - name: Check Generated Catalog
         run: python3 scripts/build_catalog.py --check
+      - name: Verify Gallery CSS
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build:gallery-css
+          git diff --exit-code -- docs/gallery-utilities.css
       - name: Test Gallery Filtering
         run: node --test test/gallery.test.js
       - name: Test CLI
