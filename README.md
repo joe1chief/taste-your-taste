@@ -450,4 +450,4 @@ Distributed under the [MIT License](./LICENSE). All curated taste files and skil
 
 ---
 
-<p><img src="docs/assets/ex-libris.svg" alt="" width="24" height="24"> <code>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</code></p>
+<p><code>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</code></p>
