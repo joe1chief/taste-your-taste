@@ -2,7 +2,7 @@
 <rect width="110" height="26" fill="#e8edf5"/>
 <rect width="69" height="26" fill="#141b34"/>
 <rect x=".5" y=".5" width="109" height="25" fill="none" stroke="#dddad0"/>
-<g font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing=".35">
+<g font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing=".35" style='font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1'>
 <text x="10" y="17" fill="#faf9f5">LICENSE</text>
 <text x="79" y="17" fill="#14171f">MIT</text>
 </g></svg>

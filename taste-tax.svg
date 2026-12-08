@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="514" viewBox="0 0 440 514" role="img" aria-label="AI Slop Tax receipt for CLAUDE.md (example)" data-theme="almanac">
   <title>AI Slop Tax receipt for CLAUDE.md (example)</title>
-  <style>text{font-variant-numeric:tabular-nums}</style>
-  <polygon points="22.0,18 38.5,25 55.0,18 71.5,25 88.0,18 104.5,25 121.0,18 137.5,25 154.0,18 170.5,25 187.0,18 203.5,25 220.0,18 236.5,25 253.0,18 269.5,25 286.0,18 302.5,25 319.0,18 335.5,25 352.0,18 368.5,25 385.0,18 401.5,25 418.0,18 418.0,496 401.5,489 385.0,496 368.5,489 352.0,496 335.5,489 319.0,496 302.5,489 286.0,496 269.5,489 253.0,496 236.5,489 220.0,496 203.5,489 187.0,496 170.5,489 154.0,496 137.5,489 121.0,496 104.5,489 88.0,496 71.5,489 55.0,496 38.5,489 22.0,496" fill="#faf9f5" stroke="#141b34"/>
-  <text x="220" y="52" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="29" font-weight="500" fill="#141b34" text-anchor="middle">AI Slop Tax Receipt</text>
+  <style>text{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}</style>
+  <polygon points="22.0,18 38.5,25 55.0,18 71.5,25 88.0,18 104.5,25 121.0,18 137.5,25 154.0,18 170.5,25 187.0,18 203.5,25 220.0,18 236.5,25 253.0,18 269.5,25 286.0,18 302.5,25 319.0,18 335.5,25 352.0,18 368.5,25 385.0,18 401.5,25 418.0,18 418.0,496 401.5,489 385.0,496 368.5,489 352.0,496 335.5,489 319.0,496 302.5,489 286.0,496 269.5,489 253.0,496 236.5,489 220.0,496 203.5,489 187.0,496 170.5,489 154.0,496 137.5,489 121.0,496 104.5,489 88.0,496 71.5,489 55.0,496 38.5,489 22.0,496" fill="#faf9f5" stroke="#dddad0"/>
+  <text x="220" y="52" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="29" font-weight="500" fill="#141b34" text-anchor="middle">AI Slop Tax Receipt</text>
   <text x="220" y="68" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">BUREAU OF CONTEXT WINDOW ECONOMICS</text>
   <text x="220" y="85" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="middle">FILE: CLAUDE.md (example) · #TX-3DEF21</text>
   <text x="220" y="102" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">150 TURNS/DAY × 3 STEPS (OPUS)</text>
@@ -30,7 +30,7 @@
   <rect x="42" y="307" width="356" height="62" fill="none" stroke="#8b2635"/>
   <rect x="46" y="311" width="348" height="54" fill="none" stroke="#8b2635"/>
   <text x="56" y="334" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8b2635" text-anchor="start">ANNUAL SLOP TAX</text>
-  <text x="384" y="340" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="24" font-weight="500" fill="#8b2635" text-anchor="end">$153.70/YR</text>
+  <text x="384" y="340" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="24" font-weight="500" fill="#8b2635" text-anchor="end">$153.70/YR</text>
   <text x="56" y="356" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#4b5563" text-anchor="start">ENOUGH FOR 31 ICED AMERICANOS ($5/CUP)</text>
   <line x1="42" y1="386" x2="398" y2="386" stroke="#dddad0" stroke-dasharray="4 3"/>
   <text x="220" y="404" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="middle">REVIEW EDITS: npx taste-code prune</text>

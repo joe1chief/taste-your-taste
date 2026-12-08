@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="237" height="28" viewBox="0 0 237 28" role="img" aria-label="SLOP TAX: $0.00/yr · Tax-Free" data-theme="almanac">
   <title>SLOP TAX: $0.00/yr · Tax-Free</title>
-  <style>text{font-variant-numeric:tabular-nums}</style>
+  <style>text{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}</style>
   <rect x="0.5" y="0.5" width="82" height="27" fill="#141b34" stroke="#dddad0"/>
   <rect x="82.5" y="0.5" width="154" height="27" fill="#e8edf5" stroke="#dddad0"/>
   <text x="41" y="18" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#faf9f5" text-anchor="middle">SLOP TAX</text>

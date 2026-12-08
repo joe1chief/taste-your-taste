@@ -9,6 +9,8 @@ const GRID = palette['border-grid'];
 const AXIS = palette['ink-muted'];
 const AXIS_TEXT = palette['ink-muted-aa'];
 const HAIR = palette['border-hairline'];
+const INNER = palette['border-inner'];
+const NUMERALS = 'font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1';
 const PLATE = palette['bg-plate'];
 const PAPER = palette['bg-page'];
 const RUBRIC = palette['accent-rubric'];
@@ -37,10 +39,10 @@ const text = (x, y, value, { size = 11, font = 'mono', color = INK, anchor = 'st
 };
 const asset = (w, h, title, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${escape(title)}" data-theme="almanac">
   <title>${escape(title)}</title>
-  <style>text{font-variant-numeric:tabular-nums}</style>
+  <style>text{${NUMERALS}}</style>
   ${body.filter(Boolean).join('\n  ')}
 </svg>`;
-const frame = (w, h) => [outline(.5, .5, w - 1, h - 1, PAPER, NAVY), outline(5.5, 5.5, w - 11, h - 11)];
+const frame = (w, h) => [outline(.5, .5, w - 1, h - 1, PAPER), outline(5.5, 5.5, w - 11, h - 11, 'none', INNER)];
 const isEditorial = (theme) => !theme || ['almanac', 'editorial'].includes(String(theme).toLowerCase());
 const currency = (value) => `$${Number(value || 0).toFixed(2)}`;
 
@@ -68,7 +70,7 @@ function renderDna(profile) {
     return [
       i ? rule(x, 225, x, 272) : '',
       text(x + 62, 241, label, { size: 9, anchor: 'middle', color: MUTED }),
-      text(x + 62, 261, v, { size: 18, font: 'serif', color: NAVY, anchor: 'middle', width: 115 }),
+      text(x + 62, 261, v, { size: 18, font: 'lining', color: NAVY, anchor: 'middle', width: 115 }),
     ].join('\n  ');
   });
   return asset(540, 310, `Developer Code DNA specimen for @${author}`, [
@@ -105,8 +107,8 @@ function renderTax(report, { signature, paperPoints, barcode }) {
   });
   const dash = ' stroke-dasharray="4 3"';
   return asset(440, h, `AI Slop Tax receipt for ${report.targetName}`, [
-    `<polygon points="${paperPoints}" fill="${PAPER}" stroke="${NAVY}"/>`,
-    text(220, 52, 'AI Slop Tax Receipt', { size: 29, font: 'serif', color: NAVY, anchor: 'middle', width: 345 }),
+    `<polygon points="${paperPoints}" fill="${PAPER}" stroke="${HAIR}"/>`,
+    text(220, 52, 'AI Slop Tax Receipt', { size: 29, font: 'lining', color: NAVY, anchor: 'middle', width: 345 }),
     text(220, 68, 'BUREAU OF CONTEXT WINDOW ECONOMICS', { size: 9, color: MUTED, anchor: 'middle' }),
     text(220, 85, `FILE: ${report.targetName} · #TX-${signature}`, { size: 10, color: NAVY, anchor: 'middle', width: 348 }),
     text(220, 102, billing, { size: 9, color: MUTED, anchor: 'middle', width: 345 }),
@@ -120,7 +122,7 @@ function renderTax(report, { signature, paperPoints, barcode }) {
     text(396, end + 40, `${Number(report.annualInjections).toLocaleString('en-US')}x / YR`, { size: 9, anchor: 'end', width: 155 }),
     outline(42, end + 53, 356, 62, 'none', totalColor), outline(46, end + 57, 348, 54, 'none', totalColor),
     text(56, end + 80, 'ANNUAL SLOP TAX', { size: 10, color: totalColor, weight: 600 }),
-    text(384, end + 86, `${currency(report.totalAnnualUsd)}/YR`, { size: 24, font: 'serif', anchor: 'end', color: totalColor, width: 200 }),
+    text(384, end + 86, `${currency(report.totalAnnualUsd)}/YR`, { size: 24, font: 'lining', anchor: 'end', color: totalColor, width: 200 }),
     text(56, end + 102, report.taxFree ? '0 CUPS WASTED // CERTIFIED TAX-EXEMPT' : `ENOUGH FOR ${report.icedAmericanos} ICED AMERICANOS ($5/CUP)`, { size: 8.5, color: MUTED, width: 320 }),
     rule(42, end + 132, 398, end + 132, HAIR, dash),
     text(220, end + 150, report.taxFree ? 'NO FILLER DETECTED' : 'REVIEW EDITS: npx taste-code prune', { size: 10, color: NAVY, anchor: 'middle' }),
@@ -157,7 +159,7 @@ function renderCard({ user, style, tone, archetype, score, rating, signature, ta
     ...dial,
     `<circle cx="441" cy="108" r="42" fill="${PAPER}" stroke="${HAIR}"/>`,
     `<circle cx="441" cy="108" r="42" fill="none" stroke="${NAVY}" stroke-width="3" stroke-dasharray="${(score / 100 * circumference).toFixed(2)} ${circumference.toFixed(2)}" transform="rotate(-90 441 108)"/>`,
-    text(441, 114, score, { size: 29, font: 'serif', color: NAVY, anchor: 'middle' }),
+    text(441, 114, score, { size: 29, font: 'lining', color: NAVY, anchor: 'middle' }),
     text(441, 130, '/ 100', { size: 9, color: MUTED, anchor: 'middle' }),
     text(441, 178, rating.title.toUpperCase(), { size: 9, color: NAVY, anchor: 'middle', width: 136 }),
     rule(22, 190, 518, 190, NAVY),
@@ -177,4 +179,4 @@ function renderBadge({ label, value }) {
   ]);
 }
 
-module.exports = { isEditorial, renderDna, renderTax, renderCard, renderBadge };
+module.exports = { NUMERALS, isEditorial, renderDna, renderTax, renderCard, renderBadge };

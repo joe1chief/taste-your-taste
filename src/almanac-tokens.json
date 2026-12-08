@@ -9,6 +9,7 @@
     "ink-muted": "#717886",
     "ink-muted-aa": "#5e6674",
     "border-hairline": "#dddad0",
+    "border-inner": "#e6e3da",
     "border-strong": "#141b34",
     "accent-navy": "#141b34",
     "accent-slate": "#4f6b9b",
@@ -23,6 +24,7 @@
   "fonts": {
     "serif": "\"Newsreader\", \"Source Serif 4\", \"Noto Serif SC\", Georgia, \"Songti SC\", serif",
     "sans": "\"Inter\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"PingFang SC\", sans-serif",
+    "lining": "\"Times New Roman\", \"Liberation Serif\", \"IBM Plex Mono\", serif",
     "mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
   },
   "layout": {

@@ -89,3 +89,22 @@ test('committed preview fixtures re-generate byte for byte', () => {
   const script = path.join(__dirname, '..', 'scripts', 'generate_editorial_previews.js');
   assert.doesNotThrow(() => execFileSync(process.execPath, [script, '--check']));
 });
+
+test('KPI figures use lining glyphs and editorial frames use archival hairlines', () => {
+  const dna = generateDnaCardSvg({ author: 'reader', git: { commitCount: 77 }, code: { hasZeroDeps: true, medianFnLoc: 17, testRatio: 0.15 } });
+  const tax = generateTaxReceiptSvg(report);
+  const card = generateCardSvg({ user: 'reader', score: 96 });
+  const badge = generateBadgeSvg({ type: 'tax', taxUsd: 0 });
+  for (const svg of [dna, tax, card, badge]) {
+    audit(svg);
+    assert.match(svg, /font-variant-numeric:lining-nums tabular-nums/);
+    assert.match(svg, /font-feature-settings:"lnum" 1,"tnum" 1/);
+  }
+  for (const [svg, value] of [[dna, /77/], [dna, /0 \(STDLIB\)/], [tax, /\$153\.70\/YR/], [card, /96/]]) {
+    const figure = [...svg.matchAll(/<text\b([^>]*)>([^<]*)<\/text>/g)].find(([, , label]) => value.test(label));
+    assert.ok(figure && /Times New Roman.*Liberation Serif/.test(figure[1]), String(value));
+  }
+  assert.match(dna, /<rect x="0\.5" y="0\.5"[^>]*stroke="#dddad0"/);
+  assert.match(dna, /<rect x="5\.5" y="5\.5"[^>]*stroke="#e6e3da"/);
+  assert.match(tax, /<polygon [^>]*stroke="#dddad0"/);
+});

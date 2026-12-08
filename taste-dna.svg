@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="310" viewBox="0 0 540 310" role="img" aria-label="Developer Code DNA specimen for @demo" data-theme="almanac">
   <title>Developer Code DNA specimen for @demo</title>
-  <style>text{font-variant-numeric:tabular-nums}</style>
-  <rect x="0.5" y="0.5" width="539" height="309" fill="#faf9f5" stroke="#141b34"/>
-  <rect x="5.5" y="5.5" width="529" height="299" fill="none" stroke="#dddad0"/>
+  <style>text{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}</style>
+  <rect x="0.5" y="0.5" width="539" height="309" fill="#faf9f5" stroke="#dddad0"/>
+  <rect x="5.5" y="5.5" width="529" height="299" fill="none" stroke="#e6e3da"/>
   <text x="22" y="25" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#141b34" text-anchor="start">SPECIMEN 01 // CODE GENOME WRAPPED</text>
   <text x="518" y="25" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="end">GENOME:0xAC66EB</text>
   <line x1="22" y1="34" x2="518" y2="34" stroke="#141b34"/>
@@ -40,16 +40,16 @@
   <rect x="22" y="225" width="496" height="47" fill="#eef2f8" stroke="#dddad0"/>
   
   <text x="84" y="241" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">COMMITS</text>
-  <text x="84" y="261" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle">77</text>
+  <text x="84" y="261" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle">77</text>
   <line x1="146" y1="225" x2="146" y2="272" stroke="#dddad0"/>
   <text x="208" y="241" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">DEPS</text>
-  <text x="208" y="261" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle" textLength="115" lengthAdjust="spacingAndGlyphs">0 (STDLIB)</text>
+  <text x="208" y="261" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle" textLength="115" lengthAdjust="spacingAndGlyphs">0 (STDLIB)</text>
   <line x1="270" y1="225" x2="270" y2="272" stroke="#dddad0"/>
   <text x="332" y="241" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">FN LOC</text>
-  <text x="332" y="261" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle">17</text>
+  <text x="332" y="261" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle">17</text>
   <line x1="394" y1="225" x2="394" y2="272" stroke="#dddad0"/>
   <text x="456" y="241" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">TESTS</text>
-  <text x="456" y="261" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle">15%</text>
+  <text x="456" y="261" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="18" font-weight="500" fill="#141b34" text-anchor="middle">15%</text>
   <line x1="22" y1="282" x2="518" y2="282" stroke="#dddad0"/>
   <text x="22" y="296" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="start">npx taste-code dna --write</text>
 </svg>

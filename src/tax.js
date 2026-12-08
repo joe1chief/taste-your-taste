@@ -11,7 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { THEMES, computeHexSig } = require('./card');
-const { isEditorial, renderTax } = require('./editorial-svg');
+const { NUMERALS, isEditorial, renderTax } = require('./editorial-svg');
 const { palette } = require('./almanac-tokens');
 const { pruneDeterministic, calcStats } = require('./pruner');
 
@@ -315,6 +315,7 @@ function generateTaxReceiptSvg(report, options = {}) {
   </defs>
 
   <style>
+    text { ${NUMERALS} }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
   </style>
 

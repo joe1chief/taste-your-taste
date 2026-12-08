@@ -16,6 +16,13 @@
 
 [Browse the Gallery](https://joe1chief.github.io/taste-your-taste/) · [Install the CLI](https://www.npmjs.com/package/taste-code) · [Curated projects](#curated-open-source-projects)
 
+<details>
+<summary>Almanac cover and live counts</summary>
+
+![Taste Your Taste archival almanac and current catalog counts](assets/almanac/masthead.svg)
+
+</details>
+
 ## Quick start
 
 ```bash
