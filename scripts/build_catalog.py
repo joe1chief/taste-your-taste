@@ -125,7 +125,9 @@ def build_catalog(root, scan=None):
             raise ValueError(f"Duplicate repository identity: {name}")
         identities.add(name.lower())
         status = row["status"]
-        if status not in {"curated", "pending_review"}:
+        if status == "pending_review":  # Legacy Radar records are already public; no approval gate.
+            status = "discovered"
+        if status not in {"curated", "discovered"}:
             raise ValueError(f"Unsupported review status for {name}: {status}")
         curated = local_directory(root, row["dir"]) if row.get("dir") else None
         discovered = local_directory(root, f"discovered/{name.lower()}")
@@ -148,9 +150,9 @@ def build_catalog(root, scan=None):
             "stars": row.get("stars", 0),
             "language": row.get("language") or "General",
             "archetype": row.get("archetype") or "Unclassified",
-            "vibe": row.get("vibe") or row.get("description") or "Maintainer-curated agent instructions.",
+            "vibe": row.get("vibe") or row.get("description") or "Archived agent instructions.",
             "file": ", ".join(files) or "Agent skills",
-            "highlight": highlights[0] if highlights else "Explore the source instructions and their review status.",
+            "highlight": highlights[0] if highlights else "Explore the archived source instructions.",
             "highlights": highlights[:3],
             "evolution_count": len(history),
             "raw_files": raw_file_entries(primary_dir, root),
@@ -165,9 +167,9 @@ def build_catalog(root, scan=None):
     projects.sort(key=lambda p: p["repo"].lower())
     projects.sort(key=lambda p: p["updated_at"] or "", reverse=True)
     counts = {"total": len(projects)}
-    counts.update({status: sum(p["status"] == status for p in projects) for status in ("curated", "pending_review")})
+    counts.update({status: sum(p["status"] == status for p in projects) for status in ("curated", "discovered")})
     catalog = {
-        "schema_version": 1,
+        "schema_version": 2,
         "source_sha256": hashlib.sha256(raw).hexdigest(),
         "last_scan": scan,
         "latest_update": max((p["updated_at"] for p in projects if p["updated_at"]), default=None),
@@ -184,8 +186,8 @@ def render_readme(catalog):
     counts = catalog["counts"]
     lines = [
         "## Latest Radar Activity", "",
-        "Updated after each completed daily scan. Discoveries and rule changes are automated observations awaiting review; curated labels refer to project selection.", "",
-        f"**{counts['total']} tracked projects** | **{counts['curated']} curated** | **{counts['pending_review']} pending review**", "",
+        "Updated after each completed daily scan. Radar discoveries are added directly after source checks. Curated projects remain a separate, manually selected collection.", "",
+        f"**{counts['total']} tracked projects** | **{counts['curated']} curated** | **{counts['discovered']} automatically indexed**", "",
     ]
     if catalog["last_scan"]:
         scan = catalog["last_scan"]
@@ -196,15 +198,13 @@ def render_readme(catalog):
     if catalog["latest_update"]:
         lines.extend([f"Latest content activity: **{catalog['latest_update'].replace('T', ' ').replace('Z', ' UTC')}**.", ""])
     lines.extend([
-        "[Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Review discoveries](https://github.com/joe1chief/taste-your-taste/issues?q=is%3Aissue+is%3Aopen+label%3Ataste-discovery)", "",
-        "| Updated (UTC) | Project | Activity | Review status | Rules |",
+        "[Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Browse discovery archives](./discovered/)", "",
+        "| Updated (UTC) | Project | Activity | Collection | Rules |",
         "| :--- | :--- | :--- | :--- | :--- |",
     ])
     latest = [p for p in catalog["projects"] if p["updated_at"]][:10]
     for project in latest:
-        status = "Curated project" if project["status"] == "curated" else "Pending review"
-        if project["issue_url"] and project["status"] != "curated":
-            status = f"[{status}]({project['issue_url']})"
+        status = "Curated" if project["status"] == "curated" else "Radar discovery"
         rules = f"[Archive]({project['archive_url']})" if project["archive_url"] else f"[Source]({project['source_url']})"
         date = project["updated_at"].replace("T", " ").removesuffix("Z")
         lines.append(f"| {date} | [{project['repo']}]({project['source_url']}) | {project['latest_change']} | {status} | {rules} |")
@@ -262,7 +262,7 @@ def main():
     except (ValueError, KeyError, OSError) as exc:
         parser.exit(1, f"Catalog build failed: {exc}\n")
     counts = catalog["counts"]
-    print(f"Catalog verified: {counts['total']} projects, {counts['curated']} curated, {counts['pending_review']} pending review.")
+    print(f"Catalog verified: {counts['total']} projects, {counts['curated']} curated, {counts['discovered']} automatically indexed.")
 
 
 if __name__ == "__main__":

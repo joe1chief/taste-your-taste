@@ -3,11 +3,12 @@
   'use strict';
 
   const PAGE_SIZE = 24;
+  const collectionOf = status => status === 'pending_review' ? 'discovered' : status;
 
   function selectProjects(projects, { query = '', status = 'all', archetype = 'all', language = 'all', sort = 'latest' } = {}) {
     const search = query.trim().toLowerCase();
     const selected = projects.filter(item =>
-      (status === 'all' || item.status === status) &&
+      (status === 'all' || collectionOf(item.status) === collectionOf(status)) &&
       (archetype === 'all' || item.archetype === archetype) &&
       (language === 'all' || (item.language || '') === language) &&
       [item.repo, item.language || '', item.vibe || '', item.archetype || '', item.file || '']
@@ -471,7 +472,7 @@
       badges.classList.add('project-stamps');
       badges.append(element('span', curated
         ? 'curated-stamp'
-        : 'pending-stamp', curated ? 'Curated' : 'Pending review'));
+        : 'discovery-stamp', curated ? 'Curated' : 'Radar discovery'));
       badges.append(element('span', 'text-xs font-mono text-copy', `★ ${item.stars.toLocaleString('en-US')}`));
       if (item.evolution_count > 0) {
         badges.append(element('span', 'text-xs px-2 py-0.5 rounded-sm bg-stamp border border-navy text-navy font-mono', `${item.evolution_count} revisions`));
@@ -497,7 +498,7 @@
       }
       links.append(link(item.archive_url ? 'Archive' : 'Source', item.archive_url || item.source_url, 'hover:text-ink underline'));
       if (item.curated_url && item.curated_url !== item.archive_url) links.append(link('Curated dir', item.curated_url, 'hover:text-ink underline'));
-      if (item.issue_url && !curated) links.append(link('Issue', item.issue_url, 'hover:text-ink underline'));
+      if (item.issue_url && !curated) links.append(link('History', item.issue_url, 'hover:text-ink underline'));
       footer.append(links);
       card.append(footer);
       grid.append(card);
@@ -595,9 +596,10 @@
       const response = await fetch('./catalog.json', { cache: 'no-cache' });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       catalog = await response.json();
-      if (catalog.schema_version !== 1 || !Array.isArray(catalog.projects)) throw new Error('Unsupported catalog');
-      status.textContent = `${catalog.counts.total} projects • ${catalog.counts.curated} curated • ${catalog.counts.pending_review} pending review`;
-      for (const [id, count] of [['hero-count-total', catalog.counts.total], ['hero-count-curated', catalog.counts.curated], ['hero-count-pending', catalog.counts.pending_review]]) {
+      if (![1, 2].includes(catalog.schema_version) || !Array.isArray(catalog.projects)) throw new Error('Unsupported catalog');
+      const discovered = catalog.counts.discovered ?? catalog.counts.pending_review;
+      status.textContent = `${catalog.counts.total} projects • ${catalog.counts.curated} curated • ${discovered} Radar discoveries`;
+      for (const [id, count] of [['hero-count-total', catalog.counts.total], ['hero-count-curated', catalog.counts.curated], ['hero-count-discovered', discovered]]) {
         const metric = document.getElementById(id);
         if (metric) metric.textContent = Number(count).toLocaleString('en-US');
       }

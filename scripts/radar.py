@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Taste Radar - Autonomous LLM-powered discovery & curation of developer taste files
+Taste Radar - Autonomous LLM-powered discovery & archiving of developer taste files
 (CLAUDE.md, .agent, .cursorrules, AGENTS.md, copilot-instructions.md, SKILL.md)
 across GitHub Trending and high-star repos.
 
@@ -60,14 +60,6 @@ SEARCH_QUERIES = [
     "path:.agent/ rules",
     "filename:.cursorrules",
 ]
-
-
-def extract_issue_number(issue_url: Optional[str]) -> Optional[int]:
-    """Extract numeric GitHub issue number from a canonical issue URL."""
-    if not issue_url:
-        return None
-    match = re.search(r"/issues/(\d+)(?:$|[/?#])", str(issue_url))
-    return int(match.group(1)) if match else None
 
 
 class GitHubAPI:
@@ -176,27 +168,6 @@ class GitHubAPI:
             print(f"[Search Notice] Query '{query}': {e}", file=sys.stderr)
             return []
 
-    def create_issue(self, repo: str, title: str, body: str, labels: Optional[List[str]] = None) -> Optional[str]:
-        payload: Dict[str, Any] = {"title": title, "body": body}
-        if labels:
-            payload["labels"] = labels
-        try:
-            res = self.request(f"/repos/{repo}/issues", data=payload)
-            return res.get("html_url")
-        except Exception as e:
-            print(f"[Issue Error] Failed to create issue in {repo}: {e}", file=sys.stderr)
-            return None
-
-    def create_issue_comment(self, repo: str, issue_number: int, body: str) -> Optional[str]:
-        """Append an evolution comment onto an existing tracking issue instead of opening duplicates."""
-        try:
-            res = self.request(f"/repos/{repo}/issues/{issue_number}/comments", data={"body": body})
-            return res.get("html_url")
-        except Exception as e:
-            print(f"[Issue Comment Error] Failed commenting on #{issue_number} in {repo}: {e}", file=sys.stderr)
-            return None
-
-
 def fetch_trending_repos(since: str = "daily") -> List[str]:
     """Scrape GitHub trending page for trending repositories."""
     url = f"https://github.com/trending?since={since}"
@@ -300,7 +271,6 @@ class TasteRadar:
         dry_run: bool = False,
         save_tastes: bool = True,
         create_pr: bool = False,
-        evolution_issues_for_curated: bool = False,
     ):
         self.api = api
         self.target_repo = target_repo
@@ -309,7 +279,6 @@ class TasteRadar:
         self.dry_run = dry_run
         self.save_tastes = save_tastes
         self.create_pr = create_pr
-        self.evolution_issues_for_curated = evolution_issues_for_curated
         self.db: Dict[str, Any] = self._load_db()
         self.llm = LLMTasteClient()
 
@@ -438,7 +407,7 @@ class TasteRadar:
             write_archive(full_name, {fpath: new_content}, archive_meta)
 
         if evo_analysis.get("trivial"):
-            print(f"[Radar] ⏩ Skipping notification for {full_name}: whitespace/formatting-only change.")
+            print(f"[Radar] ⏩ Skipping evolution entry for {full_name}: whitespace/formatting-only change.")
             if not self.dry_run:
                 existing["file_shas"] = current_files
                 self._save_db()
@@ -447,54 +416,6 @@ class TasteRadar:
         summary = evo_analysis.get("evolution_summary", "Updated instructions.")
         vibe_shift = evo_analysis.get("vibe_shift", "Surgical rule refinement.")
         key_changes = evo_analysis.get("key_changes", [])
-        changes_md = "\n".join(f"- {c}" for c in key_changes) if key_changes else "- Rules modified."
-
-        is_curated = existing.get("status") == "curated"
-        existing_issue_no = extract_issue_number(existing.get("issue_url"))
-
-        # Notify on GitHub without issue spam:
-        # - Curated repos record evolution in catalog/README without opening new issues by default.
-        # - Pending repos with an existing tracking issue receive a timeline comment on that issue.
-        # - Only repos with no tracking issue fall back to creating one issue (and storing its URL).
-        if self.target_repo and not self.dry_run and (not is_curated or self.evolution_issues_for_curated):
-            evolution_report = f"""### ⚡ Taste Evolution Update (`{fpath}`)
-
-| Attribute | Details |
-| :--- | :--- |
-| **Repository** | [{full_name}](https://github.com/{full_name}) |
-| **File** | `{fpath}` |
-| **Old Blob SHA** | `{old_sha[:10] if old_sha else 'unknown'}` |
-| **New Blob SHA** | `{new_sha[:10] if new_sha else 'unknown'}` |
-| **Vibe Shift** | **{vibe_shift}** |
-
-#### 🧠 Evolution Analysis
-{summary}
-
-#### 🔄 Key Directives Changed
-{changes_md}
-
-> Archived snapshot updated in `{archive_dir.as_posix()}/{fpath}`.
-"""
-            if existing_issue_no:
-                comment_url = self.api.create_issue_comment(
-                    self.target_repo,
-                    existing_issue_no,
-                    evolution_report,
-                )
-                if comment_url:
-                    print(f"[Radar] 💬 Appended Evolution Comment on #{existing_issue_no}: {comment_url}")
-            else:
-                issue_title = f"[Taste Evolution] ⚡ {full_name} updated `{fpath}`"
-                issue_url = self.api.create_issue(
-                    self.target_repo,
-                    issue_title,
-                    evolution_report,
-                    labels=["taste-evolution", "prompt-iteration"],
-                )
-                if issue_url:
-                    existing["issue_url"] = issue_url
-                print(f"[Radar] ✅ Created Evolution Issue: {issue_url}")
-
         if not self.dry_run:
             existing["file_shas"] = current_files
             if "evolution_history" not in existing:
@@ -505,6 +426,7 @@ class TasteRadar:
                 "new_sha": new_sha,
                 "vibe_shift": vibe_shift,
                 "summary": summary,
+                "key_changes": key_changes,
                 "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             })
             self._save_db()
@@ -616,7 +538,7 @@ class TasteRadar:
         analysis: Dict[str, Any],
         stars: int,
     ) -> Optional[str]:
-        """Automatically create a git branch, commit curated taste, and open a Pull Request."""
+        """Automatically create a git branch, commit a discovery, and open a Pull Request."""
         target_dir = resolve_archive_dir(full_name)
         branch_name = f"taste-radar/{target_dir.relative_to('discovered').as_posix()}"
 
@@ -626,7 +548,7 @@ class TasteRadar:
             "language": lang,
             "archetype": analysis.get("archetype", "Pragmatic Systems"),
             "vibe": analysis.get("one_line_vibe", ""),
-            "curated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         }
         if (target_dir / "META.json").exists():
             meta = {**read_archive_metadata(target_dir, full_name), **meta}
@@ -635,14 +557,14 @@ class TasteRadar:
         try:
             subprocess.run(["git", "checkout", "-B", branch_name], check=True, capture_output=True)
             subprocess.run(["git", "add", str(target_dir)], check=True, capture_output=True)
-            commit_msg = f"feat(taste): curate developer taste from {full_name} (⭐️ {stars:,})"
+            commit_msg = f"feat(taste): archive developer taste from {full_name} (⭐️ {stars:,})"
             subprocess.run(["git", "commit", "-m", commit_msg], check=True, capture_output=True)
             push_res = subprocess.run(["git", "push", "-u", "origin", branch_name], capture_output=True, text=True, check=False)
             if push_res.returncode != 0:
                 print(f"[Radar] Git push note: {push_res.stderr.strip()}", file=sys.stderr)
 
             pr_title = f"[Taste Discovery] {full_name} (⭐️ {stars:,})"
-            pr_body = f"""### 🍷 Automated Taste Curation
+            pr_body = f"""### 🍷 Automated Taste Discovery
 
 Captured and structured developer taste from [{full_name}](https://github.com/{full_name}).
 
@@ -678,7 +600,7 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
             return None
 
     def process_candidate(self, candidate: Dict[str, Any]) -> bool:
-        """Fetch details, run LLM analysis, save content, and file a GitHub Issue."""
+        """Fetch details, run LLM analysis, archive content, and index the discovery."""
         full_name = candidate["repo"]
         files = candidate["files"]
         file_shas = candidate.get("file_shas", {})
@@ -745,68 +667,20 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
                 "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             })
 
-        highlights_md = "\n".join(f"- {h}" for h in highlights) if highlights else "- Standard operational instructions."
-
-        issue_url = None
         pr_url = None
-
-        if self.create_pr and self.target_repo and not self.dry_run:
+        if self.create_pr and self.target_repo and self.save_tastes and not self.dry_run:
             pr_url = self.create_pull_request(full_name, lang, file_contents, analysis, stars)
 
-        if self.target_repo and not self.dry_run:
-            issue_title = f"[Taste Radar] 🌟 {full_name} (⭐️ {stars:,}) - {primary_file}"
-            issue_body = f"""### 📡 New Developer Taste Discovered!
-
-A high-profile repository configuration has been captured and evaluated by **Taste Radar**.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Repository** | [{full_name}]({repo_url}) |
-| **Stars** | ⭐️ **{stars:,}** |
-| **Language** | `{lang}` |
-| **Discovery Source** | `{source.upper()}` |
-| **Detected Files** | {', '.join(f'`{f}`' for f in valid_files)} |
-| **Taste Archetype** | **{archetype}** |
-
-> **Vibe:** *{vibe}*
-
----
-
-### 🧠 Architectural Assessment
-{assessment}
-
-### ⚡ Taste Highlights
-{highlights_md}
-
----
-
-### 🔍 Taste Preview (`{primary_file}`)
-
-```markdown
-{snippet}
-```
-
----
-
-### 📋 Maintainer Review Checklist
-- [ ] Verify rule files in `{archive_dir.as_posix()}/`.
-- [ ] Promote standout projects into a curated top-level directory and `README.md` Hall of Fame!
-"""
-            issue_url = self.api.create_issue(
-                self.target_repo,
-                issue_title,
-                issue_body,
-                labels=["taste-discovery", "needs-review"],
-            )
-            print(f"[Radar] ✅ Created Issue: {issue_url}")
-        else:
-            print(f"[Radar] [Dry-Run] Would create issue for {full_name} (⭐️ {stars:,})")
+        if self.dry_run:
+            print(f"[Radar] [Dry-Run] Would index {full_name} (⭐️ {stars:,})")
             print(f"      Archetype: {archetype}")
             print(f"      Vibe: {vibe}")
             print(f"      Preview:\n{snippet[:200]}...\n")
 
         if not self.dry_run:
+            existing = self.db.get(full_name, {})
             self.db[full_name] = {
+                **existing,
                 "stars": stars,
                 "language": lang,
                 "description": desc,
@@ -816,9 +690,8 @@ A high-profile repository configuration has been captured and evaluated by **Tas
                 "archetype": archetype,
                 "vibe": vibe,
                 "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                "issue_url": issue_url,
                 "pr_url": pr_url,
-                "status": "pending_review",
+                "status": "curated" if existing.get("status") == "curated" else "discovered",
             }
             self._save_db()
         return True
@@ -859,20 +732,15 @@ def main():
     parser.add_argument("--token", help="GitHub Personal Access Token or GITHUB_TOKEN")
     parser.add_argument(
         "--repo",
-        help="Target repository where issues are opened (e.g. joe1chief/taste-your-taste)",
+        help="Target repository for optional draft PRs (e.g. joe1chief/taste-your-taste)",
         default=os.environ.get("GITHUB_REPOSITORY"),
     )
     parser.add_argument("--db", default="data/seen_repos.json", help="Path to database tracking seen repos")
     parser.add_argument("--min-stars", type=int, default=1000, help="Minimum stars for non-trending candidate repositories")
     parser.add_argument("--limit", type=int, default=5, help="Maximum number of items to process in one run")
-    parser.add_argument("--dry-run", action="store_true", help="Print candidates without modifying state or creating issues")
+    parser.add_argument("--dry-run", action="store_true", help="Print candidates without modifying state or opening PRs")
     parser.add_argument("--no-save", action="store_true", help="Do not save raw files into discovered/")
     parser.add_argument("--create-pr", action="store_true", help="Automatically create git branch and PR for discovered tastes")
-    parser.add_argument(
-        "--evolution-issues-for-curated",
-        action="store_true",
-        help="Also post GitHub evolution notifications for already curated repositories",
-    )
 
     args = parser.parse_args()
 
@@ -885,7 +753,6 @@ def main():
         dry_run=args.dry_run,
         save_tastes=not args.no_save,
         create_pr=args.create_pr,
-        evolution_issues_for_curated=args.evolution_issues_for_curated,
     )
     radar.run(max_new=args.limit)
 

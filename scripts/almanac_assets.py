@@ -16,7 +16,7 @@ def masthead(tokens, engraving, counts):
     # Use the same repo-owned vector plate in the gallery and the self-contained README SVG.
     drawing = engraving.split("</desc>", 1)[1].rsplit("</svg>", 1)[0]
     metrics = [(counts["total"], "TRACKED PROJECTS"), (counts["curated"], "CURATED"),
-               (counts["pending_review"], "PENDING REVIEW"), (11, "AGENT FORMATS")]
+               (counts["discovered"], "RADAR DISCOVERIES"), (11, "AGENT FORMATS")]
     ledger = "\n".join(
         f'<g transform="translate({366 + i * 142} 0)">'
         f'<path d="M0 183v73" stroke="{p["border-hairline"]}"/>'
@@ -26,7 +26,7 @@ def masthead(tokens, engraving, counts):
     )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
 <title id="title">Taste Your Taste</title>
-<desc id="desc">Code generation is cheap. Taste is rare. {counts["total"]:,} tracked projects, {counts["curated"]:,} curated, {counts["pending_review"]:,} pending review, 11 agent formats.</desc>
+<desc id="desc">Code generation is cheap. Taste is rare. {counts["total"]:,} tracked projects, {counts["curated"]:,} curated, {counts["discovered"]:,} Radar discoveries, 11 agent formats.</desc>
 <style>
   .meta {{ font:500 10px {f["mono"]}; letter-spacing:.07em; fill:{p["ink-secondary"]}; }}
   .figure {{ font:500 29px {f["serif"]}; font-variant-numeric:tabular-nums; fill:{p["accent-navy"]}; }}

@@ -17,14 +17,13 @@ on:
         default: '1000'
         type: string
       dry_run:
-        description: 'Run in dry-run mode (do not create issues or commit files)'
+        description: 'Run in dry-run mode (do not archive, index, commit, or publish)'
         required: false
         default: false
         type: boolean
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: taste-radar-${{ github.ref }}

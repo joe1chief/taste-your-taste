@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
 <title id="title">Taste Your Taste</title>
-<desc id="desc">Code generation is cheap. Taste is rare. 357 tracked projects, 26 curated, 331 pending review, 11 agent formats.</desc>
+<desc id="desc">Code generation is cheap. Taste is rare. 357 tracked projects, 26 curated, 331 Radar discoveries, 11 agent formats.</desc>
 <style>
   .meta { font:500 10px 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing:.07em; fill:#4b5563; }
   .figure { font:500 29px Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; font-variant-numeric:tabular-nums; fill:#141b34; }
@@ -34,6 +34,6 @@
 <rect x="366" y="183" width="568" height="73" fill="#eef2f8" stroke="#dddad0"/>
 <g transform="translate(366 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">357</text><text x="12" y="238" class="meta">TRACKED PROJECTS</text></g>
 <g transform="translate(508 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">26</text><text x="12" y="238" class="meta">CURATED</text></g>
-<g transform="translate(650 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">331</text><text x="12" y="238" class="meta">PENDING REVIEW</text></g>
+<g transform="translate(650 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">331</text><text x="12" y="238" class="meta">RADAR DISCOVERIES</text></g>
 <g transform="translate(792 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">11</text><text x="12" y="238" class="meta">AGENT FORMATS</text></g>
 </svg>

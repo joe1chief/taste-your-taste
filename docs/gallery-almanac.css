@@ -57,9 +57,9 @@ body [class~="rounded-sm"].opacity-0 { visibility: hidden; }
 .project-title { color: var(--accent-navy); font: 600 1.42rem/1.1 var(--font-serif); }
 .project-title:hover { text-decoration: underline; text-underline-offset: .14em; }
 .project-stamps { justify-content: space-between; }
-.curated-stamp, .pending-stamp { border: 1px solid var(--border-hairline); border-radius: 1px; padding: .25rem .4rem; font: 500 .68rem/1.1 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
+.curated-stamp, .discovery-stamp { border: 1px solid var(--border-hairline); border-radius: 1px; padding: .25rem .4rem; font: 500 .68rem/1.1 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
 .curated-stamp { background: var(--status-curated-bg); color: var(--status-curated-ink); border-color: var(--status-curated-bg); }
-.pending-stamp { background: var(--status-pending-bg); color: var(--status-pending-ink); }
+.discovery-stamp { background: var(--status-pending-bg); color: var(--status-pending-ink); }
 #catalog-status, #scan-status, #content-status { font-family: var(--font-mono); }
 #repo-grid article { min-width: 0; }
 #repo-grid article:hover { border-color: var(--accent-slate); }

@@ -36,7 +36,7 @@ class AlmanacAssetTests(unittest.TestCase):
             generate(root, check=True)
             picture = output.read_text(encoding="utf-8")
             ET.fromstring(picture)
-            assert "2 tracked projects, 1 curated, 1 pending review" in picture
+            assert "2 tracked projects, 1 curated, 1 Radar discoveries" in picture
             assert masthead in (root / "README.md").read_text(encoding="utf-8")
             assert gallery.read_text(encoding="utf-8") == "Hand-maintained Gallery"
 
