@@ -1,12 +1,11 @@
-<h1 align="center">Taste Your Taste</h1>
-
-<p align="center">An archive of coding-agent rules and engineering practice.</p>
-
+<!-- TASTE:COVER:START -->
 <p align="center">
-  <a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">
-    <img src="docs/assets/taste-engraving.svg" alt="Planche VI: engraved laboratory apparatus and numbered component diagrams from Lavoisier’s 1789 chemistry treatise" width="520">
-  </a>
+  <picture>
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e6f42c537a4d1906">
+    <img src="assets/almanac/masthead.svg?v=cb9a71ba6a6b925d" alt="Taste Your Taste: 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="960">
+  </picture>
 </p>
+<!-- TASTE:COVER:END -->
 
 <p align="center">
   <strong>Plate 01.</strong> <a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104"><em>Traité élémentaire de chimie</em>, Planche VI (1789)</a>.<br>
@@ -16,12 +15,7 @@
 
 [Browse the Gallery](https://joe1chief.github.io/taste-your-taste/) · [Install the CLI](https://www.npmjs.com/package/taste-code) · [Curated projects](#curated-open-source-projects)
 
-<details>
-<summary>Almanac cover and live counts</summary>
-
-![Taste Your Taste archival almanac and current catalog counts](assets/almanac/masthead.svg)
-
-</details>
+The cover shares the Gallery catalog and is rebuilt after Radar updates.
 
 ## Quick start
 

@@ -10,9 +10,9 @@ import re
 from urllib.parse import quote
 
 if __package__:
-    from .almanac_assets import render_assets
+    from .almanac_assets import refresh_readme_cover, render_assets
 else:
-    from almanac_assets import render_assets
+    from almanac_assets import refresh_readme_cover, render_assets
 
 
 REPOSITORY = "joe1chief/taste-your-taste"
@@ -233,11 +233,14 @@ def generate(root, check=False, record_scan=False, run_url=None):
         if not re.fullmatch(re.escape(GITHUB) + r"/actions/runs/[0-9]+", scan["run_url"]):
             raise ValueError("Scan evidence must link to a workflow run in this repository")
     catalog = build_catalog(root, scan)
+    assets = render_assets(root, catalog)
+    readme_path = root / "README.md"
+    readme = update_readme(readme_path.read_text(encoding="utf-8"), catalog)
     outputs = {
         root / "docs/catalog.json": json.dumps(catalog, indent=2, ensure_ascii=True) + "\n",
-        root / "README.md": update_readme((root / "README.md").read_text(encoding="utf-8"), catalog),
+        readme_path: refresh_readme_cover(readme, catalog, assets, root),
+        **assets,
     }
-    outputs.update(render_assets(root, catalog["counts"]))
     if record_scan:
         outputs[state_path] = json.dumps(scan, indent=2) + "\n"
     stale = [path for path, content in outputs.items() if not path.exists() or path.read_text(encoding="utf-8") != content]
