@@ -59,7 +59,7 @@ def refresh_readme_cover(text, catalog, assets, root):
 <p align="center">
   <picture>
     <source media="(max-width: 680px)" srcset="{versioned(MOBILE_COVER)}">
-    <img src="{versioned(DESKTOP_COVER)}" alt="{alt}" width="960">
+    <img src="{versioned(DESKTOP_COVER)}" alt="{alt}" width="820">
   </picture>
 </p>
 ''' + COVER_END + after
@@ -125,7 +125,7 @@ def masthead(tokens, engraving, metrics, *, compact=False):
 <svg x="{px}" y="{py}" width="{pw}" height="{ph}" viewBox="0 0 310 226" aria-hidden="true">{drawing}</svg>
 {caption}
 {content}
-<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" fill="{p["bg-plate"]}" stroke="{p["border-hairline"]}"/>
+<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" fill="{p["bg-surface"]}" stroke="{p["border-hairline"]}"/>
 <path d="{divisions}" fill="none" stroke="{p["border-grid"]}"/>
 {ledger}
 </svg>
