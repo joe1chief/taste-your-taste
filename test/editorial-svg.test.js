@@ -1,0 +1,82 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
+const { generateBadgeSvg, generateCardSvg } = require('../src/card');
+const { generateDnaCardSvg } = require('../src/dna');
+const { generateTaxReceiptSvg } = require('../src/tax');
+const { palette } = require('../src/almanac-tokens');
+
+const report = {
+  targetName: 'CLAUDE.md',
+  model: { id: 'opus' },
+  turnsPerDay: 150,
+  stepsPerTurn: 3,
+  annualInjections: 164250,
+  totalWastedTokens: 62,
+  originalTokens: 168,
+  wastePercent: 36.9,
+  totalAnnualUsd: 153.7,
+  icedAmericanos: 31,
+  items: [{ label: 'APOLOGY & MANNERS TAX', hint: '<example>', count: 2, wastedTokens: 13, annualUsd: 34 }],
+};
+
+function audit(svg) {
+  assert.match(svg, /^<svg /);
+  assert.match(svg, /data-theme="almanac"/);
+  assert.match(svg, /<title>/);
+  assert.ok(svg.includes(palette['accent-navy']));
+  assert.doesNotMatch(svg, /feDropShadow|feGaussianBlur|linearGradient|radialGradient/);
+  assert.doesNotMatch(svg, /fill="undefined"|NaN/);
+}
+
+test('default and explicit almanac renderers are deterministic and use shared tokens', () => {
+  const cases = [
+    [(theme) => generateDnaCardSvg({ author: 'test & <example>' }, { theme }), /COMMIT[S]|GENOME/],
+    [(theme) => generateTaxReceiptSvg(report, { theme }), /\$153\.70\/YR/],
+    [(theme) => generateCardSvg({ user: 'test & <example>', score: 96, theme }), /TASTE DOSSIER/],
+    [(theme) => generateBadgeSvg({ type: 'archetype', archetype: 'Test & <example>', theme }), /ARCHETYPE/],
+  ];
+  for (const [render, expected] of cases) {
+    const svg = render();
+    audit(svg);
+    assert.match(svg, expected);
+    assert.equal(svg, render('almanac'));
+    assert.equal(svg, render('editorial'));
+    assert.notEqual(svg, render('cyber'));
+    assert.doesNotMatch(render('cyber'), /data-theme="almanac"/);
+    assert.match(svg, /&amp;/);
+    assert.match(svg, /&lt;example&gt;/);
+  }
+});
+
+test('slop tax zero-item and tax-free rendering retains the exempt message', () => {
+  const svg = generateTaxReceiptSvg({
+    ...report, totalAnnualUsd: 0, totalWastedTokens: 0, icedAmericanos: 0, taxFree: true, items: [],
+  });
+  audit(svg);
+  assert.match(svg, /CERTIFIED TAX-EXEMPT/);
+  assert.match(svg, /\$0\.00\/YR/);
+  assert.ok(!svg.includes(palette['accent-rubric']));
+});
+
+test('serverless endpoints default to almanac and keep explicit legacy themes', () => {
+  for (const route of ['dna', 'tax', 'card', 'badge']) {
+    const handler = require(`../api/${route}`);
+    for (const [query, isDefault] of [['', true], ['?theme=cyber', false]]) {
+      const headers = new Map();
+      let body;
+      const response = { setHeader: (key, value) => headers.set(key, value), end: (svg) => { body = svg; } };
+      handler({ url: `/api/${route}${query}` }, response);
+      assert.equal(response.statusCode, 200);
+      assert.equal(headers.get('Content-Type'), 'image/svg+xml');
+      if (isDefault) audit(body);
+      else assert.doesNotMatch(body, /data-theme="almanac"/);
+    }
+  }
+});
+
+test('committed preview fixtures re-generate byte for byte', () => {
+  const script = path.join(__dirname, '..', 'scripts', 'generate_editorial_previews.js');
+  assert.doesNotThrow(() => execFileSync(process.execPath, [script, '--check']));
+});

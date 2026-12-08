@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">Taste Your Taste</title>
+<desc id="desc">Code generation is cheap. Taste is rare. 357 tracked projects, 26 curated, 331 Radar discoveries, 11 agent formats.</desc>
+<style>
+  .meta { font:500 10px 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing:.07em; fill:#4b5563; }
+  .figure { font:500 29px Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; font-variant-numeric:tabular-nums; fill:#141b34; }
+  .name { font:500 66px Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; fill:#14171f; }
+  .deck { font:italic 22px Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; fill:#14171f; }
+</style>
+<rect x=".5" y=".5" width="959" height="299" fill="#faf9f5" stroke="#141b34"/>
+<path d="M10 10h940v280H10zM346 22v256" fill="none" stroke="#dddad0"/>
+<svg x="25" y="28" width="302" height="220" viewBox="0 0 310 226" aria-hidden="true">
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4"><path d="M-1 1L1-1M0 4L4 0M3 5L5 3" stroke="#4f6b9b" stroke-width=".54"/></pattern></defs>
+<rect width="310" height="226" fill="#eef2f8"/>
+<g fill="none" stroke="#4f6b9b" stroke-width=".65" opacity=".68">
+<path d="M16 12h278v202H16zM22 18h266v190H22zM155 23v180M32 114h246"/>
+<circle cx="155" cy="111" r="68"/><circle cx="155" cy="111" r="58" stroke-dasharray="2 5"/>
+<path d="M124 41h62m-62 140h62M99 52l112 118M211 52L99 170"/>
+<path d="M28 35h20m-10-10v20m224-10h20m-10-10v20M28 191h20m-10-10v20m224-10h20m-10-10v20"/>
+</g>
+<g fill="none" stroke="#141b34" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+<path d="M155 52c-10 17-34 30-73 36m73-36c10 17 34 30 73 36M82 88l-23 54m23-54 23 54m123-54-23 54m23-54 23 54"/>
+<path fill="url(#hatch)" d="M52 142h60c-3 12-15 18-30 18s-27-6-30-18Zm146 0h60c-3 12-15 18-30 18s-27-6-30-18Z"/>
+<path d="M62 148h40m106 0h40M155 40v142m-5-120v112m10-112v112"/>
+<circle cx="155" cy="53" r="9" fill="#eef2f8"/><circle cx="155" cy="53" r="4"/>
+<path fill="url(#hatch)" d="M137 177h36l6 9h-48zm-13 9h62l7 8h-76z"/>
+<path d="M45 195h220M58 200h194"/>
+</g>
+</svg>
+<text x="25" y="266" class="meta">PLATE 01 / THE BALANCE OF TASTE</text>
+<text x="366" y="57" class="meta">AUTONOMOUS TASTE ALMANAC · DAILY RADAR</text>
+<text x="365" y="126" class="name">Taste Your Taste</text>
+<text x="368" y="158" class="deck">Code generation is cheap. Taste is rare.</text>
+<rect x="366" y="183" width="568" height="73" fill="#eef2f8" stroke="#dddad0"/>
+<g transform="translate(366 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">357</text><text x="12" y="238" class="meta">TRACKED PROJECTS</text></g>
+<g transform="translate(508 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">26</text><text x="12" y="238" class="meta">CURATED</text></g>
+<g transform="translate(650 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">331</text><text x="12" y="238" class="meta">RADAR DISCOVERIES</text></g>
+<g transform="translate(792 0)"><path d="M0 183v73" stroke="#dddad0"/><text x="12" y="218" class="figure">11</text><text x="12" y="238" class="meta">AGENT FORMATS</text></g>
+</svg>

@@ -33,20 +33,22 @@ class CatalogTests(unittest.TestCase):
     def save_data(self):
         (self.root / "data/seen_repos.json").write_text(json.dumps(self.data))
 
-    def test_all_projects_visible_without_promoting_pending_review(self):
+    def test_legacy_pending_records_are_indexed_without_promoting_to_curated(self):
         original = (self.root / "data/seen_repos.json").read_bytes()
         catalog = generate(self.root)
-        self.assertEqual(catalog["counts"], {"total": 2, "curated": 1, "pending_review": 1})
+        self.assertEqual(catalog["counts"], {"total": 2, "curated": 1, "discovered": 1})
         self.assertEqual(catalog["projects"][0]["repo"], "alice/new")
         self.assertEqual(catalog["projects"][0]["updated_at"], "2026-10-09T02:00:00Z")
-        self.assertEqual(catalog["projects"][0]["status"], "pending_review")
+        self.assertEqual(catalog["projects"][0]["status"], "discovered")
         self.assertEqual(catalog["projects"][0]["archive_url"], f"{GITHUB}/tree/main/discovered/alice/new")
         self.assertEqual((self.root / "data/seen_repos.json").read_bytes(), original)
         self.assertEqual((self.root / "chosen/AGENTS.md").read_text(), "Reviewed rules\n")
         readme = (self.root / "README.md").read_text()
         self.assertTrue(readme.startswith("Manual introduction\n"))
         self.assertTrue(readme.endswith("Manual Hall of Fame\n"))
-        self.assertIn("Pending review", readme)
+        self.assertIn("Radar discovery", readme)
+        self.assertNotIn("Pending review", readme)
+        self.assertEqual(catalog["projects"][0]["issue_url"], f"{GITHUB}/issues/12")
         self.assertNotIn("<img", readme)
         self.assertEqual(json.loads((self.root / "docs/catalog.json").read_text()), catalog)
 

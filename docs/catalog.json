@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "source_sha256": "58062854acd3811e139dc9f61860a0b1a41f5d77a8fd4cdb84009d2796856236",
+  "schema_version": 2,
+  "source_sha256": "e69c87b23456606e5875809ce6be7f2315235fb7f376c3ccb4917210b55802a0",
   "last_scan": {
     "completed_at": "2026-12-07T10:43:44Z",
     "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/47802802856"
@@ -9,12 +9,12 @@
   "counts": {
     "total": 357,
     "curated": 26,
-    "pending_review": 331
+    "discovered": 331
   },
   "projects": [
     {
       "repo": "ueberdosis/tiptap",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 39240,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -54,7 +54,7 @@
     },
     {
       "repo": "lidge-jun/opencodex",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 18900,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -84,7 +84,7 @@
     },
     {
       "repo": "l0ng-ai/openidea",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 13261,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -119,7 +119,7 @@
     },
     {
       "repo": "RinDig/icm-architect",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7828,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -149,7 +149,7 @@
     },
     {
       "repo": "jesdga95/basalt",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3720,
       "language": "C++",
       "archetype": "Engineering Craft",
@@ -179,7 +179,7 @@
     },
     {
       "repo": "career-ops-hq/career-ops",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 82870,
       "language": "JavaScript",
       "archetype": "Defensive Architect",
@@ -214,7 +214,7 @@
     },
     {
       "repo": "appwrite/appwrite",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 58361,
       "language": "TypeScript",
       "archetype": "Hacker Velocity",
@@ -244,7 +244,7 @@
     },
     {
       "repo": "BitterSecurity/Decepticon",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7388,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -279,7 +279,7 @@
     },
     {
       "repo": "metasequoiaime/msime",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1580,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -314,7 +314,7 @@
     },
     {
       "repo": "Agents365-ai/video-podcast-maker",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1746,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -344,7 +344,7 @@
     },
     {
       "repo": "Vonng/ddia",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 24022,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -374,7 +374,7 @@
     },
     {
       "repo": "ArnasDon/wacrm",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3372,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -404,7 +404,7 @@
     },
     {
       "repo": "jundot/omlx",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 24579,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -434,7 +434,7 @@
     },
     {
       "repo": "okou-ai/okou",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1162,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -469,7 +469,7 @@
     },
     {
       "repo": "paperclipai/paperclip",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 110622,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -499,7 +499,7 @@
     },
     {
       "repo": "stablyai/orca",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 88175,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -529,7 +529,7 @@
     },
     {
       "repo": "ggml-org/llama.cpp",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 131761,
       "language": "C++",
       "archetype": "Anti-Slop Minimalist",
@@ -564,7 +564,7 @@
     },
     {
       "repo": "Niko1221/Strata",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 44664,
       "language": "C++",
       "archetype": "Hacker Velocity",
@@ -594,7 +594,7 @@
     },
     {
       "repo": "dundee/gdu",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 6246,
       "language": "Go",
       "archetype": "Pragmatic Systems",
@@ -624,7 +624,7 @@
     },
     {
       "repo": "Agenta-AI/agenta",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4963,
       "language": "TypeScript",
       "archetype": "Hacker Velocity",
@@ -659,7 +659,7 @@
     },
     {
       "repo": "Infisical/infisical",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 31552,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -694,7 +694,7 @@
     },
     {
       "repo": "ravindu644/Droidspaces-OSS",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3234,
       "language": "Kotlin",
       "archetype": "Defensive Architect",
@@ -729,7 +729,7 @@
     },
     {
       "repo": "tangency-labs/solidcraft",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 16056,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -764,7 +764,7 @@
     },
     {
       "repo": "pingdotgg/t3code",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 24826,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -794,7 +794,7 @@
     },
     {
       "repo": "Tencent/LoopForge",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1046,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -824,7 +824,7 @@
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 56506,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -854,7 +854,7 @@
     },
     {
       "repo": "PaloAltoNetworks/docusaurus-openapi-docs",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1109,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -884,7 +884,7 @@
     },
     {
       "repo": "yanyiwu/nodejieba",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3233,
       "language": "JavaScript",
       "archetype": "Pragmatic Systems",
@@ -914,7 +914,7 @@
     },
     {
       "repo": "walkccc/CLRS",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5133,
       "language": "Markdown",
       "archetype": "Defensive Architect",
@@ -944,7 +944,7 @@
     },
     {
       "repo": "anomalyco/opencode-rune",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1686,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -974,7 +974,7 @@
     },
     {
       "repo": "earendil-works/pi",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 111438,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1004,7 +1004,7 @@
     },
     {
       "repo": "pbakaus/impeccable",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 73877,
       "language": "JavaScript",
       "archetype": "Anti-Slop Minimalist",
@@ -1039,7 +1039,7 @@
     },
     {
       "repo": "BerriAI/litellm",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 60808,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -1069,7 +1069,7 @@
     },
     {
       "repo": "makecindy/cindy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4272,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1099,7 +1099,7 @@
     },
     {
       "repo": "NousResearch/hermes-agent",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 252918,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -1138,21 +1138,21 @@
       "stars": 390800,
       "language": "Rust / C",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 11,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "openclaw/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/openclaw/AGENTS.md"
+          "path": "curated/openclaw/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/openclaw/openclaw",
       "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/openclaw",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": "2026-12-04T02:40:38Z",
@@ -1160,7 +1160,7 @@
     },
     {
       "repo": "heygen-com/hyperframes",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 54916,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -1195,7 +1195,7 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 12725,
       "language": "C++",
       "archetype": "Defensive Architect",
@@ -1225,7 +1225,7 @@
     },
     {
       "repo": "HackTricks-wiki/hacktricks",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 12883,
       "language": "JavaScript",
       "archetype": "Defensive Architect",
@@ -1255,7 +1255,7 @@
     },
     {
       "repo": "usestrix/strix",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 78749,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -1285,7 +1285,7 @@
     },
     {
       "repo": "elie222/rakazo",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10825,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -1315,7 +1315,7 @@
     },
     {
       "repo": "doop-design/doop",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2485,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -1345,7 +1345,7 @@
     },
     {
       "repo": "GoogleCloudPlatform/scion",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2155,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -1385,7 +1385,7 @@
     },
     {
       "repo": "anomalyco/opencode",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 215674,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -1415,7 +1415,7 @@
     },
     {
       "repo": "morluto/rea",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10787,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1445,7 +1445,7 @@
     },
     {
       "repo": "NVIDIA-NeMo/Megatron-Bridge",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1013,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -1480,7 +1480,7 @@
     },
     {
       "repo": "super-productivity/super-productivity",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 24257,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1515,7 +1515,7 @@
     },
     {
       "repo": "can1357/oh-my-pi",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 40291,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -1545,7 +1545,7 @@
     },
     {
       "repo": "MetrolistGroup/Metrolist",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 15515,
       "language": "Kotlin",
       "archetype": "Defensive Architect",
@@ -1580,7 +1580,7 @@
     },
     {
       "repo": "apache/datafusion",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 9714,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -1615,7 +1615,7 @@
     },
     {
       "repo": "mvanhorn/last30days-skill",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 68462,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -1645,7 +1645,7 @@
     },
     {
       "repo": "MariaDB/server",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 8674,
       "language": "C++",
       "archetype": "Defensive Architect",
@@ -1675,7 +1675,7 @@
     },
     {
       "repo": "langfuse/langfuse",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 38004,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -1710,7 +1710,7 @@
     },
     {
       "repo": "microsoft/playwright-java",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1574,
       "language": "Java",
       "archetype": "Defensive Architect",
@@ -1740,7 +1740,7 @@
     },
     {
       "repo": "simplexai-labs/linger",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5502,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1775,7 +1775,7 @@
     },
     {
       "repo": "twentyhq/twenty",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 59367,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1810,7 +1810,7 @@
     },
     {
       "repo": "1lck/Lithe-IDEA",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2756,
       "language": "Go",
       "archetype": "Pragmatic Systems",
@@ -1845,7 +1845,7 @@
     },
     {
       "repo": "LodyAI/Lody",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1879,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1890,7 +1890,7 @@
     },
     {
       "repo": "Parcha-ai/agentrun",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1279,
       "language": "JavaScript",
       "archetype": "Defensive Architect",
@@ -1920,7 +1920,7 @@
     },
     {
       "repo": "moeru-ai/airi",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 51880,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -1955,7 +1955,7 @@
     },
     {
       "repo": "getpaseo/paseo",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 26190,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -1990,7 +1990,7 @@
     },
     {
       "repo": "NVIDIA/auto-ontology",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5982,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -2025,7 +2025,7 @@
     },
     {
       "repo": "LUC4N3X/Levyra-deepsound",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1146,
       "language": "Kotlin",
       "archetype": "Defensive Architect",
@@ -2060,7 +2060,7 @@
     },
     {
       "repo": "mdiri-ai/SoduWork",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 8877,
       "language": "JavaScript",
       "archetype": "Pragmatic Systems",
@@ -2090,7 +2090,7 @@
     },
     {
       "repo": "Ebony-Vinyl/dsh-our-free-model",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 89508,
       "language": "JavaScript",
       "archetype": "Pragmatic Systems",
@@ -2120,7 +2120,7 @@
     },
     {
       "repo": "nyakang/nyaterm",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2687,
       "language": "Rust",
       "archetype": "Anti-Slop Minimalist",
@@ -2155,7 +2155,7 @@
     },
     {
       "repo": "make-all/tuya-local",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3781,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -2185,7 +2185,7 @@
     },
     {
       "repo": "misakano7545/workbuddy2api-panel",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1543,
       "language": "Go",
       "archetype": "Pragmatic Systems",
@@ -2215,7 +2215,7 @@
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 48212,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -2245,7 +2245,7 @@
     },
     {
       "repo": "nightly-labs/openbot",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1696,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -2275,7 +2275,7 @@
     },
     {
       "repo": "rails/rails",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 58853,
       "language": "Ruby",
       "archetype": "Engineering Craft",
@@ -2305,7 +2305,7 @@
     },
     {
       "repo": "Droid-Deck/DroidDeck",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 22242,
       "language": "Kotlin",
       "archetype": "Defensive Architect",
@@ -2335,7 +2335,7 @@
     },
     {
       "repo": "tw93/Mole",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 76389,
       "language": "Shell",
       "archetype": "Defensive Architect",
@@ -2365,7 +2365,7 @@
     },
     {
       "repo": "apify/mcpc",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1119,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -2395,7 +2395,7 @@
     },
     {
       "repo": "Effect-TS/effect",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 16625,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -2425,7 +2425,7 @@
     },
     {
       "repo": "n8n-io/n8n",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 211318,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -2455,7 +2455,7 @@
     },
     {
       "repo": "ytsaurus/ytsaurus",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2327,
       "language": "C++",
       "archetype": "Pragmatic Systems",
@@ -2485,7 +2485,7 @@
     },
     {
       "repo": "BotHarness/DeepSeekBot",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1062,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -2520,7 +2520,7 @@
     },
     {
       "repo": "snyk/cli",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5719,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -2555,7 +2555,7 @@
     },
     {
       "repo": "lexifina/global-law",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2305,
       "language": "HTML",
       "archetype": "Defensive Architect",
@@ -2585,7 +2585,7 @@
     },
     {
       "repo": "nexu-io/openmotion",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 9974,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -2620,7 +2620,7 @@
     },
     {
       "repo": "firebase/FirebaseUI-Android",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4815,
       "language": "Kotlin",
       "archetype": "Pragmatic Systems",
@@ -2648,7 +2648,7 @@
     },
     {
       "repo": "JetBrains/kotlin",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 53694,
       "language": "Kotlin",
       "archetype": "Engineering Craft",
@@ -2678,7 +2678,7 @@
     },
     {
       "repo": "spree/spree",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 15848,
       "language": "Ruby",
       "archetype": "Engineering Craft",
@@ -2708,7 +2708,7 @@
     },
     {
       "repo": "woocommerce/woocommerce",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10610,
       "language": "PHP",
       "archetype": "Defensive Architect",
@@ -2738,7 +2738,7 @@
     },
     {
       "repo": "WhiteTowerAI/ohmygame",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3593,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -2768,7 +2768,7 @@
     },
     {
       "repo": "beenuar/AiSOC",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 6467,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -2798,7 +2798,7 @@
     },
     {
       "repo": "anomalyco/rune",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 6426,
       "language": "Rust",
       "archetype": "Hacker Velocity",
@@ -2828,7 +2828,7 @@
     },
     {
       "repo": "skyhook-io/radar",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4221,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -2858,7 +2858,7 @@
     },
     {
       "repo": "longbridge/nsh",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3357,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -2888,7 +2888,7 @@
     },
     {
       "repo": "duckduckgo/Android",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4919,
       "language": "Kotlin",
       "archetype": "Defensive Architect",
@@ -2918,7 +2918,7 @@
     },
     {
       "repo": "storytold/craft-anything",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 42524,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -2948,7 +2948,7 @@
     },
     {
       "repo": "redis/go-redis",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 22290,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -2983,7 +2983,7 @@
     },
     {
       "repo": "R0Y00/Xbox2Windows",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1063,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -3013,7 +3013,7 @@
     },
     {
       "repo": "Comfy-Org/ComfyUI_frontend",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2081,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -3043,7 +3043,7 @@
     },
     {
       "repo": "zhouxiaoka/autoclip",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 12428,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -3078,7 +3078,7 @@
     },
     {
       "repo": "Nano-Collective/nanocoder",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2583,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -3113,7 +3113,7 @@
     },
     {
       "repo": "multica-ai/multica",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 57425,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -3143,7 +3143,7 @@
     },
     {
       "repo": "NVIDIA/cuda-rust",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4083,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -3178,7 +3178,7 @@
     },
     {
       "repo": "Homebrew/homebrew-cask",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 22317,
       "language": "Ruby",
       "archetype": "Hacker Velocity",
@@ -3208,7 +3208,7 @@
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 29861,
       "language": "Dart",
       "archetype": "Hacker Velocity",
@@ -3243,7 +3243,7 @@
     },
     {
       "repo": "marketcalls/openalgo",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3031,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -3273,7 +3273,7 @@
     },
     {
       "repo": "loopx-project/loopx",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 6740,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -3303,7 +3303,7 @@
     },
     {
       "repo": "JosssphZhou/poki",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1775,
       "language": "Swift",
       "archetype": "Engineering Craft",
@@ -3333,7 +3333,7 @@
     },
     {
       "repo": "meta/astryx",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 14825,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -3368,7 +3368,7 @@
     },
     {
       "repo": "backnotprop/plannotator",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10590,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -3403,7 +3403,7 @@
     },
     {
       "repo": "anomalyco/hex",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3676,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -3433,7 +3433,7 @@
     },
     {
       "repo": "garrytan/gstack",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 135243,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -3473,7 +3473,7 @@
     },
     {
       "repo": "apache/superset",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 75601,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -3508,7 +3508,7 @@
     },
     {
       "repo": "keploy/keploy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 19923,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -3538,7 +3538,7 @@
     },
     {
       "repo": "HD838A/remote-mic-app",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3073,
       "language": "Swift",
       "archetype": "Defensive Architect",
@@ -3568,7 +3568,7 @@
     },
     {
       "repo": "azuyalabs/yasumi",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1105,
       "language": "PHP",
       "archetype": "Defensive Architect",
@@ -3598,7 +3598,7 @@
     },
     {
       "repo": "milind-soni/OpenMausBot",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7748,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -3628,7 +3628,7 @@
     },
     {
       "repo": "ZhuLinsen/daily_stock_analysis",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 69348,
       "language": "Python",
       "archetype": "Hacker Velocity",
@@ -3668,7 +3668,7 @@
     },
     {
       "repo": "Comfy-Org/ComfyUI",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 138914,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -3698,7 +3698,7 @@
     },
     {
       "repo": "boykopovar/AnyPS5",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 44733,
       "language": "C++",
       "archetype": "Engineering Craft",
@@ -3728,7 +3728,7 @@
     },
     {
       "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 13224,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -3763,7 +3763,7 @@
     },
     {
       "repo": "Tracer-Cloud/opensre",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 13310,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -3793,7 +3793,7 @@
     },
     {
       "repo": "mjmirza/app-store-compliance",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2261,
       "language": "Shell",
       "archetype": "Defensive Architect",
@@ -3823,7 +3823,7 @@
     },
     {
       "repo": "cathrynlavery/diagram-design",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 68912,
       "language": "HTML",
       "archetype": "Pragmatic Systems",
@@ -3853,7 +3853,7 @@
     },
     {
       "repo": "firecrawl/firecrawl",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 204641,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -3888,7 +3888,7 @@
     },
     {
       "repo": "spotify-web-api-java/spotify-web-api-java",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1076,
       "language": "HTML",
       "archetype": "Engineering Craft",
@@ -3918,7 +3918,7 @@
     },
     {
       "repo": "solidjs/solid",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 36723,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -3948,7 +3948,7 @@
     },
     {
       "repo": "astral-sh/uv",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 92360,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -3978,7 +3978,7 @@
     },
     {
       "repo": "koala73/worldmonitor",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 88580,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -4008,7 +4008,7 @@
     },
     {
       "repo": "microsoft/vscode",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 195091,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -4038,7 +4038,7 @@
     },
     {
       "repo": "darlinghq/darling",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 13712,
       "language": "Objective-C",
       "archetype": "Defensive Architect",
@@ -4068,7 +4068,7 @@
     },
     {
       "repo": "yetone/magpie",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 20364,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -4098,7 +4098,7 @@
     },
     {
       "repo": "docling-project/docling",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 70736,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -4133,7 +4133,7 @@
     },
     {
       "repo": "ModelCloud/GPTQModel",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1293,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -4163,7 +4163,7 @@
     },
     {
       "repo": "Euro-Office/DocumentServer",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1902,
       "language": "TypeScript",
       "archetype": "Hacker Velocity",
@@ -4193,7 +4193,7 @@
     },
     {
       "repo": "gmh5225/awesome-game-security",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3774,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -4223,7 +4223,7 @@
     },
     {
       "repo": "FujiwaraChoki/supoclip",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3479,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -4258,7 +4258,7 @@
     },
     {
       "repo": "supabase/supabase",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 113158,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -4288,7 +4288,7 @@
     },
     {
       "repo": "langgenius/dify",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 158610,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -4318,7 +4318,7 @@
     },
     {
       "repo": "PostHog/posthog",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 40632,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -4358,7 +4358,7 @@
     },
     {
       "repo": "affaan-m/ECC",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 272444,
       "language": "JavaScript",
       "archetype": "Defensive Architect",
@@ -4393,7 +4393,7 @@
     },
     {
       "repo": "paritytech/polkadot-sdk",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2811,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -4423,7 +4423,7 @@
     },
     {
       "repo": "kajisho5/ffmpeg-skill",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7382,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -4458,7 +4458,7 @@
     },
     {
       "repo": "sveltejs/svelte",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 89164,
       "language": "JavaScript",
       "archetype": "Engineering Craft",
@@ -4488,7 +4488,7 @@
     },
     {
       "repo": "getarcaneapp/arcane",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 8995,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -4518,7 +4518,7 @@
     },
     {
       "repo": "pytorch/pytorch",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 104214,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -4553,7 +4553,7 @@
     },
     {
       "repo": "pollinations/pollinations",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5302,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -4583,7 +4583,7 @@
     },
     {
       "repo": "Devin-AXIS/iPolloWork",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7475,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -4613,7 +4613,7 @@
     },
     {
       "repo": "acepanel/panel",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3041,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -4648,7 +4648,7 @@
     },
     {
       "repo": "rddmwmddr/android-ad-cleaner",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 8079,
       "language": "Python",
       "archetype": "Hacker Velocity",
@@ -4683,7 +4683,7 @@
     },
     {
       "repo": "ag-ui-protocol/ag-ui",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 17484,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -4718,7 +4718,7 @@
     },
     {
       "repo": "vllm-project/vllm",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 94551,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -4748,7 +4748,7 @@
     },
     {
       "repo": "we-promise/sure",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 12329,
       "language": "Ruby",
       "archetype": "Defensive Architect",
@@ -4778,7 +4778,7 @@
     },
     {
       "repo": "JuliusBrussee/caveman",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 109218,
       "language": "Go",
       "archetype": "Pragmatic Systems",
@@ -4813,7 +4813,7 @@
     },
     {
       "repo": "tradermonty/claude-trading-skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4333,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -4843,7 +4843,7 @@
     },
     {
       "repo": "Likely7/Veyra-NRVideo",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1744,
       "language": "C++",
       "archetype": "Engineering Craft",
@@ -4873,7 +4873,7 @@
     },
     {
       "repo": "block/buzz",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 37372,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -4908,7 +4908,7 @@
     },
     {
       "repo": "louislam/uptime-kuma",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 93976,
       "language": "JavaScript",
       "archetype": "Engineering Craft",
@@ -4938,7 +4938,7 @@
     },
     {
       "repo": "GoogleChrome/modern-web-guidance-src",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2072,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -4968,7 +4968,7 @@
     },
     {
       "repo": "Automattic/wp-calypso",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 12653,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -5003,7 +5003,7 @@
     },
     {
       "repo": "kortix-ai/CompanyOS",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 20676,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -5038,7 +5038,7 @@
     },
     {
       "repo": "ashhart/TensorFold",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2031,
       "language": "Zig",
       "archetype": "Pragmatic Systems",
@@ -5068,7 +5068,7 @@
     },
     {
       "repo": "QwenLM/qwen-code",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 30034,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -5103,7 +5103,7 @@
     },
     {
       "repo": "OneUptime/oneuptime",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7814,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -5138,7 +5138,7 @@
     },
     {
       "repo": "DIYgod/pinky",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1927,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -5173,7 +5173,7 @@
     },
     {
       "repo": "omacom/omarchy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 46852,
       "language": "Shell",
       "archetype": "Defensive Architect",
@@ -5203,7 +5203,7 @@
     },
     {
       "repo": "openai/codex-security",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 11977,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -5233,7 +5233,7 @@
     },
     {
       "repo": "homeassistant-ai/ha-mcp",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 6239,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -5268,7 +5268,7 @@
     },
     {
       "repo": "Akkudoktor-EOS/EOS",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1728,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -5298,7 +5298,7 @@
     },
     {
       "repo": "Tencent/AI-Infra-Guard",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7463,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -5333,7 +5333,7 @@
     },
     {
       "repo": "tokio-rs/topcoat",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7000,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -5368,7 +5368,7 @@
     },
     {
       "repo": "marin-community/marin",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4086,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -5398,7 +5398,7 @@
     },
     {
       "repo": "AtomicBot-ai/Atomic-Chat",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1972,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -5428,7 +5428,7 @@
     },
     {
       "repo": "garrytan/gbrain",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 32352,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -5463,7 +5463,7 @@
     },
     {
       "repo": "trycua/cua",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 28915,
       "language": "Rust",
       "archetype": "Pragmatic Systems",
@@ -5493,7 +5493,7 @@
     },
     {
       "repo": "ray-project/ray",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 44241,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -5523,7 +5523,7 @@
     },
     {
       "repo": "dataease/SQLBot",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7131,
       "language": "JavaScript",
       "archetype": "Defensive Architect",
@@ -5558,7 +5558,7 @@
     },
     {
       "repo": "Lodestone-Team/lodestone",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1315,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -5588,7 +5588,7 @@
     },
     {
       "repo": "anthropics/claude-quickstarts",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 19646,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -5618,7 +5618,7 @@
     },
     {
       "repo": "ranxianglei/billion-context",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4763,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -5648,7 +5648,7 @@
     },
     {
       "repo": "dsx-ai-factory/nvke",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 633,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -5678,7 +5678,7 @@
     },
     {
       "repo": "mbillow/localthings",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1110,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -5708,7 +5708,7 @@
     },
     {
       "repo": "astral-sh/ruff",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 51049,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -5738,7 +5738,7 @@
     },
     {
       "repo": "prometheus/prometheus",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 67254,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -5768,7 +5768,7 @@
     },
     {
       "repo": "angular/angular",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 101435,
       "language": "TypeScript",
       "archetype": "Hacker Velocity",
@@ -5798,7 +5798,7 @@
     },
     {
       "repo": "react/react",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 252318,
       "language": "JavaScript",
       "archetype": "Pragmatic Systems",
@@ -5828,7 +5828,7 @@
     },
     {
       "repo": "zed-industries/zed",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 93894,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -5863,7 +5863,7 @@
     },
     {
       "repo": "rust-lang/rust",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 120165,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -5893,7 +5893,7 @@
     },
     {
       "repo": "Marker-Inc-Korea/AutoRAG",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5348,
       "language": "TypeScript",
       "archetype": "Hacker Velocity",
@@ -5923,7 +5923,7 @@
     },
     {
       "repo": "supabase/cli",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2455,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -5958,7 +5958,7 @@
     },
     {
       "repo": "reacher-z/Awesome-REA",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1038,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -5988,7 +5988,7 @@
     },
     {
       "repo": "vercel-labs/agent-browser",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 46149,
       "language": "Rust",
       "archetype": "Anti-Slop Minimalist",
@@ -6018,7 +6018,7 @@
     },
     {
       "repo": "lz4/lz4",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 12487,
       "language": "C",
       "archetype": "Hacker Velocity",
@@ -6048,7 +6048,7 @@
     },
     {
       "repo": "floci-io/floci",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 29096,
       "language": "Java",
       "archetype": "Defensive Architect",
@@ -6078,7 +6078,7 @@
     },
     {
       "repo": "scenario-labs/skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2654,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -6118,7 +6118,7 @@
     },
     {
       "repo": "DataDog/integrations-core",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1153,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -6148,7 +6148,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 14941,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -6178,7 +6178,7 @@
     },
     {
       "repo": "github/spec-kit",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 147545,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -6208,7 +6208,7 @@
     },
     {
       "repo": "kirodotdev/KiroCrew",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4484,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -6243,7 +6243,7 @@
     },
     {
       "repo": "vercel-labs/agent-desktop",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 11122,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -6273,7 +6273,7 @@
     },
     {
       "repo": "comet-ml/opik",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 23159,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -6303,7 +6303,7 @@
     },
     {
       "repo": "Usagi-org/ai-goofish-monitor",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 16884,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -6338,7 +6338,7 @@
     },
     {
       "repo": "spotify/portal-ai-plugins",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3108,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -6373,7 +6373,7 @@
     },
     {
       "repo": "tursodatabase/turso",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 25051,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -6408,7 +6408,7 @@
     },
     {
       "repo": "eatmoreduck/boss-zhipin-scraper",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1690,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -6443,7 +6443,7 @@
     },
     {
       "repo": "max-sixty/worktrunk",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10186,
       "language": "Rust",
       "archetype": "Anti-Slop Minimalist",
@@ -6473,7 +6473,7 @@
     },
     {
       "repo": "hyprwm/Hyprland",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 40121,
       "language": "C++",
       "archetype": "Defensive Architect",
@@ -6508,7 +6508,7 @@
     },
     {
       "repo": "surveyjs/survey-library",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4906,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -6538,7 +6538,7 @@
     },
     {
       "repo": "manaflow-ai/cmux",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 27963,
       "language": "Swift",
       "archetype": "Defensive Architect",
@@ -6573,7 +6573,7 @@
     },
     {
       "repo": "FlashML-org/FreeToken",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 15644,
       "language": "Python",
       "archetype": "Hacker Velocity",
@@ -6608,7 +6608,7 @@
     },
     {
       "repo": "kornia/kornia",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 11935,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -6643,7 +6643,7 @@
     },
     {
       "repo": "cjpais/Handy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 36912,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -6673,7 +6673,7 @@
     },
     {
       "repo": "openinterpreter/openinterpreter",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 68768,
       "language": "Rust",
       "archetype": "Anti-Slop Minimalist",
@@ -6703,7 +6703,7 @@
     },
     {
       "repo": "anomalyco/models.dev",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7463,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -6733,7 +6733,7 @@
     },
     {
       "repo": "THU-MAIC/OpenMAIC",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 42309,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -6763,7 +6763,7 @@
     },
     {
       "repo": "HKUDS/DeepTutor",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 46693,
       "language": "Python",
       "archetype": "Engineering Craft",
@@ -6798,7 +6798,7 @@
     },
     {
       "repo": "cabinpkg/cabin",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1515,
       "language": "Rust",
       "archetype": "Anti-Slop Minimalist",
@@ -6828,7 +6828,7 @@
     },
     {
       "repo": "containers/crun",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4193,
       "language": "C",
       "archetype": "Engineering Craft",
@@ -6858,7 +6858,7 @@
     },
     {
       "repo": "sqlite/sqlite",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10865,
       "language": "C",
       "archetype": "Anti-Slop Minimalist",
@@ -6888,7 +6888,7 @@
     },
     {
       "repo": "MervinPraison/PraisonAI",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 9309,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -6918,7 +6918,7 @@
     },
     {
       "repo": "lightpanda-io/browser",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 38652,
       "language": "Zig",
       "archetype": "Hacker Velocity",
@@ -6948,7 +6948,7 @@
     },
     {
       "repo": "mattpocock/skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 273258,
       "language": "Shell",
       "archetype": "Pragmatic Systems",
@@ -6983,7 +6983,7 @@
     },
     {
       "repo": "macro-inc/macro",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5576,
       "language": "Rust",
       "archetype": "Anti-Slop Minimalist",
@@ -7018,7 +7018,7 @@
     },
     {
       "repo": "thedotmack/claude-mem",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 95736,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -7048,7 +7048,7 @@
     },
     {
       "repo": "telegramdesktop/tdesktop",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 33399,
       "language": "C++",
       "archetype": "Anti-Slop Minimalist",
@@ -7083,7 +7083,7 @@
     },
     {
       "repo": "maziyarpanahi/openmed",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5724,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -7113,7 +7113,7 @@
     },
     {
       "repo": "xLLM-AI/xllm",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1613,
       "language": "C++",
       "archetype": "Engineering Craft",
@@ -7143,7 +7143,7 @@
     },
     {
       "repo": "Donchitos/Claude-Code-Game-Studios",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 29669,
       "language": "Shell",
       "archetype": "Pragmatic Systems",
@@ -7173,7 +7173,7 @@
     },
     {
       "repo": "langwatch/langwatch",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4997,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -7208,7 +7208,7 @@
     },
     {
       "repo": "erigontech/erigon",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3593,
       "language": "Go",
       "archetype": "Anti-Slop Minimalist",
@@ -7238,7 +7238,7 @@
     },
     {
       "repo": "ruvnet/RuView",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 101318,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -7273,7 +7273,7 @@
     },
     {
       "repo": "expo/skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3684,
       "language": "Shell",
       "archetype": "Anti-Slop Minimalist",
@@ -7308,7 +7308,7 @@
     },
     {
       "repo": "spacering-net/codeg",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4173,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -7343,7 +7343,7 @@
     },
     {
       "repo": "databendlabs/databend",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 9485,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -7373,7 +7373,7 @@
     },
     {
       "repo": "skypilot-org/skypilot",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10759,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -7408,7 +7408,7 @@
     },
     {
       "repo": "slint-ui/slint",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 24302,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -7438,7 +7438,7 @@
     },
     {
       "repo": "obra/superpowers",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 294108,
       "language": "Shell",
       "archetype": "Anti-Slop Minimalist",
@@ -7468,7 +7468,7 @@
     },
     {
       "repo": "web-infra-dev/rspack",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 12957,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -7503,7 +7503,7 @@
     },
     {
       "repo": "Kopuz-org/kopuz",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1952,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -7538,7 +7538,7 @@
     },
     {
       "repo": "alchaincyf/huashu-design",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 27285,
       "language": "HTML",
       "archetype": "Hacker Velocity",
@@ -7568,7 +7568,7 @@
     },
     {
       "repo": "gitroomhq/postiz-app",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 38679,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -7602,26 +7602,26 @@
       "stars": 49880,
       "language": "Python / Electron",
       "archetype": "Anti-Slop Minimalist",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 4,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "VoiceStudio/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/VoiceStudio/AGENTS.md"
+          "path": "curated/VoiceStudio/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/AGENTS.md"
         },
         {
           "name": "CLAUDE.md",
-          "path": "VoiceStudio/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/VoiceStudio/CLAUDE.md"
+          "path": "curated/VoiceStudio/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/debpalash/VoiceStudio",
       "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/debpalash/voicestudio",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/VoiceStudio",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/VoiceStudio",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": "2026-10-27T07:00:23Z",
@@ -7629,7 +7629,7 @@
     },
     {
       "repo": "supabase-community/postgres-language-server",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5262,
       "language": "Rust",
       "archetype": "Hacker Velocity",
@@ -7659,7 +7659,7 @@
     },
     {
       "repo": "AgriciDaniel/claude-seo",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 21343,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -7694,7 +7694,7 @@
     },
     {
       "repo": "coollabsio/coolify",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 64687,
       "language": "PHP",
       "archetype": "Anti-Slop Minimalist",
@@ -7724,7 +7724,7 @@
     },
     {
       "repo": "JetBrains/thinkrail",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2091,
       "language": "TypeScript",
       "archetype": "Anti-Slop Minimalist",
@@ -7754,7 +7754,7 @@
     },
     {
       "repo": "Osmantic/ODS",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7681,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -7784,7 +7784,7 @@
     },
     {
       "repo": "streetsidesoftware/cspell",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1700,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -7814,7 +7814,7 @@
     },
     {
       "repo": "pingdotgg/ts-rust",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1513,
       "language": "Rust",
       "archetype": "Hacker Velocity",
@@ -7844,7 +7844,7 @@
     },
     {
       "repo": "pollen-robotics/microduck",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 11155,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -7879,7 +7879,7 @@
     },
     {
       "repo": "transloadit/uppy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 31035,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -7909,7 +7909,7 @@
     },
     {
       "repo": "vastsa/PI-Desktop",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7194,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -7944,7 +7944,7 @@
     },
     {
       "repo": "google/gvisor",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 19764,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -7974,7 +7974,7 @@
     },
     {
       "repo": "nodejs/node",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 122970,
       "language": "JavaScript",
       "archetype": "Engineering Craft",
@@ -8008,21 +8008,21 @@
       "stars": 11600,
       "language": "Rust",
       "archetype": "Anti-Slop Minimalist",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 2,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "nvidia-openshell/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/nvidia-openshell/AGENTS.md"
+          "path": "curated/nvidia-openshell/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/nvidia-openshell/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/NVIDIA/OpenShell",
       "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/openshell",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/nvidia-openshell",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/nvidia-openshell",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": "2026-10-24T06:39:41Z",
@@ -8030,7 +8030,7 @@
     },
     {
       "repo": "iterate-ch/cyberduck",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4873,
       "language": "Java",
       "archetype": "Engineering Craft",
@@ -8065,7 +8065,7 @@
     },
     {
       "repo": "pykeio/ort",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2581,
       "language": "Rust",
       "archetype": "Pragmatic Systems",
@@ -8093,7 +8093,7 @@
     },
     {
       "repo": "luongnv89/claude-howto",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 43509,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -8123,7 +8123,7 @@
     },
     {
       "repo": "php/php-src",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 41321,
       "language": "C",
       "archetype": "Pragmatic Systems",
@@ -8153,7 +8153,7 @@
     },
     {
       "repo": "omnigent-ai/omnigent",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10976,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -8188,7 +8188,7 @@
     },
     {
       "repo": "marcinz606/NegPy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1100,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -8223,7 +8223,7 @@
     },
     {
       "repo": "akitaonrails/ai-memory",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10073,
       "language": "Rust",
       "archetype": "Pragmatic Systems",
@@ -8258,7 +8258,7 @@
     },
     {
       "repo": "bytedance/flowgram.ai",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 8510,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -8293,7 +8293,7 @@
     },
     {
       "repo": "wshobson/agents",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 41341,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -8328,7 +8328,7 @@
     },
     {
       "repo": "Graphify-Labs/graphify",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 130609,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -8362,21 +8362,21 @@
       "stars": 148700,
       "language": "JavaScript",
       "archetype": "Engineering Craft",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 1,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "ponytail/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/ponytail/AGENTS.md"
+          "path": "curated/ponytail/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/ponytail/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/DietrichGebert/ponytail",
       "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/dietrichgebert/ponytail",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/ponytail",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/ponytail",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": "2026-10-21T06:45:33Z",
@@ -8384,7 +8384,7 @@
     },
     {
       "repo": "systemd/systemd",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 16862,
       "language": "C",
       "archetype": "Defensive Architect",
@@ -8419,7 +8419,7 @@
     },
     {
       "repo": "compozy/compozy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2810,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -8454,7 +8454,7 @@
     },
     {
       "repo": "ruvnet/ruflo",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 75278,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -8494,7 +8494,7 @@
     },
     {
       "repo": "MadsLorentzen/ai-job-search",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 48814,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -8529,7 +8529,7 @@
     },
     {
       "repo": "percona/pmm",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1112,
       "language": "Go",
       "archetype": "Pragmatic Systems",
@@ -8564,7 +8564,7 @@
     },
     {
       "repo": "androidx/androidx",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 6112,
       "language": "Kotlin",
       "archetype": "Pragmatic Systems",
@@ -8594,7 +8594,7 @@
     },
     {
       "repo": "huggingface/OpenEnv",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2724,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -8629,7 +8629,7 @@
     },
     {
       "repo": "requarks/wiki",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 29048,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -8659,7 +8659,7 @@
     },
     {
       "repo": "PHPantom-dev/phpantom_lsp",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1242,
       "language": "Rust",
       "archetype": "Pragmatic Systems",
@@ -8694,7 +8694,7 @@
     },
     {
       "repo": "anthropics/claude-code",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 152035,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -8724,7 +8724,7 @@
     },
     {
       "repo": "modular/modular",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 29933,
       "language": "Mojo",
       "archetype": "Pragmatic Systems",
@@ -8759,7 +8759,7 @@
     },
     {
       "repo": "Homebrew/homebrew-core",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 15627,
       "language": "Ruby",
       "archetype": "Defensive Architect",
@@ -8789,7 +8789,7 @@
     },
     {
       "repo": "HeyPuter/puter",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 43773,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -8819,7 +8819,7 @@
     },
     {
       "repo": "wassim249/fastapi-langgraph-agent-production-ready-template",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2704,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -8849,7 +8849,7 @@
     },
     {
       "repo": "xuzhougeng/wisp-science",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1043,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -8879,7 +8879,7 @@
     },
     {
       "repo": "xerj-org/xerj",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5961,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -8909,7 +8909,7 @@
     },
     {
       "repo": "lightseekorg/tokenspeed",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2568,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -8939,7 +8939,7 @@
     },
     {
       "repo": "zerx-lab/FluxDown",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4490,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -8969,7 +8969,7 @@
     },
     {
       "repo": "vxcontrol/pentagi",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 29916,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -8999,7 +8999,7 @@
     },
     {
       "repo": "K-Dense-AI/scientific-agent-skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 49643,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -9029,7 +9029,7 @@
     },
     {
       "repo": "nvm-sh/nvm",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 95501,
       "language": "Shell",
       "archetype": "Pragmatic Systems",
@@ -9059,7 +9059,7 @@
     },
     {
       "repo": "Gaurav-Gosain/tuios",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5263,
       "language": "Go",
       "archetype": "Pragmatic Systems",
@@ -9089,7 +9089,7 @@
     },
     {
       "repo": "lfortran/lfortran",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1254,
       "language": "C++",
       "archetype": "Pragmatic Systems",
@@ -9124,7 +9124,7 @@
     },
     {
       "repo": "wzh4869/AppPorts",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2121,
       "language": "Swift",
       "archetype": "Defensive Architect",
@@ -9154,7 +9154,7 @@
     },
     {
       "repo": "xtool-org/xtool",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 9778,
       "language": "Swift",
       "archetype": "Defensive Architect",
@@ -9184,7 +9184,7 @@
     },
     {
       "repo": "vercel-labs/skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 34712,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -9214,7 +9214,7 @@
     },
     {
       "repo": "WordPress/gutenberg",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 11765,
       "language": "JavaScript",
       "archetype": "Defensive Architect",
@@ -9244,7 +9244,7 @@
     },
     {
       "repo": "Kilo-Org/kilocode",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 27586,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -9274,7 +9274,7 @@
     },
     {
       "repo": "medusajs/medusa",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 36722,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -9304,7 +9304,7 @@
     },
     {
       "repo": "Dash-Industry-Forum/dash.js",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 5551,
       "language": "JavaScript",
       "archetype": "Engineering Craft",
@@ -9339,7 +9339,7 @@
     },
     {
       "repo": "distr-sh/distr",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1234,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -9369,7 +9369,7 @@
     },
     {
       "repo": "spec-kitty/spec-kitty",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1681,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -9404,7 +9404,7 @@
     },
     {
       "repo": "google-deepmind/formal-conjectures",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1318,
       "language": "Lean",
       "archetype": "Engineering Craft",
@@ -9434,7 +9434,7 @@
     },
     {
       "repo": "NVIDIA/cccl",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2534,
       "language": "C++",
       "archetype": "Pragmatic Systems",
@@ -9469,7 +9469,7 @@
     },
     {
       "repo": "blokadaorg/blokada",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3267,
       "language": "Dart",
       "archetype": "Hacker Velocity",
@@ -9504,7 +9504,7 @@
     },
     {
       "repo": "melgarafael/DeskcommCRM",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4530,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -9539,7 +9539,7 @@
     },
     {
       "repo": "MrNeRF/LichtFeld-Studio",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3835,
       "language": "C++",
       "archetype": "Pragmatic Systems",
@@ -9569,7 +9569,7 @@
     },
     {
       "repo": "huggingface/transformers",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 167415,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -9604,7 +9604,7 @@
     },
     {
       "repo": "hugohe3/ppt-master",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 59832,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -9639,7 +9639,7 @@
     },
     {
       "repo": "gopasspw/gopass",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 7256,
       "language": "Go",
       "archetype": "Pragmatic Systems",
@@ -9669,7 +9669,7 @@
     },
     {
       "repo": "Ataraxy-Labs/weave",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1318,
       "language": "Rust",
       "archetype": "Pragmatic Systems",
@@ -9699,7 +9699,7 @@
     },
     {
       "repo": "storytold/designcraft",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2253,
       "language": "Rust",
       "archetype": "Defensive Architect",
@@ -9734,7 +9734,7 @@
     },
     {
       "repo": "alibaba/open-code-review",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 45566,
       "language": "Go",
       "archetype": "Defensive Architect",
@@ -9764,7 +9764,7 @@
     },
     {
       "repo": "jhipster/generator-jhipster",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 22463,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -9799,7 +9799,7 @@
     },
     {
       "repo": "isaac-sim/IsaacLab",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 8303,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -9829,7 +9829,7 @@
     },
     {
       "repo": "webiny/webiny-js",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 8048,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -9869,7 +9869,7 @@
     },
     {
       "repo": "storytold/artcraft",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 9125,
       "language": "Rust",
       "archetype": "Engineering Craft",
@@ -9904,7 +9904,7 @@
     },
     {
       "repo": "duckdb/ducklake",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3057,
       "language": "C++",
       "archetype": "Engineering Craft",
@@ -9934,7 +9934,7 @@
     },
     {
       "repo": "hashcat/hashcat",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 26956,
       "language": "C",
       "archetype": "Anti-Slop Minimalist",
@@ -9964,7 +9964,7 @@
     },
     {
       "repo": "tester-army/e2e",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3550,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -9994,7 +9994,7 @@
     },
     {
       "repo": "chthollyphile/folia-major",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3715,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -10024,7 +10024,7 @@
     },
     {
       "repo": "shopware/shopware",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 3441,
       "language": "PHP",
       "archetype": "Defensive Architect",
@@ -10054,7 +10054,7 @@
     },
     {
       "repo": "alchemy-run/alchemy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1549,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
@@ -10084,7 +10084,7 @@
     },
     {
       "repo": "ayghri/i-have-adhd",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 54587,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -10114,7 +10114,7 @@
     },
     {
       "repo": "earthtojake/text-to-cad",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 17013,
       "language": "Python",
       "archetype": "Defensive Architect",
@@ -10144,7 +10144,7 @@
     },
     {
       "repo": "microsoft/winget-pkgs",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 11132,
       "language": "General",
       "archetype": "Pragmatic Systems",
@@ -10174,7 +10174,7 @@
     },
     {
       "repo": "cloudflare/workers-sdk",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4605,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -10209,7 +10209,7 @@
     },
     {
       "repo": "daangn/stackflow",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1026,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -10244,7 +10244,7 @@
     },
     {
       "repo": "OpenSwiftUIProject/OpenSwiftUI",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 2486,
       "language": "Swift",
       "archetype": "Pragmatic Systems",
@@ -10274,7 +10274,7 @@
     },
     {
       "repo": "DuarteSantos8/openGym",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 4643,
       "language": "JavaScript",
       "archetype": "Pragmatic Systems",
@@ -10304,7 +10304,7 @@
     },
     {
       "repo": "cloudflare/cloudflare-os",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 10657,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -10334,7 +10334,7 @@
     },
     {
       "repo": "caddyserver/caddy",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 76703,
       "language": "Go",
       "archetype": "Engineering Craft",
@@ -10364,7 +10364,7 @@
     },
     {
       "repo": "calesthio/OpenMontage",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 63414,
       "language": "Python",
       "archetype": "Anti-Slop Minimalist",
@@ -10404,7 +10404,7 @@
     },
     {
       "repo": "addyosmani/agent-skills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 100925,
       "language": "JavaScript",
       "archetype": "Pragmatic Systems",
@@ -10439,7 +10439,7 @@
     },
     {
       "repo": "getsentry/sentry",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 45074,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -10469,7 +10469,7 @@
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 52505,
       "language": "JavaScript",
       "archetype": "Pragmatic Systems",
@@ -10504,7 +10504,7 @@
     },
     {
       "repo": "Panniantong/Agent-Reach",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 89031,
       "language": "Python",
       "archetype": "Pragmatic Systems",
@@ -10534,7 +10534,7 @@
     },
     {
       "repo": "colbymchenry/codegraph",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 72688,
       "language": "C",
       "archetype": "Pragmatic Systems",
@@ -10569,7 +10569,7 @@
     },
     {
       "repo": "weapp-tailwindcss/weapp-tailwindcss",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 1863,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
@@ -10604,7 +10604,7 @@
     },
     {
       "repo": "apache/seatunnel",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 9696,
       "language": "Java",
       "archetype": "Defensive Architect",
@@ -10639,7 +10639,7 @@
     },
     {
       "repo": "modelcontextprotocol/servers",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 90874,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
@@ -10669,7 +10669,7 @@
     },
     {
       "repo": "firebase/firebase-ios-sdk",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 6789,
       "language": "C++",
       "archetype": "Pragmatic Systems",
@@ -10699,13 +10699,13 @@
     },
     {
       "repo": "mksglu/context-mode",
-      "status": "pending_review",
+      "status": "discovered",
       "stars": 24343,
       "language": "TypeScript",
       "archetype": "Engineering Craft",
       "vibe": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [],
@@ -10723,21 +10723,21 @@
       "stars": 24700,
       "language": "Markdown / Specification",
       "archetype": "Pragmatic Taste",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "agentsmd/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/agentsmd/AGENTS.md"
+          "path": "curated/agentsmd/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/agentsmd/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/agentsmd/agents.md",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/agentsmd",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/agentsmd",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/agentsmd",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/agentsmd",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10749,21 +10749,21 @@
       "stars": 1846,
       "language": "C / C++",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "rtags/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/rtags/AGENTS.md"
+          "path": "curated/rtags/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/rtags/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/Andersbakken/rtags",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/rtags",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/rtags",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/rtags",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/rtags",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10775,21 +10775,21 @@
       "stars": 2989,
       "language": "Markdown / Design",
       "archetype": "Engineering Craft",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "Agent skills",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "skills/agentic/SKILL.md",
-          "path": "awesome-design-skills/skills/agentic/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/awesome-design-skills/skills/agentic/SKILL.md"
+          "path": "curated/awesome-design-skills/skills/agentic/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/awesome-design-skills/skills/agentic/SKILL.md"
         }
       ],
       "source_url": "https://github.com/bergside/awesome-design-skills",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/awesome-design-skills",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/awesome-design-skills",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/awesome-design-skills",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/awesome-design-skills",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10801,21 +10801,21 @@
       "stars": 510,
       "language": "TypeScript / Python",
       "archetype": "Hacker Velocity",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "browser-operator/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/browser-operator/CLAUDE.md"
+          "path": "curated/browser-operator/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/browser-operator/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/BrowserOperator/browser-operator-core",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/browser-operator",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/browser-operator",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/browser-operator",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/browser-operator",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10827,21 +10827,21 @@
       "stars": 732,
       "language": "Markdown / Architecture",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "SKILL.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "SKILL.md",
-          "path": "repo-task-proof-loop/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/repo-task-proof-loop/SKILL.md"
+          "path": "curated/repo-task-proof-loop/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/repo-task-proof-loop/SKILL.md"
         }
       ],
       "source_url": "https://github.com/DenisSergeevitch/repo-task-proof-loop",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/repo-task-proof-loop",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/repo-task-proof-loop",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/repo-task-proof-loop",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/repo-task-proof-loop",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10853,21 +10853,21 @@
       "stars": 1138,
       "language": "C / C++",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "cbmc/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/cbmc/AGENTS.md"
+          "path": "curated/cbmc/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/cbmc/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/diffblue/cbmc",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/cbmc",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/cbmc",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/cbmc",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/cbmc",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10879,21 +10879,21 @@
       "stars": 6070,
       "language": "Markdown",
       "archetype": "Anti-Slop Minimalist",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "claude-token-efficient/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/claude-token-efficient/CLAUDE.md"
+          "path": "curated/claude-token-efficient/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/claude-token-efficient/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/drona23/claude-token-efficient",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/claude-token-efficient",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/claude-token-efficient",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/claude-token-efficient",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/claude-token-efficient",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10905,21 +10905,21 @@
       "stars": 2703,
       "language": "Shell / Python",
       "archetype": "Hacker Velocity",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "Agent skills",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "skills/run-claude-osint/SKILL.md",
-          "path": "claude-osint/skills/run-claude-osint/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/claude-osint/skills/run-claude-osint/SKILL.md"
+          "path": "curated/claude-osint/skills/run-claude-osint/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/claude-osint/skills/run-claude-osint/SKILL.md"
         }
       ],
       "source_url": "https://github.com/elementalsouls/Claude-OSINT",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/claude-osint",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/claude-osint",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/claude-osint",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/claude-osint",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10931,21 +10931,21 @@
       "stars": 5960,
       "language": "Markdown / Rules",
       "archetype": "Hacker Velocity",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": ".cursorrules",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": ".cursorrules",
-          "path": "devin-cursorrules/.cursorrules",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/devin-cursorrules/.cursorrules"
+          "path": "curated/devin-cursorrules/.cursorrules",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/devin-cursorrules/.cursorrules"
         }
       ],
       "source_url": "https://github.com/grapeot/devin.cursorrules",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/devin-cursorrules",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/devin-cursorrules",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/devin-cursorrules",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/devin-cursorrules",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10957,21 +10957,21 @@
       "stars": 1211,
       "language": "Scala / Python / Java",
       "archetype": "Engineering Craft",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "graphframes/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/graphframes/AGENTS.md"
+          "path": "curated/graphframes/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/graphframes/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/graphframes/graphframes",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/graphframes",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/graphframes",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/graphframes",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/graphframes",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -10983,26 +10983,26 @@
       "stars": 1700,
       "language": "Python",
       "archetype": "Hacker Velocity",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "rules.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": ".agent/rules.md",
-          "path": "keras-cv-attention-models/.agent/rules.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/keras-cv-attention-models/.agent/rules.md"
+          "path": "curated/keras-cv-attention-models/.agent/rules.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/keras-cv-attention-models/.agent/rules.md"
         },
         {
           "name": "rules.md",
-          "path": "keras-cv-attention-models/rules.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/keras-cv-attention-models/rules.md"
+          "path": "curated/keras-cv-attention-models/rules.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/keras-cv-attention-models/rules.md"
         }
       ],
       "source_url": "https://github.com/leondgarse/keras_cv_attention_models",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/keras-cv-attention-models",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/keras-cv-attention-models",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/keras-cv-attention-models",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/keras-cv-attention-models",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11014,21 +11014,21 @@
       "stars": 4570,
       "language": "C",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "gravity/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/gravity/CLAUDE.md"
+          "path": "curated/gravity/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/gravity/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/marcobambini/gravity",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/gravity",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/gravity",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/gravity",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/gravity",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11040,26 +11040,26 @@
       "stars": 216000,
       "language": "Python / Markdown",
       "archetype": "Anti-Slop Minimalist",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "andrej-karpathy-skills/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/andrej-karpathy-skills/CLAUDE.md"
+          "path": "curated/andrej-karpathy-skills/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/andrej-karpathy-skills/CLAUDE.md"
         },
         {
           "name": "skills/karpathy-guidelines/SKILL.md",
-          "path": "andrej-karpathy-skills/skills/karpathy-guidelines/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/andrej-karpathy-skills/skills/karpathy-guidelines/SKILL.md"
+          "path": "curated/andrej-karpathy-skills/skills/karpathy-guidelines/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/andrej-karpathy-skills/skills/karpathy-guidelines/SKILL.md"
         }
       ],
       "source_url": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/andrej-karpathy-skills",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/andrej-karpathy-skills",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/andrej-karpathy-skills",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/andrej-karpathy-skills",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11071,21 +11071,21 @@
       "stars": 2917,
       "language": "Markdown / Writing",
       "archetype": "Anti-Slop Minimalist",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "Agent skills",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "skills/sepia-hemingway/SKILL.md",
-          "path": "sepia-skills/skills/sepia-hemingway/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/sepia-skills/skills/sepia-hemingway/SKILL.md"
+          "path": "curated/sepia-skills/skills/sepia-hemingway/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/sepia-skills/skills/sepia-hemingway/SKILL.md"
         }
       ],
       "source_url": "https://github.com/Nanako0129/sepia",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/sepia-skills",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/sepia-skills",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/sepia-skills",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/sepia-skills",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11097,21 +11097,21 @@
       "stars": 800,
       "language": "Python / PyTorch",
       "archetype": "Pragmatic Taste",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "prismer/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/prismer/CLAUDE.md"
+          "path": "curated/prismer/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/prismer/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/Prismer-AI/Prismer",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/prismer",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/prismer",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/prismer",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/prismer",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11123,21 +11123,21 @@
       "stars": 444,
       "language": "Rust",
       "archetype": "Hacker Velocity",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "rust-on-nails/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/rust-on-nails/AGENTS.md"
+          "path": "curated/rust-on-nails/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/rust-on-nails/AGENTS.md"
         }
       ],
       "source_url": "https://github.com/purton-tech/rust-on-nails",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/rust-on-nails",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/rust-on-nails",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/rust-on-nails",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/rust-on-nails",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11149,21 +11149,21 @@
       "stars": 8950,
       "language": "Go",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "securego-gosec/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/securego-gosec/CLAUDE.md"
+          "path": "curated/securego-gosec/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/securego-gosec/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/securego/gosec",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/securego-gosec",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/securego-gosec",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/securego-gosec",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/securego-gosec",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11175,21 +11175,21 @@
       "stars": 1325,
       "language": "TypeScript / Markdown",
       "archetype": "Engineering Craft",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "SKILL.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "SKILL.md",
-          "path": "markit/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/markit/SKILL.md"
+          "path": "curated/markit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/markit/SKILL.md"
         }
       ],
       "source_url": "https://github.com/shift-labs-ai/markit",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/markit",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/markit",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/markit",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/markit",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11201,21 +11201,21 @@
       "stars": 7129,
       "language": "Markdown / Security",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "Agent skills",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "skills/offensive-ai-security/SKILL.md",
-          "path": "claude-red/skills/offensive-ai-security/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/claude-red/skills/offensive-ai-security/SKILL.md"
+          "path": "curated/claude-red/skills/offensive-ai-security/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/claude-red/skills/offensive-ai-security/SKILL.md"
         }
       ],
       "source_url": "https://github.com/SnailSploit/Claude-Red",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/claude-red",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/claude-red",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/claude-red",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/claude-red",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11227,21 +11227,21 @@
       "stars": 600,
       "language": "Java",
       "archetype": "Engineering Craft",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "stripe-java/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/stripe-java/CLAUDE.md"
+          "path": "curated/stripe-java/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/stripe-java/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/stripe/stripe-java",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/stripe-java",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/stripe-java",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/stripe-java",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/stripe-java",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11253,21 +11253,21 @@
       "stars": 1100,
       "language": "R / C++",
       "archetype": "Defensive Architect",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "CLAUDE.md",
-          "path": "tidyverse-readr/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/tidyverse-readr/CLAUDE.md"
+          "path": "curated/tidyverse-readr/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/tidyverse-readr/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/tidyverse/readr",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/tidyverse-readr",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/tidyverse-readr",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/tidyverse-readr",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/tidyverse-readr",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,
@@ -11279,26 +11279,26 @@
       "stars": 16000,
       "language": "TypeScript / React",
       "archetype": "Engineering Craft",
-      "vibe": "Maintainer-curated agent instructions.",
+      "vibe": "Archived agent instructions.",
       "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explore the source instructions and their review status.",
+      "highlight": "Explore the archived source instructions.",
       "highlights": [],
       "evolution_count": 0,
       "raw_files": [
         {
           "name": "AGENTS.md",
-          "path": "open-saas/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/open-saas/AGENTS.md"
+          "path": "curated/open-saas/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/open-saas/AGENTS.md"
         },
         {
           "name": "CLAUDE.md",
-          "path": "open-saas/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/open-saas/CLAUDE.md"
+          "path": "curated/open-saas/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/open-saas/CLAUDE.md"
         }
       ],
       "source_url": "https://github.com/wasp-lang/open-saas",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/open-saas",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/open-saas",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/open-saas",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/open-saas",
       "issue_url": null,
       "discovered_at": null,
       "updated_at": null,

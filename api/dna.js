@@ -42,7 +42,7 @@ module.exports = (req, res) => {
     },
   };
 
-  const svg = generateDnaCardSvg(profile, { theme: query.theme || 'cyber' });
+  const svg = generateDnaCardSvg(profile, { theme: query.theme || 'almanac' });
   res.setHeader('Content-Type', 'image/svg+xml');
   res.setHeader('Cache-Control', 'public, max-age=7200, s-maxage=86400, stale-while-revalidate=86400');
   res.statusCode = 200;

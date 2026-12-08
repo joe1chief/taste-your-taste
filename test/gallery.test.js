@@ -21,10 +21,10 @@ test('recent activity is visible before older and undated curated projects', () 
   assert.equal(projects[0].repo, 'team/curated');
 });
 
-test('review state, language, search and archetype filters compose without promoting entries', () => {
+test('collection, language, search and archetype filters compose without promoting entries', () => {
   assert.deepEqual(selectProjects(projects, { status: 'curated' }).map(p => p.repo), ['team/curated']);
   assert.deepEqual(selectProjects(projects, { language: 'Rust' }).map(p => p.repo), ['team/curated']);
-  assert.deepEqual(selectProjects(projects, { status: 'pending_review', query: ' PYTHON ', archetype: 'Pragmatic Systems' }).map(p => p.repo), ['alice/new']);
+  assert.deepEqual(selectProjects(projects, { status: 'discovered', query: ' PYTHON ', archetype: 'Pragmatic Systems' }).map(p => p.repo), ['alice/new']);
   assert.deepEqual(selectProjects(projects, { status: 'curated', query: 'Python' }), []);
 });
 

@@ -24,7 +24,7 @@ module.exports = (req, res) => {
         tone: query.tone || 'karpathy',
         archetype: query.archetype || 'Anti-Slop Minimalist',
         score: query.score || 94,
-        theme: query.theme || 'cyber',
+        theme: query.theme || 'almanac',
         dnaSummary: query.dna,
         taxUsd: query.tax,
       })
@@ -34,7 +34,7 @@ module.exports = (req, res) => {
         tone: query.tone || 'karpathy',
         archetype: query.archetype || 'Anti-Slop Minimalist',
         score: query.score || 94,
-        theme: query.theme || 'cyber',
+        theme: query.theme || 'almanac',
       });
 
   res.setHeader('Content-Type', 'image/svg+xml');

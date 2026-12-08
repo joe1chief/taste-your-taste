@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="26" viewBox="0 0 110 26" role="img" aria-label="WEB: GALLERY">
+<rect width="110" height="26" fill="#e8edf5"/>
+<rect width="41" height="26" fill="#141b34"/>
+<rect x=".5" y=".5" width="109" height="25" fill="none" stroke="#141b34"/>
+<g font-family="&#x27;IBM Plex Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing=".35">
+<text x="10" y="17" fill="#faf9f5">WEB</text>
+<text x="51" y="17" fill="#141b34">GALLERY</text>
+</g></svg>

@@ -1,0 +1,27 @@
+{
+  "palette": {
+    "bg-page": "#faf9f5",
+    "bg-surface": "#ffffff",
+    "bg-subtle": "#f3f1ea",
+    "bg-plate": "#eef2f8",
+    "ink-primary": "#14171f",
+    "ink-secondary": "#4b5563",
+    "ink-muted": "#717886",
+    "ink-muted-aa": "#5e6674",
+    "border-hairline": "#dddad0",
+    "border-strong": "#141b34",
+    "accent-navy": "#141b34",
+    "accent-slate": "#4f6b9b",
+    "accent-slate-soft": "#e8edf5",
+    "accent-rubric": "#8b2635",
+    "status-curated-bg": "#141b34",
+    "status-curated-ink": "#faf9f5",
+    "status-pending-bg": "#f3f1ea",
+    "status-pending-ink": "#525866"
+  },
+  "fonts": {
+    "serif": "Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif",
+    "mono": "'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+    "sans": "Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+  }
+}

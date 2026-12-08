@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 from scripts.llm_client import analyze_evolution_deterministic
-from scripts.radar import TasteRadar, extract_issue_number, resolve_archive_dir, write_archive
+from scripts.radar import TasteRadar, resolve_archive_dir, write_archive
 
 
 class RadarArchivesTest(unittest.TestCase):
@@ -24,7 +24,6 @@ class RadarArchivesTest(unittest.TestCase):
         self.api.get_repo.return_value = {
             "stargazers_count": 2000, "language": "Python", "html_url": "https://github.com/alice/skills"
         }
-        self.api.create_issue.return_value = "https://example.com/issue"
         self.api.get_file_content.return_value = "New instructions " * 10
         with patch("scripts.radar.LLMTasteClient"):
             self.radar = TasteRadar(self.api, target_repo="test/archive")
@@ -61,7 +60,8 @@ class RadarArchivesTest(unittest.TestCase):
         commands = [call.args[0] for call in self.run_command.call_args_list]
         self.assertIn(["git", "add", "discovered/alice/skills"], commands)
         self.assertTrue(any(cmd[:3] == ["gh", "pr", "create"] and "--draft" in cmd for cmd in commands))
-        self.assertIn("discovered/alice/skills/AGENTS.md", self.api.create_issue.call_args_list[1].args[2])
+        self.api.create_issue.assert_not_called()
+        self.api.create_issue_comment.assert_not_called()
 
     def test_intake_with_pr_preserves_discovery_metadata(self):
         self.radar.create_pr = True
@@ -69,7 +69,8 @@ class RadarArchivesTest(unittest.TestCase):
         meta = json.loads(Path("discovered/alice/skills/META.json").read_text())
         self.assertEqual(meta["files"], ["AGENTS.md"])
         self.assertEqual(meta["file_shas"], {"AGENTS.md": "new"})
-        self.assertIn("curated_at", meta)
+        self.assertIn("discovered_at", meta)
+        self.assertNotIn("curated_at", meta)
 
     def test_pr_branches_include_separate_identity_components(self):
         self.write_via("pr", "alice-team/shared")
@@ -148,42 +149,61 @@ class RadarArchivesTest(unittest.TestCase):
 
     def test_dry_run_and_no_save_do_not_create_archives(self):
         self.radar.dry_run = True
-        self.write_via("intake")
-        self.write_via("evolution")
+        self.radar.create_pr = True
+        self.assertTrue(self.write_via("intake"))
+        self.assertNotIn("alice/skills", self.radar.db)
+        before = {"file_shas": {"AGENTS.md": "old"}}
+        self.radar.db["alice/skills"] = before.copy()
+        self.assertTrue(self.radar.check_and_handle_evolution("alice/skills", {"AGENTS.md": "new"}))
+        self.assertEqual(self.radar.db["alice/skills"], before)
+        self.assertFalse(self.radar.db_path.exists())
         self.assertFalse(Path("discovered").exists())
         self.api.create_issue.assert_not_called()
+        self.api.create_issue_comment.assert_not_called()
         self.run_command.assert_not_called()
         self.radar.dry_run = False
         self.radar.save_tastes = False
         self.write_via("intake")
         self.write_via("evolution")
         self.assertFalse(Path("discovered").exists())
+        self.run_command.assert_not_called()
 
-    def test_evolution_reuses_existing_issue_via_comment_and_skips_curated_issues(self):
-        self.api.create_issue_comment.return_value = "https://github.com/test/archive/issues/42#issuecomment-1"
-        write_archive("alice/skills", {"AGENTS.md": "Old rule line one\n"}, {"stars": 2000})
-        self.radar.db["alice/skills"] = {
-            "status": "pending_review",
-            "issue_url": "https://github.com/test/archive/issues/42",
-            "file_shas": {"AGENTS.md": "old"},
-        }
-        self.assertTrue(self.radar.check_and_handle_evolution("alice/skills", {"AGENTS.md": "new"}))
-        self.api.create_issue_comment.assert_called_once()
-        self.assertEqual(self.api.create_issue_comment.call_args.args[1], 42)
-        self.api.create_issue.assert_not_called()
-
-        # Curated repositories still refresh local archives and history without issue noise
-        self.api.create_issue_comment.reset_mock()
-        write_archive("bob/curated", {"AGENTS.md": "Initial curated rule\n"}, {"stars": 5000})
-        self.radar.db["bob/curated"] = {
-            "status": "curated",
-            "dir": "curated-bob",
-            "file_shas": {"AGENTS.md": "old"},
-        }
-        self.assertTrue(self.radar.check_and_handle_evolution("bob/curated", {"AGENTS.md": "new"}))
+    def test_new_intake_is_archived_and_indexed_without_writing_issues(self):
+        self.assertTrue(self.write_via("intake"))
+        entry = json.loads(self.radar.db_path.read_text())["alice/skills"]
+        self.assertEqual(entry["status"], "discovered")
+        self.assertNotIn("issue_url", entry)
+        self.assertEqual(Path("discovered/alice/skills/AGENTS.md").read_text(), "New instructions " * 10)
         self.api.create_issue.assert_not_called()
         self.api.create_issue_comment.assert_not_called()
-        self.assertEqual(len(self.radar.db["bob/curated"]["evolution_history"]), 1)
+        self.run_command.assert_not_called()
+
+    def test_evolution_records_history_without_issues_or_comments(self):
+        for status, issue_url in (("pending_review", "https://github.com/test/archive/issues/42"),
+                                  ("discovered", None), ("curated", None)):
+            with self.subTest(status=status):
+                repo = f"alice/{status}"
+                write_archive(repo, {"AGENTS.md": "Old rule line one\n"}, {"stars": 2000})
+                self.radar.db[repo] = {
+                    "status": status,
+                    "issue_url": issue_url,
+                    "file_shas": {"AGENTS.md": "old"},
+                }
+                self.radar.llm.analyze_evolution.return_value = {
+                    "evolution_summary": "Updated",
+                    "key_changes": ["Added new rule"],
+                }
+                self.assertTrue(self.radar.check_and_handle_evolution(repo, {"AGENTS.md": "new"}))
+                entry = json.loads(self.radar.db_path.read_text())[repo]
+                self.assertEqual(entry["status"], status)
+                self.assertEqual(entry["issue_url"], issue_url)
+                self.assertEqual(entry["file_shas"], {"AGENTS.md": "new"})
+                self.assertEqual(len(entry["evolution_history"]), 1)
+                self.assertEqual(entry["evolution_history"][0]["key_changes"], ["Added new rule"])
+                self.assertEqual((resolve_archive_dir(repo) / "AGENTS.md").read_text(), "New instructions " * 10)
+        self.api.create_issue.assert_not_called()
+        self.api.create_issue_comment.assert_not_called()
+        self.run_command.assert_not_called()
 
     def test_deterministic_evolution_diff_and_trivial_whitespace_skip(self):
         trivial = analyze_evolution_deterministic("AGENTS.md", "# Rules\n- Run pytest  \n", "# Rules\n\n- Run pytest\n")
@@ -197,8 +217,6 @@ class RadarArchivesTest(unittest.TestCase):
         self.assertFalse(meaningful["trivial"])
         self.assertIn("Added", " ".join(meaningful["key_changes"]))
         self.assertIn("token", meaningful["vibe_shift"].lower())
-        self.assertEqual(extract_issue_number("https://github.com/joe1chief/taste-your-taste/issues/1"), 1)
-        self.assertIsNone(extract_issue_number("https://github.com/joe1chief/taste-your-taste/pull/7"))
 
 
 if __name__ == "__main__":

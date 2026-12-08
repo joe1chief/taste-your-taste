@@ -8,6 +8,7 @@
 const fs = require('fs');
 const path = require('path');
 const { analyzeContentDeterministic } = require('./roaster');
+const { isEditorial, renderCard, renderBadge } = require('./editorial-svg');
 
 function escapeXml(unsafe) {
   return String(unsafe)
@@ -32,7 +33,7 @@ function computeHexSig(input) {
 
 const THEMES = {
   cyber: {
-    name: 'Cyberpunk Rose (Default)',
+    name: 'Cyberpunk Rose',
     primary: '#f43f5e',
     secondary: '#8b5cf6',
     accent: '#22d3ee',
@@ -248,6 +249,14 @@ function generateCardSvg(options = {}) {
   };
 
   const hexSig = computeHexSig(`${rawUser}:${rawStyle}:${rawTone}:${rawArchetype}:${score}`);
+
+  if (isEditorial(options.theme)) {
+    return renderCard({
+      user: rawUser, style: rawStyle, tone: rawTone, archetype: rawArchetype,
+      score, rating, signature: hexSig, taxLabel: options.taxLabel || '$0.00/YR SLOP TAX',
+      demo: options.demo === true,
+    });
+  }
 
   // Gauge geometry (W=540, H=220, right dial center cx=438, cy=105)
   const gaugeR = 39;
@@ -546,6 +555,8 @@ function generateBadgeSvg(options = {}) {
     value = `${rating.title} [${rating.tier.replace('TIER::', '')}]`;
     accentColor = rating.color;
   }
+
+  if (isEditorial(options.theme)) return renderBadge({ label, value });
 
   const escapedLabel = escapeXml(label);
   const escapedValue = escapeXml(value);

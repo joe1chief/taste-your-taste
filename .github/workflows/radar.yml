@@ -17,14 +17,13 @@ on:
         default: '1000'
         type: string
       dry_run:
-        description: 'Run in dry-run mode (do not create issues or commit files)'
+        description: 'Run in dry-run mode (do not archive, index, commit, or publish)'
         required: false
         default: false
         type: boolean
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: taste-radar-${{ github.ref }}
@@ -88,7 +87,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/seen_repos.json data/radar_status.json discovered README.md docs/catalog.json
+          git add -- data/seen_repos.json data/radar_status.json discovered README.md docs/catalog.json docs/almanac-tokens.css assets/almanac
           if git diff --cached --quiet; then
             echo "No changes to commit. All up-to-date."
           else

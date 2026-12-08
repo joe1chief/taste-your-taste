@@ -11,6 +11,8 @@
 const fs = require('fs');
 const path = require('path');
 const { THEMES, computeHexSig } = require('./card');
+const { isEditorial, renderTax } = require('./editorial-svg');
+const { palette } = require('./almanac-tokens');
 const { pruneDeterministic, calcStats } = require('./pruner');
 
 const ICED_AMERICANO_USD = 5.0;
@@ -222,7 +224,7 @@ function buildBarcodeBars(xStart, y, totalWidth, height, seedHex, color) {
  * and realistic classic thermal receipt paper (`paper`).
  */
 function generateTaxReceiptSvg(report, options = {}) {
-  const rawTheme = String(options.theme || 'cyber').toLowerCase();
+  const rawTheme = String(options.theme || 'almanac').toLowerCase();
   const isPaper = rawTheme === 'paper';
   const th = THEMES[rawTheme] || THEMES.cyber;
 
@@ -268,6 +270,14 @@ function generateTaxReceiptSvg(report, options = {}) {
       : 'rgba(244, 63, 94, 0.14)';
 
   const paperPoints = buildZigZagPolygon(22, 18, W - 44, paperH, 24, 7);
+
+  if (isEditorial(rawTheme)) {
+    return renderTax({ ...report, items: displayItems }, {
+      signature: receiptNo,
+      paperPoints,
+      barcode: buildBarcodeBars(0, 0, 300, 30, receiptNo + String(report.totalWastedTokens), palette['ink-primary']),
+    });
+  }
 
   let currentY = 148;
   const itemRowsSvg = displayItems
