@@ -4,7 +4,7 @@
   <img src="assets/almanac/masthead.svg" alt="Taste Your Taste: an archive of coding-agent rules and engineering practice." width="960">
 </picture>
 
-<sub><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> (Planche VI). Internet Archive Book Images / Countway Library of Medicine. Wikimedia Commons records no known copyright restrictions.</sub>
+<sub><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> (Planche VI). Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>. Internet Archive Book Images / Countway Library of Medicine. Wikimedia Commons records no known copyright restrictions.</sub>
 
 <p align="center">
   <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml"><img src="assets/almanac/radar.svg" alt="Daily Radar"></a>
