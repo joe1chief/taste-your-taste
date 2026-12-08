@@ -15,7 +15,7 @@ class AlmanacAssetTests(unittest.TestCase):
     def test_radar_rebuild_refreshes_counts_and_preserves_masthead_markup(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            for name in ("src/almanac-tokens.json", "docs/assets/taste-engraving.svg"):
+            for name in ("src/almanac-tokens.json", "docs/assets/taste-engraving.svg", "docs/assets/ex-libris.svg"):
                 target = root / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(ROOT / name, target)
@@ -45,7 +45,20 @@ class AlmanacAssetTests(unittest.TestCase):
         tokens = json.loads((ROOT / "src/almanac-tokens.json").read_text(encoding="utf-8"))
         for key, value in tokens["palette"].items():
             assert f"--{key}: {value};" in css
+        for key, value in tokens["layout"].items():
+            assert f"--{key}: {value};" in css
+        assert '"Noto Serif SC"' in tokens["fonts"]["serif"]
+        assert '"Noto Sans SC"' in tokens["fonts"]["sans"]
+        gallery = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+        assert 'rel="icon" type="image/svg+xml" href="assets/ex-libris.svg"' in gallery
+        assert 'ARCHIVAL EDITION · REV 2026.12' in gallery
+        stylesheet = (ROOT / "docs/gallery-almanac.css").read_text(encoding="utf-8")
+        assert 'size: A4; margin: 16mm 18mm;' in stylesheet
+        assert 'prefers-reduced-motion: reduce' in stylesheet
         for path in (ROOT / "assets/almanac").glob("*.svg"):
             raw = path.read_text(encoding="utf-8")
             ET.fromstring(raw)
-            assert "<filter" not in raw and "Gradient" not in raw, path
+            assert not any(kind in raw for kind in ("feDropShadow", "feGaussianBlur", "Gradient")), path
+            if path.name == "masthead.svg":
+                assert "TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789" in raw
+                assert "data:image/jpeg;base64," in raw

@@ -12,7 +12,7 @@ window.GalleryPlates = (() => {
   const select = key => getComputedStyle(document.documentElement).getPropertyValue(`--${key}`).trim();
   const colors = () => ({
     paper: select('bg-page'), surface: select('bg-surface'), plate: select('bg-plate'), ink: select('ink-primary'),
-    soft: select('ink-secondary'), line: select('border-hairline'), navy: select('accent-navy'),
+    soft: select('ink-secondary'), muted: select('ink-muted'), axis: select('ink-muted-aa'), grid: select('border-grid'), line: select('border-hairline'), navy: select('accent-navy'),
     slate: select('accent-slate'), stamp: select('accent-slate-soft'), rubric: select('accent-rubric'),
     mono: select('font-mono'), serif: select('font-serif'),
   });
@@ -21,29 +21,31 @@ window.GalleryPlates = (() => {
   const rule = (x1, y1, x2, y2, color, dash = '') =>
     `<path d="M${x1} ${y1}H${x2}V${y2}" fill="none" stroke="${color}"${dash ? ' stroke-dasharray="3 3"' : ''}/>`;
   const text = (p, x, y, value, opts = {}) =>
-    `<text x="${x}" y="${y}" font-family="${escape(opts.serif ? p.serif : p.mono)}" font-size="${opts.size ?? 11}" fill="${opts.color ?? p.ink}" text-anchor="${opts.anchor ?? 'start'}"${opts.bold ? ' font-weight="600"' : ''}>${escape(value)}</text>`;
+    `<text x="${x}" y="${y}" font-family="${escape(opts.serif ? p.serif : p.mono)}" font-size="${opts.size ?? 11}" fill="${opts.color ?? p.ink}" text-anchor="${opts.anchor ?? 'start'}"${opts.bold || opts.serif ? ' font-weight="500"' : ''}>${escape(value)}</text>`;
   const svg = (label, width, height, content) =>
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(label)}"><title>${escape(label)}</title>${content}</svg>`;
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(label)}"><title>${escape(label)}</title><style>text{font-variant-numeric:tabular-nums}</style>${content}</svg>`;
   const frame = (p, w, h) => rect(0, 0, w, h, p.paper) +
     rect(5.5, 5.5, w - 11, h - 11, 'none', p.navy) + rect(9.5, 9.5, w - 19, h - 19, 'none', p.line);
 
   function dna(profile) {
     const p = colors();
     const genes = profile.genes ?? [];
-    const totalWeight = genes.reduce((sum, item) => sum + Math.max(0, num(item.percent)), 0) || 100;
-    const tone = [p.navy, p.slate, '#94a3b8'];
-    let x = 24;
-    const bar = genes.map((gene, index) => {
-      const w = 492 * Math.max(0,num(gene.percent)) / totalWeight;
-      const html = rect(x, 125, w, 9, tone[index % 3]);
-      x += w; return html;
+    const tone = [p.navy, p.slate, p.muted];
+    const plotX = 154, plotEnd = 457;
+    const grid = [0, 25, 50, 75, 100].map(n => {
+      const x = plotX + (plotEnd - plotX) * n / 100;
+      return rule(x, 126, x, 206, p.grid) + text(p, x, 218, n === 100 ? '100%' : n,
+        { size: 9, anchor: 'middle', color: p.axis });
     }).join('');
-    const tick = Array.from({length: 21}, (_, i) => rule(24 + i * 24.6, 137, 24 + i * 24.6, i % 5 === 0 ? 146 : 142, p.soft)).join('');
-    const rows = genes.slice(0,3).map((g,i) => {
-      const y=172+i*25;
-      return text(p,24,y,`${num(g.percent)}%`,{bold:true,color:p.navy}) +
-        text(p,75,y,clip(g.name,26),{bold:true}) + text(p,248,y,clip(g.tagline,41),{color:p.soft}) +
-        rule(24,y+7,516,y+7,p.line);
+    const rows = genes.slice(0, 3).map((g, i) => {
+      const y = 140 + i * 26, percent = Math.max(0, Math.min(100, num(g.percent)));
+      const end = plotX + (plotEnd - plotX) * percent / 100;
+      const color = tone[i];
+      return rule(24, y + 12, 516, y + 12, p.grid) +
+        text(p, 24, y + 4, clip(g.name, 18), { size: 11, bold: true }) +
+        `<line x1="${plotX}" y1="${y}" x2="${end}" y2="${y}" stroke="${color}" stroke-width="1.5"${i === 2 ? ' stroke-dasharray="3 3"' : ''}/>` +
+        `<circle cx="${end}" cy="${y}" r="3" fill="${color}"/>` +
+        text(p, 513, y + 4, percent + '%', { anchor: 'end', color: p.navy });
     }).join('');
     const stats = [['COMMITS',profile.totalCommits ?? profile.commits],['DEPS',profile.deps],['FN LOC',profile.fnLoc],['TESTS',num(profile.testPct)+'%']];
     const cells = stats.map(([label,value],i) => {
@@ -56,7 +58,8 @@ window.GalleryPlates = (() => {
       text(p,516,32,'@'+clip(profile.author,22),{anchor:'end',color:p.soft}) + rule(24,43,516,43,p.line) +
       text(p,24,75,clip(profile.mbtiTitle ?? profile.repoName,38),{serif:true,size:27}) +
       text(p,24,99,clip([profile.genotype,profile.chronotype,profile.repoName].filter(Boolean).join(' · '),71),{color:p.navy}) +
-      rect(24,125,492,9,p.plate)+bar+tick+rows+cells);
+      text(p,24,119,'HEURISTIC SIMILARITY BY ARCHETYPE',{size:9,color:p.soft}) + grid + rows +
+      text(p,24,238,'SOLID · PRIMARY / SECONDARY    DASHED · THIRD',{size:9,color:p.soft}) + cells);
   }
 
   function tax(report, zigzag, barcode) {
@@ -113,7 +116,7 @@ window.GalleryPlates = (() => {
     const p=colors(), key=String(label), val=clip(value,48);
     const keyWidth=key.length*7+22, width=keyWidth+Array.from(val).length*7+22;
     return svg(`${key}: ${val}`,width,29,
-      rect(.5,.5,width-1,28,p.stamp,p.navy) + rect(1,1,keyWidth,27,p.navy) +
+      rect(.5,.5,width-1,28,p.stamp,p.line) + rect(1,1,keyWidth,27,p.navy) +
       text(p,10,18,key,{bold:true,color:p.paper}) + text(p,keyWidth+11,18,val,{bold:true,color:caution?p.rubric:p.navy}));
   }
   return { dna, tax, card, badge };

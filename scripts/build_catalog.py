@@ -192,11 +192,11 @@ def render_readme(catalog):
     if catalog["last_scan"]:
         scan = catalog["last_scan"]
         date = timestamp(scan["completed_at"]).replace("T", " ").replace("Z", " UTC")
-        lines.extend([f"Last completed scan: [{date}]({scan['run_url']}).", ""])
+        lines.extend([f"Last completed scan: [`{date}`]({scan['run_url']}).", ""])
     else:
         lines.extend(["Scan timestamps will be recorded from the next Radar run.", ""])
     if catalog["latest_update"]:
-        lines.extend([f"Latest content activity: **{catalog['latest_update'].replace('T', ' ').replace('Z', ' UTC')}**.", ""])
+        lines.extend([f"Latest content activity: `{catalog['latest_update'].replace('T', ' ').replace('Z', ' UTC')}`.", ""])
     lines.extend([
         "[Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Browse discovery archives](./discovered/)", "",
         "| Updated (UTC) | Project | Activity | Collection | Rules |",
@@ -207,7 +207,7 @@ def render_readme(catalog):
         status = "Curated" if project["status"] == "curated" else "Radar discovery"
         rules = f"[Archive]({project['archive_url']})" if project["archive_url"] else f"[Source]({project['source_url']})"
         date = project["updated_at"].replace("T", " ").removesuffix("Z")
-        lines.append(f"| {date} | [{project['repo']}]({project['source_url']}) | {project['latest_change']} | {status} | {rules} |")
+        lines.append(f"| `{date}` | [{project['repo']}]({project['source_url']}) | {project['latest_change']} | {status} | {rules} |")
     if not latest:
         lines.extend(["", "No discoveries or rule changes have been recorded yet."])
     return "\n".join(lines)

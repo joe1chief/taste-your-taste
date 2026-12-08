@@ -1,23 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220" role="img" aria-label="Editorial taste dossier for @demo" data-theme="almanac">
   <title>Editorial taste dossier for @demo</title>
+  <style>text{font-variant-numeric:tabular-nums}</style>
   <rect x="0.5" y="0.5" width="539" height="219" fill="#faf9f5" stroke="#141b34"/>
   <rect x="5.5" y="5.5" width="529" height="209" fill="none" stroke="#dddad0"/>
-  <text x="22" y="26" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#141b34" text-anchor="start">TASTE DOSSIER // @demo</text>
-  <text x="431" y="26" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="end">SIG:0x880CF1</text>
+  <text x="22" y="26" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#141b34" text-anchor="start">TASTE DOSSIER // @demo</text>
+  <text x="431" y="26" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="end">SIG:0x880CF1</text>
   <rect x="442" y="12" width="76" height="20" fill="#eef2f8" stroke="#141b34"/>
-  <text x="480" y="26" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="middle">SPECIMEN</text>
+  <text x="480" y="26" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="middle">SPECIMEN</text>
   <line x1="22" y1="39" x2="518" y2="39" stroke="#141b34"/>
   <line x1="352" y1="51" x2="352" y2="181" stroke="#dddad0"/>
-  <text x="22" y="61" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4f6b9b" text-anchor="start">ARCHETYPE</text>
-  <text x="22" y="88" font-family="Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="25" font-weight="600" fill="#141b34" text-anchor="start">Anti-Slop Minimalist</text>
+  <text x="22" y="61" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4f6b9b" text-anchor="start">ARCHETYPE</text>
+  <text x="22" y="88" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="25" font-weight="600" fill="#141b34" text-anchor="start">Anti-Slop Minimalist</text>
   <rect x="22" y="104" width="154" height="25" fill="#eef2f8" stroke="#dddad0"/>
   <rect x="184" y="104" width="154" height="25" fill="#eef2f8" stroke="#dddad0"/>
-  <text x="32" y="121" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="start">--style antfu</text>
-  <text x="194" y="121" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="start">--tone karpathy</text>
+  <text x="32" y="121" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="start">--style antfu</text>
+  <text x="194" y="121" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#141b34" text-anchor="start">--tone karpathy</text>
   <line x1="22" y1="142" x2="338" y2="142" stroke="#dddad0"/>
-  <text x="22" y="159" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="start">$0.00/YR SLOP TAX</text>
-  <text x="338" y="159" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="end" textLength="164" lengthAdjust="spacingAndGlyphs">DIFF-FIRST CONTRACT · TIER::S+</text>
-  <text x="22" y="175" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="start">npx taste-code blend --style antfu --tone karpathy</text>
+  <text x="22" y="159" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="start">$0.00/YR SLOP TAX</text>
+  <text x="338" y="159" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="end" textLength="164" lengthAdjust="spacingAndGlyphs">DIFF-FIRST CONTRACT · TIER::S+</text>
+  <text x="22" y="175" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="start">npx taste-code blend --style antfu --tone karpathy</text>
   <circle cx="441" cy="108" r="54" fill="#eef2f8" stroke="#dddad0"/>
   <line x1="441.00" y1="62.00" x2="441.00" y2="54.00" stroke="#4f6b9b"/>
   <line x1="448.67" y1="59.60" x2="449.45" y2="54.66" stroke="#4f6b9b"/>
@@ -61,10 +62,10 @@
   <line x1="433.33" y1="59.60" x2="432.55" y2="54.66" stroke="#4f6b9b"/>
   <circle cx="441" cy="108" r="42" fill="#faf9f5" stroke="#dddad0"/>
   <circle cx="441" cy="108" r="42" fill="none" stroke="#141b34" stroke-width="3" stroke-dasharray="253.34 263.89" transform="rotate(-90 441 108)"/>
-  <text x="441" y="114" font-family="Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="29" font-weight="500" fill="#141b34" text-anchor="middle">96</text>
-  <text x="441" y="130" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">/ 100</text>
-  <text x="441" y="178" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="middle">CHEF'S TASTE</text>
+  <text x="441" y="114" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="29" font-weight="500" fill="#141b34" text-anchor="middle">96</text>
+  <text x="441" y="130" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="middle">/ 100</text>
+  <text x="441" y="178" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#141b34" text-anchor="middle">CHEF'S TASTE</text>
   <line x1="22" y1="190" x2="518" y2="190" stroke="#141b34"/>
-  <text x="22" y="204" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" fill="#141b34" text-anchor="start">TASTE YOUR TASTE</text>
-  <text x="518" y="204" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="end">EDITORIAL DOSSIER</text>
+  <text x="22" y="204" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#141b34" text-anchor="start">TASTE YOUR TASTE</text>
+  <text x="518" y="204" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#4b5563" text-anchor="end">EDITORIAL DOSSIER</text>
 </svg>

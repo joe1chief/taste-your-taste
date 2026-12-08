@@ -5,6 +5,9 @@ const INK = palette['ink-primary'];
 const MUTED = palette['ink-secondary'];
 const NAVY = palette['accent-navy'];
 const SLATE = palette['accent-slate'];
+const GRID = palette['border-grid'];
+const AXIS = palette['ink-muted'];
+const AXIS_TEXT = palette['ink-muted-aa'];
 const HAIR = palette['border-hairline'];
 const PLATE = palette['bg-plate'];
 const PAPER = palette['bg-page'];
@@ -34,6 +37,7 @@ const text = (x, y, value, { size = 11, font = 'mono', color = INK, anchor = 'st
 };
 const asset = (w, h, title, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${escape(title)}" data-theme="almanac">
   <title>${escape(title)}</title>
+  <style>text{font-variant-numeric:tabular-nums}</style>
   ${body.filter(Boolean).join('\n  ')}
 </svg>`;
 const frame = (w, h) => [outline(.5, .5, w - 1, h - 1, PAPER, NAVY), outline(5.5, 5.5, w - 11, h - 11)];
@@ -42,26 +46,22 @@ const currency = (value) => `$${Number(value || 0).toFixed(2)}`;
 
 function renderDna(profile) {
   const { author, repoName, genotype, mbtiTitle, chronotype, genes, commits, depsLabel, fnLoc, testPct, signature } = profile;
-  const colors = [NAVY, SLATE, '#94a3b8'];
-  const selected = genes.slice(0, 3);
-  const parts = selected.map((g) => Math.max(0, Number(g.percent) || 0));
-  const sum = parts.reduce((subtotal, p) => subtotal + p, 0);
-  let start = 22;
-  const segments = parts.map((value, i) => {
-    const segW = sum ? 496 * value / sum : 0;
-    const markup = outline(start.toFixed(2), 126, segW.toFixed(2), 12, colors[i], 'none');
-    start += segW;
-    return markup;
+  const colors = [NAVY, SLATE, AXIS];
+  const plotX = 154, plotEnd = 456;
+  const grid = [0, 25, 50, 75, 100].flatMap(n => {
+    const x = plotX + (plotEnd - plotX) * n / 100;
+    return [rule(x, 123, x, 196, GRID), text(x, 207, n === 100 ? '100%' : n, { size: 9, anchor: 'middle', color: AXIS_TEXT })];
   });
-  const ticks = Array.from({ length: 21 }, (_, i) => rule(22 + 24.8 * i, 140, 22 + 24.8 * i, i % 5 === 0 ? 149 : 145, SLATE));
-  const people = selected.map((g, i) => {
-    const y = 169 + i * 19;
+  const people = genes.slice(0, 3).flatMap((g, i) => {
+    const y = 135 + i * 24, percent = Math.max(0, Math.min(100, Number(g.percent) || 0));
+    const end = plotX + (plotEnd - plotX) * percent / 100;
     return [
-      outline(23, y - 8, 7, 7, colors[i], 'none'),
-      text(41, y, `${g.percent}%`, { color: NAVY, width: 43 }),
-      text(96, y, g.name || g.id, { size: 14, font: 'serif', weight: 600, width: 130 }),
-      text(240, y, g.tagline || '—', { color: MUTED, width: 275 }),
-    ].join('\n  ');
+      rule(22, y + 12, 518, y + 12, GRID),
+      text(22, y + 4, g.name || g.id, { width: 125 }),
+      rule(plotX, y, end, y, colors[i], ` stroke-width="1.5"${i === 2 ? ' stroke-dasharray="3 3"' : ''}`),
+      `<circle cx="${end}" cy="${y}" r="3" fill="${colors[i]}"/>`,
+      text(518, y + 4, `${percent}%`, { color: NAVY, anchor: 'end' }),
+    ];
   });
   const stats = [['COMMITS', commits], ['DEPS', depsLabel], ['FN LOC', fnLoc], ['TESTS', testPct]].map(([label, v], i) => {
     const x = 22 + 124 * i;
@@ -80,8 +80,9 @@ function renderDna(profile) {
     text(132, 58, `@${author} / ${repoName}`, { size: 17, font: 'serif', weight: 600, width: 385 }),
     text(132, 76, mbtiTitle, { size: 10, color: MUTED, width: 385 }),
     text(132, 94, chronotype, { size: 9, color: MUTED, width: 385 }),
-    text(22, 117, 'MASTER DEVELOPER SIMILARITY', { size: 9, color: NAVY, weight: 600 }),
-    outline(22, 126, 496, 12, PLATE, 'none'), ...segments, ...ticks, ...people,
+    text(22, 117, 'HEURISTIC SIMILARITY BY ARCHETYPE', { size: 9, color: NAVY, weight: 600 }),
+    ...grid, ...people,
+    text(22, 220, 'SOLID · PRIMARY / SECONDARY    DASHED · THIRD', { size: 9, color: MUTED }),
     outline(22, 225, 496, 47, PLATE), ...stats, rule(22, 282, 518, 282),
     text(22, 296, 'npx taste-code dna --write', { size: 10, color: NAVY }),
   ]);
@@ -109,10 +110,10 @@ function renderTax(report, { signature, paperPoints, barcode }) {
     text(220, 68, 'BUREAU OF CONTEXT WINDOW ECONOMICS', { size: 9, color: MUTED, anchor: 'middle' }),
     text(220, 85, `FILE: ${report.targetName} · #TX-${signature}`, { size: 10, color: NAVY, anchor: 'middle', width: 348 }),
     text(220, 102, billing, { size: 9, color: MUTED, anchor: 'middle', width: 345 }),
-    rule(42, 112, 398, 112, '#c8c4b8', dash), text(44, 128, 'QTY   TAXABLE PROMPT OFFENSE', { size: 9, color: NAVY }),
+    rule(42, 112, 398, 112, HAIR, dash), text(44, 128, 'QTY   TAXABLE PROMPT OFFENSE', { size: 9, color: NAVY }),
     text(396, 128, 'USD / YR', { size: 9, color: NAVY, anchor: 'end' }),
-    rule(42, 135, 398, 135, '#c8c4b8', dash), ...details,
-    rule(42, end, 398, end, '#c8c4b8', dash),
+    rule(42, 135, 398, 135, HAIR, dash), ...details,
+    rule(42, end, 398, end, HAIR, dash),
     text(44, end + 22, 'PROMPT CONTEXT OVERHEAD', { size: 9, color: MUTED }),
     text(396, end + 22, `${report.totalWastedTokens} / ${report.originalTokens} TOK (${report.wastePercent}%)`, { size: 9, anchor: 'end', width: 185 }),
     text(44, end + 40, 'ANNUAL CONTEXT INJECTIONS', { size: 9, color: MUTED }),
@@ -121,8 +122,8 @@ function renderTax(report, { signature, paperPoints, barcode }) {
     text(56, end + 80, 'ANNUAL SLOP TAX', { size: 10, color: totalColor, weight: 600 }),
     text(384, end + 86, `${currency(report.totalAnnualUsd)}/YR`, { size: 24, font: 'serif', anchor: 'end', color: totalColor, width: 200 }),
     text(56, end + 102, report.taxFree ? '0 CUPS WASTED // CERTIFIED TAX-EXEMPT' : `ENOUGH FOR ${report.icedAmericanos} ICED AMERICANOS ($5/CUP)`, { size: 8.5, color: MUTED, width: 320 }),
-    rule(42, end + 132, 398, end + 132, '#c8c4b8', dash),
-    text(220, end + 150, report.taxFree ? 'ZERO SLOP // CHEF CERTIFIED' : 'EVADE TAX: npx taste-code prune -w', { size: 10, color: NAVY, anchor: 'middle' }),
+    rule(42, end + 132, 398, end + 132, HAIR, dash),
+    text(220, end + 150, report.taxFree ? 'NO FILLER DETECTED' : 'REVIEW EDITS: npx taste-code prune', { size: 10, color: NAVY, anchor: 'middle' }),
     `<g transform="translate(70,${end + 163})" aria-hidden="true">${barcode}</g>`,
     text(220, end + 207, `TASTE-YOUR-TASTE // ${signature}`, { size: 9, color: MUTED, anchor: 'middle' }),
   ]);
@@ -169,10 +170,10 @@ function renderBadge({ label, value }) {
   const labelW = Math.max(70, label.length * 8 + 18);
   const valueW = Math.ceil(Math.max(56, Array.from(value).reduce((w, ch) => w + (ch.codePointAt(0) > 0xff ? 13 : 7.2), 18)));
   return asset(labelW + valueW, 28, `${label}: ${value}`, [
-    outline(.5, .5, labelW, 27, NAVY, NAVY),
-    outline(labelW + .5, .5, valueW - 1, 27, PLATE, NAVY),
+    outline(.5, .5, labelW, 27, NAVY, HAIR),
+    outline(labelW + .5, .5, valueW - 1, 27, palette['accent-slate-soft'], HAIR),
     text(labelW / 2, 18, label, { size: 11, color: PAPER, anchor: 'middle', weight: 600, width: labelW - 12 }),
-    text(labelW + valueW / 2, 18, value, { size: 11, color: NAVY, anchor: 'middle', width: valueW - 12 }),
+    text(labelW + valueW / 2, 18, value, { size: 11, color: INK, anchor: 'middle', width: valueW - 12 }),
   ]);
 }
 

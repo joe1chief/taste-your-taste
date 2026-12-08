@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taste Your Taste v2.2 — Code DNA, Slop Tax Receipt &amp; Vibe Stacking Engine</title>
-  <meta name="description" content="Scan your Git history into a Wrapped Code DNA &amp; personal CLAUDE.md, print your archival Slop Tax Receipt SVG, and curate rules from 300+ star GitHub repositories.">
+  <title>Taste Your Taste v2.2 — Code DNA, Slop Tax Receipt &amp; Rule Archive</title>
+  <meta name="description" content="An archive of coding-agent rules, with tools for inspecting Git history, estimating prompt costs, and comparing instruction styles.">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -16,18 +16,19 @@
       } } }
     };
   </script>
+  <link rel="icon" type="image/svg+xml" href="assets/ex-libris.svg">
   <link rel="stylesheet" href="almanac-tokens.css">
   <link rel="stylesheet" href="gallery-almanac.css">
 </head>
 <body class="bg-paper text-ink min-h-screen flex flex-col">
 
   <!-- Toast Banner -->
-  <div id="global-toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-sm bg-surface border border-navy text-xs font-mono text-navy  opacity-0 pointer-events-none transition-opacity duration-200"></div>
+  <div id="global-toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-sm bg-surface border border-navy text-xs font-mono text-navy  opacity-0 pointer-events-none  duration-200"></div>
 
   <header class="almanac-header">
     <div class="almanac-header-inner">
       <div class="almanac-wordmark">taste-your-taste <span>V2.2.0</span></div>
-      <div class="almanac-header-actions">
+      <div class="almanac-header-actions no-print">
         <button type="button" class="plate-action" onclick="copyCmdText('npx taste-code')" aria-label="Copy npx taste-code">npx taste-code <small>COPY</small></button>
         <a class="plate-action plate-primary" href="https://github.com/joe1chief/taste-your-taste">GitHub</a>
       </div>
@@ -37,14 +38,14 @@
   <section class="almanac-hero" aria-labelledby="almanac-title">
     <div class="almanac-masthead">
       <figure class="almanac-engraving">
-        <img src="assets/taste-engraving.svg" alt="Line engraving of a balance comparing the weight of code and taste">
-        <figcaption>PLATE 01 · ANTI-SLOP SPECIMEN</figcaption>
+        <img class="engraving-image" width="310" height="226" src="assets/taste-engraving.svg" alt="Engraving of scientific apparatus and numbered components, Planche VI, 1789">
+        <figcaption><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> <img src="assets/ex-libris.svg" width="24" height="24" alt=""></figcaption>
       </figure>
       <div>
-        <p class="almanac-eyebrow">Autonomous Taste Almanac · Daily Radar · 11 coding agents</p>
-        <h1 id="almanac-title">Code generation is cheap.<br><em>Taste is rare.</em></h1>
+        <p class="almanac-eyebrow">Developer almanac · Daily Radar</p>
+        <h1 id="almanac-title">Taste Your Taste</h1>
         <p class="almanac-deck">Read the <code>CLAUDE.md</code> and other agent rules behind real repositories, turn Git history into Code DNA, and audit the cost of prompt filler.</p>
-        <div class="almanac-commands">
+        <div class="almanac-commands no-print">
           <button type="button" class="plate-action" onclick="copyCmdText('npx taste-code dna --write --svg taste-dna.svg')"><span>$ <span id="hero-cmd-text">npx taste-code dna --write --svg taste-dna.svg</span></span><small>COPY</small></button>
           <button type="button" class="plate-action" onclick="copyCmdText('npx taste-code tax CLAUDE.md --svg taste-tax.svg')"><span>$ npx taste-code tax CLAUDE.md --svg taste-tax.svg</span><small>COPY</small></button>
         </div>
@@ -60,7 +61,7 @@
 
   <!-- Interactive Section Tabs -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-grow w-full">
-    <nav class="almanac-index" aria-label="Taste tools">
+    <nav class="almanac-index no-print" aria-label="Taste tools">
       <button type="button" onclick="switchTab('hall-of-fame')" id="tab-hall-of-fame" class="tab-btn" aria-controls="view-hall-of-fame" aria-pressed="true"><span aria-hidden="true">01</span> Taste Gallery</button>
       <button type="button" onclick="switchTab('dna')" id="tab-dna" class="tab-btn" aria-controls="view-dna" aria-pressed="false"><span aria-hidden="true">02</span> Code DNA</button>
       <button type="button" onclick="switchTab('tax')" id="tab-tax" class="tab-btn" aria-controls="view-tax" aria-pressed="false"><span aria-hidden="true">03</span> Slop Tax Receipt</button>
@@ -74,13 +75,13 @@
     <div id="view-hall-of-fame" class="tab-view block">
       <div class="mb-6">
         <h2 class="text-2xl font-bold mb-2">Daily discoveries &amp; curated projects</h2>
-        <p class="text-sm text-copy mb-3">Inspect authentic agent instructions captured by Taste Radar. Click <span class="text-navy font-mono text-xs">Preview rules</span> on any project to read, copy, audit its Slop Tax Receipt, or roast its prompt directly in your browser.</p>
-        <p id="catalog-status" role="status" aria-live="polite" class="text-sm text-navy font-medium">Loading project catalog...</p>
+        <p class="text-sm text-copy mb-3">Inspect the archived coding-agent rules. Use <span class="text-navy font-mono text-xs">Preview rules</span> to read, copy, or send a file to the local audit tools.</p>
+        <p id="catalog-status" role="status" aria-live="polite" class="text-sm text-navy font-medium">Loading catalog…</p>
         <p id="scan-status" class="text-xs text-copy mt-1.5"></p>
         <p id="content-status" class="text-xs text-copy mt-1"></p>
       </div>
 
-      <div class="flex flex-wrap gap-3 sm:gap-4 mb-5 items-center">
+      <div class="filter-bar flex flex-wrap gap-3 sm:gap-4 mb-5 items-center">
         <label class="text-xs text-copy">Collection
           <select id="collection-filter" onchange="filterRepos()" class="ml-1.5 bg-surface border border-line rounded-sm px-3 py-2 text-ink">
             <option value="all">All projects</option>
@@ -100,12 +101,12 @@
             <option value="name">Project name</option>
           </select>
         </label>
-        <p id="result-count" aria-live="polite" class="text-xs text-copy font-mono ml-auto"></p>
+        <p class="no-print text-xs text-copy font-mono ml-auto" id="result-count" aria-live="polite"></p>
       </div>
 
-      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 mb-8">
+      <div class="filter-bar flex flex-col sm:flex-row justify-between items-center gap-4 mb-8">
         <div class="relative w-full sm:w-96">
-          <input type="text" id="search-input" aria-label="Search projects" oninput="filterRepos()" placeholder="Search repositories, languages, files, or vibes..." class="w-full bg-surface border border-line focus:border-navy rounded-sm px-4 py-2.5 text-sm text-ink placeholder-muted focus:outline-none transition">
+          <input type="text" id="search-input" aria-label="Search projects" oninput="filterRepos()" placeholder="Search repositories, languages, files, or vibes..." class="w-full bg-surface border border-line focus:border-navy rounded-sm px-4 py-2.5 text-sm text-ink placeholder-muted focus:outline-none ">
         </div>
         <div class="flex flex-wrap gap-2 justify-center" id="archetype-filters"></div>
       </div>
@@ -113,7 +114,7 @@
       <div id="repo-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
       <div id="load-more-wrap" class="mt-8 text-center hidden">
-        <button id="load-more-btn" type="button" class="px-6 py-2.5 rounded-sm bg-surface border border-line hover:border-navy text-sm font-mono text-navy hover:text-ink transition">
+        <button id="load-more-btn" type="button" class="px-6 py-2.5 rounded-sm bg-surface border border-line  text-sm font-mono text-navy  ">
           Load more projects
         </button>
       </div>
@@ -125,17 +126,17 @@
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
           <div>
             <h2 class="text-2xl font-bold text-ink flex items-center space-x-2">
-              <span>Developer Code DNA &amp; Personal CLAUDE.md Sequencer</span>
+              <span>Code DNA and rules</span>
             </h2>
             <p class="text-sm text-copy mt-1">
-              Scan your local repo offline via <code class="text-navy font-mono text-xs">npx taste-code dna</code>, or simulate your Git history &amp; codebase anatomy below to compute your Master Similarity Wrapped card and reverse-engineered <code class="text-navy font-mono text-xs">CLAUDE.md</code>.
+              Analyze local Git history with <code>npx taste-code dna</code>, or enter example metrics below to preview the heuristic profile and proposed <code>CLAUDE.md</code>.
             </p>
           </div>
           <div class="flex flex-wrap gap-2">
-            <button type="button" onclick="loadDnaPreset('karpathy')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp transition">Karpathy Minimalist</button>
-            <button type="button" onclick="loadDnaPreset('antfu')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp transition">Antfu Strict TS</button>
-            <button type="button" onclick="loadDnaPreset('goblin')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp transition">2AM Night Owl</button>
-            <button type="button" onclick="loadDnaPreset('linus')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp transition">Kernel Purist</button>
+            <button type="button" onclick="loadDnaPreset('karpathy')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">Karpathy Minimalist</button>
+            <button type="button" onclick="loadDnaPreset('antfu')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">Antfu Strict TS</button>
+            <button type="button" onclick="loadDnaPreset('goblin')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">2AM Night Owl</button>
+            <button type="button" onclick="loadDnaPreset('linus')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">Kernel Purist</button>
           </div>
         </div>
 
@@ -219,17 +220,21 @@
               <div class="w-full flex items-center justify-between mb-3">
                 <span class="text-xs uppercase font-mono text-copy">Code Genome Specimen Card (SVG)</span>
                 <div class="flex items-center gap-2">
-                  <button type="button" onclick="downloadSvgFromContainer('dna-svg-container', 'taste-dna.svg')" class="px-2.5 py-1 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp text-xs font-mono transition">Download SVG</button>
-                  <button type="button" onclick="copyDnaEmbed()" class="px-2.5 py-1 rounded-sm bg-subtle hover:bg-subtle text-navy text-xs font-mono transition">Copy Embed</button>
+                  <button type="button" onclick="downloadSvgFromContainer('dna-svg-container', 'taste-dna.svg')" class="px-2.5 py-1 rounded-sm bg-stamp border border-navy text-navy  text-xs font-mono ">Download SVG</button>
+                  <button type="button" onclick="copyDnaEmbed()" class="px-2.5 py-1 rounded-sm bg-subtle  text-navy text-xs font-mono ">Copy Embed</button>
                 </div>
               </div>
-              <div id="dna-svg-container" class="w-full overflow-x-auto flex justify-center"></div>
+              <figure class="plot-specimen">
+                <figcaption>Code DNA specimen</figcaption>
+                <div id="dna-svg-container" class="w-full overflow-x-auto flex justify-center"></div>
+                <details class="specimen-method"><summary>Methodology ⓘ</summary><p>The browser specimen estimates similarity from the metrics above. It does not read Git history. Use the CLI to scan a local repository.</p></details>
+              </figure>
             </div>
 
             <div class="bg-paper border border-line rounded-sm p-4">
               <div class="flex items-center justify-between mb-2">
                 <span class="text-xs font-mono uppercase text-navy font-bold">Reverse-Engineered Personal CLAUDE.md</span>
-                <button type="button" onclick="copyDnaRules()" class="text-xs font-mono px-3 py-1 rounded-sm bg-navy hover:bg-navy text-ink transition">Copy Personal CLAUDE.md</button>
+                <button type="button" onclick="copyDnaRules()" class="text-xs font-mono px-3 py-1 rounded-sm bg-navy  text-ink ">Copy Personal CLAUDE.md</button>
               </div>
               <pre id="dna-rules-output" class="max-h-48 overflow-auto font-mono text-xs text-ink whitespace-pre-wrap leading-relaxed"></pre>
             </div>
@@ -249,18 +254,18 @@
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
           <div>
             <h2 class="text-2xl font-bold text-ink flex items-center space-x-2">
-              <span>Cyber Supermarket AI Slop Tax Receipt &amp; Pruner</span>
+              <span>Slop Tax Receipt</span>
             </h2>
             <p class="text-sm text-copy mt-1">
-              Turn abstract context token bloat into an itemized <strong class="text-navy">Annual Slop Tax Receipt SVG</strong> (USD/year + Iced Americanos), then evade 100% of the tax in one click with zero rule loss.
+              Estimate annual prompt overhead from the given usage and model price. Inspect the itemized receipt and review the proposed edits before use.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <button type="button" onclick="loadTaxSample('bloated')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp transition">
+            <button type="button" onclick="loadTaxSample('bloated')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">
               Load $150+/yr Bloated Slop
             </button>
-            <button type="button" onclick="evadeSlopTaxNow()" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp transition">
-              ⚡ 1-Click Evade Tax (Prune)
+            <button type="button" onclick="evadeSlopTaxNow()" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">
+              Preview pruned rules
             </button>
           </div>
         </div>
@@ -305,8 +310,8 @@
 
             <div class="bg-paper border border-navy rounded-sm p-4">
               <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-mono uppercase text-navy font-bold">Distilled Tax-Free Contract (Preserves 100% of Test &amp; Lint Rules)</span>
-                <button type="button" onclick="copyTaxPrunedOutput()" class="text-xs font-mono text-navy hover:text-navy">Copy Tax-Free Prompt</button>
+                <span class="text-xs font-mono uppercase text-navy font-bold">Proposed rule edits</span>
+                <button type="button" onclick="copyTaxPrunedOutput()" class="text-xs font-mono text-navy ">Copy proposed edits</button>
               </div>
               <pre id="tax-pruned-output" class="max-h-44 overflow-auto font-mono text-xs text-navy whitespace-pre-wrap leading-relaxed"></pre>
             </div>
@@ -316,11 +321,15 @@
             <div class="w-full flex flex-wrap items-center justify-between gap-2 mb-4">
               <span class="text-xs uppercase font-mono text-copy">Live Serrated Thermal Receipt SVG</span>
               <div class="flex items-center gap-2">
-                <button type="button" onclick="downloadSvgFromContainer('tax-svg-container', 'taste-tax-receipt.svg')" class="px-3 py-1.5 rounded-sm bg-navy hover:bg-navy text-ink text-xs font-mono transition">Download Receipt SVG</button>
-                <button type="button" onclick="copyCmdText('npx taste-code tax CLAUDE.md --svg taste-tax.svg')" class="px-3 py-1.5 rounded-sm bg-subtle hover:bg-subtle text-ink text-xs font-mono transition">Copy CLI Cmd</button>
+                <button type="button" onclick="downloadSvgFromContainer('tax-svg-container', 'taste-tax-receipt.svg')" class="px-3 py-1.5 rounded-sm bg-navy  text-ink text-xs font-mono ">Download Receipt SVG</button>
+                <button type="button" onclick="copyCmdText('npx taste-code tax CLAUDE.md --svg taste-tax.svg')" class="px-3 py-1.5 rounded-sm bg-subtle  text-ink text-xs font-mono ">Copy CLI Cmd</button>
               </div>
             </div>
-            <div id="tax-svg-container" class="w-full overflow-x-auto flex justify-center"></div>
+            <figure class="plot-specimen">
+              <figcaption>Prompt overhead estimate</figcaption>
+              <div id="tax-svg-container" class="w-full overflow-x-auto flex justify-center"></div>
+              <details class="specimen-method"><summary>Methodology ⓘ</summary><p>Estimated annual cost uses the input text, model prices and usage assumptions selected above. It is not measured billing data.</p></details>
+            </figure>
           </div>
         </div>
       </div>
@@ -330,7 +339,7 @@
     <div id="view-skills" class="tab-view hidden">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
-          <h2 class="text-2xl font-bold mb-2 text-ink">🧠 Modular Agent Skills Library</h2>
+          <h2 class="text-2xl font-bold mb-2 text-ink">Agent Skills Library</h2>
           <p class="text-sm text-copy max-w-2xl">Self-contained <code class="font-mono text-xs text-navy">SKILL.md</code> behavioral playbooks ready for one-command installation into Claude Code, Google Antigravity, Gemini CLI, Codex, Cursor, or Windsurf.</p>
         </div>
         <label class="text-xs text-copy font-mono">Target Agent Directory
@@ -351,10 +360,10 @@
     <div id="view-blender" class="tab-view hidden">
       <div class="max-w-3xl mx-auto bg-surface border border-line rounded-sm p-6 sm:p-8 ">
         <h2 class="text-2xl font-bold mb-2 text-ink flex items-center space-x-2">
-          <span>The Taste Blender Studio</span>
+          <span>Rule style blender</span>
         </h2>
         <p class="text-sm text-copy mb-6">
-          Stack modular engineering Lego bricks into an unshakeable agent personality across 11 rule formats.
+          Combine an engineering style and tone, then copy the command for your target rule format.
         </p>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
@@ -401,7 +410,7 @@
         <div class="bg-paper border border-line rounded-sm p-4 mb-6">
           <div class="flex justify-between items-center mb-2">
             <span class="text-xs uppercase font-mono text-muted">Executable Command:</span>
-            <button type="button" onclick="copyBlendCommand()" class="text-xs text-navy hover:text-navy font-mono flex items-center space-x-1">
+            <button type="button" onclick="copyBlendCommand()" class="text-xs text-navy  font-mono flex items-center space-x-1">
               <span>Copy Command</span>
             </button>
           </div>
@@ -416,25 +425,25 @@
     <div id="view-roast-playground" class="tab-view hidden">
       <div class="max-w-4xl mx-auto bg-surface border border-line rounded-sm p-6 sm:p-8 ">
         <h2 class="text-2xl font-bold mb-2 text-ink flex items-center space-x-2">
-          <span>Linus Torvalds Taste Roast Playground</span>
+          <span>Rule review: Taste Roast</span>
         </h2>
         <p class="text-sm text-copy mb-6">
           Audit your agent prompt rules for fluff, corporate platitudes, missing negative armor, and missing test runners.
         </p>
 
         <div class="flex space-x-3 mb-4">
-          <button type="button" onclick="loadSample('slop')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-subtle border border-rubric text-rubric hover:bg-subtle transition">
-            Load Slop Prompt (Score: ~15)
+          <button type="button" onclick="loadSample('slop')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-subtle border border-rubric text-rubric  ">
+            Load generic rule example
           </button>
-          <button type="button" onclick="loadSample('taste')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp transition">
-            Load Master Taste Prompt (Score: ~95)
+          <button type="button" onclick="loadSample('taste')" class="text-xs font-mono px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  ">
+            Load specific rule example
           </button>
         </div>
 
-        <textarea id="roast-input" rows="8" placeholder="Paste your CLAUDE.md, AGENTS.md, or .cursorrules content here..." class="w-full bg-paper border border-line focus:border-rubric rounded-sm p-4 font-mono text-sm text-ink focus:outline-none transition mb-4"></textarea>
+        <textarea id="roast-input" rows="8" placeholder="Paste your CLAUDE.md, AGENTS.md, or .cursorrules content here..." class="w-full bg-paper border border-line focus:border-rubric rounded-sm p-4 font-mono text-sm text-ink focus:outline-none  mb-4"></textarea>
 
-        <button type="button" onclick="runRoast()" class="w-full py-3 rounded-sm bg-rubric border border-rubric font-mono font-semibold text-sm tracking-wide transition">
-          Roast My Taste Now
+        <button type="button" onclick="runRoast()" class="w-full py-3 rounded-sm bg-rubric border border-rubric font-mono font-semibold text-sm tracking-wide ">
+          Review rules
         </button>
 
         <div id="roast-results" class="mt-8 hidden">
@@ -464,10 +473,10 @@
     <div id="view-card-generator" class="tab-view hidden">
       <div class="max-w-5xl mx-auto bg-surface border border-line rounded-sm p-6 sm:p-8 ">
         <h2 class="text-2xl font-bold mb-2 text-ink flex items-center space-x-2">
-          <span>Geek Telemetry HUD Card &amp; Micro-Badge Studio</span>
+          <span>Profile dossier and badge</span>
         </h2>
         <p class="text-sm text-copy mb-6">
-          Customize pure-vector terminal HUD telemetry cards (540&times;220) and cyber micro-badges (28px) with deterministic hex signatures for your GitHub README.
+          Customize a 540 × 220 SVG dossier and a 28 px two-segment badge for your README.
         </p>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-8">
@@ -522,7 +531,7 @@
                 <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Display Format</label>
                 <select id="card-format" onchange="toggleFormatControls(); updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
                   <option value="card" selected>Telemetry HUD (540x220)</option>
-                  <option value="badge">Cyber Badge (28px)</option>
+                  <option value="badge">Two-segment badge (28 px)</option>
                 </select>
               </div>
               <div>
@@ -561,7 +570,7 @@
         <div class="bg-paper border border-line rounded-sm p-4 mb-4">
           <div class="flex justify-between items-center mb-2">
             <span class="text-xs uppercase font-mono text-copy font-bold">GitHub Profile README Markdown:</span>
-            <button type="button" onclick="copyCardMarkdown()" class="text-xs text-navy hover:text-navy font-mono">
+            <button type="button" onclick="copyCardMarkdown()" class="text-xs text-navy  font-mono">
               Copy Markdown
             </button>
           </div>
@@ -584,23 +593,23 @@
           <h3 id="modal-repo-title" class="text-lg font-bold text-ink font-mono"></h3>
           <p id="modal-rule-meta" class="text-xs text-copy font-mono mt-0.5"></p>
         </div>
-        <button type="button" onclick="closeRuleModal()" class="text-copy hover:text-ink text-xl leading-none px-2 py-1" aria-label="Close modal">&times;</button>
+        <button type="button" onclick="closeRuleModal()" class="text-copy  text-xl leading-none px-2 py-1" aria-label="Close modal">&times;</button>
       </div>
       <div class="px-6 py-3 bg-paper border-b border-line flex flex-wrap items-center justify-between gap-3">
         <div id="modal-file-tabs" class="flex flex-wrap gap-2"></div>
         <div class="flex flex-wrap items-center gap-2">
-          <button type="button" onclick="copyModalContent()" class="px-3 py-1.5 rounded-sm bg-navy hover:bg-navy text-ink text-xs font-mono">Copy Prompt</button>
-          <button type="button" onclick="sendModalToSandbox('tax')" class="px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp text-xs font-mono">Audit Slop Tax</button>
-          <button type="button" onclick="sendModalToSandbox('roast')" class="px-3 py-1.5 rounded-sm bg-subtle border border-rubric text-rubric hover:bg-subtle text-xs font-mono">Roast Prompt</button>
+          <button type="button" onclick="copyModalContent()" class="px-3 py-1.5 rounded-sm bg-navy  text-ink text-xs font-mono">Copy Prompt</button>
+          <button type="button" onclick="sendModalToSandbox('tax')" class="px-3 py-1.5 rounded-sm bg-stamp border border-navy text-navy  text-xs font-mono">Audit Slop Tax</button>
+          <button type="button" onclick="sendModalToSandbox('roast')" class="px-3 py-1.5 rounded-sm bg-subtle border border-rubric text-rubric  text-xs font-mono">Roast Prompt</button>
         </div>
       </div>
       <pre id="modal-rule-content" class="p-6 overflow-auto text-xs font-mono text-ink leading-relaxed whitespace-pre-wrap flex-grow bg-paper"></pre>
     </div>
   </div>
 
-  <footer class="border-t border-line py-8 px-4 text-center text-xs text-muted">
-    <p>Taste Your Taste v2.2 • Code DNA, Slop Tax Receipt &amp; Vibe Stacking • Zero External Dependencies</p>
-    <p class="mt-1">Maintained by <a href="https://github.com/joe1chief" target="_blank" rel="noopener noreferrer" class="text-navy hover:underline">@joe1chief</a></p>
+  <footer class="almanac-colophon">
+    <img src="assets/ex-libris.svg" width="24" height="24" alt="">
+    <span>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</span>
   </footer>
 
   <script src="gallery.js?v=2"></script>
@@ -1124,18 +1133,18 @@
 
       score = Math.max(5, Math.min(99, score));
 
-      let verdict = "CHEF'S TASTE";
-      let quote = '"Now this is how you write instructions. Short, actionable, and zero wasted afternoon reading apologies."';
+      let verdict = "SPECIFIC AND TESTABLE";
+      let quote = "The rules are concise and include concrete checks.";
 
       if (score < 40) {
-        verdict = 'CRIMINAL TOXIC WASTE';
-        quote = '"This is not an engineering specification, it is a corporate greeting card. Strip the manners and add a test runner."';
+        verdict = 'MISSING KEY CHECKS';
+        quote = '"Replace generic guidance with explicit constraints and a test command."';
       } else if (score < 70) {
-        verdict = 'SLOPPY AMATEUR';
-        quote = '"You have reasonable ideas buried under waffle. Run taste tax and taste prune before your model chokes on filler."';
+        verdict = 'NEEDS MORE SPECIFICITY';
+        quote = '"Keep actionable instructions and remove repeated or non-operational wording."';
       } else if (score < 88) {
-        verdict = 'ACCEPTABLE CRAFT';
-        quote = '"Solid operational rules. Tighten negative boundaries and keep token count lean."';
+        verdict = 'MOSTLY SPECIFIC';
+        quote = '"Clarify any remaining prohibitions and check for repeated instructions."';
       }
 
       document.getElementById('roast-score-badge').textContent = `SCORE: ${score}/100`;
@@ -1147,12 +1156,12 @@
       if (sins.length === 0) {
         const ok = document.createElement('li');
         ok.className = 'text-navy';
-        ok.textContent = '✔ Zero conversational fluff detected! Exceptional engineering discipline.';
+        ok.textContent = 'No audit flags detected by the local checks.';
         sinsList.appendChild(ok);
       } else {
         sins.forEach(s => {
           const li = document.createElement('li');
-          li.textContent = `❌ ${s}`;
+          li.textContent = s;
           sinsList.appendChild(li);
         });
       }

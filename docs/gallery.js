@@ -344,6 +344,14 @@
     return node;
   };
 
+  const chip = (label, href, mark) => {
+    const node = link('', href, 'source-chip');
+    const monogram = element('span', '', mark);
+    monogram.setAttribute('aria-hidden', 'true');
+    node.append(monogram, document.createTextNode(label));
+    return node;
+  };
+
   const dateText = value => value ? value.replace('T', ' ').replace('Z', ' UTC') : 'Not recorded';
 
   function notifyToast(message) {
@@ -352,7 +360,7 @@
     }
   }
 
-  async function openRulePreview(title, files) {
+  async function openRulePreview(title, files, trigger) {
     const modal = document.getElementById('rule-preview-modal');
     const titleEl = document.getElementById('modal-repo-title');
     const tabsEl = document.getElementById('modal-file-tabs');
@@ -364,6 +372,12 @@
     if (!validFiles.length) return;
 
     titleEl.textContent = title;
+    if (trigger) {
+      const bounds = trigger.getBoundingClientRect();
+      const x = Math.round(100 * (bounds.left + bounds.width / 2) / window.innerWidth);
+      const y = Math.round(100 * (bounds.top + bounds.height / 2) / window.innerHeight);
+      modal.style.setProperty('--preview-origin', `${x}% ${y}%`);
+    } else modal.style.removeProperty('--preview-origin');
     modal.classList.remove('hidden');
     tabsEl.replaceChildren();
 
@@ -372,7 +386,7 @@
       Array.from(tabsEl.children).forEach((btn, i) => {
         btn.className = i === idx
           ? 'px-3 py-1 rounded-sm text-xs font-mono bg-navy text-ink'
-          : 'px-3 py-1 rounded-sm text-xs font-mono bg-subtle text-copy hover:bg-subtle';
+          : 'px-3 py-1 rounded-sm text-xs font-mono bg-subtle text-copy ';
       });
       codeEl.textContent = `Loading ${chosen.name}...`;
       metaEl.textContent = chosen.path || chosen.name;
@@ -461,19 +475,19 @@
     }
 
     if (!page.items.length) {
-      grid.append(element('p', 'col-span-full py-12 text-center text-copy', 'No projects match these filters.'));
+      grid.append(element('p', 'col-span-full py-12 text-center text-copy', 'No matching records in archive.'));
       return;
     }
 
     for (const item of page.items) {
-      const card = element('article', 'bg-surface border border-line hover:border-navy rounded-sm p-6 transition flex flex-col ');
+      const card = element('article', 'bg-surface border border-line  rounded-sm p-6  flex flex-col ');
       const curated = item.status === 'curated';
       const badges = element('div', 'flex flex-wrap items-center gap-2 mb-3');
       badges.classList.add('project-stamps');
       badges.append(element('span', curated
         ? 'curated-stamp'
         : 'discovery-stamp', curated ? 'Curated' : 'Radar discovery'));
-      badges.append(element('span', 'text-xs font-mono text-copy', `★ ${item.stars.toLocaleString('en-US')}`));
+      badges.append(element('span', 'text-xs font-mono text-copy', `${item.stars.toLocaleString('en-US')} stars`));
       if (item.evolution_count > 0) {
         badges.append(element('span', 'text-xs px-2 py-0.5 rounded-sm bg-stamp border border-navy text-navy font-mono', `${item.evolution_count} revisions`));
       }
@@ -486,19 +500,19 @@
       card.append(element('p', 'text-xs text-copy mb-4 line-clamp-2', item.highlight));
 
       const footer = element('div', 'mt-auto border-t border-line pt-3');
-      footer.append(element('p', 'text-xs text-muted mb-3', item.updated_at
+      footer.append(element('p', 'text-xs text-muted mb-3 font-mono ledger-numerals', item.updated_at
         ? `${item.latest_change}: ${dateText(item.updated_at)}` : 'Maintainer-selected project'));
 
       const links = element('div', 'flex flex-wrap items-center gap-3 text-xs text-navy');
       if (Array.isArray(item.raw_files) && item.raw_files.length > 0) {
-        const previewBtn = element('button', 'px-2.5 py-1 rounded-sm bg-stamp border border-navy text-navy hover:bg-stamp font-mono transition', 'Preview rules');
+        const previewBtn = element('button', 'source-chip', 'Preview rules');
         previewBtn.type = 'button';
-        previewBtn.addEventListener('click', () => openRulePreview(item.repo, item.raw_files));
+        previewBtn.addEventListener('click', () => openRulePreview(item.repo, item.raw_files, previewBtn));
         links.append(previewBtn);
       }
-      links.append(link(item.archive_url ? 'Archive' : 'Source', item.archive_url || item.source_url, 'hover:text-ink underline'));
-      if (item.curated_url && item.curated_url !== item.archive_url) links.append(link('Curated dir', item.curated_url, 'hover:text-ink underline'));
-      if (item.issue_url && !curated) links.append(link('History', item.issue_url, 'hover:text-ink underline'));
+      links.append(chip(item.archive_url ? 'Archive' : 'Source', item.archive_url || item.source_url, item.archive_url ? 'A' : 'S'));
+      if (item.issue_url && !curated) links.append(chip('History', item.issue_url, 'H'));
+      else if (item.curated_url && item.curated_url !== item.archive_url) links.append(chip('Curated dir', item.curated_url, 'C'));
       footer.append(links);
       card.append(footer);
       grid.append(card);
@@ -530,7 +544,7 @@
     for (const value of ['all', ...new Set(catalog.projects.map(item => item.archetype).sort())]) {
       const button = element('button', value === currentArchetype
         ? 'px-3 py-1.5 rounded-sm text-xs font-medium bg-navy border border-navy'
-        : 'px-3 py-1.5 rounded-sm text-xs font-medium bg-surface border border-line text-copy hover:text-ink', value === 'all' ? 'All styles' : value);
+        : 'px-3 py-1.5 rounded-sm text-xs font-medium bg-surface border border-line text-copy ', value === 'all' ? 'All styles' : value);
       button.type = 'button';
       button.setAttribute('aria-pressed', String(value === currentArchetype));
       button.addEventListener('click', () => {
@@ -556,10 +570,10 @@
     }
 
     for (const sk of skills) {
-      const card = element('article', 'bg-surface border border-line hover:border-navy rounded-sm p-6 flex flex-col  transition');
+      const card = element('article', 'bg-surface border border-line  rounded-sm p-6 flex flex-col  ');
       const header = element('div', 'flex items-center justify-between gap-2 mb-3');
       header.append(element('span', 'text-xs font-mono px-2.5 py-0.5 rounded-sm bg-stamp border border-navy text-navy', 'SKILL.md'));
-      header.append(link('View on GitHub', sk.url, 'text-xs text-copy hover:text-ink underline'));
+      header.append(link('View on GitHub', sk.url, 'text-xs text-copy  underline'));
       card.append(header);
 
       card.append(element('h3', 'text-lg font-bold text-ink font-mono mb-2', sk.id));
@@ -570,7 +584,7 @@
       card.append(cmdBox);
 
       const actions = element('div', 'flex items-center gap-3');
-      const copyBtn = element('button', 'flex-1 py-2 rounded-sm bg-navy hover:bg-navy text-ink text-xs font-semibold transition', 'Copy Install Cmd');
+      const copyBtn = element('button', 'flex-1 py-2 rounded-sm bg-navy  text-ink text-xs font-semibold ', 'Copy Install Cmd');
       copyBtn.type = 'button';
       copyBtn.addEventListener('click', () => {
         navigator.clipboard.writeText(cmd);
@@ -579,7 +593,7 @@
       actions.append(copyBtn);
 
       if (sk.raw_url) {
-        const prevBtn = element('button', 'px-3 py-2 rounded-sm bg-subtle hover:bg-subtle text-ink text-xs font-mono transition', 'Preview');
+        const prevBtn = element('button', 'px-3 py-2 rounded-sm bg-subtle  text-ink text-xs font-mono ', 'Preview');
         prevBtn.type = 'button';
         prevBtn.addEventListener('click', () => openRulePreview(`skills/${sk.id}`, [{ name: 'SKILL.md', path: sk.path, raw_url: sk.raw_url }]));
         actions.append(prevBtn);
@@ -606,7 +620,7 @@
       const scan = document.getElementById('scan-status');
       scan.replaceChildren();
       if (catalog.last_scan) {
-        scan.append(link(`Last completed scan: ${dateText(catalog.last_scan.completed_at)}`, catalog.last_scan.run_url, 'underline hover:text-ink'));
+        scan.append(link(`Last completed scan: ${dateText(catalog.last_scan.completed_at)}`, catalog.last_scan.run_url, 'underline '));
       } else {
         scan.textContent = 'Scan timestamps will be recorded from the next Radar run.';
       }
@@ -616,7 +630,7 @@
       renderProjects(true);
       renderSkills();
     } catch (error) {
-      status.textContent = 'The project catalog could not be loaded. Reload the page or browse the repository on GitHub.';
+      status.textContent = 'Catalog unavailable. Reload the page or inspect the repository on GitHub.';
       document.getElementById('repo-grid').replaceChildren();
       console.error('Gallery load failed:', error);
     }
