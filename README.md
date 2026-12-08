@@ -14,65 +14,15 @@
   <small>Scan: Internet Archive Book Images / Countway Library of Medicine. No known copyright restrictions, per Wikimedia Commons.</small>
 </p>
 
-<div align="center">
+[Browse the Gallery](https://joe1chief.github.io/taste-your-taste/) · [Install the CLI](https://www.npmjs.com/package/taste-code) · [Curated projects](#curated-open-source-projects)
 
-<p align="center">
-  <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml"><img src="assets/almanac/radar.svg" alt="Daily Radar"></a>
-  <a href="https://joe1chief.github.io/taste-your-taste/"><img src="assets/almanac/web.svg" alt="Web gallery"></a>
-  <a href="https://www.npmjs.com/package/taste-code"><img src="assets/almanac/npm.svg" alt="npm: taste-code"></a>
-  <a href="./LICENSE"><img src="assets/almanac/license.svg" alt="MIT license"></a>
-</p>
-
-<p align="center">
-  <img src="./taste-dna.svg" alt="Heuristic Code DNA profile" width="540">
-</p>
-
-<p align="center">
-  <img src="./taste-tax.svg" alt="Editorial AI Slop Tax Receipt Preview" width="420">
-</p>
-
-<p align="center">
-  <img src="./taste-card.svg" alt="Editorial Developer Taste Dossier Preview" width="540">
-  <br><br>
-  <img src="./taste-badge.svg" alt="Editorial Developer Taste Micro-Badge Preview">
-</p>
+## Quick start
 
 ```bash
-# Analyze local Git history and draft agent rules
-npx taste-code dna --write --svg taste-dna.svg
-
-# Estimate annual prompt overhead
-npx taste-code tax CLAUDE.md --turns 150 --svg taste-tax.svg
-
-# Interactive setup:
 npx taste-code init
-
-# Combine a style and tone:
-npx taste-code blend --style antfu --tone karpathy --target copilot
-
-# Install a skill:
-npx taste-code skill add karpathy-guidelines --agent claude
-
-# CI Quality Gate & Secret-Leak Audit:
-npx taste-code check CLAUDE.md --min-score 75
-
-# Preview and apply rule edits:
-npx taste-code prune CLAUDE.md --write
-
-# Engineering Philosophy Comparator (Antfu vs Karpathy):
-npx taste-code diff antfu karpathy
-
-# Review rules with Taste Roast:
-npx taste-code roast CLAUDE.md
-
-# Developer Taste Dossier and Micro-Badge:
-npx taste-code card --user yourname --output taste-card.svg
-npx taste-code badge --type tax --output taste-badge.svg
 ```
 
-</div>
-
----
+See [CLI commands and examples](#key-features) or [daily Radar activity](#latest-radar-activity).
 
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity

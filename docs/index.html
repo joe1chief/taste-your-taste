@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taste Your Taste v2.2 — Code DNA, Slop Tax Receipt &amp; Rule Archive</title>
+  <title>Taste Your Taste</title>
   <meta name="description" content="An archive of coding-agent rules, with tools for inspecting Git history, estimating prompt costs, and comparing instruction styles.">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -16,7 +16,6 @@
       } } }
     };
   </script>
-  <link rel="icon" type="image/svg+xml" href="assets/ex-libris.svg">
   <link rel="stylesheet" href="almanac-tokens.css">
   <link rel="stylesheet" href="gallery-almanac.css">
 </head>
@@ -27,7 +26,7 @@
 
   <header class="almanac-header">
     <div class="almanac-header-inner">
-      <div class="almanac-wordmark">taste-your-taste <span>V2.2.0</span></div>
+      <span class="almanac-wordmark">Developer almanac</span>
       <div class="almanac-header-actions no-print">
         <button type="button" class="plate-action" onclick="copyCmdText('npx taste-code')" aria-label="Copy npx taste-code">npx taste-code <small>COPY</small></button>
         <a class="plate-action plate-primary" href="https://github.com/joe1chief/taste-your-taste">GitHub</a>
@@ -39,36 +38,30 @@
     <div class="almanac-masthead">
       <figure class="almanac-engraving">
         <img class="engraving-image" width="310" height="226" src="assets/taste-engraving.svg" alt="Engraving of scientific apparatus and numbered components, Planche VI, 1789">
-        <figcaption><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> <img src="assets/ex-libris.svg" width="24" height="24" alt=""> <small>Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a></small></figcaption>
+        <figcaption><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> <small>Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a></small></figcaption>
       </figure>
       <div>
-        <p class="almanac-eyebrow">Developer almanac · Daily Radar</p>
         <h1 id="almanac-title">Taste Your Taste</h1>
         <p class="almanac-deck">Read the <code>CLAUDE.md</code> and other agent rules behind real repositories, turn Git history into Code DNA, and audit the cost of prompt filler.</p>
-        <div class="almanac-commands no-print">
-          <button type="button" class="plate-action" onclick="copyCmdText('npx taste-code dna --write --svg taste-dna.svg')"><span>$ <span id="hero-cmd-text">npx taste-code dna --write --svg taste-dna.svg</span></span><small>COPY</small></button>
-          <button type="button" class="plate-action" onclick="copyCmdText('npx taste-code tax CLAUDE.md --svg taste-tax.svg')"><span>$ npx taste-code tax CLAUDE.md --svg taste-tax.svg</span><small>COPY</small></button>
-        </div>
       </div>
     </div>
     <dl class="almanac-telemetry" aria-label="Catalog overview">
       <div><dt>Tracked projects</dt><dd id="hero-count-total">—</dd></div>
       <div><dt>Curated</dt><dd id="hero-count-curated">—</dd></div>
       <div><dt>Radar discoveries</dt><dd id="hero-count-discovered">—</dd></div>
-      <div><dt>Agent formats</dt><dd>11</dd></div>
     </dl>
   </section>
 
   <!-- Interactive Section Tabs -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-grow w-full">
     <nav class="almanac-index no-print" aria-label="Taste tools">
-      <button type="button" onclick="switchTab('hall-of-fame')" id="tab-hall-of-fame" class="tab-btn" aria-controls="view-hall-of-fame" aria-pressed="true"><span aria-hidden="true">01</span> Taste Gallery</button>
-      <button type="button" onclick="switchTab('dna')" id="tab-dna" class="tab-btn" aria-controls="view-dna" aria-pressed="false"><span aria-hidden="true">02</span> Code DNA</button>
-      <button type="button" onclick="switchTab('tax')" id="tab-tax" class="tab-btn" aria-controls="view-tax" aria-pressed="false"><span aria-hidden="true">03</span> Slop Tax Receipt</button>
-      <button type="button" onclick="switchTab('skills')" id="tab-skills" class="tab-btn" aria-controls="view-skills" aria-pressed="false"><span aria-hidden="true">04</span> Agent Skills</button>
-      <button type="button" onclick="switchTab('blender')" id="tab-blender" class="tab-btn" aria-controls="view-blender" aria-pressed="false"><span aria-hidden="true">05</span> Taste Blender</button>
-      <button type="button" onclick="switchTab('roast-playground')" id="tab-roast-playground" class="tab-btn" aria-controls="view-roast-playground" aria-pressed="false"><span aria-hidden="true">06</span> Linus Roast</button>
-      <button type="button" onclick="switchTab('card-generator')" id="tab-card-generator" class="tab-btn" aria-controls="view-card-generator" aria-pressed="false"><span aria-hidden="true">07</span> Badge Studio</button>
+      <button type="button" onclick="switchTab('hall-of-fame')" id="tab-hall-of-fame" class="tab-btn" aria-controls="view-hall-of-fame" aria-pressed="true">Taste Gallery</button>
+      <button type="button" onclick="switchTab('dna')" id="tab-dna" class="tab-btn" aria-controls="view-dna" aria-pressed="false">Code DNA</button>
+      <button type="button" onclick="switchTab('tax')" id="tab-tax" class="tab-btn" aria-controls="view-tax" aria-pressed="false">Slop Tax Receipt</button>
+      <button type="button" onclick="switchTab('skills')" id="tab-skills" class="tab-btn" aria-controls="view-skills" aria-pressed="false">Agent Skills</button>
+      <button type="button" onclick="switchTab('blender')" id="tab-blender" class="tab-btn" aria-controls="view-blender" aria-pressed="false">Taste Blender</button>
+      <button type="button" onclick="switchTab('roast-playground')" id="tab-roast-playground" class="tab-btn" aria-controls="view-roast-playground" aria-pressed="false">Linus Roast</button>
+      <button type="button" onclick="switchTab('card-generator')" id="tab-card-generator" class="tab-btn" aria-controls="view-card-generator" aria-pressed="false">Badge Studio</button>
     </nav>
 
     <!-- TAB 1: Daily Taste Gallery -->
@@ -85,7 +78,7 @@
         <label class="text-xs text-copy">Collection
           <select id="collection-filter" onchange="filterRepos()" class="ml-1.5 bg-surface border border-line rounded-sm px-3 py-2 text-ink">
             <option value="all">All projects</option>
-            <option value="curated">Curated Hall of Fame</option>
+            <option value="curated">Curated projects</option>
             <option value="discovered">Radar discoveries</option>
           </select>
         </label>
@@ -608,7 +601,6 @@
   </div>
 
   <footer class="almanac-colophon">
-    <img src="assets/ex-libris.svg" width="24" height="24" alt="">
     <span>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</span>
   </footer>
 

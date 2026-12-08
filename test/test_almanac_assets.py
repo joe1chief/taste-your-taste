@@ -15,7 +15,7 @@ class AlmanacAssetTests(unittest.TestCase):
     def test_radar_rebuild_refreshes_counts_and_preserves_masthead_markup(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            for name in ("src/almanac-tokens.json", "docs/assets/taste-engraving.svg", "docs/assets/ex-libris.svg"):
+            for name in ("src/almanac-tokens.json", "docs/assets/taste-engraving.svg"):
                 target = root / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(ROOT / name, target)
@@ -50,7 +50,7 @@ class AlmanacAssetTests(unittest.TestCase):
         assert '"Noto Serif SC"' in tokens["fonts"]["serif"]
         assert '"Noto Sans SC"' in tokens["fonts"]["sans"]
         gallery = (ROOT / "docs/index.html").read_text(encoding="utf-8")
-        assert 'rel="icon" type="image/svg+xml" href="assets/ex-libris.svg"' in gallery
+        assert "ex-libris.svg" not in gallery
         assert 'ARCHIVAL EDITION · REV 2026.12' in gallery
         stylesheet = (ROOT / "docs/gallery-almanac.css").read_text(encoding="utf-8")
         assert 'size: A4; margin: 16mm 18mm;' in stylesheet
