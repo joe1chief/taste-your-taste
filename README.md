@@ -1,10 +1,20 @@
+<h1 align="center">Taste Your Taste</h1>
+
+<p align="center">An archive of coding-agent rules and engineering practice.</p>
+
+<p align="center">
+  <a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">
+    <img src="docs/assets/taste-engraving.svg" alt="Planche VI: engraved laboratory apparatus and numbered component diagrams from Lavoisier’s 1789 chemistry treatise" width="520">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Plate 01.</strong> <a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104"><em>Traité élémentaire de chimie</em>, Planche VI (1789)</a>.<br>
+  Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>.<br>
+  <small>Scan: Internet Archive Book Images / Countway Library of Medicine. No known copyright restrictions, per Wikimedia Commons.</small>
+</p>
+
 <div align="center">
-
-<picture>
-  <img src="assets/almanac/masthead.svg" alt="Taste Your Taste: an archive of coding-agent rules and engineering practice." width="960">
-</picture>
-
-<sub><a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</a> (Planche VI). Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>. Internet Archive Book Images / Countway Library of Medicine. Wikimedia Commons records no known copyright restrictions.</sub>
 
 <p align="center">
   <a href="https://github.com/joe1chief/taste-your-taste/actions/workflows/radar.yml"><img src="assets/almanac/radar.svg" alt="Daily Radar"></a>
