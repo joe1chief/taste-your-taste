@@ -1,26 +1,25 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=46611b46ac84b71b">
-    <img src="assets/almanac/masthead.svg?v=5a6268a895282a5b" alt="Taste Your Taste: 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="960">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=119dbbc0b3ad8817">
+    <img src="assets/almanac/masthead.svg?v=b4a97e3dff1c969e" alt="Taste Your Taste: 357 tracked projects, 26 curated, 331 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="960">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
 
 <p align="center">
-  <strong>Plate 01.</strong> <a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104"><em>Traité élémentaire de chimie</em>, Planche VI (1789)</a>.<br>
-  Engraved by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>.<br>
-  <small>Scan: Internet Archive Book Images / Countway Library of Medicine. No known copyright restrictions, per Wikimedia Commons.</small>
+  <sub><strong>Plate 01.</strong> <a href="https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104"><em>Traité élémentaire de chimie</em>, Planche VI (1789)</a>; engraving by <a href="https://digital.sciencehistory.org/works/v979v4270">Marie-Anne Pierrette Paulze</a>.<br>
+  Scan: Internet Archive Book Images / Countway Library of Medicine. No known copyright restrictions.</sub>
 </p>
 
-[![Web: Gallery](assets/almanac/web.svg)](https://joe1chief.github.io/taste-your-taste/)
-[![Radar: Daily](assets/almanac/radar.svg)](#latest-radar-activity)
-[![npm: taste-code](assets/almanac/npm.svg)](https://www.npmjs.com/package/taste-code)
-[![License: MIT](assets/almanac/license.svg)](./LICENSE)
+<p align="center">
+  <a href="https://joe1chief.github.io/taste-your-taste/"><img src="assets/almanac/web.svg" width="81" height="26" alt="Web: Gallery"></a>
+  <a href="#latest-radar-activity"><img src="assets/almanac/radar.svg" width="80" height="26" alt="Radar: Daily"></a>
+  <a href="https://www.npmjs.com/package/taste-code"><img src="assets/almanac/npm.svg" width="100" height="26" alt="npm: taste-code"></a>
+  <a href="./LICENSE"><img src="assets/almanac/license.svg" width="81" height="26" alt="License: MIT"></a>
+</p>
 
-[Curated projects](#curated-open-source-projects)
-
-The cover shares the Gallery catalog and is rebuilt after Radar updates.
+<p align="center"><sub><a href="#curated-open-source-projects">Curated projects</a> · <a href="#latest-radar-activity">Radar activity</a> · Cover rebuilt from the Gallery catalog after each completed scan.</sub></p>
 
 ## Quick start
 

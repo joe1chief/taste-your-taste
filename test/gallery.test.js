@@ -117,7 +117,7 @@ test('gallery studio shares the editorial surfaces of the CLI and API', () => {
   vm.runInNewContext(fs.readFileSync(require.resolve('../docs/gallery-plates.js'), 'utf8'), context);
   const { dna, tax, card, badge } = context.window.GalleryPlates;
   const specimen = dna({ author: 'sample', genes: [52, 25, 23].map(percent => ({ name: 'sample', percent })) });
-  const receipt = tax({ items: [], totalAnnualUsd: 3.5 }, () => '0,0 1,1', () => '');
+  const receipt = tax({ items: [], totalAnnualUsd: 3.5 }, () => '');
   const dossier = card('sample', 'one', 'two', 'Minimalist', 96);
   const micro = badge('taste', '96/100');
   for (const svg of [specimen, receipt, dossier, micro]) {
@@ -125,9 +125,90 @@ test('gallery studio shares the editorial surfaces of the CLI and API', () => {
     assert.doesNotMatch(svg, /ex[- ]libris|reticle|Gradient/i);
   }
   assert.match(specimen, /rx="2" fill="#faf9f5" stroke="#ddd9d0"/);
+  assert.deepEqual(Array.from(specimen.matchAll(/<line[^>]+stroke="([^"]+)" stroke-width="1.5"/g), match => match[1]),
+    ['#2470c4', '#cf6b5b', '#5c4c69']);
+  assert.match(specimen, /fill="#181619"[^>]*>52%<\/text>/);
+  assert.match(receipt, /rx="2" fill="#faf9f5" stroke="#ddd9d0"/);
   assert.match(receipt, /fill="#faf0ed" stroke="#b54b3c"/);
+  assert.match(receipt, /fill="none" stroke="#b54b3c"/);
+  assert.match(receipt, /fill="#b54b3c"[^>]*>\$3\.50\/YR/);
+  const free = tax({ items: [], totalAnnualUsd: 0, taxFree: true }, () => '');
+  assert.match(free, /fill="#faf0ed" stroke="#b54b3c"/);
+  assert.match(free, /TAX-EXEMPT/);
   assert.match(dossier, /fill="#f1eef4" stroke="#ddd9d0"/);
   assert.match(dossier, /stroke="#2470c4" stroke-width="4"/);
   assert.match(micro, /rx="2" fill="#eaf1f8"/);
   assert.match(micro, /fill="#181619"[^>]*>96\/100/);
+});
+
+
+test('Page keeps the slot palette, focusable rules and bounded motion in its sources', () => {
+  const fs = require('node:fs');
+  const read = file => fs.readFileSync(require.resolve(`../docs/${file}`), 'utf8');
+  const html = read('index.html');
+  const css = read('gallery-almanac.css');
+  const js = read('gallery.js');
+  assert.equal((html.match(/class="tab-btn"/g) ?? []).length, 7);
+  assert.match(html, /<dialog id="rule-preview-modal"[^>]*aria-labelledby/);
+  assert.match(html, /id="modal-rule-content"[^>]*tabindex="0"/);
+  assert.match(js, /addEventListener\('cancel'/);
+  assert.match(js, /selection !== previewSelection/);
+  assert.match(css, /\.gallery-search \{ display: grid/);
+  assert.match(css, /\.project-title \{ color: var\(--accent-cobalt\); font: 500/);
+  assert.match(css, /\.project-archetype, \.revision-chip \{\s+background: var\(--bg-plate-plum\); color: var\(--accent-plum\)/);
+  assert.match(css, /\.style-filter\[aria-pressed="true"\] \{ background: var\(--accent-cobalt\)/);
+  assert.match(css, /font-variant-numeric: lining-nums tabular-nums/);
+  assert.match(css, /@media \(hover: hover\) and \(pointer: fine\)/);
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
+  assert.match(css, /@media print \{[\s\S]+--bg-page: #ffffff/);
+  for (const source of [css, html, js, read('gallery-plates.js')]) {
+    assert.doesNotMatch(source, /#(?:141b34|4f6b9b|8b2635|14171f|eef2f8|e8edf5|dddad0)\b|transition:\s*all\b|scale\(0\)/i);
+  }
+});
+
+test('archived Markdown builds semantic nodes, not HTML, and keeps links and images inert by default', () => {
+  const { render } = require('../docs/rule-markdown');
+  const make = tag => ({
+    tag, children: [], attrs: {}, content: '',
+    append(child) { this.children.push(child); },
+    setAttribute(name, value) { this.attrs[name] = String(value); },
+    set textContent(value) { this.content = value; },
+    get textContent() { return this.content + this.children.map(child => child.textContent).join(''); },
+  });
+  const doc = {
+    createElement: make,
+    createDocumentFragment: () => make('#fragment'),
+    createTextNode: text => { const n = make('#text'); n.textContent = text; return n; },
+  };
+  const rawUrl = 'https://raw.githubusercontent.com/joe1chief/taste-your-taste/01234567/curated/example/AGENTS.md';
+  const content = [
+    '# Rules', '', '**Required** and *recommended*.', '', '3. Install', '4. Verify',
+    '', '> Never apply an unreviewed change.', '', '| Item | Policy |', '| --- | --- |', '| Tests | `npm test` |',
+    '', '```sh', 'echo "raw"', '```', '',
+    '[Related notes](./NOTES.md#run)',
+    '[Reference](https://example.com/reference)',
+    '[Unencrypted](http://example.com/reference)',
+    '[Scheme-relative](//example.com/reference)',
+    '[Credentials](https://name@example.com/reference)',
+    '', '![Diagram](https://example.com/image.png)',
+    '', '<aside style="color:red">Raw HTML remains literal.</aside>',
+  ].join('\n');
+  const tree = render(doc, content, rawUrl);
+  const flatten = node => [node, ...node.children.flatMap(flatten)];
+  const all = flatten(tree);
+  const tags = new Set(all.map(n => n.tag));
+  for (const tag of ['h1', 'strong', 'em', 'ol', 'li', 'blockquote', 'table', 'th', 'td', 'pre', 'code']) assert.ok(tags.has(tag), tag);
+  assert.equal(all.find(n => n.tag === 'ol').attrs.start, '3');
+  assert.equal(all.find(n => n.tag === 'pre').textContent, 'echo "raw"\n');
+  assert.ok(!tags.has('img') && !tags.has('aside'));
+  assert.match(tree.textContent, /\[Image: Diagram\]/);
+  assert.ok(tree.textContent.includes('<aside style="color:red">'));
+  const links = all.filter(n => n.tag === 'a');
+  assert.deepEqual(links.map(n => n.attrs.href), [
+    'https://github.com/joe1chief/taste-your-taste/blob/01234567/curated/example/NOTES.md#run',
+    'https://example.com/reference',
+  ]);
+  assert.ok(links.every(n => n.attrs.rel === 'noopener noreferrer'));
+  assert.equal(render(doc, 'x'.repeat(128 * 1024 + 1), rawUrl), null);
+  assert.equal(render(doc, Array.from({ length: 3100 }, () => '**x**').join('\n\n'), rawUrl), null);
 });

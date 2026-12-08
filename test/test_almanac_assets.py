@@ -103,14 +103,22 @@ class AlmanacAssetTests(unittest.TestCase):
             assert sha256(b64decode(href.split(",", 1)[1], validate=True)).hexdigest() == (
                 "42387198d9119a25e74dca613ab995ed4d2f24f1724155b86c5821ad24e5b1d0"
             )
-            assert any(crop.get("viewBox") == "24 14 912 570" for crop in svg.findall(".//s:svg", ns))
+            assert any(crop.get("viewBox") == "28 16 904 571" for crop in svg.findall(".//s:svg", ns))
             assert "ex-libris" not in raw.lower()
+            alpha = svg.find(".//s:feFuncA", ns)
+            assert alpha.get("tableValues").split()[:3] == ["0", ".002", ".035"]
+            assert rasters[0].get("filter") == "url(#taste-plate-ink)"
+            assert svg.find('.//s:g[@clip-path="url(#taste-plate-crop)"]', ns) is not None
+            for channel, low, high in zip("RGB", bytes.fromhex("1b4d89"), bytes.fromhex("6b9bb3")):
+                stops = svg.find(f".//s:feFunc{channel}", ns).get("tableValues").split()
+                assert round(255 * float(stops[0])) == low
+                assert round(255 * float(stops[-1])) == high
             if path.endswith("masthead.svg"):
                 figures = [node for node in svg.findall(".//s:text", ns) if node.get("class") == "figure"]
                 assert len(figures) == 4 and len({figure.get("y") for figure in figures}) == 1
                 assert 'lining-nums tabular-nums' in raw
                 assert '.name { font:400 66px' in raw
-                assert '.deck { font:italic 19px' in raw and 'fill:#4a4e54' in raw
+                assert '.deck { font:italic 18px' in raw and 'fill:#4a4e54' in raw
                 assert svg.find("s:rect", ns).get("stroke") == "#ddd9d0"
 
     def test_mounted_previews_and_readme_hygiene(self):
@@ -128,12 +136,25 @@ class AlmanacAssetTests(unittest.TestCase):
                 self.assertRegex(svg.tag, r"}svg$")
                 self.assertNotRegex(raw, r"(?i)#(?:141b34|4f6b9b|8b2635|14171f|eef2f8|e8edf5|dddad0)|ex[- ]libris|reticle")
                 self.assertIn(path.relative_to(ROOT).as_posix(), readme)
-                if path.stem not in ("taste-tax",):
-                    self.assertTrue(any(node.get("stroke") == "#ddd9d0" and node.get("rx") == "2"
-                                        for node in svg.findall("{*}rect")))
+                self.assertTrue(any(node.get("stroke") == "#ddd9d0" and node.get("rx") == "2"
+                                    for node in svg.findall("{*}rect")))
                 if path.stem in ("web", "license", "radar", "npm", "taste-badge"):
                     self.assertIn("#eaf1f8", raw)
                     self.assertRegex(raw, r'<text[^>]+fill="#181619"')
                 if path.stem.startswith("masthead"):
                     self.assertRegex(raw, r"\.meta \{ font:500 11px [^}]+fill:#626971")
                     self.assertIn("feComponentTransfer", raw)
+
+    def test_readme_badge_row_has_four_links_and_intrinsic_dimensions(self):
+        import re
+
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        groups = re.findall(r'<p align="center">([\s\S]*?)</p>', readme.split("## Quick start")[0])
+        badge_rows = [group for group in groups if 'assets/almanac/web.svg' in group]
+        self.assertEqual(len(badge_rows), 1)
+        tags = re.findall(r'<a href="[^"]+"><img src="(assets/almanac/[^"]+)" width="(\d+)" height="(\d+)" alt="[^"]+"></a>', badge_rows[0])
+        self.assertEqual([Path(path).stem for path, _, _ in tags], ["web", "radar", "npm", "license"])
+        for path, width, height in tags:
+            svg = ET.parse(ROOT / path).getroot()
+            self.assertEqual((svg.get("width"), svg.get("height")), (width, height))
+        self.assertLessEqual(sum(int(width) for _, width, _ in tags), 344)

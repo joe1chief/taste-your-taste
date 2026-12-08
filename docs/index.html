@@ -17,12 +17,12 @@
     };
   </script>
   <link rel="stylesheet" href="almanac-tokens.css">
-  <link rel="stylesheet" href="gallery-almanac.css">
+  <link rel="stylesheet" href="gallery-almanac.css?v=23">
 </head>
 <body class="bg-paper text-ink min-h-screen flex flex-col">
 
   <!-- Toast Banner -->
-  <div id="global-toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-sm bg-surface border border-navy text-xs font-mono text-navy  opacity-0 pointer-events-none  duration-200"></div>
+  <div id="global-toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-sm bg-surface border border-navy text-xs font-mono text-navy  opacity-0 pointer-events-none"></div>
 
   <header class="almanac-header">
     <div class="almanac-header-inner">
@@ -97,11 +97,11 @@
         <p class="no-print text-xs text-copy font-mono ml-auto" id="result-count" aria-live="polite"></p>
       </div>
 
-      <div class="filter-bar flex flex-col sm:flex-row justify-between items-center gap-4 mb-8">
-        <div class="relative w-full sm:w-96">
+      <div class="filter-bar gallery-search mb-8">
+        <div class="gallery-search-field">
           <input type="text" id="search-input" aria-label="Search projects" oninput="filterRepos()" placeholder="Search repositories, languages, files, or vibes..." class="w-full bg-surface border border-line focus:border-navy rounded-sm px-4 py-2.5 text-sm text-ink placeholder-muted focus:outline-none ">
         </div>
-        <div class="flex flex-wrap gap-2 justify-center" id="archetype-filters"></div>
+        <div id="archetype-filters" role="group" aria-label="Filter by style"></div>
       </div>
 
       <div id="repo-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
@@ -138,18 +138,18 @@
             <div class="grid grid-cols-2 gap-3">
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">GitHub Handle</label>
-                <input type="text" id="dna-user" value="joe1chief" oninput="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink focus:outline-none focus:border-navy">
+                <input type="text" id="dna-user" value="joe1chief" oninput="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink focus:outline-none focus:border-navy">
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Repository</label>
-                <input type="text" id="dna-repo" value="nano-engine" oninput="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink focus:outline-none focus:border-navy">
+                <input type="text" id="dna-repo" value="nano-engine" oninput="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink focus:outline-none focus:border-navy">
               </div>
             </div>
 
             <div class="grid grid-cols-3 gap-3">
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Primary Stack</label>
-                <select id="dna-lang" onchange="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
+                <select id="dna-lang" onchange="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
                   <option value="Python" selected>Python</option>
                   <option value="TypeScript">TypeScript</option>
                   <option value="JavaScript">JavaScript</option>
@@ -160,11 +160,11 @@
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Runtime Deps</label>
-                <input type="number" id="dna-deps" min="0" max="200" value="0" oninput="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
+                <input type="number" id="dna-deps" min="0" max="200" value="0" oninput="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Card Theme</label>
-                <select id="dna-theme" onchange="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
+                <select id="dna-theme" onchange="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
                   <option value="almanac" selected>Archival Almanac</option>
                   <option value="cyber">Cyber Rose</option>
                   <option value="matrix">Matrix</option>
@@ -179,32 +179,32 @@
             <div class="grid grid-cols-3 gap-3">
               <div>
                 <label class="block text-xs font-mono uppercase text-copy mb-1">Fn LOC (~lines)</label>
-                <input type="number" id="dna-fnloc" min="5" max="150" value="19" oninput="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
+                <input type="number" id="dna-fnloc" min="5" max="150" value="19" oninput="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-copy mb-1">Dir Depth</label>
-                <input type="number" id="dna-depth" min="1" max="8" value="2" oninput="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
+                <input type="number" id="dna-depth" min="1" max="8" value="2" oninput="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-copy mb-1">Test Ratio %</label>
-                <input type="number" id="dna-tests" min="0" max="90" value="22" oninput="runClientDna()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
+                <input type="number" id="dna-tests" min="0" max="90" value="22" oninput="runClientDna()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
               </div>
             </div>
 
             <div class="flex flex-wrap gap-4 pt-1 text-xs font-mono text-copy">
               <label class="inline-flex items-center space-x-2 cursor-pointer">
-                <input type="checkbox" id="dna-strict" checked onchange="runClientDna()" class="rounded-sm border-line bg-paper text-navy">
+                <input type="checkbox" id="dna-strict" checked onchange="runClientDna()" class="rounded-sm border-line bg-surface text-navy">
                 <span>Strict Types (Zero any)</span>
               </label>
               <label class="inline-flex items-center space-x-2 cursor-pointer">
-                <input type="checkbox" id="dna-defensive" onchange="runClientDna()" class="rounded-sm border-line bg-paper text-navy">
+                <input type="checkbox" id="dna-defensive" onchange="runClientDna()" class="rounded-sm border-line bg-surface text-navy">
                 <span>Defensive Guards / Asserts</span>
               </label>
             </div>
 
             <div>
               <label class="block text-xs font-mono uppercase text-copy mb-1.5">Paste <code class="text-navy">git log --oneline -n 30</code> (Optional)</label>
-              <textarea id="dna-gitlog" rows="5" oninput="runClientDna()" placeholder="Paste git log lines to analyze commit style &amp; late-night velocity..." class="w-full bg-paper border border-line focus:border-navy rounded-sm p-3 font-mono text-xs text-ink focus:outline-none"></textarea>
+              <textarea id="dna-gitlog" rows="5" oninput="runClientDna()" placeholder="Paste git log lines to analyze commit style &amp; late-night velocity..." class="w-full bg-surface border border-line focus:border-navy rounded-sm p-3 font-mono text-xs text-ink focus:outline-none"></textarea>
             </div>
           </div>
 
@@ -234,7 +234,7 @@
           </div>
         </div>
 
-        <div class="text-xs font-mono text-copy bg-paper border border-line p-3 rounded-sm flex flex-wrap items-center justify-between gap-2">
+        <div class="code-panel text-xs font-mono border border-line p-3 rounded-sm flex flex-wrap items-center justify-between gap-2">
           <span>Scan your real local Git repository offline in 1 second:</span>
           <code class="text-navy select-all">npx taste-code dna --write --svg taste-dna.svg</code>
         </div>
@@ -268,11 +268,11 @@
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Turns / Day</label>
-                <input type="number" id="tax-turns" min="10" max="2000" value="150" oninput="runClientTax()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
+                <input type="number" id="tax-turns" min="10" max="2000" value="150" oninput="runClientTax()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Model Tier</label>
-                <select id="tax-model" onchange="runClientTax()" class="w-full bg-paper border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
+                <select id="tax-model" onchange="runClientTax()" class="w-full bg-surface border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
                   <option value="opus" selected>Opus ($15/1M)</option>
                   <option value="sonnet">Sonnet ($3/1M)</option>
                   <option value="gpt4o">GPT-4o ($2.5/1M)</option>
@@ -281,11 +281,11 @@
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Team Devs</label>
-                <input type="number" id="tax-devs" min="1" max="500" value="1" oninput="runClientTax()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
+                <input type="number" id="tax-devs" min="1" max="500" value="1" oninput="runClientTax()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-xs font-mono text-ink">
               </div>
               <div>
                 <label class="block text-xs font-mono uppercase text-navy mb-1">Receipt Style</label>
-                <select id="tax-theme" onchange="runClientTax()" class="w-full bg-paper border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
+                <select id="tax-theme" onchange="runClientTax()" class="w-full bg-surface border border-line rounded-sm px-2.5 py-2 text-xs font-mono text-ink">
                   <option value="almanac" selected>Archival Almanac</option>
                   <option value="cyber">Cyber Neon</option>
                   <option value="paper">Thermal Paper</option>
@@ -298,7 +298,7 @@
 
             <div>
               <label class="block text-xs font-mono uppercase text-copy mb-1.5">Paste Agent Rule File (CLAUDE.md / AGENTS.md / .cursorrules)</label>
-              <textarea id="tax-input" rows="10" oninput="runClientTax()" placeholder="Paste your agent instructions here to print your Annual AI Slop Tax Receipt..." class="w-full bg-paper border border-line focus:border-navy rounded-sm p-4 font-mono text-xs text-ink focus:outline-none"></textarea>
+              <textarea id="tax-input" rows="10" oninput="runClientTax()" placeholder="Paste your agent instructions here to print your Annual AI Slop Tax Receipt..." class="w-full bg-surface border border-line focus:border-navy rounded-sm p-4 font-mono text-xs text-ink focus:outline-none"></textarea>
             </div>
 
             <div class="bg-paper border border-navy rounded-sm p-4">
@@ -362,7 +362,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
           <div>
             <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-2">1. Engineering Style</label>
-            <select id="blend-style" onchange="updateBlendCommand()" class="w-full bg-paper border border-line rounded-sm px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+            <select id="blend-style" onchange="updateBlendCommand()" class="w-full bg-surface border border-line rounded-sm px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-navy font-mono">
               <option value="antfu">antfu (Strict TS / ESM)</option>
               <option value="karpathy">karpathy (Minimalist raw)</option>
               <option value="stripe">stripe (Industrial craft)</option>
@@ -374,7 +374,7 @@
 
           <div>
             <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-2">2. Persona / Tone</label>
-            <select id="blend-tone" onchange="updateBlendCommand()" class="w-full bg-paper border border-line rounded-sm px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+            <select id="blend-tone" onchange="updateBlendCommand()" class="w-full bg-surface border border-line rounded-sm px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-navy font-mono">
               <option value="karpathy" selected>karpathy (Diff-first)</option>
               <option value="linus">linus (Anti-overengineering)</option>
               <option value="terse">terse (Extreme brevity)</option>
@@ -384,7 +384,7 @@
 
           <div>
             <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-2">3. Target Rule Format</label>
-            <select id="blend-target" onchange="updateBlendCommand()" class="w-full bg-paper border border-line rounded-sm px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+            <select id="blend-target" onchange="updateBlendCommand()" class="w-full bg-surface border border-line rounded-sm px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-navy font-mono">
               <option value="claude">CLAUDE.md (Root)</option>
               <option value="dotclaude">.claude/CLAUDE.md</option>
               <option value="agents">AGENTS.md (Codex / Universal)</option>
@@ -400,7 +400,7 @@
           </div>
         </div>
 
-        <div class="bg-paper border border-line rounded-sm p-4 mb-6">
+        <div class="code-panel border border-line rounded-sm p-4 mb-6">
           <div class="flex justify-between items-center mb-2">
             <span class="text-xs uppercase font-mono text-muted">Executable Command:</span>
             <button type="button" onclick="copyBlendCommand()" class="text-xs text-navy  font-mono flex items-center space-x-1">
@@ -433,17 +433,17 @@
           </button>
         </div>
 
-        <textarea id="roast-input" rows="8" placeholder="Paste your CLAUDE.md, AGENTS.md, or .cursorrules content here..." class="w-full bg-paper border border-line focus:border-rubric rounded-sm p-4 font-mono text-sm text-ink focus:outline-none  mb-4"></textarea>
+        <textarea id="roast-input" rows="8" placeholder="Paste your CLAUDE.md, AGENTS.md, or .cursorrules content here..." class="w-full bg-surface border border-line focus:border-rubric rounded-sm p-4 font-mono text-sm text-ink focus:outline-none  mb-4"></textarea>
 
         <button type="button" onclick="runRoast()" class="w-full py-3 rounded-sm bg-rubric border border-rubric font-mono font-semibold text-sm tracking-wide ">
           Review rules
         </button>
 
         <div id="roast-results" class="mt-8 hidden">
-          <div class="border border-rubric rounded-sm bg-paper p-6 font-mono text-sm ">
+          <div class="roast-report border border-rubric rounded-sm bg-surface p-6 font-mono text-sm">
             <div class="flex justify-between items-center border-b border-line pb-3 mb-4">
               <span class="text-rubric font-bold">TASTE ROAST REPORT</span>
-              <span id="roast-score-badge" class="px-3 py-0.5 rounded-sm font-bold text-xs bg-alert border border-rubric text-rubric">SCORE: 15/100</span>
+              <span id="roast-score-badge" class="ledger-numerals px-3 py-0.5 rounded-sm font-bold text-xs bg-alert border border-rubric text-rubric">SCORE: 15/100</span>
             </div>
             <div class="mb-4">
               <span class="text-copy">Verdict:</span>
@@ -476,13 +476,13 @@
           <div class="lg:col-span-5 space-y-4">
             <div>
               <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">GitHub Username</label>
-              <input type="text" id="card-user" value="joe1chief" oninput="updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+              <input type="text" id="card-user" value="joe1chief" oninput="updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
             </div>
 
             <div class="grid grid-cols-2 gap-3">
               <div>
                 <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Engineering Style</label>
-                <select id="card-style" onchange="updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+                <select id="card-style" onchange="updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
                   <option value="antfu" selected>antfu</option>
                   <option value="karpathy">karpathy</option>
                   <option value="stripe">stripe</option>
@@ -493,7 +493,7 @@
               </div>
               <div>
                 <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Tone Persona</label>
-                <select id="card-tone" onchange="updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+                <select id="card-tone" onchange="updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
                   <option value="karpathy" selected>karpathy</option>
                   <option value="linus">linus</option>
                   <option value="terse">terse</option>
@@ -505,7 +505,7 @@
             <div class="grid grid-cols-2 gap-3">
               <div>
                 <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Archetype</label>
-                <select id="card-archetype" onchange="updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+                <select id="card-archetype" onchange="updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
                   <option value="Anti-Slop Minimalist" selected>Anti-Slop Minimalist</option>
                   <option value="Defensive Architect">Defensive Architect</option>
                   <option value="Hacker Velocity">Hacker Velocity</option>
@@ -515,21 +515,21 @@
               </div>
               <div>
                 <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Taste Score (0-100)</label>
-                <input type="number" id="card-score" min="10" max="100" value="94" oninput="updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+                <input type="number" id="card-score" min="10" max="100" value="94" oninput="updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
               </div>
             </div>
 
             <div class="grid grid-cols-2 gap-3 pt-1">
               <div>
                 <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Display Format</label>
-                <select id="card-format" onchange="toggleFormatControls(); updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+                <select id="card-format" onchange="toggleFormatControls(); updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
                   <option value="card" selected>Telemetry HUD (540x220)</option>
                   <option value="badge">Two-segment badge (28 px)</option>
                 </select>
               </div>
               <div>
                 <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Theme Colorway</label>
-                <select id="card-theme" onchange="updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+                <select id="card-theme" onchange="updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
                   <option value="almanac" selected>Archival Almanac</option>
                   <option value="cyber">Cyberpunk Rose</option>
                   <option value="matrix">Matrix Phosphor</option>
@@ -544,7 +544,7 @@
 
             <div id="badge-control-box" class="hidden">
               <label class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1">Micro-Badge Mode</label>
-              <select id="card-badge-type" onchange="updateLiveCard()" class="w-full bg-paper border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
+              <select id="card-badge-type" onchange="updateLiveCard()" class="w-full bg-surface border border-line rounded-sm px-3 py-2 text-sm text-ink focus:outline-none focus:border-navy font-mono">
                 <option value="score" selected>Score + Equalizer</option>
                 <option value="dna">Taste DNA (style + tone)</option>
                 <option value="archetype">Archetype Tag</option>
@@ -570,7 +570,7 @@
           <pre id="card-markdown-output" class="font-mono text-xs text-navy select-all overflow-x-auto whitespace-pre-wrap"></pre>
         </div>
 
-        <div class="text-xs font-mono text-copy bg-paper border border-line p-3 rounded-sm flex items-center justify-between">
+        <div class="code-panel text-xs font-mono border border-line p-3 rounded-sm flex items-center justify-between">
           <span>Or generate locally via CLI:</span>
           <code class="text-navy">npx taste-code card --user joe1chief</code>
         </div>
@@ -579,16 +579,16 @@
   </main>
 
   <!-- Inline Raw Rule Preview Modal -->
-  <div id="rule-preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-repo-title" class="fixed inset-0 z-50 hidden almanac-modal-backdrop flex items-center justify-center p-4" onclick="if (event.target === this) closeRuleModal()">
-    <div class="bg-surface border border-line rounded-sm max-w-4xl w-full max-h-[88vh] flex flex-col  overflow-hidden">
-      <div class="px-6 py-4 border-b border-line flex items-center justify-between gap-4">
+  <dialog id="rule-preview-modal" aria-labelledby="modal-repo-title">
+    <div class="bg-surface border border-line rounded-sm max-w-4xl w-full rule-preview-panel flex flex-col overflow-hidden">
+      <div class="rule-preview-header flex items-center justify-between gap-4">
         <div>
           <h3 id="modal-repo-title" class="text-lg font-bold text-ink font-mono"></h3>
           <p id="modal-rule-meta" class="text-xs text-copy font-mono mt-0.5"></p>
         </div>
-        <button type="button" onclick="closeRuleModal()" class="text-copy  text-xl leading-none px-2 py-1" aria-label="Close modal">&times;</button>
+        <button type="button" onclick="closeRuleModal()" class="text-copy  text-xl leading-none px-2 py-1" aria-label="Close modal" autofocus>&times;</button>
       </div>
-      <div class="px-6 py-3 bg-paper border-b border-line flex flex-wrap items-center justify-between gap-3">
+      <div class="rule-preview-toolbar flex flex-wrap items-center justify-between gap-3">
         <div id="modal-file-tabs" class="flex flex-wrap gap-2"></div>
         <div class="flex flex-wrap items-center gap-2">
           <button type="button" onclick="copyModalContent()" class="px-3 py-1.5 rounded-sm bg-navy  text-ink text-xs font-mono">Copy Prompt</button>
@@ -596,16 +596,24 @@
           <button type="button" onclick="sendModalToSandbox('roast')" class="px-3 py-1.5 rounded-sm bg-alert border border-rubric text-rubric  text-xs font-mono">Roast Prompt</button>
         </div>
       </div>
-      <pre id="modal-rule-content" class="p-6 overflow-auto text-xs font-mono text-ink leading-relaxed whitespace-pre-wrap flex-grow bg-paper"></pre>
+      <div id="rule-preview-modes" role="group" aria-label="Rule display mode" hidden>
+        <button type="button" id="rule-reading-mode" class="style-filter" aria-controls="modal-rule-reading" aria-pressed="true">Reading</button>
+        <button type="button" id="rule-source-mode" class="style-filter" aria-controls="modal-rule-content" aria-pressed="false">Source</button>
+      </div>
+      <p id="rule-preview-notice" role="status" hidden></p>
+      <div id="modal-rule-reading" class="rule-reading" role="region" tabindex="0" aria-label="Rendered Markdown" hidden></div>
+      <pre id="modal-rule-content" class="code-panel overflow-auto font-mono whitespace-pre-wrap flex-grow" tabindex="0" aria-label="Archived rules source"></pre>
     </div>
-  </div>
+  </dialog>
 
   <footer class="almanac-colophon">
     <span>ARCHIVAL EDITION · REV 2026.12 · SET IN NEWSREADER, NOTO SERIF SC &amp; IBM PLEX MONO</span>
   </footer>
 
-  <script src="gallery.js?v=2"></script>
-  <script src="gallery-plates.js"></script>
+  <script defer src="vendor/markdown-it-15.0.3.min.js"></script>
+  <script defer src="rule-markdown.js?v=1"></script>
+  <script defer src="gallery.js?v=23"></script>
+  <script src="gallery-plates.js?v=22"></script>
   <script>
     let toastTimer = null;
     let latestDnaProfile = null;
@@ -902,7 +910,7 @@
     }
 
     function renderTaxReceiptClientSvg(report, rawTheme) {
-      if (rawTheme === 'almanac') return GalleryPlates.tax(report, buildReceiptZigZag, buildReceiptBarcode);
+      if (rawTheme === 'almanac') return GalleryPlates.tax(report, buildReceiptBarcode);
       const isPaper = rawTheme === 'paper';
       const th = STUDIO_THEMES[rawTheme] || STUDIO_THEMES.cyber;
       const receiptNo = computeHexSigClient(`${report.targetName}:${report.totalAnnualUsd}:${report.totalWastedTokens}:${report.turnsPerDay}`);
@@ -1416,14 +1424,12 @@
       }
     }
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && typeof closeRuleModal === 'function') closeRuleModal();
+    document.addEventListener('DOMContentLoaded', () => {
+      updateBlendCommand();
+      loadDnaPreset('karpathy');
+      loadTaxSample();
+      updateLiveCard();
     });
-
-    updateBlendCommand();
-    loadDnaPreset('karpathy');
-    loadTaxSample();
-    updateLiveCard();
   </script>
 </body>
 </html>

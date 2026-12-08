@@ -66,7 +66,7 @@ test('slop tax zero-item and tax-free rendering retains the exempt message', () 
   audit(svg);
   assert.match(svg, /CERTIFIED TAX-EXEMPT/);
   assert.match(svg, /\$0\.00\/YR/);
-  assert.ok(!svg.includes(palette['accent-terracotta']));
+  assert.match(svg, /fill="#faf0ed" stroke="#b54b3c"/);
 });
 
 test('serverless endpoints default to almanac and keep explicit legacy themes', () => {
@@ -79,7 +79,16 @@ test('serverless endpoints default to almanac and keep explicit legacy themes', 
       handler({ url: `/api/${route}${query}` }, response);
       assert.equal(response.statusCode, 200);
       assert.equal(headers.get('Content-Type'), 'image/svg+xml');
-      if (isDefault) audit(body);
+      if (isDefault) {
+        audit(body);
+        const slots = {
+          dna: [/stroke="#2470c4"/, /fill="#181619"[^>]*>74%/],
+          tax: [/fill="#faf0ed" stroke="#b54b3c"/, /fill="#b54b3c"[^>]*>ANNUAL SLOP TAX/],
+          card: [/r="42"[^>]*stroke="#1b4d89"/, /fill="#181619"[^>]*>94</],
+          badge: [/fill="#1b4d89"/, /fill="#eaf1f8"/, /stroke="#ddd9d0"/],
+        };
+        for (const slot of slots[route]) assert.match(body, slot);
+      }
       else assert.doesNotMatch(body, /data-theme="almanac"/);
     }
   }
@@ -106,7 +115,7 @@ test('KPI figures use lining glyphs and editorial frames use archival hairlines'
   }
   assert.match(dna, /<rect x="0\.5" y="0\.5"[^>]*stroke="#ddd9d0"/);
   assert.match(dna, /<rect x="5\.5" y="5\.5"[^>]*stroke="#ece9e2"/);
-  assert.match(tax, /<polygon [^>]*stroke="#ddd9d0"/);
+  assert.match(tax, /<rect x="0\.5" y="0\.5"[^>]*rx="2" fill="#faf9f5" stroke="#ddd9d0"/);
 });
 
 test('v2.2 uses text-safe inks on real paper, badge and alert surfaces', () => {
@@ -126,6 +135,9 @@ test('v2.2 uses text-safe inks on real paper, badge and alert surfaces', () => {
   assert.match(svg, /stroke="#2470c4"/);
   assert.match(svg, /stroke="#cf6b5b"/);
   assert.match(svg, /stroke="#5c4c69"[^>]+stroke-dasharray/);
+  const barInks = Array.from(svg.matchAll(/<line[^>]+stroke="([^"]+)" stroke-width="1.5"/g), match => match[1]);
+  assert.deepEqual(barInks, ['#2470c4', '#cf6b5b', '#5c4c69']);
+  assert.match(svg, /fill="#181619"[^>]*>\d+%<\/text>/);
   assert.doesNotMatch(svg, /<text[^>]+fill="#(?:cf6b5b|6b9bb3|edb70f)"/i);
 });
 
@@ -134,6 +146,8 @@ test('receipt, dossier and badge use the specified v2.2 surfaces', () => {
   const dossier = generateCardSvg({ score: 96 });
   const badge = generateBadgeSvg({ type: 'tax', taxUsd: 0 });
   assert.match(receipt, /fill="#faf0ed" stroke="#b54b3c"/);
+  assert.match(receipt, /fill="none" stroke="#b54b3c"/);
+  assert.match(receipt, /fill="#b54b3c"[^>]*>\$153\.70\/YR/);
   assert.match(receipt, /stroke="#ddd9d0" stroke-dasharray="4 3"/);
   assert.match(receipt, /<g transform="translate\(70,\d+\)"[^>]*>.*fill="#181619"/s);
   assert.match(dossier, /rx="2" fill="#faf9f5" stroke="#ddd9d0"/);
@@ -141,6 +155,8 @@ test('receipt, dossier and badge use the specified v2.2 surfaces', () => {
   assert.match(dossier, /fill="#f1eef4" stroke="#ddd9d0"/);
   assert.match(dossier, /fill="#5c4c69"[^>]+>--style /);
   assert.match(dossier, /stroke="#2470c4" stroke-width="3"/);
+  assert.match(dossier, /fill="#181619"[^>]*>96<\/text>/);
+  assert.match(dossier, /fill="#181619"[^>]*letter-spacing="-.02em"/);
   assert.match(badge, /rx="2" fill="#eaf1f8"/);
   assert.match(badge, /fill="#181619"[^>]*>\$0\.00/);
 });
