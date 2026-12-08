@@ -39,7 +39,7 @@
 <text x="378" y="57" class="meta">DEVELOPER ALMANAC · DAILY RADAR</text>
 <text x="378" y="126" class="name">Taste Your Taste</text>
 <text x="378" y="158" class="deck">An archive of coding-agent rules and engineering practice.</text>
-<rect x="366" y="183" width="568" height="73" fill="#eaf1f8" stroke="#ddd9d0"/>
+<rect x="366" y="183" width="568" height="73" fill="#ffffff" stroke="#ddd9d0"/>
 <path d="M508 183v73M650 183v73M792 183v73" fill="none" stroke="#ece9e2"/>
 <g transform="translate(366 183)" data-metric="tracked-projects"><text x="12" y="35" class="figure">357</text><text x="12" y="55" class="meta">TRACKED PROJECTS</text></g>
 <g transform="translate(508 183)" data-metric="curated"><text x="12" y="35" class="figure">26</text><text x="12" y="55" class="meta">CURATED</text></g>

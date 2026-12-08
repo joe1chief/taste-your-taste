@@ -183,33 +183,36 @@ def build_catalog(root, scan=None):
 
 
 def render_readme(catalog):
-    counts = catalog["counts"]
-    lines = [
-        "## Latest Radar Activity", "",
-        "Updated after each completed daily scan. Radar discoveries are added directly after source checks. Curated projects remain a separate, manually selected collection.", "",
-        f"**{counts['total']} tracked projects** | **{counts['curated']} curated** | **{counts['discovered']} automatically indexed**", "",
-    ]
-    if catalog["last_scan"]:
-        scan = catalog["last_scan"]
-        date = timestamp(scan["completed_at"])
-        lines.extend([f"Last completed scan: [`{date}`]({scan['run_url']}).", ""])
-    else:
-        lines.extend(["Scan timestamps will be recorded from the next Radar run.", ""])
-    if catalog["latest_update"]:
-        lines.extend([f"Latest content activity: `{catalog['latest_update']}`.", ""])
-    lines.extend([
-        "[Browse all projects in the gallery](https://joe1chief.github.io/taste-your-taste/) | [Browse discovery archives](./discovered/)", "",
-        "| Updated (UTC) | Project | Activity | Collection | Rules |",
-        "| :--- | :--- | :--- | :--- | :--- |",
-    ])
-    latest = [p for p in catalog["projects"] if p["updated_at"]][:10]
-    for project in latest:
-        status = "Curated" if project["status"] == "curated" else "Radar discovery"
-        rules = f"[Archive]({project['archive_url']})" if project["archive_url"] else f"[Source]({project['source_url']})"
-        date = project["updated_at"]
-        lines.append(f"| `{date}` | [{project['repo']}]({project['source_url']}) | {project['latest_change']} | {status} | {rules} |")
+    lines = ["## Latest Radar Activity", ""]
+    scan = catalog["last_scan"]
+    scanned_at = timestamp(scan["completed_at"]) if scan else None
+    latest_at = catalog["latest_update"]
+    receipts = []
+    if scanned_at:
+        receipts.append(f"Last completed scan: [`{scanned_at}`]({scan['run_url']})")
+    if latest_at and latest_at != scanned_at:
+        receipts.append(f"Last archive change: `{latest_at}`")
+    if receipts:
+        lines.extend([" · ".join(receipts), ""])
+
+    latest = [p for p in catalog["projects"] if p["updated_at"]][:5]
     if not latest:
-        lines.extend(["", "No discoveries or rule changes have been recorded yet."])
+        lines.append("No discoveries or rule changes recorded yet.")
+        return "\n".join(lines)
+
+    previous_day = None
+    for project in latest:
+        rules = f"[Archive]({project['archive_url']})" if project["archive_url"] else f"[Source]({project['source_url']})"
+        day = project["updated_at"][:10]
+        if day != previous_day:
+            if previous_day is not None:
+                lines.append("")
+            lines.extend([f"`{day}` UTC", ""])
+            previous_day = day
+        change = project["latest_change"]
+        if change == "New discovery" and project["status"] != "curated":
+            change = "Radar discovery"
+        lines.append(f"- `{project['repo']}` · {change} · {rules}")
     return "\n".join(lines)
 
 

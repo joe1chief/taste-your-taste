@@ -64,6 +64,11 @@ class AlmanacAssetTests(unittest.TestCase):
             assert receipt("2 tracked projects, 1 curated, 1 Radar discovery, 1 skill playbook") == after
             generate(root, check=True)
             assert gallery.read_text(encoding="utf-8") == "Hand-maintained Gallery"
+            generated = readme.read_text(encoding="utf-8")
+            assert run in generated
+            ledger = generated.split(START)[1].split(END)[0]
+            assert "2 tracked projects" not in ledger
+            assert "Beyond cover" in generated
 
     def test_gallery_css_and_print_assets_use_canonical_tokens(self):
         css = (ROOT / "docs/almanac-tokens.css").read_text(encoding="utf-8")
@@ -135,7 +140,14 @@ class AlmanacAssetTests(unittest.TestCase):
                 svg = ET.fromstring(raw)
                 self.assertRegex(svg.tag, r"}svg$")
                 self.assertNotRegex(raw, r"(?i)#(?:141b34|4f6b9b|8b2635|14171f|eef2f8|e8edf5|dddad0)|ex[- ]libris|reticle")
-                self.assertIn(path.relative_to(ROOT).as_posix(), readme)
+                relative = path.relative_to(ROOT).as_posix()
+                if path.stem in ("web", "masthead", "masthead-compact"):
+                    self.assertIn(relative, readme)
+                else:
+                    self.assertNotIn(relative, readme)
+                if path.name.startswith("taste-"):
+                    cli = (ROOT / "guides/cli.md").read_text(encoding="utf-8")
+                    self.assertIn(f"../{path.name}", cli)
                 self.assertTrue(any(node.get("stroke") == "#ddd9d0" and node.get("rx") == "2"
                                     for node in svg.findall("{*}rect")))
                 if path.stem in ("web", "license", "radar", "npm", "taste-badge"):
@@ -145,7 +157,7 @@ class AlmanacAssetTests(unittest.TestCase):
                     self.assertRegex(raw, r"\.meta \{ font:500 11px [^}]+fill:#626971")
                     self.assertIn("feComponentTransfer", raw)
 
-    def test_readme_badge_row_has_four_links_and_intrinsic_dimensions(self):
+    def test_readme_has_one_gallery_cta_and_intrinsic_dimensions(self):
         import re
 
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -153,11 +165,17 @@ class AlmanacAssetTests(unittest.TestCase):
         badge_rows = [group for group in groups if 'assets/almanac/web.svg' in group]
         self.assertEqual(len(badge_rows), 1)
         tags = re.findall(r'<a href="[^"]+"><img src="(assets/almanac/[^"]+)" width="(\d+)" height="(\d+)" alt="[^"]+"></a>', badge_rows[0])
-        self.assertEqual([Path(path).stem for path, _, _ in tags], ["web", "radar", "npm", "license"])
+        self.assertEqual([Path(path).stem for path, _, _ in tags], ["web"])
         for path, width, height in tags:
             svg = ET.parse(ROOT / path).getroot()
             self.assertEqual((svg.get("width"), svg.get("height")), (width, height))
-        self.assertLessEqual(sum(int(width) for _, width, _ in tags), 344)
+        self.assertNotIn("ARCHIVAL EDITION", readme)
+        self.assertNotRegex(readme, r"`{3}mermaid")
+        self.assertEqual(readme.count("Open the Taste Gallery"), 1)
+        self.assertLessEqual(len(readme.splitlines()), 80)
+        self.assertEqual(readme.count("<!-- TASTE:LATEST:START -->"), 1)
+        self.assertNotRegex(readme.split(START)[1].split(END)[0], r"\d+ tracked projects")
+        self.assertIn('width="820"', readme)
 
     def test_gallery_engraving_matches_its_source_manifest(self):
         from hashlib import sha256
@@ -167,3 +185,20 @@ class AlmanacAssetTests(unittest.TestCase):
         self.assertEqual([f"{sha256((ROOT / path).read_bytes()).hexdigest()}  {path}" for path in paths], manifest)
         webp = (ROOT / paths[1]).read_bytes()
         self.assertEqual((webp[:4], webp[8:12]), (b"RIFF", b"WEBP"))
+
+    def test_readme_ledger_limits_rows_without_altering_catalog(self):
+        from scripts.build_catalog import render_readme
+
+        day = "2026-12-07T10:43:44Z"
+        items = [{"repo": f"example/repo-{n}", "archive_url": f"https://github.com/example/{n}",
+                  "source_url": "https://github.com/example", "latest_change": "Rules updated",
+                  "updated_at": day} for n in range(8)]
+        scan = {"completed_at": day, "run_url": "https://github.com/example/actions/runs/1"}
+        ledger = render_readme({"last_scan": scan, "latest_update": day, "projects": items})
+        assert ledger.count(day) == 1
+        assert ledger.count("[Archive]") == 5
+        assert "`example/repo-0`" in ledger and "example/repo-5" not in ledger
+        assert len(items) == 8
+        ledger = render_readme({"last_scan": scan, "latest_update": "2026-12-06T10:00:00Z", "projects": []})
+        assert "Last completed scan:" in ledger and "Last archive change:" in ledger
+        assert "No discoveries or rule changes recorded yet." in ledger and "[Archive]" not in ledger
