@@ -360,6 +360,25 @@
     }
   }
 
+  const previewDialog = document.getElementById('rule-preview-modal');
+  const readingPane = document.getElementById('modal-rule-reading');
+  const sourcePane = document.getElementById('modal-rule-content');
+  const modeControls = document.getElementById('rule-preview-modes');
+  const readingButton = document.getElementById('rule-reading-mode');
+  const sourceButton = document.getElementById('rule-source-mode');
+  const previewNotice = document.getElementById('rule-preview-notice');
+
+  function showRuleMode(reading) {
+    readingPane.hidden = !reading;
+    sourcePane.hidden = reading;
+    readingButton.setAttribute('aria-pressed', String(reading));
+    sourceButton.setAttribute('aria-pressed', String(!reading));
+  }
+
+  readingButton?.addEventListener('click', () => showRuleMode(true));
+  sourceButton?.addEventListener('click', () => showRuleMode(false));
+  let previewSelection = 0;
+
   async function openRulePreview(title, files, trigger) {
     const modal = document.getElementById('rule-preview-modal');
     const titleEl = document.getElementById('modal-repo-title');
@@ -371,23 +390,33 @@
     const validFiles = (files || []).filter(f => rawGithubLink(f.raw_url));
     if (!validFiles.length) return;
 
+    if (modal.open || modal.hasAttribute('data-closing')) return;
     titleEl.textContent = title;
+    modal.classList.add('preview-measuring');
+    modal.showModal();
     if (trigger) {
       const bounds = trigger.getBoundingClientRect();
-      const x = Math.round(100 * (bounds.left + bounds.width / 2) / window.innerWidth);
-      const y = Math.round(100 * (bounds.top + bounds.height / 2) / window.innerHeight);
+      const panel = modal.firstElementChild.getBoundingClientRect();
+      const percent = (offset, size) => Math.max(0, Math.min(100, 100 * offset / size));
+      const x = percent(bounds.left + bounds.width / 2 - panel.left, panel.width);
+      const y = percent(bounds.top + bounds.height / 2 - panel.top, panel.height);
       modal.style.setProperty('--preview-origin', `${x}% ${y}%`);
     } else modal.style.removeProperty('--preview-origin');
-    modal.classList.remove('hidden');
+    modal.classList.remove('preview-measuring');
     tabsEl.replaceChildren();
 
     async function selectFile(idx) {
       const chosen = validFiles[idx];
+      const selection = ++previewSelection;
       Array.from(tabsEl.children).forEach((btn, i) => {
-        btn.className = i === idx
-          ? 'px-3 py-1 rounded-sm text-xs font-mono bg-navy text-ink'
-          : 'px-3 py-1 rounded-sm text-xs font-mono bg-subtle text-copy ';
+        btn.setAttribute('aria-pressed', String(i === idx));
       });
+      modeControls.hidden = true;
+      previewNotice.hidden = true;
+      previewNotice.textContent = '';
+      readingPane.replaceChildren();
+      showRuleMode(false);
+      codeEl.scrollTop = 0;
       codeEl.textContent = `Loading ${chosen.name}...`;
       metaEl.textContent = chosen.path || chosen.name;
       activeModalContent = '';
@@ -397,18 +426,34 @@
         const resp = await fetch(safeUrl);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const text = await resp.text();
+        if (selection !== previewSelection) return;
         activeModalContent = text;
         codeEl.textContent = text;
+        if (/\.(?:md|markdown)$/i.test(chosen.path || chosen.name || '')) {
+          const rendered = root.RuleMarkdown?.render(document, text, safeUrl);
+          if (rendered) {
+            const sheet = element('article', 'rule-reading-sheet');
+            sheet.append(rendered);
+            readingPane.replaceChildren(sheet);
+            readingPane.scrollTop = 0;
+            modeControls.hidden = false;
+            showRuleMode(true);
+          } else {
+            previewNotice.textContent = 'Reading view is unavailable for this file. The complete source is shown below.';
+            previewNotice.hidden = false;
+          }
+        }
         const estTokens = Math.round(text.length / 3.8);
         const lineCount = text.split('\n').length;
         metaEl.textContent = `${chosen.name} • ${lineCount} lines • ~${estTokens.toLocaleString('en-US')} est. tokens`;
       } catch (err) {
+        if (selection !== previewSelection) return;
         codeEl.textContent = `Unable to fetch raw file preview (${err.message}). Use the GitHub archive link to view directly.`;
       }
     }
 
     validFiles.forEach((file, idx) => {
-      const btn = element('button', '', file.name);
+      const btn = element('button', 'style-filter', file.name);
       btn.type = 'button';
       btn.addEventListener('click', () => selectFile(idx));
       tabsEl.append(btn);
@@ -417,10 +462,27 @@
     await selectFile(0);
   }
 
-  function closeRuleModal() {
-    const modal = document.getElementById('rule-preview-modal');
-    if (modal) modal.classList.add('hidden');
+  async function closeRuleModal() {
+    const modal = previewDialog;
+    if (!modal?.open || modal.hasAttribute('data-closing')) return;
+    previewSelection++;
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      modal.setAttribute('data-closing', '');
+      const exit = modal.firstElementChild.getAnimations();
+      await Promise.allSettled(exit.map(animation => animation.finished));
+    }
+    modal.close();
+    modal.removeAttribute('data-closing');
+    activeModalContent = '';
   }
+
+  previewDialog?.addEventListener('cancel', event => {
+    event.preventDefault();
+    closeRuleModal();
+  });
+  previewDialog?.addEventListener('click', event => {
+    if (event.target === previewDialog) closeRuleModal();
+  });
 
   function copyModalContent() {
     if (!activeModalContent) return;
@@ -428,19 +490,22 @@
     notifyToast('Copied raw prompt rules to clipboard!');
   }
 
-  function sendModalToSandbox(target) {
-    if (!activeModalContent) return;
-    closeRuleModal();
+  async function sendModalToSandbox(target) {
+    const content = activeModalContent;
+    if (!content) return;
+    await closeRuleModal();
     if (target === 'roast') {
       const input = document.getElementById('roast-input');
-      if (input) input.value = activeModalContent;
+      if (input) input.value = content;
       if (typeof root.switchTab === 'function') root.switchTab('roast-playground');
       if (typeof root.runRoast === 'function') root.runRoast();
+      input?.focus();
     } else if (target === 'tax' || target === 'pruner') {
       const input = document.getElementById('tax-input');
-      if (input) input.value = activeModalContent;
+      if (input) input.value = content;
       if (typeof root.switchTab === 'function') root.switchTab('tax');
       if (typeof root.runClientTax === 'function') root.runClientTax();
+      input?.focus();
     }
   }
 
@@ -487,16 +552,16 @@
       badges.append(element('span', curated
         ? 'curated-stamp'
         : 'discovery-stamp', curated ? 'Curated' : 'Radar discovery'));
-      badges.append(element('span', 'text-xs font-mono text-copy', `${item.stars.toLocaleString('en-US')} stars`));
+      badges.append(element('span', 'text-xs font-mono text-muted ledger-numerals', `${item.stars.toLocaleString('en-US')} stars`));
       if (item.evolution_count > 0) {
-        badges.append(element('span', 'text-xs px-2 py-0.5 rounded-sm bg-stamp border border-navy text-navy font-mono', `${item.evolution_count} revisions`));
+        badges.append(element('span', 'revision-chip ledger-numerals', `${item.evolution_count} revisions`));
       }
       card.append(badges);
 
       card.append(link(item.repo, item.source_url, 'project-title mb-1.5 break-words'));
-      card.append(element('p', 'text-xs text-navy mb-3 font-medium', `${item.archetype} • ${item.language}`));
+      card.append(element('p', 'project-archetype mb-3', `${item.archetype} • ${item.language}`));
       card.append(element('p', 'text-sm text-copy mb-3 break-words', item.vibe));
-      card.append(element('p', 'text-xs font-mono text-navy mb-2 break-words', item.file));
+      card.append(element('p', 'text-xs font-mono text-muted mb-2 break-words', item.file));
       card.append(element('p', 'text-xs text-copy mb-4 line-clamp-2', item.highlight));
 
       const footer = element('div', 'mt-auto border-t border-line pt-3');
@@ -505,7 +570,7 @@
 
       const links = element('div', 'flex flex-wrap items-center gap-3 text-xs text-navy');
       if (Array.isArray(item.raw_files) && item.raw_files.length > 0) {
-        const previewBtn = element('button', 'source-chip', 'Preview rules');
+        const previewBtn = element('button', 'preview-rule', 'Preview rules');
         previewBtn.type = 'button';
         previewBtn.addEventListener('click', () => openRulePreview(item.repo, item.raw_files, previewBtn));
         links.append(previewBtn);
@@ -541,15 +606,13 @@
     const filters = document.getElementById('archetype-filters');
     if (!filters) return;
     filters.replaceChildren();
-    for (const value of ['all', ...new Set(catalog.projects.map(item => item.archetype).sort())]) {
-      const button = element('button', value === currentArchetype
-        ? 'px-3 py-1.5 rounded-sm text-xs font-medium bg-navy border border-navy'
-        : 'px-3 py-1.5 rounded-sm text-xs font-medium bg-surface border border-line text-copy ', value === 'all' ? 'All styles' : value);
+    for (const value of ['all', ...new Set(catalog.projects.map(item => item.archetype).filter(Boolean).sort())]) {
+      const button = element('button', 'style-filter', value === 'all' ? 'All styles' : value);
       button.type = 'button';
       button.setAttribute('aria-pressed', String(value === currentArchetype));
       button.addEventListener('click', () => {
         currentArchetype = value;
-        renderArchetypes();
+        for (const chip of filters.children) chip.setAttribute('aria-pressed', String(chip === button));
         renderProjects(true);
       });
       filters.append(button);
@@ -580,7 +643,7 @@
       card.append(element('p', 'text-sm text-copy mb-5 flex-grow', sk.description));
 
       const cmd = `npx taste-code skill add ${sk.id}${targetAgent !== 'claude' ? ` --agent ${targetAgent}` : ''}`;
-      const cmdBox = element('div', 'bg-paper border border-line rounded-sm px-3 py-2.5 font-mono text-xs text-navy mb-3 break-all', cmd);
+      const cmdBox = element('div', 'code-panel border border-line rounded-sm px-3 py-2.5 font-mono text-xs mb-3 break-all', cmd);
       card.append(cmdBox);
 
       const actions = element('div', 'flex items-center gap-3');
@@ -595,7 +658,7 @@
       if (sk.raw_url) {
         const prevBtn = element('button', 'px-3 py-2 rounded-sm bg-subtle  text-ink text-xs font-mono ', 'Preview');
         prevBtn.type = 'button';
-        prevBtn.addEventListener('click', () => openRulePreview(`skills/${sk.id}`, [{ name: 'SKILL.md', path: sk.path, raw_url: sk.raw_url }]));
+        prevBtn.addEventListener('click', () => openRulePreview(`skills/${sk.id}`, [{ name: 'SKILL.md', path: sk.path, raw_url: sk.raw_url }], prevBtn));
         actions.append(prevBtn);
       }
 

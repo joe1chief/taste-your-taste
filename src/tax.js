@@ -274,7 +274,6 @@ function generateTaxReceiptSvg(report, options = {}) {
   if (isEditorial(rawTheme)) {
     return renderTax({ ...report, items: displayItems }, {
       signature: receiptNo,
-      paperPoints,
       barcode: buildBarcodeBars(0, 0, 300, 30, receiptNo + String(report.totalWastedTokens), palette['ink-primary']),
     });
   }

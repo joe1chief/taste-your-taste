@@ -2,6 +2,7 @@
 from hashlib import sha256
 from html import escape
 import json
+from math import ceil
 
 
 
@@ -117,7 +118,7 @@ def masthead(tokens, engraving, metrics, *, compact=False):
   .meta {{ font:500 {meta_size}px {f["mono"]}; letter-spacing:.07em; fill:{p["ink-muted"]}; }}
   .figure {{ font:400 29px {f["lining"]}; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:{p["ink-primary"]}; }}
   .name {{ font:400 {name_size}px {f["serif"]}; letter-spacing:-.02em; fill:{p["ink-primary"]}; }}
-  .deck {{ font:italic {16 if compact else 19}px {f["serif"]}; letter-spacing:-.008em; fill:{p["ink-secondary"]}; }}
+  .deck {{ font:italic {16 if compact else 18}px {f["serif"]}; letter-spacing:-.008em; fill:{p["ink-secondary"]}; }}
 </style>
 <rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="2" fill="{p["bg-page"]}" stroke="{p["border-hairline"]}"/>
 <path d="{border}" fill="none" stroke="{p["border-grid"]}"/>
@@ -134,16 +135,16 @@ def masthead(tokens, engraving, metrics, *, compact=False):
 
 def badge(tokens, key, value):
     p, f = tokens["palette"], tokens["fonts"]
-    split, right = 20 + 7 * len(key), 20 + 7 * len(value)
+    split, right = (8 + ceil(6.4 * len(label)) for label in (key, value))
     width = split + right
     family = escape(f["mono"], quote=True)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="26" viewBox="0 0 {width} 26" role="img" aria-label="{escape(key)}: {escape(value)}">
 <rect x=".5" y=".5" width="{width - 1}" height="25" rx="2" fill="{p["bg-plate"]}"/>
 <path d="M{split} .5H2.5a2 2 0 0 0-2 2v21a2 2 0 0 0 2 2H{split}Z" fill="{p["accent-cobalt"]}"/>
 <rect x=".5" y=".5" width="{width - 1}" height="25" rx="2" fill="none" stroke="{p["border-hairline"]}"/>
-<g font-family="{family}" font-size="10" font-weight="600" letter-spacing=".35" style='font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1'>
-<text x="10" y="17" fill="{p["bg-page"]}">{escape(key)}</text>
-<text x="{split + 10}" y="17" fill="{p["ink-primary"]}">{escape(value)}</text>
+<g font-family="{family}" font-size="10" font-weight="600" text-anchor="middle" letter-spacing=".2" style='font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1'>
+<text x="{split / 2:g}" y="17" fill="{p["bg-page"]}">{escape(key)}</text>
+<text x="{split + right / 2:g}" y="17" fill="{p["ink-primary"]}">{escape(value)}</text>
 </g></svg>
 '''
 

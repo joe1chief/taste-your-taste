@@ -3,14 +3,14 @@
   <style>text{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}</style>
   <rect x="0.5" y="0.5" width="539" height="219" rx="2" fill="#faf9f5" stroke="#ddd9d0"/>
   <rect x="5.5" y="5.5" width="529" height="209" fill="#ffffff" stroke="#ece9e2"/>
-  <text x="22" y="26" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#1b4d89" text-anchor="start">TASTE DOSSIER // @demo</text>
+  <text x="22" y="26" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#626971" text-anchor="start">TASTE DOSSIER // @demo</text>
   <text x="431" y="26" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#626971" text-anchor="end">SIG:0x880CF1</text>
   <rect x="442" y="12" width="76" height="20" fill="#eaf1f8" stroke="#1b4d89"/>
   <text x="480" y="26" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#1b4d89" text-anchor="middle">SPECIMEN</text>
   <line x1="22" y1="39" x2="518" y2="39" stroke="#1b4d89"/>
   <line x1="352" y1="51" x2="352" y2="181" stroke="#ddd9d0"/>
-  <text x="22" y="61" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#3e6c84" text-anchor="start">ARCHETYPE</text>
-  <text x="22" y="88" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="25" font-weight="600" fill="#1b4d89" text-anchor="start">Anti-Slop Minimalist</text>
+  <text x="22" y="61" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#626971" text-anchor="start">ARCHETYPE</text>
+  <text x="22" y="88" font-family="&quot;Newsreader&quot;, &quot;Source Serif 4&quot;, &quot;Noto Serif SC&quot;, Georgia, &quot;Songti SC&quot;, serif" font-size="25" font-weight="500" fill="#181619" text-anchor="start" letter-spacing="-.02em">Anti-Slop Minimalist</text>
   <rect x="22" y="104" width="154" height="25" fill="#f1eef4" stroke="#ddd9d0"/>
   <rect x="184" y="104" width="154" height="25" fill="#f1eef4" stroke="#ddd9d0"/>
   <text x="32" y="121" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#5c4c69" text-anchor="start">--style antfu</text>
@@ -20,52 +20,52 @@
   <text x="338" y="159" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#626971" text-anchor="end" textLength="164" lengthAdjust="spacingAndGlyphs">DIFF-FIRST CONTRACT · TIER::S+</text>
   <text x="22" y="175" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#1b4d89" text-anchor="start">npx taste-code blend --style antfu --tone karpathy</text>
   <circle cx="441" cy="108" r="54" fill="#eaf1f8" stroke="#ddd9d0"/>
-  <line x1="441.00" y1="62.00" x2="441.00" y2="54.00" stroke="#3e6c84"/>
-  <line x1="448.67" y1="59.60" x2="449.45" y2="54.66" stroke="#3e6c84"/>
-  <line x1="456.14" y1="61.40" x2="457.69" y2="56.64" stroke="#3e6c84"/>
-  <line x1="463.25" y1="64.34" x2="465.52" y2="59.89" stroke="#3e6c84"/>
-  <line x1="469.80" y1="68.36" x2="472.74" y2="64.31" stroke="#3e6c84"/>
-  <line x1="473.53" y1="75.47" x2="479.18" y2="69.82" stroke="#3e6c84"/>
-  <line x1="480.64" y1="79.20" x2="484.69" y2="76.26" stroke="#3e6c84"/>
-  <line x1="484.66" y1="85.75" x2="489.11" y2="83.48" stroke="#3e6c84"/>
-  <line x1="487.60" y1="92.86" x2="492.36" y2="91.31" stroke="#3e6c84"/>
-  <line x1="489.40" y1="100.33" x2="494.34" y2="99.55" stroke="#3e6c84"/>
-  <line x1="487.00" y1="108.00" x2="495.00" y2="108.00" stroke="#3e6c84"/>
-  <line x1="489.40" y1="115.67" x2="494.34" y2="116.45" stroke="#3e6c84"/>
-  <line x1="487.60" y1="123.14" x2="492.36" y2="124.69" stroke="#3e6c84"/>
-  <line x1="484.66" y1="130.25" x2="489.11" y2="132.52" stroke="#3e6c84"/>
-  <line x1="480.64" y1="136.80" x2="484.69" y2="139.74" stroke="#3e6c84"/>
-  <line x1="473.53" y1="140.53" x2="479.18" y2="146.18" stroke="#3e6c84"/>
-  <line x1="469.80" y1="147.64" x2="472.74" y2="151.69" stroke="#3e6c84"/>
-  <line x1="463.25" y1="151.66" x2="465.52" y2="156.11" stroke="#3e6c84"/>
-  <line x1="456.14" y1="154.60" x2="457.69" y2="159.36" stroke="#3e6c84"/>
-  <line x1="448.67" y1="156.40" x2="449.45" y2="161.34" stroke="#3e6c84"/>
-  <line x1="441.00" y1="154.00" x2="441.00" y2="162.00" stroke="#3e6c84"/>
-  <line x1="433.33" y1="156.40" x2="432.55" y2="161.34" stroke="#3e6c84"/>
-  <line x1="425.86" y1="154.60" x2="424.31" y2="159.36" stroke="#3e6c84"/>
-  <line x1="418.75" y1="151.66" x2="416.48" y2="156.11" stroke="#3e6c84"/>
-  <line x1="412.20" y1="147.64" x2="409.26" y2="151.69" stroke="#3e6c84"/>
-  <line x1="408.47" y1="140.53" x2="402.82" y2="146.18" stroke="#3e6c84"/>
-  <line x1="401.36" y1="136.80" x2="397.31" y2="139.74" stroke="#3e6c84"/>
-  <line x1="397.34" y1="130.25" x2="392.89" y2="132.52" stroke="#3e6c84"/>
-  <line x1="394.40" y1="123.14" x2="389.64" y2="124.69" stroke="#3e6c84"/>
-  <line x1="392.60" y1="115.67" x2="387.66" y2="116.45" stroke="#3e6c84"/>
-  <line x1="395.00" y1="108.00" x2="387.00" y2="108.00" stroke="#3e6c84"/>
-  <line x1="392.60" y1="100.33" x2="387.66" y2="99.55" stroke="#3e6c84"/>
-  <line x1="394.40" y1="92.86" x2="389.64" y2="91.31" stroke="#3e6c84"/>
-  <line x1="397.34" y1="85.75" x2="392.89" y2="83.48" stroke="#3e6c84"/>
-  <line x1="401.36" y1="79.20" x2="397.31" y2="76.26" stroke="#3e6c84"/>
-  <line x1="408.47" y1="75.47" x2="402.82" y2="69.82" stroke="#3e6c84"/>
-  <line x1="412.20" y1="68.36" x2="409.26" y2="64.31" stroke="#3e6c84"/>
-  <line x1="418.75" y1="64.34" x2="416.48" y2="59.89" stroke="#3e6c84"/>
-  <line x1="425.86" y1="61.40" x2="424.31" y2="56.64" stroke="#3e6c84"/>
-  <line x1="433.33" y1="59.60" x2="432.55" y2="54.66" stroke="#3e6c84"/>
-  <circle cx="441" cy="108" r="42" fill="#faf9f5" stroke="#ddd9d0"/>
+  <line x1="441.00" y1="62.00" x2="441.00" y2="54.00" stroke="#1b4d89"/>
+  <line x1="448.67" y1="59.60" x2="449.45" y2="54.66" stroke="#1b4d89"/>
+  <line x1="456.14" y1="61.40" x2="457.69" y2="56.64" stroke="#1b4d89"/>
+  <line x1="463.25" y1="64.34" x2="465.52" y2="59.89" stroke="#1b4d89"/>
+  <line x1="469.80" y1="68.36" x2="472.74" y2="64.31" stroke="#1b4d89"/>
+  <line x1="473.53" y1="75.47" x2="479.18" y2="69.82" stroke="#1b4d89"/>
+  <line x1="480.64" y1="79.20" x2="484.69" y2="76.26" stroke="#1b4d89"/>
+  <line x1="484.66" y1="85.75" x2="489.11" y2="83.48" stroke="#1b4d89"/>
+  <line x1="487.60" y1="92.86" x2="492.36" y2="91.31" stroke="#1b4d89"/>
+  <line x1="489.40" y1="100.33" x2="494.34" y2="99.55" stroke="#1b4d89"/>
+  <line x1="487.00" y1="108.00" x2="495.00" y2="108.00" stroke="#1b4d89"/>
+  <line x1="489.40" y1="115.67" x2="494.34" y2="116.45" stroke="#1b4d89"/>
+  <line x1="487.60" y1="123.14" x2="492.36" y2="124.69" stroke="#1b4d89"/>
+  <line x1="484.66" y1="130.25" x2="489.11" y2="132.52" stroke="#1b4d89"/>
+  <line x1="480.64" y1="136.80" x2="484.69" y2="139.74" stroke="#1b4d89"/>
+  <line x1="473.53" y1="140.53" x2="479.18" y2="146.18" stroke="#1b4d89"/>
+  <line x1="469.80" y1="147.64" x2="472.74" y2="151.69" stroke="#1b4d89"/>
+  <line x1="463.25" y1="151.66" x2="465.52" y2="156.11" stroke="#1b4d89"/>
+  <line x1="456.14" y1="154.60" x2="457.69" y2="159.36" stroke="#1b4d89"/>
+  <line x1="448.67" y1="156.40" x2="449.45" y2="161.34" stroke="#1b4d89"/>
+  <line x1="441.00" y1="154.00" x2="441.00" y2="162.00" stroke="#1b4d89"/>
+  <line x1="433.33" y1="156.40" x2="432.55" y2="161.34" stroke="#1b4d89"/>
+  <line x1="425.86" y1="154.60" x2="424.31" y2="159.36" stroke="#1b4d89"/>
+  <line x1="418.75" y1="151.66" x2="416.48" y2="156.11" stroke="#1b4d89"/>
+  <line x1="412.20" y1="147.64" x2="409.26" y2="151.69" stroke="#1b4d89"/>
+  <line x1="408.47" y1="140.53" x2="402.82" y2="146.18" stroke="#1b4d89"/>
+  <line x1="401.36" y1="136.80" x2="397.31" y2="139.74" stroke="#1b4d89"/>
+  <line x1="397.34" y1="130.25" x2="392.89" y2="132.52" stroke="#1b4d89"/>
+  <line x1="394.40" y1="123.14" x2="389.64" y2="124.69" stroke="#1b4d89"/>
+  <line x1="392.60" y1="115.67" x2="387.66" y2="116.45" stroke="#1b4d89"/>
+  <line x1="395.00" y1="108.00" x2="387.00" y2="108.00" stroke="#1b4d89"/>
+  <line x1="392.60" y1="100.33" x2="387.66" y2="99.55" stroke="#1b4d89"/>
+  <line x1="394.40" y1="92.86" x2="389.64" y2="91.31" stroke="#1b4d89"/>
+  <line x1="397.34" y1="85.75" x2="392.89" y2="83.48" stroke="#1b4d89"/>
+  <line x1="401.36" y1="79.20" x2="397.31" y2="76.26" stroke="#1b4d89"/>
+  <line x1="408.47" y1="75.47" x2="402.82" y2="69.82" stroke="#1b4d89"/>
+  <line x1="412.20" y1="68.36" x2="409.26" y2="64.31" stroke="#1b4d89"/>
+  <line x1="418.75" y1="64.34" x2="416.48" y2="59.89" stroke="#1b4d89"/>
+  <line x1="425.86" y1="61.40" x2="424.31" y2="56.64" stroke="#1b4d89"/>
+  <line x1="433.33" y1="59.60" x2="432.55" y2="54.66" stroke="#1b4d89"/>
+  <circle cx="441" cy="108" r="42" fill="#faf9f5" stroke="#1b4d89"/>
   <circle cx="441" cy="108" r="42" fill="none" stroke="#2470c4" stroke-width="3" stroke-dasharray="253.34 263.89" transform="rotate(-90 441 108)"/>
-  <text x="441" y="114" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="29" font-weight="500" fill="#1b4d89" text-anchor="middle">96</text>
+  <text x="441" y="114" font-family="&quot;Times New Roman&quot;, &quot;Liberation Serif&quot;, &quot;IBM Plex Mono&quot;, serif" font-size="29" font-weight="500" fill="#181619" text-anchor="middle">96</text>
   <text x="441" y="130" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#626971" text-anchor="middle">/ 100</text>
-  <text x="441" y="178" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#1b4d89" text-anchor="middle">CHEF'S TASTE</text>
+  <text x="441" y="178" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#626971" text-anchor="middle">CHEF'S TASTE</text>
   <line x1="22" y1="190" x2="518" y2="190" stroke="#1b4d89"/>
-  <text x="22" y="204" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#1b4d89" text-anchor="start">TASTE YOUR TASTE</text>
+  <text x="22" y="204" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#626971" text-anchor="start">TASTE YOUR TASTE</text>
   <text x="518" y="204" font-family="&quot;IBM Plex Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#626971" text-anchor="end">EDITORIAL DOSSIER</text>
 </svg>
