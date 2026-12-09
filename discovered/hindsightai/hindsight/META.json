@@ -1,0 +1,26 @@
+{
+  "stars": 66993,
+  "language": "Python",
+  "description": "Hindsight: Agent Memory That Learns",
+  "url": "https://github.com/hindsightai/hindsight",
+  "archetype": "Pragmatic Systems",
+  "vibe": "One file, one link, zero duplicated rules — let the canonical doc do the talking.",
+  "highlights": [
+    "AGENTS.md is a pure pointer: every convention is delegated to CLAUDE.md",
+    "Single source of truth eliminates drift between agent instruction files",
+    "No restated rules means no chance of contradictory guidance across tools",
+    "Deliberately assumes agents will follow the link instead of needing inline context",
+    "Near-zero maintenance surface for the AGENTS.md file itself"
+  ],
+  "assessment": "This is a DRY documentation pattern executed at its most extreme: rather than maintaining parallel agent files that inevitably diverge, the repo routes all agents to one canonical document. That is genuinely good hygiene for multi-tool repos, since duplicated conventions rot fastest. The tradeoff is that AGENTS.md carries no standalone signal — an agent that cannot or does not follow the link gets nothing, so the pattern only works if CLAUDE.md is reliably present and well-maintained.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "1f4a910ed80950f3a32c5d0bae0df93cd4d27112",
+    "CLAUDE.md": "a6131420c3a687fe950a8480e60781996ac0c409"
+  },
+  "discovered_at": "2026-12-09T13:54:32.791512+00:00",
+  "repo": "hindsightai/hindsight"
+}

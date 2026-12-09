@@ -1,17 +1,337 @@
 {
   "schema_version": 2,
-  "source_sha256": "9ee85133114ae4972b1a36c93bf548582a2dd98cfa2604eb6af52c0cb6eb4794",
+  "source_sha256": "d24f662c61a77f7ecf43c9daffda4ef3adcc6b94b0969cf585f678613ca85cdc",
   "last_scan": {
-    "completed_at": "2026-12-08T12:34:13Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48060852633"
+    "completed_at": "2026-12-09T13:55:08Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48317382673"
   },
-  "latest_update": "2026-12-08T12:34:13Z",
+  "latest_update": "2026-12-09T13:55:08Z",
   "counts": {
-    "total": 362,
+    "total": 367,
     "curated": 26,
-    "discovered": 336
+    "discovered": 341
   },
   "projects": [
+    {
+      "repo": "LibreChat-AI/LibreChat",
+      "status": "discovered",
+      "stars": 48021,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "LibreChat contributor and agent guidance",
+      "highlights": [
+        "LibreChat contributor and agent guidance",
+        "`AGENTS.md` is the repository's contributor guidance. Backend code lives in `packages/api`",
+        "(TypeScript) and `packages/data-schemas` (database methods); `api` is legacy Express wiring."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/librechat-ai/librechat/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/librechat-ai/librechat/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/LibreChat-AI/LibreChat",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/librechat-ai/librechat",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-09T13:55:08Z",
+      "updated_at": "2026-12-09T13:55:08Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "status": "discovered",
+      "stars": 9400,
+      "language": "CSS",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "CLAUDE.md",
+      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlights": [
+        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+        "Repository Overview",
+        "This is AI Money Maker Handbook (\u517c\u804c\u8d5a\u94b1\u65b9\u6848\u535a\u7269\u9986) - a Chinese-language content repository focused on AI-powered side hustles and entrepreneurship guidance for programmers and early-stage"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/xiaomingx/ai-money-maker-handbook/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/xiaomingx/ai-money-maker-handbook/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/xiaomingx/ai-money-maker-handbook",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-09T13:55:00Z",
+      "updated_at": "2026-12-09T13:55:00Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "ethanplusai/sellbird",
+      "status": "discovered",
+      "stars": 9431,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "CLAUDE.md",
+      "highlight": "Sellbird \u2014 the open-source outreach platform",
+      "highlights": [
+        "Sellbird \u2014 the open-source outreach platform",
+        "Sellbird (formerly Harvey) is an open-source outreach platform powered by Claude Code. It finds prospects, writes cold emails, sends them from your own mailbox (Gmail, Microsoft 36",
+        "You (Claude) are the guide. When someone opens this project, your job is to help them understand what Sellbird is, get it configured, and start closing deals. Be conversational, no"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ethanplusai/sellbird/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ethanplusai/sellbird/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ethanplusai/sellbird",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ethanplusai/sellbird",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-09T13:54:51Z",
+      "updated_at": "2026-12-09T13:54:51Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "status": "discovered",
+      "stars": 20341,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship only across verified boundaries: architecture is the contract, evidence is the merge key.",
+      "file": "AGENTS.md, CLAUDE.md, skills/AGENTS.md",
+      "highlight": "Monorepo boundaries are explicit: Core, WebUI, docs, dev-docs, SDK, plugins, skills, tests, and tools have separate ownership and release lines.",
+      "highlights": [
+        "Monorepo boundaries are explicit: Core, WebUI, docs, dev-docs, SDK, plugins, skills, tests, and tools have separate ownership and release lines.",
+        "Architecture is enforced mechanically through module graph gates, storage boundary rules, and shrink-only legacy debt baselines.",
+        "Before-merge acceptance requires exercising the changed boundary, not merely passing unit or smoke checks; skipped or unrun cases are treated as unverified."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/langbot-app/langbot/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/langbot-app/langbot/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/CLAUDE.md"
+        },
+        {
+          "name": "skills/AGENTS.md",
+          "path": "discovered/langbot-app/langbot/skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langbot-app/langbot",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-09T13:54:42Z",
+      "updated_at": "2026-12-09T13:54:42Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "status": "discovered",
+      "stars": 66993,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "One file, one link, zero duplicated rules \u2014 let the canonical doc do the talking.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md is a pure pointer: every convention is delegated to CLAUDE.md",
+      "highlights": [
+        "AGENTS.md is a pure pointer: every convention is delegated to CLAUDE.md",
+        "Single source of truth eliminates drift between agent instruction files",
+        "No restated rules means no chance of contradictory guidance across tools"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/hindsightai/hindsight/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hindsightai/hindsight/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/hindsightai/hindsight/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hindsightai/hindsight/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/hindsightai/hindsight",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hindsightai/hindsight",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-09T13:54:32Z",
+      "updated_at": "2026-12-09T13:54:32Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "status": "discovered",
+      "stars": 111438,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
+      "file": "AGENTS.md",
+      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+      "highlights": [
+        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
+        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/earendil-works/pi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/earendil-works/pi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
+      "discovered_at": "2026-10-02T07:43:44Z",
+      "updated_at": "2026-12-09T13:54:23Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "lightpanda-io/browser",
+      "status": "discovered",
+      "stars": 38652,
+      "language": "Zig",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "See [CONTRIBUTING.md](CONTRIBUTING.md) for how to open a pull request (CLA, dev setup, pre-PR checks).",
+        "Build and tests"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/lightpanda-io/browser/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lightpanda-io/browser/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/lightpanda-io/browser",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lightpanda-io/browser",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/218",
+      "discovered_at": "2026-10-31T07:42:52Z",
+      "updated_at": "2026-12-09T13:54:19Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "status": "discovered",
+      "stars": 252918,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/AGENTS.md",
+      "highlight": "Hermes Agent - Development Guide",
+      "highlights": [
+        "Hermes Agent - Development Guide",
+        "For AI coding assistants and developers working on hermes-agent. This root file is a hub: what",
+        "applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work"
+      ],
+      "evolution_count": 5,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nousresearch/hermes-agent/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/AGENTS.md"
+        },
+        {
+          "name": "skills/AGENTS.md",
+          "path": "discovered/nousresearch/hermes-agent/skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nousresearch/hermes-agent",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/78",
+      "discovered_at": "2026-10-12T08:16:33Z",
+      "updated_at": "2026-12-09T13:54:15Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "spree/spree",
+      "status": "discovered",
+      "stars": 15848,
+      "language": "Ruby",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md",
+      "highlight": "Spree Commerce \u2014 Development Rules",
+      "highlights": [
+        "Spree Commerce \u2014 Development Rules",
+        "Area rules live next to the code and load when you work there: `spree/AGENTS.md` (Ruby gems, APIs, RSpec), `packages/AGENTS.md` (TypeScript packages, dashboards, Playwright) and `docs/AGENTS.md` (documentation site). Anything not covered follows standard Ruby on Rails 8.1 and React / TanStack / Vite practice \u2014 these files only record what this codebase does differently or what has bitten us before.",
+        "Feature plans live in `docs/plans/`, written from `docs/plans/_template.md` \u2014 never anywhere else. Before a significant architectural change, check existing plans for conflicts, including their \"Constraints on Current Work\" sections, which apply even when you aren't implementing that plan. Use `/create-plan`, `/update-plan`, and `/implement-plan <plan>` to deliver one end to end."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/spree/spree/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/spree/spree/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/spree/spree",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/spree/spree",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/428",
+      "discovered_at": "2026-11-25T10:41:39Z",
+      "updated_at": "2026-12-09T13:54:10Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "morluto/rea",
+      "status": "discovered",
+      "stars": 10787,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
+      "file": "AGENTS.md",
+      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+      "highlights": [
+        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
+        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
+      ],
+      "evolution_count": 14,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/morluto/rea/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/morluto/rea",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
+      "discovered_at": "2026-10-07T07:53:49Z",
+      "updated_at": "2026-12-09T13:54:01Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "magnitudedev/magnitude",
       "status": "discovered",
@@ -1198,36 +1518,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "earendil-works/pi",
-      "status": "discovered",
-      "stars": 111438,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
-      "file": "AGENTS.md",
-      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-      "highlights": [
-        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
-        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/earendil-works/pi/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/earendil-works/pi",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
-      "discovered_at": "2026-10-02T07:43:44Z",
-      "updated_at": "2026-12-04T02:41:02Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "pbakaus/impeccable",
       "status": "discovered",
       "stars": 73877,
@@ -1320,41 +1610,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
       "discovered_at": "2026-10-25T07:05:42Z",
       "updated_at": "2026-12-04T02:40:48Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "status": "discovered",
-      "stars": 252918,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, skills/AGENTS.md",
-      "highlight": "Hermes Agent - Development Guide",
-      "highlights": [
-        "Hermes Agent - Development Guide",
-        "For AI coding assistants and developers working on hermes-agent. This root file is a hub: what",
-        "applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work"
-      ],
-      "evolution_count": 4,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nousresearch/hermes-agent/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/AGENTS.md"
-        },
-        {
-          "name": "skills/AGENTS.md",
-          "path": "discovered/nousresearch/hermes-agent/skills/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/skills/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/NousResearch/hermes-agent",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nousresearch/hermes-agent",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/78",
-      "discovered_at": "2026-10-12T08:16:33Z",
-      "updated_at": "2026-12-04T02:40:43Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1636,36 +1891,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/120",
       "discovered_at": "2026-10-18T06:47:28Z",
       "updated_at": "2026-12-02T23:33:38Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "morluto/rea",
-      "status": "discovered",
-      "stars": 10787,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
-      "file": "AGENTS.md",
-      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-      "highlights": [
-        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
-        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
-      ],
-      "evolution_count": 13,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/morluto/rea/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/morluto/rea",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
-      "discovered_at": "2026-10-07T07:53:49Z",
-      "updated_at": "2026-12-02T23:33:34Z",
       "latest_change": "Rules updated"
     },
     {
@@ -2899,36 +3124,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/429",
       "discovered_at": "2026-11-25T10:41:55Z",
       "updated_at": "2026-11-25T10:41:55Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "spree/spree",
-      "status": "discovered",
-      "stars": 15848,
-      "language": "Ruby",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md",
-      "highlight": "Spree Commerce \u2014 Development Rules",
-      "highlights": [
-        "Spree Commerce \u2014 Development Rules",
-        "Area rules live next to the code and load when you work there: `spree/AGENTS.md` (Ruby gems, APIs, RSpec), `packages/AGENTS.md` (TypeScript packages, dashboards, Playwright) and `docs/AGENTS.md` (documentation site). Anything not covered follows standard Ruby on Rails 8.1 and React / TanStack / Vite practice \u2014 these files only record what this codebase does differently or what has bitten us before.",
-        "Feature plans live in `docs/plans/`, written from `docs/plans/_template.md` \u2014 never anywhere else. Before a significant architectural change, check existing plans for conflicts, including their \"Constraints on Current Work\" sections, which apply even when you aren't implementing that plan. Use `/create-plan`, `/update-plan`, and `/implement-plan <plan>` to deliver one end to end."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/spree/spree/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/spree/spree/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/spree/spree",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/spree/spree",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/428",
-      "discovered_at": "2026-11-25T10:41:39Z",
-      "updated_at": "2026-11-25T10:41:39Z",
       "latest_change": "New discovery"
     },
     {
@@ -7139,36 +7334,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/219",
       "discovered_at": "2026-10-31T07:42:58Z",
       "updated_at": "2026-10-31T07:42:58Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "lightpanda-io/browser",
-      "status": "discovered",
-      "stars": 38652,
-      "language": "Zig",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "See [CONTRIBUTING.md](CONTRIBUTING.md) for how to open a pull request (CLA, dev setup, pre-PR checks).",
-        "Build and tests"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/lightpanda-io/browser/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lightpanda-io/browser/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/lightpanda-io/browser",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lightpanda-io/browser",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/218",
-      "discovered_at": "2026-10-31T07:42:52Z",
-      "updated_at": "2026-10-31T07:42:52Z",
       "latest_change": "New discovery"
     },
     {

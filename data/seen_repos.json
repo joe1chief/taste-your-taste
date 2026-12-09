@@ -640,7 +640,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "1440ee7e7659c861cc51705b5e9a178113f31562"
+      "AGENTS.md": "57e9949020a08afd107e1c622ddfdf955812ffce"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -673,6 +673,19 @@
         "vibe_shift": "Shifted toward stricter performance and allocation discipline, with configuration guidance made more concrete and locatable by naming exact constants and packages",
         "summary": "The author added a new performance-focused rule forbidding value comparison via serialization, extending the existing cost-and-allocation discipline from the Chord section into the general Code Quality rules. The keybinding rule was also made more concrete by naming the exact constants (TUI_KEYBINDINGS, APP_KEYBINDINGS) and their owning packages instead of the older DEFAULT_* names. Everything else, including the conversational style and the Chord v2 style block, is unchanged apart from truncation.",
         "timestamp": "2026-12-04T02:41:02.345702+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "1440ee7e7659c861cc51705b5e9a178113f31562",
+        "new_sha": "57e9949020a08afd107e1c622ddfdf955812ffce",
+        "vibe_shift": "No shift; the prompt remains unchanged.",
+        "summary": "The two versions are identical; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints did not evolve between these snapshots.",
+        "key_changes": [
+          "Added: Work on p4 (`apps/p4`: its base, its plugins, its docs) starts by reading [apps/p4/docs/README.md](apps/p4/docs/README.md), then the reading",
+          "Removed: Work on p4 (`apps/p4`: its base, its plugins, its docs) starts by reading [apps/p4/docs/README.md](apps/p4/docs/README.md), then the guides ",
+          "Removed section: `Working on p3 (Pi Roam) packages`"
+        ],
+        "timestamp": "2026-12-09T13:54:23.111852+00:00"
       }
     ]
   },
@@ -1438,7 +1451,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c100490c76b24423cd5ec5b093d2c897b55fafae"
+      "AGENTS.md": "d45cf3f310adac7cd529ce8c4b8c3e960668d8cf"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -1551,6 +1564,21 @@
         "vibe_shift": "Shifted toward protecting first-run usability and audience-appropriate communication while preserving strict technical invariants.",
         "summary": "The prompt adds explicit product-onboarding guarantees and audience-aware communication constraints. It hardens the primary npx setup path against regressions and stale registrations while requiring human-facing setup text to be accessible to non-developers. The overall taste shifts from purely technical correctness toward protecting the first-run user experience and separating agent-facing precision from human-facing clarity.",
         "timestamp": "2026-12-02T23:33:34.159389+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "c100490c76b24423cd5ec5b093d2c897b55fafae",
+        "new_sha": "d45cf3f310adac7cd529ce8c4b8c3e960668d8cf",
+        "vibe_shift": "Shifted from documenting who REA serves to mandating that agent-facing output carry human-explainable, ask-before-acting context.",
+        "summary": "The revision adds a single, carefully placed paragraph to the Product and Authority section that reframes agents as REA's primary users while insisting that a non-expert human sits behind every agent. It converts an implicit usability value into an explicit design obligation: results must carry enough plain-language context for the agent to explain a blocker and ask the person before acting. The rest of the document is unchanged in the visible portion, though the previously present Performance section no longer appears before the truncation point.",
+        "key_changes": [
+          "Added: 'Agents are REA's primary users, so design tools and results for agent use first.'",
+          "Added: the framing that behind each agent is a person who may be new to reverse engineering and may not know what is missing (e.g., no Ghidra configured for a requested .exe).",
+          "Added: when a result depends on something only the person can know or decide, such as which tool to install, the agent must be given enough to explain it in plain words and must be told to ask first.",
+          "Added: a cross-reference to docs/development/tool-design.md#design-recovery-around-the-failure, extending the existing pattern of anchoring rules to design docs.",
+          "No rules were deleted from the visible text; the Performance section present in the previous version is not visible in the new version before truncation."
+        ],
+        "timestamp": "2026-12-09T13:54:01.883656+00:00"
       }
     ]
   },
@@ -2196,8 +2224,8 @@
       "skills/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "d382e9f7d753860e2b6fce09c60a74681cdc0ab3",
-      "skills/AGENTS.md": "37301ea64c5ea3f09798d3f7e03a81cccf5bf8da"
+      "AGENTS.md": "64dc056677d86efdc5f46a7472321ca98dd8c7cc",
+      "skills/AGENTS.md": "75dfce6fbc0db57a208532e2e6f1884ba7d477e3"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -2238,6 +2266,21 @@
         "vibe_shift": "Shifted towards stricter structural minimalism, with a narrower canonical entry-point surface and module-shape authority delegated to area-level AGENTS.md files.",
         "summary": "The two versions are nearly identical, so the change is a surgical tightening of the Project Structure section rather than a rewrite of the philosophy. The author removed `model_tools.py` and `toolsets.py` from the load-bearing entry-point tree, shrinking the canonical map, and added an explicit rule that flat `<stem>_<topic>.py` siblings stay put until touched and that no new ones should be added unless an area AGENTS.md still prescribes one. The net effect is to push module-shape decisions down to the area-level files and keep the root hub from over-specifying the tree.",
         "timestamp": "2026-12-04T02:40:43.305346+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "d382e9f7d753860e2b6fce09c60a74681cdc0ab3",
+        "new_sha": "64dc056677d86efdc5f46a7472321ca98dd8c7cc",
+        "vibe_shift": "Shifted from a Docusaurus-era docs map to a Fumadocs-era one, with zero change in constraint strictness or prompt-engineering taste.",
+        "summary": "This revision is a pure documentation-infrastructure migration: every reference to the old `website/docs/` Docusaurus tree is rewritten to the new `apps/docs/content/en/` Fumadocs layout, including the hub size-cap note, the contribution rubric's long-form link, the package-management developer-workflow link, and the project-structure tree entry. No rule, invariant, rubric item, or constraint was added, removed, or reworded — the prompt's taste layer is byte-identical apart from paths. The author is keeping the rule file's pointers honest after a docs stack swap rather than tightening or loosening agent behaviour.",
+        "key_changes": [
+          "Long-form docs location changed from `website/docs/developer-guide/` to `apps/docs/content/en/developer-guide/` in the hub/char-cap preamble",
+          "Contribution rubric's long-form link repointed to `apps/docs/content/en/developer-guide/contributing.md`",
+          "Development Environment's package-management link repointed to `apps/docs/content/en/reference/package-management.md#developer-workflow`",
+          "Project structure tree entry `website/  # Docusaurus docs (developer-guide/ holds the long-form area docs)` replaced by `apps/docs/  # Fumadocs docs app`",
+          "No rules added or deleted: invariants, contribution rubric, footprint ladder, security policy, and code-health guidance are unchanged"
+        ],
+        "timestamp": "2026-12-09T13:54:15.894442+00:00"
       }
     ]
   },
@@ -4403,7 +4446,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "0ae2d4aab94f6e1f6686580f7006d9bb15a4b406",
+      "AGENTS.md": "1977bfc3c2e3ee0c2922899a4b2514d8fa2a864e",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -4412,7 +4455,22 @@
     "discovered_at": "2026-10-31T07:42:52.816544+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/218",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "0ae2d4aab94f6e1f6686580f7006d9bb15a4b406",
+        "new_sha": "1977bfc3c2e3ee0c2922899a4b2514d8fa2a864e",
+        "vibe_shift": "Shifted from generic formatting and style conventions toward strict lifetime/ownership discipline with mandatory null-handling contracts and test coverage.",
+        "summary": "The author replaced the raw `zig fmt --check` invocation with the `make fmt` target, aligning the documented command with the same make-based workflow used for builds and tests. More substantively, they added two convention bullets that codify a lifetime rule: long-lived objects must hold `js.FrameHandle` / `js.ExecutionHandle` rather than raw pointers, and every handle resolution must have a deliberate null policy verified against Chrome and covered by a navigated-realm test. The prompt thus moved from surface style guidance toward enforcing ownership boundaries and explicit failure semantics.",
+        "key_changes": [
+          "Changed the formatting command from `zig fmt --check ./*.zig ./**/*.zig` to `make fmt` (described as the exact command CI runs)",
+          "Added rule: objects outliving their creating call must not store `*Frame`, `*Execution` or `*js.Context`; they must store handles (`js.FrameHandle` via `frame.handle()`, `js.ExecutionHandle` via `exec.handle()`) from `src/browser/js/handle.zig`",
+          "Added rule: each handle use must define behavior when it resolves to null (throw, ignore, leave promise pending), be checked against Chrome, and be added to `src/browser/tests/frames/navigated_realm_*.html`"
+        ],
+        "timestamp": "2026-12-09T13:54:19.883190+00:00"
+      }
+    ]
   },
   "MervinPraison/PraisonAI": {
     "stars": 9309,
@@ -7279,7 +7337,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "a0a143868f3ca42298a304a09b229ae27b5901c3"
+      "AGENTS.md": "4febac740e58574d79743c98fb347b20d6d6f000"
     },
     "source": "popular_stars",
     "archetype": "Engineering Craft",
@@ -7287,7 +7345,22 @@
     "discovered_at": "2026-11-25T10:41:39.089815+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/428",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "a0a143868f3ca42298a304a09b229ae27b5901c3",
+        "new_sha": "4febac740e58574d79743c98fb347b20d6d6f000",
+        "vibe_shift": "No directional shift — the prompt stayed on its existing course of terse, constraint-first rules, with only the repository map updated to include a new tax provider gem.",
+        "summary": "The two versions are effectively identical apart from a single factual addition: the `spree/providers/*` row in the monorepo table now lists `spree_avalara` (tax) alongside the existing EasyPost, Meilisearch and Stripe provider gems. No rule was added, deleted, softened or tightened — the Plans, Development environment, General rules and API contract sections are unchanged. This is routine inventory maintenance of the codebase map rather than a shift in prompt engineering taste.",
+        "key_changes": [
+          "Added `spree_avalara` (tax) to the `spree/providers/*` entry in the monorepo structure table",
+          "No rules were added, removed or reworded; all other sections are unchanged",
+          "The trailing truncation of the API contract section differs only in where the excerpt cuts off, not in content"
+        ],
+        "timestamp": "2026-12-09T13:54:10.053980+00:00"
+      }
+    ]
   },
   "JetBrains/kotlin": {
     "stars": 53694,
@@ -8405,6 +8478,97 @@
     "archetype": "Engineering Craft",
     "vibe": "Build the root-cause structure, eliminate duplicate authority, and make invalid states impossible before you measure anything.",
     "discovered_at": "2026-12-08T12:34:13.896598+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "hindsightai/hindsight": {
+    "stars": 66993,
+    "language": "Python",
+    "description": "Hindsight: Agent Memory That Learns",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "1f4a910ed80950f3a32c5d0bae0df93cd4d27112",
+      "CLAUDE.md": "a6131420c3a687fe950a8480e60781996ac0c409"
+    },
+    "source": "trending",
+    "archetype": "Pragmatic Systems",
+    "vibe": "One file, one link, zero duplicated rules — let the canonical doc do the talking.",
+    "discovered_at": "2026-12-09T13:54:32.791989+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "langbot-app/LangBot": {
+    "stars": 20341,
+    "language": "Python",
+    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "skills/AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "eff5df31f10e1c1547f02d30f019396f5ec7c53a",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      "skills/AGENTS.md": "ac60f7a5aaad0762ff243d9aa86b12f9290eeedc"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Ship only across verified boundaries: architecture is the contract, evidence is the merge key.",
+    "discovered_at": "2026-12-09T13:54:42.462564+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "ethanplusai/sellbird": {
+    "stars": 9431,
+    "language": "Python",
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "560cd76f844530e7101747f2fcb9be8e499b1e22"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-09T13:54:51.656778+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "stars": 9400,
+    "language": "CSS",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "ccdab6311523af239be87b1cd0d1bbc88ac0f9e2"
+    },
+    "source": "trending",
+    "archetype": "Hacker Velocity",
+    "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+    "discovered_at": "2026-12-09T13:55:00.080319+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "LibreChat-AI/LibreChat": {
+    "stars": 48021,
+    "language": "TypeScript",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "1308e3e5a88092879bfa392b3b5b01f9386a336b"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-09T13:55:08.226791+00:00",
     "pr_url": null,
     "status": "discovered"
   }

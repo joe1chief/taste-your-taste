@@ -1,0 +1,23 @@
+{
+  "stars": 48021,
+  "language": "TypeScript",
+  "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+  "url": "https://github.com/LibreChat-AI/LibreChat",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "LibreChat contributor and agent guidance",
+    "`AGENTS.md` is the repository's contributor guidance. Backend code lives in `packages/api`",
+    "(TypeScript) and `packages/data-schemas` (database methods); `api` is legacy Express wiring.",
+    "Shared API types and services live in `packages/data-provider`, and the React app lives in"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4837 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "1308e3e5a88092879bfa392b3b5b01f9386a336b"
+  },
+  "discovered_at": "2026-12-09T13:55:08.226416+00:00",
+  "repo": "LibreChat-AI/LibreChat"
+}

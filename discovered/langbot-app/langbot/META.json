@@ -1,0 +1,28 @@
+{
+  "stars": 20341,
+  "language": "Python",
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "url": "https://github.com/langbot-app/LangBot",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship only across verified boundaries: architecture is the contract, evidence is the merge key.",
+  "highlights": [
+    "Monorepo boundaries are explicit: Core, WebUI, docs, dev-docs, SDK, plugins, skills, tests, and tools have separate ownership and release lines.",
+    "Architecture is enforced mechanically through module graph gates, storage boundary rules, and shrink-only legacy debt baselines.",
+    "Before-merge acceptance requires exercising the changed boundary, not merely passing unit or smoke checks; skipped or unrun cases are treated as unverified.",
+    "The Unified Application API centralizes workspace capabilities as registered operations, with identity sourced only from trusted RequestContext.",
+    "Core and SDK contract changes must land together in the same PR, with release pin checks for standalone PyPI packaging."
+  ],
+  "assessment": "This file reflects strong defensive engineering taste: it converts architectural intent into executable gates, explicit contracts, and acceptance evidence rather than relying on reviewer memory. The constraints are heavy but appropriate for a production multi-platform bot platform where plugin runtimes, persistence, SDKs, and multiple consumers share boundaries. It actively resists slop by forbidding per-consumer business logic, ad-hoc mocks, mechanical test runs, and undocumented operation exposure.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "skills/AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "eff5df31f10e1c1547f02d30f019396f5ec7c53a",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+    "skills/AGENTS.md": "ac60f7a5aaad0762ff243d9aa86b12f9290eeedc"
+  },
+  "discovered_at": "2026-12-09T13:54:42.462084+00:00",
+  "repo": "langbot-app/LangBot"
+}

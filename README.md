@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=4e1f232fd63cc7d8">
-    <img src="assets/almanac/masthead.svg?v=47b8d5368cf8d081" alt="Taste Your Taste: 362 tracked projects, 26 curated, 336 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=94a7723eaf62774c">
+    <img src="assets/almanac/masthead.svg?v=87e46bda643bd721" alt="Taste Your Taste: 367 tracked projects, 26 curated, 341 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -26,15 +26,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-08T12:34:13Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48060852633)
+Last completed scan: [`2026-12-09T13:55:08Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48317382673)
 
-`2026-12-08` UTC
+`2026-12-09` UTC
 
-- `magnitudedev/magnitude` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/magnitudedev/magnitude)
-- `elastic/elasticsearch` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elastic/elasticsearch)
-- `rohitg00/ai-engineering-from-scratch` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rohitg00/ai-engineering-from-scratch)
-- `fluxcd/flux2` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fluxcd/flux2)
-- `helm/helm` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/helm/helm)
+- `LibreChat-AI/LibreChat` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/librechat-ai/librechat)
+- `XiaomingX/ai-money-maker-handbook` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/xiaomingx/ai-money-maker-handbook)
+- `ethanplusai/sellbird` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ethanplusai/sellbird)
+- `langbot-app/LangBot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langbot-app/langbot)
+- `hindsightai/hindsight` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hindsightai/hindsight)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

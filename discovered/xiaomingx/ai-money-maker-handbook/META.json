@@ -1,0 +1,23 @@
+{
+  "stars": 9400,
+  "language": "CSS",
+  "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+  "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+  "archetype": "Hacker Velocity",
+  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "highlights": [
+    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+    "Repository Overview",
+    "This is AI Money Maker Handbook (兼职赚钱方案博物馆) - a Chinese-language content repository focused on AI-powered side hustles and entrepreneurship guidance for programmers and early-stage",
+    "Content Structure"
+  ],
+  "assessment": "Structured `CLAUDE.md` specification (~1136 est. tokens) codifying hacker velocity guardrails and repository conventions.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "ccdab6311523af239be87b1cd0d1bbc88ac0f9e2"
+  },
+  "discovered_at": "2026-12-09T13:55:00.079979+00:00",
+  "repo": "XiaomingX/ai-money-maker-handbook"
+}
