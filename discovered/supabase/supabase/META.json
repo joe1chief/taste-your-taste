@@ -17,8 +17,9 @@
     "CLAUDE.md"
   ],
   "file_shas": {
-    "AGENTS.md": "5724e53b240e1e122f53bc6890668acb3d8f67f9",
-    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    "AGENTS.md": "7aa30e5f1e536d17ed589781666caba1ce79909c",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    ".github/copilot-instructions.md": "07b74ef7115c15d299b454b433611f1c1a08bc79"
   },
   "discovered_at": "2026-10-22T06:48:50.841242+00:00",
   "repo": "supabase/supabase"

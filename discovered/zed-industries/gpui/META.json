@@ -1,0 +1,24 @@
+{
+  "stars": 4252,
+  "language": "Rust",
+  "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+  "url": "https://github.com/zed-industries/gpui",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship cross-platform GPU UI by treating every OS callback, cache key, and unsafe pointer as a future incident report.",
+  "highlights": [
+    "Implement platform capabilities on every backend or explicitly document omissions and untested platforms.",
+    "Never update App or a window synchronously from an OS callback; defer work to the foreground executor to avoid reentrancy panics and deadlocks.",
+    "Cached view reuse keys must include anything that affects painting, such as inherited opacity, and must be available during prepaint.",
+    "Unsafe and FFI rules distrust OS nullability annotations, require pointer lifetimes to outlive OS use, enforce shader layout matching, and demand SAFETY comments.",
+    "Regression tests must be written first, drive the real event sequence, and avoid wall-clock assertions by using the test scheduler clock."
+  ],
+  "assessment": "This instruction file is effective because it encodes hard-won failure modes rather than generic style advice. It forces cross-backend verification, upstream fixes over local workarounds, and explicit migration paths for public API changes. The rules around reentrancy, cache invalidation, unsafe FFI, and deterministic tests target the highest-risk areas of a GPU-accelerated UI framework.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "6f2185566e2188a41fc07a6e6b8e69712f59b698"
+  },
+  "discovered_at": "2026-12-10T16:08:01.652601+00:00",
+  "repo": "zed-industries/gpui"
+}

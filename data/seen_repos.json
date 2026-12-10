@@ -962,7 +962,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "8a226cafa8cad7ef0063597e166d15576f31fb48",
+      "AGENTS.md": "276b41cf4b6decad5ad3b9fd018f36035ee71fbd",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -1068,6 +1068,20 @@
         "vibe_shift": "Shifted toward stricter surface-completeness enforcement, expanding the definition of \"mobile\" so agents cannot silently skip a second client implementation.",
         "summary": "The only substantive edit is in the \"Hit every surface\" checklist: the Clients bullet now names two mobile clients instead of one, explicitly calling out `apps/mobile` (React Native) and `apps/mobile-nitro` (Nitro UI). This reflects the repo growing a second mobile surface and the author closing a gap where an agent could reasonably assume \"mobile\" meant a single React Native app. The rest of the document, including the safety rules and the anti-complexity philosophy, is unchanged.",
         "timestamp": "2026-12-05T09:56:47.628573+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "8a226cafa8cad7ef0063597e166d15576f31fb48",
+        "new_sha": "276b41cf4b6decad5ad3b9fd018f36035ee71fbd",
+        "vibe_shift": "No shift; the prompt remains unchanged, preserving its existing balance of minimalism, safety guardrails, and cross-surface completeness checks.",
+        "summary": "The two versions of AGENTS.md are identical; no rules, wording, or structure were added, removed, or reordered. The author's prompt engineering taste and constraints remain exactly as before, with the same emphasis on simplicity, surface coverage, and safety around dev environments.",
+        "key_changes": [
+          "Added rule: Proof of a fix is not automatically a permanent test: commit a new test only when it clears the keep bar in [15_testing.md](docs/internals/1",
+          "Added rule: Body: the problem in a sentence or two, then how you fixed it. In Verification, list your proof (including ephemeral repro output or capture",
+          "Removed rule: Follow [15_testing.md](docs/internals/15_testing.md) for what to test, bug-fix proof, draining async work (no sleeps/polling), web browser t",
+          "Removed rule: Body: the problem in a sentence or two, then how you fixed it. End with the model and harness that did the work."
+        ],
+        "timestamp": "2026-12-10T16:07:24.413789+00:00"
       }
     ]
   },
@@ -2820,7 +2834,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c905c4dc789071fbd9f756d787c65e6349eeb5d9"
+      "AGENTS.md": "f805c267a020f74c59833689fde81bb78bb483fb"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -2845,6 +2859,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-19T09:39:13.067417+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "c905c4dc789071fbd9f756d787c65e6349eeb5d9",
+        "new_sha": "f805c267a020f74c59833689fde81bb78bb483fb",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 25 added and 6 removed non-empty lines (net +23 lines, +1881 est. tokens).",
+        "key_changes": [
+          "Added rule: Opening or pushing a PR is never a stopping point. Immediately attach `gh event listen` (never ask the user whether to watch CI or hand back",
+          "Added rule: Keep one owner responsible for integration and completion. Delegate only bounded independent work when it reduces total effort, and pass the",
+          "Added rule: Start with one observable user outcome. Trace the necessary interface, service, storage, worker, and external-service path before editing. B",
+          "Added rule: Match planning and verification to risk. Fix demonstrated blockers. Keep optional improvements out of the change: prefer one clear path and ",
+          "Removed rule: Keep one owner responsible for integration and completion. Delegate only bounded independent work when it reduces total effort. Do not deleg",
+          "Removed rule: Start with one observable user outcome. Trace the necessary interface, service, storage, worker, and external-service path before editing. R"
+        ],
+        "timestamp": "2026-12-10T16:07:16.316589+00:00"
       }
     ]
   },
@@ -3085,7 +3115,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c24a5e7242a31a59a94fea3bb38947e046fb5676",
+      "AGENTS.md": "b5c13853bb8166230a3f2aaddaf186585af1a49a",
       "CLAUDE.md": "df25292eb1e951374aba704bce3c2831104670f0"
     },
     "source": "popular_stars",
@@ -3111,6 +3141,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-05T08:42:07.788756+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "c24a5e7242a31a59a94fea3bb38947e046fb5676",
+        "new_sha": "b5c13853bb8166230a3f2aaddaf186585af1a49a",
+        "vibe_shift": "Shifted from a pure pointer-discipline router toward a router that also grants bounded autonomous ownership and root-cause fixing authority.",
+        "summary": "The new version keeps the router-only philosophy intact but inserts an explicit 'Own the codebase' charter that grants the agent long-term ownership, authority to make related improvements without asking, and a mandate to fix root causes rather than report problems. It also extends the 'Read before you touch' table with a new row requiring the route-access doc before registering or changing HTTP routes, action names, or tiers. The net effect is a prompt that pairs tighter subsystem gating with a broader grant of autonomous engineering agency.",
+        "key_changes": [
+          "Added a new 'Own the codebase' section declaring the codebase is the agent's to shape and maintain long-term",
+          "Added authority to make related improvements without asking permission, bounded by preserving behavior, compatibility, and user expectations",
+          "Added 'Don't stop at reporting problems' — fix, test, and drive implementation to green",
+          "Added an explicit precedence clause: ownership never overrides security invariants, other root AGENTS.md rules, skill/agent charters, or an explicit user stop",
+          "Added a 'Read before you touch' row for HTTP routes: registering or changing a route, its action name, or tier now requires reading route-access",
+          "No rules were deleted; the router framing, doc-sync-in-same-commit requirement, and existing subsystem rows are unchanged"
+        ],
+        "timestamp": "2026-12-10T16:07:54.612611+00:00"
       }
     ]
   },
@@ -3391,8 +3437,9 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5724e53b240e1e122f53bc6890668acb3d8f67f9",
-      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+      "AGENTS.md": "7aa30e5f1e536d17ed589781666caba1ce79909c",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      ".github/copilot-instructions.md": "07b74ef7115c15d299b454b433611f1c1a08bc79"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -3409,6 +3456,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-18T09:27:50.044603+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5724e53b240e1e122f53bc6890668acb3d8f67f9",
+        "new_sha": "7aa30e5f1e536d17ed589781666caba1ce79909c",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 19 added and 20 removed non-empty lines (net -5 lines, -142 est. tokens).",
+        "key_changes": [
+          "Added: pnpm 12 + Turborepo monorepo. Requires Node 26 (see `.nvmrc`).",
+          "Added: | `apps/learn`             | Courses site — Next.js + Velite (port 3007), early stage                                                       ",
+          "Added: pnpm format                  # oxfmt write for {apps,packages,blocks,i18n} (check: pnpm format:check; other paths: pnpm exec oxfmt --check <",
+          "Added section: `CI & Generated Files`",
+          "Removed: pnpm 11 + Turborepo monorepo. Requires Node 24 (see `.nvmrc`).",
+          "Removed: | `apps/lite-studio`       | Lightweight Studio — different stack: React Router 7 + Vite + Tailwind v4                                      "
+        ],
+        "timestamp": "2026-12-10T16:07:44.721233+00:00"
       }
     ]
   },
@@ -5787,7 +5850,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5f5334dd3a64068384559d7f973b67b8b87fad86",
+      "AGENTS.md": "9a97990c01595e51a80ba17a9277c39883b4f75f",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -5805,6 +5868,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-25T10:40:32.270740+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5f5334dd3a64068384559d7f973b67b8b87fad86",
+        "new_sha": "9a97990c01595e51a80ba17a9277c39883b4f75f",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 47 added and 12 removed non-empty lines (net +44 lines, +5445 est. tokens).",
+        "key_changes": [
+          "Added: A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web, iOS and Android. Views a",
+          "Added rule: Core crates: `crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-core`: foundation primitives (colour, to",
+          "Added rule: Layering: `rune-motion`, `rune-staging`, `rune-taffy`, `rune-justify`, `rune-preview` and `procwatch` have no Rune dependencies; `rune-core`",
+          "Added rule: `vendor/winit`: winit as published plus `vendor/winit.patch` (Windows: no TaskbarList COM call when a window is made, and system DLLs loaded",
+          "Removed: A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web and iOS. Views are plain ",
+          "Removed rule: Core crates: `crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-core`: foundation primitives (colour, to"
+        ],
+        "timestamp": "2026-12-10T16:07:39.844136+00:00"
       }
     ]
   },
@@ -7759,7 +7838,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "39a6ae6cfc9b81a87ed9822952323093bd264277",
+      "AGENTS.md": "2735e78c9767ec6abc04361ee22bfbc095cda1b2",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -7777,6 +7856,20 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 3 added and 3 removed non-empty lines (net +0 lines, +36 est. tokens).",
         "timestamp": "2026-12-04T02:41:11.383038+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "39a6ae6cfc9b81a87ed9822952323093bd264277",
+        "new_sha": "2735e78c9767ec6abc04361ee22bfbc095cda1b2",
+        "vibe_shift": "No shift; the prompt remains unchanged.",
+        "summary": "The two versions are identical; no rules, constraints, or wording were added, removed, or reordered. The author's prompt engineering taste and constraints therefore show no measurable evolution between these snapshots.",
+        "key_changes": [
+          "Added rule: `scripts/guardrails/net-trust.mjs`: checks that every native HTTPS request and `wss://` socket trusts the OS root store via `crates/net-trus",
+          "Added section: `Memory & performance guardrails`",
+          "Added: Keep real OS private memory `<= 200 MB` active (`~100 MB` idle) across Windows `Private WS`, Linux `RssAnon`, and macOS `phys_footprint`. Ne",
+          "Added rule: OS allocators & Metal:"
+        ],
+        "timestamp": "2026-12-10T16:07:47.847640+00:00"
       }
     ]
   },
@@ -8569,6 +8662,97 @@
     "archetype": "Anti-Slop Minimalist",
     "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
     "discovered_at": "2026-12-09T13:55:08.226791+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "zed-industries/gpui": {
+    "stars": 4252,
+    "language": "Rust",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "6f2185566e2188a41fc07a6e6b8e69712f59b698"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Ship cross-platform GPU UI by treating every OS callback, cache key, and unsafe pointer as a future incident report.",
+    "discovered_at": "2026-12-10T16:08:01.652975+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "MiniMax-AI/minimax-code": {
+    "stars": 2874,
+    "language": "TypeScript",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "f54db3bb0fa4c35814debf79efe0fa34eb595bcc"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Change content, not layout; let single sources of truth and the verifier carry the risk.",
+    "discovered_at": "2026-12-10T16:08:05.723269+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "OneKeyHQ/app-monorepo": {
+    "stars": 2493,
+    "language": "TypeScript",
+    "description": "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "CLAUDE.md": "05eeea9a77952aba29fefc019de831b086aead23"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Build crypto wallet code like a security-critical system: typed, scoped, runtime-aware, and never sloppy.",
+    "discovered_at": "2026-12-10T16:08:12.734465+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "SimonSchubert/omalauncher": {
+    "stars": 1309,
+    "language": "Kotlin",
+    "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "27276f3fbc445ba394d2d033d8a241b971a4f289",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-10T16:08:20.777731+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "Significant-Gravitas/AutoGPT": {
+    "stars": 188425,
+    "language": "Python",
+    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "ae759d0c9826212d0449399703276847d55cc422",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      ".github/copilot-instructions.md": "5653d829ab1de5cec95c639e5139a80aa997c232"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-10T16:08:27.722929+00:00",
     "pr_url": null,
     "status": "discovered"
   }

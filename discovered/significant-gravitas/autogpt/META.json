@@ -1,0 +1,26 @@
+{
+  "stars": 188425,
+  "language": "Python",
+  "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+  "url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "AutoGPT Platform Contribution Guide",
+    "This guide provides context for coding agents when updating the autogpt_platform folder.",
+    "Linear tickets (core team)",
+    "For the AutoGPT core team, whose agents reach our Linear workspace through the Linear MCP server (`https://mcp.linear.app/mcp`). Outside contributors: skip this section and link th"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4402 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "ae759d0c9826212d0449399703276847d55cc422",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    ".github/copilot-instructions.md": "5653d829ab1de5cec95c639e5139a80aa997c232"
+  },
+  "discovered_at": "2026-12-10T16:08:27.722481+00:00",
+  "repo": "Significant-Gravitas/AutoGPT"
+}

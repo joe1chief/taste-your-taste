@@ -1,17 +1,362 @@
 {
   "schema_version": 2,
-  "source_sha256": "d24f662c61a77f7ecf43c9daffda4ef3adcc6b94b0969cf585f678613ca85cdc",
+  "source_sha256": "229a8b27f8bb0b47ec83089afabe51909bb6b83b2c3909c0e85e6c72e3161803",
   "last_scan": {
-    "completed_at": "2026-12-09T13:55:08Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48317382673"
+    "completed_at": "2026-12-10T16:08:27Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48588601560"
   },
-  "latest_update": "2026-12-09T13:55:08Z",
+  "latest_update": "2026-12-10T16:08:27Z",
   "counts": {
-    "total": 367,
+    "total": 372,
     "curated": 26,
-    "discovered": 341
+    "discovered": 346
   },
   "projects": [
+    {
+      "repo": "Significant-Gravitas/AutoGPT",
+      "status": "discovered",
+      "stars": 188425,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, .github/copilot-instructions.md",
+      "highlight": "AutoGPT Platform Contribution Guide",
+      "highlights": [
+        "AutoGPT Platform Contribution Guide",
+        "This guide provides context for coding agents when updating the autogpt_platform folder.",
+        "Linear tickets (core team)"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/significant-gravitas/autogpt/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/significant-gravitas/autogpt/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/significant-gravitas/autogpt/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/significant-gravitas/autogpt/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/significant-gravitas/autogpt",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-10T16:08:27Z",
+      "updated_at": "2026-12-10T16:08:27Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "SimonSchubert/omalauncher",
+      "status": "discovered",
+      "stars": 1309,
+      "language": "Kotlin",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Working on Omalauncher",
+      "highlights": [
+        "Working on Omalauncher",
+        "This file is for coding agents (and people) changing this repository. Read",
+        "[README.md](README.md) for what the app is, then"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/simonschubert/omalauncher/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/simonschubert/omalauncher/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/SimonSchubert/omalauncher",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/simonschubert/omalauncher",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-10T16:08:20Z",
+      "updated_at": "2026-12-10T16:08:20Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "OneKeyHQ/app-monorepo",
+      "status": "discovered",
+      "stars": 2493,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Build crypto wallet code like a security-critical system: typed, scoped, runtime-aware, and never sloppy.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explicit runtime topology rules distinguish split JS heaps on iOS/Android/extension from single-runtime desktop/web behavior.",
+      "highlights": [
+        "Explicit runtime topology rules distinguish split JS heaps on iOS/Android/extension from single-runtime desktop/web behavior.",
+        "Strict package import hierarchy prevents architectural boundary erosion across shared, components, kit-bg, kit, and apps.",
+        "Security constraints forbid logging secrets, bypassing validation, direct hardware-wallet access outside background processes, and unsafe crypto serialization."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/onekeyhq/app-monorepo/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/onekeyhq/app-monorepo/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/onekeyhq/app-monorepo/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/onekeyhq/app-monorepo/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/OneKeyHQ/app-monorepo",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/onekeyhq/app-monorepo",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-10T16:08:12Z",
+      "updated_at": "2026-12-10T16:08:12Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "status": "discovered",
+      "stars": 2874,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Change content, not layout; let single sources of truth and the verifier carry the risk.",
+      "file": "AGENTS.md",
+      "highlight": "Treats the repo as a reviewed public projection of an internal monorepo, so file moves and renames have synchronization costs; prefer content edits over layout churn.",
+      "highlights": [
+        "Treats the repo as a reviewed public projection of an internal monorepo, so file moves and renames have synchronization costs; prefer content edits over layout churn.",
+        "Declares generated files as regenerate-and-commit artifacts, never hand-edited, with explicit regeneration commands and checks.",
+        "Centralizes package scope, exports, Vitest suites, retired paths, verification pipeline, and release contracts into named single sources of truth."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/minimax-ai/minimax-code/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/minimax-ai/minimax-code/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/MiniMax-AI/minimax-code",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/minimax-ai/minimax-code",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-10T16:08:05Z",
+      "updated_at": "2026-12-10T16:08:05Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "status": "discovered",
+      "stars": 4252,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform GPU UI by treating every OS callback, cache key, and unsafe pointer as a future incident report.",
+      "file": "AGENTS.md",
+      "highlight": "Implement platform capabilities on every backend or explicitly document omissions and untested platforms.",
+      "highlights": [
+        "Implement platform capabilities on every backend or explicitly document omissions and untested platforms.",
+        "Never update App or a window synchronously from an OS callback; defer work to the foreground executor to avoid reentrancy panics and deadlocks.",
+        "Cached view reuse keys must include anything that affects painting, such as inherited opacity, and must be available during prepaint."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/zed-industries/gpui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zed-industries/gpui/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/zed-industries/gpui",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zed-industries/gpui",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-10T16:08:01Z",
+      "updated_at": "2026-12-10T16:08:01Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "kirodotdev/KiroCrew",
+      "status": "discovered",
+      "stars": 4484,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "A router, not a manual \u2014 every rule here exists because its violation already caused damage.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
+      "highlights": [
+        "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
+        "A massive 'Read before you touch' table maps every subsystem (security, config, ACP, sessions, memory, MCP, voice, connectors, tests) to the exact doc that must be loaded first and updated in the same commit.",
+        "Security invariants are stated as OS-layer enforcement, not text matching: the agent cannot write its own ceiling in any sandbox mode, and hiding a ceiling REMOVES it instead of protecting it."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/kirodotdev/kirocrew/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/kirodotdev/kirocrew/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/kirodotdev/KiroCrew",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kirodotdev/kirocrew",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/127",
+      "discovered_at": "2026-10-19T07:06:20Z",
+      "updated_at": "2026-12-10T16:07:54Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "anomalyco/opencode-rune",
+      "status": "discovered",
+      "stars": 1686,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "OpenCode (Rune) (`opencode-rune`)",
+      "highlights": [
+        "OpenCode (Rune) (`opencode-rune`)",
+        "`anomalyco/opencode-rune` houses OpenCode (Rune) (`apps/desktop`, `apps/web`, `apps/installer`) and the shared Rust crates (`crates/*`) that any Rune app can embed by git dependenc",
+        "Layout (Progressive Disclosure)"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/opencode-rune/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode-rune/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/opencode-rune",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode-rune",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/450",
+      "discovered_at": "2026-11-30T10:47:10Z",
+      "updated_at": "2026-12-10T16:07:47Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "supabase/supabase",
+      "status": "discovered",
+      "stars": 113158,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Supabase Monorepo",
+      "highlights": [
+        "Supabase Monorepo",
+        "pnpm 11 + Turborepo monorepo. Requires Node >= 22.13.",
+        "Structure"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/supabase/supabase/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/supabase/supabase/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/supabase/supabase",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/supabase/supabase",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/148",
+      "discovered_at": "2026-10-22T06:48:51Z",
+      "updated_at": "2026-12-10T16:07:44Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "anomalyco/rune",
+      "status": "discovered",
+      "stars": 6426,
+      "language": "Rust",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "<!-- tallow -->",
+      "highlights": [
+        "<!-- tallow -->",
+        "A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web and iOS. Views are plain Rust. Apps pin `dev` revs.",
+        "`crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-kit`: components. `crates/rune-mermaid`: Mermaid diagrams (flowcharts, sequence and state diagrams). `crates/rune-i18n`: message catalogs generated from JSON, CLDR plurals and numbers, the system's languages. `crates/rune-motion`: springs and transitions. `crates/rune-fx`, `crates/rune-light`: effects. `crates/rune-ref`: reference renderer. `crates/procwatch`: an app's own memory and CPU (footprint, counting allocator, gauges, warnings, loopback JSON); libc only, no Rune dependency."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/rune/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/rune/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/rune",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/rune",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/299",
+      "discovered_at": "2026-11-11T08:37:29Z",
+      "updated_at": "2026-12-10T16:07:39Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "status": "discovered",
+      "stars": 24826,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+      "highlights": [
+        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
+        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
+      ],
+      "evolution_count": 13,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pingdotgg/t3code/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
+      "discovered_at": "2026-10-04T07:34:07Z",
+      "updated_at": "2026-12-10T16:07:24Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "status": "discovered",
+      "stars": 88580,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Own the outcome, prove the cause, and never let a PR ship without evidence.",
+      "file": "AGENTS.md",
+      "highlight": "Treats bug reports as implicit fix requests: prove the cause, make a scoped repair, verify it, and deliver a ready PR without waiting for the word 'fix'.",
+      "highlights": [
+        "Treats bug reports as implicit fix requests: prove the cause, make a scoped repair, verify it, and deliver a ready PR without waiting for the word 'fix'.",
+        "Enforces a strict browser import direction (types -> config -> services -> components -> app -> App.ts) via lint-boundaries.mjs.",
+        "Requires every UI-changing PR to include uploaded screenshots in the GitHub description before review."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/koala73/worldmonitor/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/koala73/worldmonitor/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/koala73/worldmonitor",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/koala73/worldmonitor",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/113",
+      "discovered_at": "2026-10-17T06:22:56Z",
+      "updated_at": "2026-12-10T16:07:16Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "LibreChat-AI/LibreChat",
       "status": "discovered",
@@ -1308,36 +1653,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "pingdotgg/t3code",
-      "status": "discovered",
-      "stars": 24826,
-      "language": "TypeScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-      "highlights": [
-        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
-        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
-      ],
-      "evolution_count": 12,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/pingdotgg/t3code/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/pingdotgg/t3code",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
-      "discovered_at": "2026-10-04T07:34:07Z",
-      "updated_at": "2026-12-05T09:56:47Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "Tencent/LoopForge",
       "status": "discovered",
       "stars": 1046,
@@ -1486,36 +1801,6 @@
       "discovered_at": "2026-12-04T02:41:34Z",
       "updated_at": "2026-12-04T02:41:34Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "anomalyco/opencode-rune",
-      "status": "discovered",
-      "stars": 1686,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "OpenCode (Rune) (`opencode-rune`)",
-      "highlights": [
-        "OpenCode (Rune) (`opencode-rune`)",
-        "`anomalyco/opencode-rune` houses OpenCode (Rune) (`apps/desktop`, `apps/web`, `apps/installer`) and the shared Rust crates (`crates/*`) that any Rune app can embed by git dependenc",
-        "Layout (Progressive Disclosure)"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/opencode-rune/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode-rune/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/opencode-rune",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode-rune",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/450",
-      "discovered_at": "2026-11-30T10:47:10Z",
-      "updated_at": "2026-12-04T02:41:11Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "pbakaus/impeccable",
@@ -3217,36 +3502,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "anomalyco/rune",
-      "status": "discovered",
-      "stars": 6426,
-      "language": "Rust",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "<!-- tallow -->",
-      "highlights": [
-        "<!-- tallow -->",
-        "A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web and iOS. Views are plain Rust. Apps pin `dev` revs.",
-        "`crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-kit`: components. `crates/rune-mermaid`: Mermaid diagrams (flowcharts, sequence and state diagrams). `crates/rune-i18n`: message catalogs generated from JSON, CLDR plurals and numbers, the system's languages. `crates/rune-motion`: springs and transitions. `crates/rune-fx`, `crates/rune-light`: effects. `crates/rune-ref`: reference renderer. `crates/procwatch`: an app's own memory and CPU (footprint, counting allocator, gauges, warnings, loopback JSON); libc only, no Rune dependency."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/rune/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/rune/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/rune",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/rune",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/299",
-      "discovered_at": "2026-11-11T08:37:29Z",
-      "updated_at": "2026-11-25T10:40:32Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "skyhook-io/radar",
       "status": "discovered",
       "stars": 4221,
@@ -4397,36 +4652,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "koala73/worldmonitor",
-      "status": "discovered",
-      "stars": 88580,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Own the outcome, prove the cause, and never let a PR ship without evidence.",
-      "file": "AGENTS.md",
-      "highlight": "Treats bug reports as implicit fix requests: prove the cause, make a scoped repair, verify it, and deliver a ready PR without waiting for the word 'fix'.",
-      "highlights": [
-        "Treats bug reports as implicit fix requests: prove the cause, make a scoped repair, verify it, and deliver a ready PR without waiting for the word 'fix'.",
-        "Enforces a strict browser import direction (types -> config -> services -> components -> app -> App.ts) via lint-boundaries.mjs.",
-        "Requires every UI-changing PR to include uploaded screenshots in the GitHub description before review."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/koala73/worldmonitor/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/koala73/worldmonitor/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/koala73/worldmonitor",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/koala73/worldmonitor",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/113",
-      "discovered_at": "2026-10-17T06:22:56Z",
-      "updated_at": "2026-11-19T09:39:13Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "microsoft/vscode",
       "status": "discovered",
       "stars": 195091,
@@ -4675,36 +4900,6 @@
       "discovered_at": "2026-11-18T09:27:55Z",
       "updated_at": "2026-11-18T09:27:55Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "supabase/supabase",
-      "status": "discovered",
-      "stars": 113158,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Supabase Monorepo",
-      "highlights": [
-        "Supabase Monorepo",
-        "pnpm 11 + Turborepo monorepo. Requires Node >= 22.13.",
-        "Structure"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/supabase/supabase/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/supabase/supabase/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/supabase/supabase",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/supabase/supabase",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/148",
-      "discovered_at": "2026-10-22T06:48:51Z",
-      "updated_at": "2026-11-18T09:27:50Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "langgenius/dify",
@@ -6625,41 +6820,6 @@
       "discovered_at": "2026-11-05T08:42:16Z",
       "updated_at": "2026-11-05T08:42:16Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "kirodotdev/KiroCrew",
-      "status": "discovered",
-      "stars": 4484,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "A router, not a manual \u2014 every rule here exists because its violation already caused damage.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
-      "highlights": [
-        "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
-        "A massive 'Read before you touch' table maps every subsystem (security, config, ACP, sessions, memory, MCP, voice, connectors, tests) to the exact doc that must be loaded first and updated in the same commit.",
-        "Security invariants are stated as OS-layer enforcement, not text matching: the agent cannot write its own ceiling in any sandbox mode, and hiding a ceiling REMOVES it instead of protecting it."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/kirodotdev/kirocrew/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/kirodotdev/kirocrew/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/kirodotdev/KiroCrew",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kirodotdev/kirocrew",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/127",
-      "discovered_at": "2026-10-19T07:06:20Z",
-      "updated_at": "2026-11-05T08:42:07Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "vercel-labs/agent-desktop",

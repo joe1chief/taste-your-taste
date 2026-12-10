@@ -1,0 +1,24 @@
+{
+  "stars": 2874,
+  "language": "TypeScript",
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "url": "https://github.com/MiniMax-AI/minimax-code",
+  "archetype": "Defensive Architect",
+  "vibe": "Change content, not layout; let single sources of truth and the verifier carry the risk.",
+  "highlights": [
+    "Treats the repo as a reviewed public projection of an internal monorepo, so file moves and renames have synchronization costs; prefer content edits over layout churn.",
+    "Declares generated files as regenerate-and-commit artifacts, never hand-edited, with explicit regeneration commands and checks.",
+    "Centralizes package scope, exports, Vitest suites, retired paths, verification pipeline, and release contracts into named single sources of truth.",
+    "Requires `pnpm verify` to mirror CI gates and discourages ad hoc workflow changes; verification profiles are selected in the shared verifier.",
+    "Sets publication boundaries against internal hosts, private services, credentials, real user content, and restoring retired paths."
+  ],
+  "assessment": "This is strong architectural taste because it encodes repository-specific hazards—source-sync conflicts, generated-file drift, publication leakage, and verification divergence—as explicit contracts and automated checks. The tone is procedural and risk-aware rather than aspirational, which makes the rules actionable for agents and reviewers. It also avoids anti-slop by forbidding hard-coded paths, duplicated lists, and workflow-local gate definitions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "f54db3bb0fa4c35814debf79efe0fa34eb595bcc"
+  },
+  "discovered_at": "2026-12-10T16:08:05.722856+00:00",
+  "repo": "MiniMax-AI/minimax-code"
+}

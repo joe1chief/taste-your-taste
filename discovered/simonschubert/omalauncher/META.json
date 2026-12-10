@@ -1,0 +1,24 @@
+{
+  "stars": 1309,
+  "language": "Kotlin",
+  "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
+  "url": "https://github.com/SimonSchubert/omalauncher",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Working on Omalauncher",
+    "This file is for coding agents (and people) changing this repository. Read",
+    "[README.md](README.md) for what the app is, then",
+    "[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), which also lists where to change"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1814 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "27276f3fbc445ba394d2d033d8a241b971a4f289",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-10T16:08:20.777374+00:00",
+  "repo": "SimonSchubert/omalauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "stars": 2493,
+  "language": "TypeScript",
+  "description": "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions.",
+  "url": "https://github.com/OneKeyHQ/app-monorepo",
+  "archetype": "Defensive Architect",
+  "vibe": "Build crypto wallet code like a security-critical system: typed, scoped, runtime-aware, and never sloppy.",
+  "highlights": [
+    "Explicit runtime topology rules distinguish split JS heaps on iOS/Android/extension from single-runtime desktop/web behavior.",
+    "Strict package import hierarchy prevents architectural boundary erosion across shared, components, kit-bg, kit, and apps.",
+    "Security constraints forbid logging secrets, bypassing validation, direct hardware-wallet access outside background processes, and unsafe crypto serialization.",
+    "Restricted patterns ban locale case methods, direct hd-core imports, direct localDbInstance imports, and prettier usage.",
+    "Validation gates require agent:check profiles before commit and PR readiness, with root-cause re-analysis instead of blind retries."
+  ],
+  "assessment": "This instruction file is effective because it encodes non-obvious monorepo and runtime realities that agents routinely flatten into generic advice. Its strongest taste is defensive precision: package boundaries, platform-specific behavior, security invariants, and verification gates are all made explicit. The anti-slop rules target root causes, typed correctness, and evidence-based debugging rather than superficial fixes.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+    "CLAUDE.md": "05eeea9a77952aba29fefc019de831b086aead23"
+  },
+  "discovered_at": "2026-12-10T16:08:12.734067+00:00",
+  "repo": "OneKeyHQ/app-monorepo"
+}
