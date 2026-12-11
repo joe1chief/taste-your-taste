@@ -640,7 +640,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "57e9949020a08afd107e1c622ddfdf955812ffce"
+      "AGENTS.md": "79704b1e0f53dad165d25e5754debcfc11d2567c"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -686,6 +686,22 @@
           "Removed section: `Working on p3 (Pi Roam) packages`"
         ],
         "timestamp": "2026-12-09T13:54:23.111852+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "57e9949020a08afd107e1c622ddfdf955812ffce",
+        "new_sha": "79704b1e0f53dad165d25e5754debcfc11d2567c",
+        "vibe_shift": "No shift: the prompt remains equally strict on type boundaries, trust-boundary validation, and cost-aware code style.",
+        "summary": "The two versions are identical across every section provided: Conversational Style, Code Quality, and Chord v2 Code Style match line for line, including the truncated final bullet on caches. No rules were added, removed, reworded, or reordered in this snapshot, so the author's prompt engineering taste and constraints did not evolve between these versions. The only plausible explanation is that the file was unchanged (or the diff was not captured), meaning the prior constraints remain fully in force.",
+        "key_changes": [
+          "No new rules added",
+          "No rules deleted",
+          "No rules reworded or reordered",
+          "Conversational Style section unchanged",
+          "Code Quality section unchanged",
+          "Chord v2 Code Style section unchanged"
+        ],
+        "timestamp": "2026-12-11T17:21:11.687899+00:00"
       }
     ]
   },
@@ -2477,7 +2493,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "7d9f8f17c051268e93d1745f6321d3d9f8b033b8",
+      "AGENTS.md": "ceef8b608eb13dc3424b3baa69dcb6de623f2001",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -2486,7 +2502,24 @@
     "discovered_at": "2026-10-14T06:54:37.251073+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/90",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "7d9f8f17c051268e93d1745f6321d3d9f8b033b8",
+        "new_sha": "ceef8b608eb13dc3424b3baa69dcb6de623f2001",
+        "vibe_shift": "Shifted from broad Swift style guidance toward precise operational conventions and explicit compatibility boundaries.",
+        "summary": "The file kept its existing development and lint guidance but expanded the Conventions section with concrete, team-specific rules. It now specifies exact dependency-injection syntax, commit message format, the preferred concurrency escape hatch, and a clear distinction between stable CLI APIs and unstable Swift APIs. These additions codify operational patterns and compatibility boundaries rather than just general Swift style.",
+        "key_changes": [
+          "Added explicit swift-dependencies usage syntax: `@Dependency(\\.foo)` / `d.foo`.",
+          "Added commit message convention: `subsystem: imperative description`.",
+          "Added rule against `Task.detached { ... }` and guidance to use `Task { @concurrent in ... }` for escaping isolation.",
+          "Added API stability rule: CLI behavior and config fields must remain stable, but the Swift package interface, including `public` types, is not API stable.",
+          "No previous rules were deleted; existing Swift 6, strict concurrency, DI anti-pattern, and lint requirements remain."
+        ],
+        "timestamp": "2026-12-11T17:20:41.957427+00:00"
+      }
+    ]
   },
   "wzh4869/AppPorts": {
     "stars": 2121,
@@ -4058,7 +4091,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5d7c7e3d9900b7e15af13a5faa5580e38e5c51bb"
+      "AGENTS.md": "6f86c8a48f39c77907c9d8daf155ee650eab7b4d"
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
@@ -4091,6 +4124,22 @@
         "vibe_shift": "Shifted towards a dated, exception-by-exception ledger of data-flow boundaries, with every new surface named, scoped, and tied to a developer decision.",
         "summary": "The author kept the same structure and tone but tightened the data-flow boundaries by naming new surfaces that touch user data: the Apple Watch cache, the watch server-picture cache, the agent instruction file sent to the model, Pi agent reply and thinking text, and the private media gateway Worker. Each new exception is pinned to a dated developer decision, so the file reads less like a general policy and more like a dated ledger of approved trust-boundary exceptions.",
         "timestamp": "2026-11-28T09:36:04.703725+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5d7c7e3d9900b7e15af13a5faa5580e38e5c51bb",
+        "new_sha": "6f86c8a48f39c77907c9d8daf155ee650eab7b4d",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 40 added and 3 removed non-empty lines (net +38 lines, +802 est. tokens).",
+        "key_changes": [
+          "Added: and thinking text of a Pi agent in the chat also uses it. Decided by the developer on 2026-11-26. The",
+          "Added: reply and thinking text of every other agent in the chat also uses it. Decided by the developer on",
+          "Added: The phone also keeps the chat and Library files that it downloaded, up to 512 MB, in its system",
+          "Added: cache (`apps/mobile/src/features/chat/model/chat-media-folder.ts`), so it does not download them",
+          "Removed: and thinking text of a Pi agent in the chat also uses it. Decided by the developer on 2026-11-26.",
+          "Removed: through in transit only, and keeps only the wallet ID, its owner and its creation time in D1."
+        ],
+        "timestamp": "2026-12-11T17:20:55.017598+00:00"
       }
     ]
   },
@@ -4543,7 +4592,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ec38f42231fc6652f0ba159f3366d164d59aeb56"
+      "AGENTS.md": "85468c3b798ab2d8d3f17a8f1fc8d8cef4250f0e"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
@@ -4551,7 +4600,25 @@
     "discovered_at": "2026-10-31T07:42:58.102544+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/219",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "ec38f42231fc6652f0ba159f3366d164d59aeb56",
+        "new_sha": "85468c3b798ab2d8d3f17a8f1fc8d8cef4250f0e",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 62 added and 14 removed non-empty lines (net +61 lines, +1861 est. tokens).",
+        "key_changes": [
+          "Added rule: Follow protocol-driven design. Use the routing table to find the owning package and [ARCHITECTURE.md](ARCHITECTURE.md) §2 for dependency dir",
+          "Added rule: Preserve old `praisonai.*` imports and CLI entry points when moving code between packages. See §2.3 of the [Python SDK guide](src/praisonai-",
+          "Added: Read the [Python SDK guide](src/praisonai-agents/AGENTS.md) for Python changes and the linked manifest when a package boundary is involved. ",
+          "Added: | Area | Source | Package guidance and validation |",
+          "Removed rule: Follow protocol-driven design across the nine Python PyPI packages plus the TypeScript SDK: core protocols in `praisonaiagents/`, agentic te",
+          "Removed rule: TypeScript review routing: For TS/JS issues and PRs, read [`src/praisonai-ts/AGENTS.md`](src/praisonai-ts/AGENTS.md) (not just this file). C"
+        ],
+        "timestamp": "2026-12-11T17:20:25.100494+00:00"
+      }
+    ]
   },
   "sqlite/sqlite": {
     "stars": 10865,
@@ -6020,7 +6087,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "47629a4dd901201e4afe260d3eaf57f55c4c894d",
+      "AGENTS.md": "188907220743cca67335efa08fff8a8770a738f7",
       "CLAUDE.md": "0b19a1ea3f3c3515dca743a4338264574e167d8b"
     },
     "source": "trending",
@@ -6029,7 +6096,24 @@
     "discovered_at": "2026-11-13T08:53:22.135873+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/312",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "47629a4dd901201e4afe260d3eaf57f55c4c894d",
+        "new_sha": "188907220743cca67335efa08fff8a8770a738f7",
+        "vibe_shift": "No shift — the prompt is unchanged, retaining its existing emphasis on simplicity-first minimalism and a conservative escalate-when-in-doubt maintainer gate.",
+        "summary": "The two versions are byte-for-byte identical across every visible section: Working Principles, the maintainer-only triage gate, module-specific instructions, and all Common Commands blocks. No rules were added, removed, reworded, or reordered, so the author's prompt engineering taste and constraints did not evolve between these snapshots. The only shared trait is that both files are truncated at the same point in the Integration Testing section.",
+        "key_changes": [
+          "Added: npm run lint       # Oxlint + ESLint checks",
+          "Added: vitest framework. Prefer keeping test files under ~1,000 lines by splitting",
+          "Added: new topic suites into sibling `file.<topic>.test.ts` files (reusing shared",
+          "Added: helpers) rather than appending to large files. CI emits an advisory warning",
+          "Removed: npm run lint       # ESLint check"
+        ],
+        "timestamp": "2026-12-11T17:21:07.616944+00:00"
+      }
+    ]
   },
   "ashhart/TensorFold": {
     "stars": 2031,
@@ -6819,7 +6903,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c77f19300a0b19f1473ee4bd4071904624a28762",
+      "AGENTS.md": "3352c63dccda623567b04f69ba2386714c0a7b34",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -6845,6 +6929,21 @@
         "vibe_shift": "No shift; the prompt remains unchanged in tone, scope, and constraints.",
         "summary": "The two versions are identical in the provided content; no rule additions, deletions, or rewordings are detectable. The file remains a comprehensive guide covering project overview, general guidelines, agent skills, and essential commands. No evolution in prompt engineering taste or constraints can be observed from this comparison.",
         "timestamp": "2026-11-27T10:17:41.047614+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "c77f19300a0b19f1473ee4bd4071904624a28762",
+        "new_sha": "3352c63dccda623567b04f69ba2386714c0a7b34",
+        "vibe_shift": "Shifted from feature-flag and release-branch complexity toward a simpler, stricter trunk-based branching policy",
+        "summary": "The author consolidated branching guidance by removing the dedicated v3 feature-flag section and rewriting the ticket-branch rule into a broader trunk-based policy. The new rule explicitly states where work should branch from and target, and narrows maintenance branches to approved backports only. This reduces release-management complexity in the prompt and removes a now-redundant special case.",
+        "key_changes": [
+          "Deleted the 'Developing v3 features' bullet that told agents to land feature work on master behind an opt-in flag and put breaking changes on the 3.x branch",
+          "Replaced 'When starting to work on a new ticket – create a new branch from fresh master with the name specified in Linear ticket' with 'For new work, branch from the latest master and target master. Use maintenance branches only for approved backports.'",
+          "Added an explicit target-branch instruction (target master) that was previously implicit",
+          "Added a constraint restricting maintenance branches to approved backports",
+          "Kept the Linear branch-name rule and its security-fix exception unchanged"
+        ],
+        "timestamp": "2026-12-11T17:21:03.375109+00:00"
       }
     ]
   },
@@ -7151,7 +7250,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "686a463cc1fd02735683194b97578e60c2810c6c",
+      "AGENTS.md": "bc08dbdbd7c01b9c0ad59cb16ec60cf02ec8db52",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
     "source": "popular_stars",
@@ -7160,7 +7259,25 @@
     "discovered_at": "2026-11-22T09:02:23.772087+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/401",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "686a463cc1fd02735683194b97578e60c2810c6c",
+        "new_sha": "bc08dbdbd7c01b9c0ad59cb16ec60cf02ec8db52",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 30 added and 96 removed non-empty lines (net -89 lines, -718 est. tokens).",
+        "key_changes": [
+          "Added: dsh-Go：Flutter UI + Dart 客户端 + 补丁 DSH 引擎；Android(PRoot/Kotlin) · iOS(NodeMobile/Swift) · 鸿蒙(Node/ArkTS)。",
+          "Added rule: 入口：架构 [`docs/architecture.md`](docs/architecture.md) · 检查 [`CONTRIBUTING.md`](CONTRIBUTING.md) · 平台 [`app/ios/README.md`](app/ios/README.md)",
+          "Added section: `Agent 开工流`",
+          "Added rule: 查图再读码：看 `docs/architecture.md` §3 垂线表直达 UI/State/Client/Bridge/原生入口，只读目标源码与测试；源码与测试为真源，不翻旧稿。",
+          "Removed: dsh-Go 是 DeepSeek Harness 的手机应用：Flutter 原生界面 + 纯 Dart 客户端 + 打过补丁的 DSH 引擎运行时。Android 版在 PRoot 里运行 `dsh web`；鸿蒙版共用同一套 Dart，宿主是 ArkTS（`app/ohos",
+          "Removed section: `仓库布局`"
+        ],
+        "timestamp": "2026-12-11T17:21:16.515179+00:00"
+      }
+    ]
   },
   "R0Y00/Xbox2Windows": {
     "stars": 1063,
@@ -8603,7 +8720,7 @@
       "skills/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "eff5df31f10e1c1547f02d30f019396f5ec7c53a",
+      "AGENTS.md": "00b1858ec43734a1d726f13acb39d439d9904c1f",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
       "skills/AGENTS.md": "ac60f7a5aaad0762ff243d9aa86b12f9290eeedc"
     },
@@ -8612,7 +8729,20 @@
     "vibe": "Ship only across verified boundaries: architecture is the contract, evidence is the merge key.",
     "discovered_at": "2026-12-09T13:54:42.462564+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "eff5df31f10e1c1547f02d30f019396f5ec7c53a",
+        "new_sha": "00b1858ec43734a1d726f13acb39d439d9904c1f",
+        "vibe_shift": "No shift: the prompt remains a stable, evidence-driven acceptance checklist with unchanged scope and strictness.",
+        "summary": "The two versions are textually identical across every section shown: repository layout table, essential commands, reusable QA tooling, and the Before-Merge Acceptance checklist. No rules were added, removed, or reworded, and both files terminate at the same truncated sentence ('Record the candidate SH'), indicating the diff carries no substantive prompt-engineering change. The author's constraints and taste remain exactly as previously encoded.",
+        "key_changes": [
+          "Added rule: Public product copy (README files, the docs home and features pages, `docs.json` description, `context7.json`, MCP `INSTRUCTIONS`) follows t"
+        ],
+        "timestamp": "2026-12-11T17:20:11.710584+00:00"
+      }
+    ]
   },
   "ethanplusai/sellbird": {
     "stars": 9431,
@@ -8673,14 +8803,31 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "6f2185566e2188a41fc07a6e6b8e69712f59b698"
+      "AGENTS.md": "416f8230e08f700dc0bcd1c4cf521173a02d83dc"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
     "vibe": "Ship cross-platform GPU UI by treating every OS callback, cache key, and unsafe pointer as a future incident report.",
     "discovered_at": "2026-12-10T16:08:01.652975+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "6f2185566e2188a41fc07a6e6b8e69712f59b698",
+        "new_sha": "416f8230e08f700dc0bcd1c4cf521173a02d83dc",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 22 added and 1 removed non-empty lines (net +23 lines, +364 est. tokens).",
+        "key_changes": [
+          "Added rule: Run work on GPUI's executors, not on threads from `std::thread`. Work that",
+          "Added: needs a thread of its own, such as blocking calls into a COM apartment, goes",
+          "Added: on `BackgroundExecutor::scheduler_executor().dedicated().name(..).spawn(..)`,",
+          "Added: which the test scheduler can drive.",
+          "Removed rule: Never assert wall-clock durations in tests. Use the test scheduler's clock."
+        ],
+        "timestamp": "2026-12-11T17:20:38.549952+00:00"
+      }
+    ]
   },
   "MiniMax-AI/minimax-code": {
     "stars": 2874,
@@ -8753,6 +8900,93 @@
     "archetype": "Defensive Architect",
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-10T16:08:27.722929+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "KKKKhazix/khazix-skills": {
+    "stars": 23395,
+    "language": "Python",
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9f943efae90edcc66733df8847447dd8d381ac0c"
+    },
+    "source": "trending",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "discovered_at": "2026-12-11T17:21:24.094092+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "weave-os/router": {
+    "stars": 5935,
+    "language": "Go",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "e13cf2120c3e4c4d39198b264f2c247e06b45bee",
+      "CLAUDE.md": "b99e72f49cb8de820ae5e111eec937297211ae9f"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-11T17:21:32.644781+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "projectdiscovery/nuclei": {
+    "stars": 33712,
+    "language": "Go",
+    "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "5c136fdb7a83610165db32245d56b1e59f4ab5e7"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Map the system, run the race detector, validate templates, and never ship false positives.",
+    "discovered_at": "2026-12-11T17:21:39.776980+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "redis/ioredis": {
+    "stars": 15372,
+    "language": "TypeScript",
+    "description": "🚀 A robust, performance-focused, and full-featured Redis client for Node.js.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "845d6009898b5c172d0ebc08702ef1a6c58399ab"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Map the layers, respect the generated code, and let the test infrastructure prove the wire behavior.",
+    "discovered_at": "2026-12-11T17:21:48.217415+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "elripalda/RecompLauncher": {
+    "stars": 5697,
+    "language": "Rust",
+    "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "656d295b2ade60e694c587e6fb29395a794de9e9"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+    "discovered_at": "2026-12-11T17:21:53.089207+00:00",
     "pr_url": null,
     "status": "discovered"
   }

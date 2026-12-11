@@ -1,0 +1,25 @@
+{
+  "stars": 5935,
+  "language": "Go",
+  "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+  "url": "https://github.com/weave-os/router",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "> Mirror notice. Generated from [CLAUDE.md](CLAUDE.md). Edit CLAUDE.md, then run `make generate-agent-guides`; CI rejects drift.",
+    "Rules live in checks: `golangci-lint`, `make arch-ratchet`, `make inference-boundary`, `go test ./internal/architecture/...` and the golden scenarios in `internal/proxy`. Their fai",
+    "The approved router architecture (serving and router layers, atom owners, strategy contract, enforcing checks) is [docs/ROUTER_ARCHITECTURE.md](docs/ROUTER_ARCHITECTURE.md).",
+    "Production incident entrypoint"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1215 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "e13cf2120c3e4c4d39198b264f2c247e06b45bee",
+    "CLAUDE.md": "b99e72f49cb8de820ae5e111eec937297211ae9f"
+  },
+  "discovered_at": "2026-12-11T17:21:32.644358+00:00",
+  "repo": "weave-os/router"
+}

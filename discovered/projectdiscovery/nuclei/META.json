@@ -1,0 +1,24 @@
+{
+  "stars": 33712,
+  "language": "Go",
+  "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+  "url": "https://github.com/projectdiscovery/nuclei",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Map the system, run the race detector, validate templates, and never ship false positives.",
+  "highlights": [
+    "Zero false positives is an explicit design goal, achieved by simulating real-world conditions.",
+    "Security-sensitive work must consult SECURITY_CONTEXT.md for known vulnerabilities and recurring weak spots.",
+    "Testing discipline includes race detection for unit tests and a tagged native integration suite.",
+    "Protocol implementations follow a consistent Request interface with Compile, ExecuteWithResults, Match, and Extract methods.",
+    "Template validation and generated JavaScript bindings are treated as first-class development workflows."
+  ],
+  "assessment": "This is a pragmatic systems document: it prioritizes navigability and operational commands over stylistic dogma. Its strongest taste signals are the zero-false-positive mandate, race-enabled tests, and security-context checkpoint, which fit a high-concurrency scanner where correctness and reproducibility matter. It is less an anti-slop manifesto and more a map that encodes how to avoid breaking a complex multi-protocol engine.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "5c136fdb7a83610165db32245d56b1e59f4ab5e7"
+  },
+  "discovered_at": "2026-12-11T17:21:39.776625+00:00",
+  "repo": "projectdiscovery/nuclei"
+}

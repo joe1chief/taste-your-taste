@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=a278cbaa0d55b185">
-    <img src="assets/almanac/masthead.svg?v=04fee0b4434389af" alt="Taste Your Taste: 372 tracked projects, 26 curated, 346 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d569a3e2abe81268">
+    <img src="assets/almanac/masthead.svg?v=5eb8b6d7d45e1c24" alt="Taste Your Taste: 377 tracked projects, 26 curated, 351 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -26,15 +26,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-10T16:08:27Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48588601560)
+Last completed scan: [`2026-12-11T17:21:53Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48835035129)
 
-`2026-12-10` UTC
+`2026-12-11` UTC
 
-- `Significant-Gravitas/AutoGPT` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/significant-gravitas/autogpt)
-- `SimonSchubert/omalauncher` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/simonschubert/omalauncher)
-- `OneKeyHQ/app-monorepo` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/onekeyhq/app-monorepo)
-- `MiniMax-AI/minimax-code` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/minimax-ai/minimax-code)
-- `zed-industries/gpui` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zed-industries/gpui)
+- `elripalda/RecompLauncher` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elripalda/recomplauncher)
+- `redis/ioredis` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/redis/ioredis)
+- `projectdiscovery/nuclei` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/projectdiscovery/nuclei)
+- `weave-os/router` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/weave-os/router)
+- `KKKKhazix/khazix-skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kkkkhazix/khazix-skills)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

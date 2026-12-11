@@ -1,0 +1,24 @@
+{
+  "stars": 15372,
+  "language": "TypeScript",
+  "description": "🚀 A robust, performance-focused, and full-featured Redis client for Node.js.",
+  "url": "https://github.com/redis/ioredis",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Map the layers, respect the generated code, and let the test infrastructure prove the wire behavior.",
+  "highlights": [
+    "Generated artifacts are explicitly fenced off: RedisCommander.ts, built/, and node_modules/ must not be hand-edited.",
+    "The architecture is documented as a layered pipeline from public API through command facade, topology routing, connection handling, and RESP parsing.",
+    "Command execution is explained step by step, giving agents a concrete mental model for debugging and extending behavior.",
+    "Testing guidance distinguishes unit tests from functional and cluster tests that require Docker-managed Redis servers.",
+    "Commit messages are tied to semantic-release, making Conventional Commits an operational requirement rather than a style preference."
+  ],
+  "assessment": "This file is effective because it gives agents both a high-level architecture map and hard boundaries around generated code, which is critical in a client with complex topology and typing surfaces. The command execution walkthrough and test infrastructure notes reduce the chance of shallow fixes that ignore connection lifecycle, routing, or parser behavior. It reads like maintainer documentation for a mature library: practical, specific, and focused on preserving public API and generated typings.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "845d6009898b5c172d0ebc08702ef1a6c58399ab"
+  },
+  "discovered_at": "2026-12-11T17:21:48.217011+00:00",
+  "repo": "redis/ioredis"
+}

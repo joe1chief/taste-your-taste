@@ -1,0 +1,23 @@
+{
+  "stars": 5697,
+  "language": "Rust",
+  "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
+  "url": "https://github.com/elripalda/RecompLauncher",
+  "archetype": "Engineering Craft",
+  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "highlights": [
+    "Before you write a change, read the review rules in CONTRIBUTING.md (\"Review rules\") and follow",
+    "them. Every pull request is reviewed against them, and one that breaks a rule is sent back or closed.",
+    "Fixes for one recomp go in that recomp, not here",
+    "Changes to RecompLauncher are for the launcher itself. When one recomp misbehaves because of its own"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~978 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "656d295b2ade60e694c587e6fb29395a794de9e9"
+  },
+  "discovered_at": "2026-12-11T17:21:53.088837+00:00",
+  "repo": "elripalda/RecompLauncher"
+}

@@ -1,17 +1,462 @@
 {
   "schema_version": 2,
-  "source_sha256": "229a8b27f8bb0b47ec83089afabe51909bb6b83b2c3909c0e85e6c72e3161803",
+  "source_sha256": "10e4d3c2b87f9e32069f5e8837b40805cb2ce120c671c9b3c9662f97c79a6fa1",
   "last_scan": {
-    "completed_at": "2026-12-10T16:08:27Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48588601560"
+    "completed_at": "2026-12-11T17:21:53Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48835035129"
   },
-  "latest_update": "2026-12-10T16:08:27Z",
+  "latest_update": "2026-12-11T17:21:53Z",
   "counts": {
-    "total": 372,
+    "total": 377,
     "curated": 26,
-    "discovered": 346
+    "discovered": 351
   },
   "projects": [
+    {
+      "repo": "elripalda/RecompLauncher",
+      "status": "discovered",
+      "stars": 5697,
+      "language": "Rust",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md",
+      "highlight": "Before you write a change, read the review rules in CONTRIBUTING.md (\"Review rules\") and follow",
+      "highlights": [
+        "Before you write a change, read the review rules in CONTRIBUTING.md (\"Review rules\") and follow",
+        "them. Every pull request is reviewed against them, and one that breaks a rule is sent back or closed.",
+        "Fixes for one recomp go in that recomp, not here"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/elripalda/recomplauncher/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/elripalda/recomplauncher/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/elripalda/RecompLauncher",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elripalda/recomplauncher",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-11T17:21:53Z",
+      "updated_at": "2026-12-11T17:21:53Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "redis/ioredis",
+      "status": "discovered",
+      "stars": 15372,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Map the layers, respect the generated code, and let the test infrastructure prove the wire behavior.",
+      "file": "AGENTS.md",
+      "highlight": "Generated artifacts are explicitly fenced off: RedisCommander.ts, built/, and node_modules/ must not be hand-edited.",
+      "highlights": [
+        "Generated artifacts are explicitly fenced off: RedisCommander.ts, built/, and node_modules/ must not be hand-edited.",
+        "The architecture is documented as a layered pipeline from public API through command facade, topology routing, connection handling, and RESP parsing.",
+        "Command execution is explained step by step, giving agents a concrete mental model for debugging and extending behavior."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/redis/ioredis/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/redis/ioredis/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/redis/ioredis",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/redis/ioredis",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-11T17:21:48Z",
+      "updated_at": "2026-12-11T17:21:48Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "projectdiscovery/nuclei",
+      "status": "discovered",
+      "stars": 33712,
+      "language": "Go",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Map the system, run the race detector, validate templates, and never ship false positives.",
+      "file": "CLAUDE.md",
+      "highlight": "Zero false positives is an explicit design goal, achieved by simulating real-world conditions.",
+      "highlights": [
+        "Zero false positives is an explicit design goal, achieved by simulating real-world conditions.",
+        "Security-sensitive work must consult SECURITY_CONTEXT.md for known vulnerabilities and recurring weak spots.",
+        "Testing discipline includes race detection for unit tests and a tagged native integration suite."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/projectdiscovery/nuclei/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/projectdiscovery/nuclei/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/projectdiscovery/nuclei",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/projectdiscovery/nuclei",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-11T17:21:39Z",
+      "updated_at": "2026-12-11T17:21:39Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "weave-os/router",
+      "status": "discovered",
+      "stars": 5935,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "> Mirror notice. Generated from [CLAUDE.md](CLAUDE.md). Edit CLAUDE.md, then run `make generate-agent-guides`; CI rejects drift.",
+      "highlights": [
+        "> Mirror notice. Generated from [CLAUDE.md](CLAUDE.md). Edit CLAUDE.md, then run `make generate-agent-guides`; CI rejects drift.",
+        "Rules live in checks: `golangci-lint`, `make arch-ratchet`, `make inference-boundary`, `go test ./internal/architecture/...` and the golden scenarios in `internal/proxy`. Their fai",
+        "The approved router architecture (serving and router layers, atom owners, strategy contract, enforcing checks) is [docs/ROUTER_ARCHITECTURE.md](docs/ROUTER_ARCHITECTURE.md)."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/weave-os/router/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/weave-os/router/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/weave-os/router/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/weave-os/router/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/weave-os/router",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/weave-os/router",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-11T17:21:32Z",
+      "updated_at": "2026-12-11T17:21:32Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "KKKKhazix/khazix-skills",
+      "status": "discovered",
+      "stars": 23395,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "file": "AGENTS.md",
+      "highlight": "\u8fd9\u4e2a\u4ed3\u5e93\u53d1\u5e03\u4e03\u4e2a Skill\uff0c\u7528\u6237\u7ecf\u63d2\u4ef6\u5e02\u573a\u3001Release \u6216\u76f4\u63a5\u590d\u5236\u76ee\u5f55\u5b89\u88c5\u3002\u5148\u8bfb README \u7684\u300c\u7ef4\u62a4\u4e0e\u6e90\u5934\u300d\u548c [STATES.md](STATES.md)\u3002",
+      "highlights": [
+        "\u8fd9\u4e2a\u4ed3\u5e93\u53d1\u5e03\u4e03\u4e2a Skill\uff0c\u7528\u6237\u7ecf\u63d2\u4ef6\u5e02\u573a\u3001Release \u6216\u76f4\u63a5\u590d\u5236\u76ee\u5f55\u5b89\u88c5\u3002\u5148\u8bfb README \u7684\u300c\u7ef4\u62a4\u4e0e\u6e90\u5934\u300d\u548c [STATES.md](STATES.md)\u3002",
+        "`aihot/` \u662f AIHOT \u5b98\u65b9\u53d1\u884c\u6587\u4ef6\u7684\u955c\u50cf\uff0c\u8981\u548c https://aihot.news/aihot-skill/ \u4e0b\u7684\u540c\u540d\u6587\u4ef6\u9010\u5b57\u8282\u4e00\u81f4\uff0c\u4e24\u8fb9\u4e0d\u4f1a\u81ea\u52a8\u540c\u6b65\u3002\u52a8\u8fd9\u4e2a\u4ed3\u5e93\u524d\u5148\u6bd4\u5bf9\uff1a`aihot/` \u91cc\u9664 `.gitignore` \u4ee5\u5916\u7684\u6bcf\u4e2a\u6587\u4ef6\uff0c\u548c\u7ebf\u4e0a\u540c\u540d\u6587\u4ef6\u7684 SHA256 \u90fd\u4e00\u6837\u624d\u7b97\u4e00\u81f4\u3002\u5bf9\u4e0d\u4e0a\u5c31\u6574\u4efd\u7167\u7ebf\u4e0a\u540c\u6b65\uff0c\u4e0d\u5355\u6539\u955c\u50cf\uff0c\u4e5f\u4e0d\u5355\u72ec\u91cd\u7b97 `mani",
+        "\u6539\u4e86 Skill \u5b9e\u9645\u5b89\u88c5\u7684\u5185\u5bb9\uff0c\u5c31\u5347 `.claude-plugin/marketplace.json` \u7684 `version`\uff08\u4fee\u6b63\u52a0\u7b2c\u4e09\u4f4d\uff0c\u65b0\u80fd\u529b\u52a0\u7b2c\u4e8c\u4f4d\uff09\uff0c\u53ef\u4ee5\u63a8\u5728\u5bf9\u65b9\u5206\u652f\u4e0a\u4e00\u8d77\u5408\u3002\u8fdb\u4e86 main \u518d\u7167\u4e0a\u4e00\u7248 Release \u53d1\u65b0\u7248\uff1a\u7528 `git archive` \u6253\u5305\uff0c\u6bcf\u4e2a Skill \u4e00\u4e2a\u5305\uff0c\u5185\u5bb9\u662f\u6839\u76ee\u5f55\u7684 `LICENSE` \u52a0\u8fd9\u4e2a Skill"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/kkkkhazix/khazix-skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kkkkhazix/khazix-skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/KKKKhazix/khazix-skills",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kkkkhazix/khazix-skills",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-11T17:21:24Z",
+      "updated_at": "2026-12-11T17:21:24Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "status": "discovered",
+      "stars": 29861,
+      "language": "Dart",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "dsh-Go \u662f DeepSeek Harness \u7684\u624b\u673a\u5e94\u7528\uff1aFlutter \u539f\u751f\u754c\u9762 + \u7eaf Dart \u5ba2\u6237\u7aef + \u6253\u8fc7\u8865\u4e01\u7684 DSH \u5f15\u64ce\u8fd0\u884c\u65f6\u3002Android \u7248\u5728 PRoot \u91cc\u8fd0\u884c `dsh web`\uff1b\u9e3f\u8499\u7248\u5171\u7528\u540c\u4e00\u5957 Dart\uff0c\u5bbf\u4e3b\u662f ArkTS\uff08`app/ohos/`\uff09\uff0c\u5f15\u64ce\u8dd1\u5728 App \u8fdb\u7a0b\u5185\u7684 Node \u91cc\uff08`runtime/ohos/`\uff0c\u89c1 [docs/architecture.md \u00a73B](docs/architecture.md)\uff09\u3002\u6539\u52a8\u524d\u5148\u8bfb [CONTRIBUTING.md](CONTRIBUTING.md)\uff08\u8d21\u732e\u4e0e\u9a8c\u8bc1\u5951\u7ea6\uff09\u4e0e [docs/architecture.md](docs/architecture.md)\u3002",
+        "app/                         Flutter App\uff1a\u539f\u751f\u754c\u9762\u3001Riverpod \u72b6\u6001\u3001l10n\u3001\u624b\u673a\u64cd\u63a7"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ccch1mneyyy/dsh-go/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-go/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ccch1mneyyy/dsh-go/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-go/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ccch1mneyyy/dsh-go",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/401",
+      "discovered_at": "2026-11-22T09:02:23Z",
+      "updated_at": "2026-12-11T17:21:16Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "status": "discovered",
+      "stars": 111438,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
+      "file": "AGENTS.md",
+      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+      "highlights": [
+        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
+        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
+      ],
+      "evolution_count": 5,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/earendil-works/pi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/earendil-works/pi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
+      "discovered_at": "2026-10-02T07:43:44Z",
+      "updated_at": "2026-12-11T17:21:11Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "QwenLM/qwen-code",
+      "status": "discovered",
+      "stars": 30034,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "Working Principles",
+        "Simplicity First"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/qwenlm/qwen-code/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/qwenlm/qwen-code/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/qwenlm/qwen-code/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/qwenlm/qwen-code/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/QwenLM/qwen-code",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/qwenlm/qwen-code",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/312",
+      "discovered_at": "2026-11-13T08:53:22Z",
+      "updated_at": "2026-12-11T17:21:07Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "status": "discovered",
+      "stars": 211318,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "This file provides guidance on how to work with the n8n repository.",
+        "Project Overview"
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/n8n-io/n8n/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/n8n-io/n8n/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/n8n-io/n8n",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/n8n-io/n8n",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/371",
+      "discovered_at": "2026-11-19T09:39:19Z",
+      "updated_at": "2026-12-11T17:21:03Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "nightly-labs/openbot",
+      "status": "discovered",
+      "stars": 1696,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Repository guidance",
+      "highlights": [
+        "Repository guidance",
+        "Communication",
+        "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,"
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nightly-labs/openbot/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nightly-labs/openbot/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/nightly-labs/openbot",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nightly-labs/openbot",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/186",
+      "discovered_at": "2026-10-27T07:01:02Z",
+      "updated_at": "2026-12-11T17:20:55Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "xtool-org/xtool",
+      "status": "discovered",
+      "stars": 9778,
+      "language": "Swift",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "xtool is a cross-platform replacement for Xcode (including build system, provisioning, deployment).",
+      "highlights": [
+        "xtool is a cross-platform replacement for Xcode (including build system, provisioning, deployment).",
+        "The `xtool` CLI supports macOS, Linux, WSL. The lower-level XKit (provisioning and device interaction) library additionally supports iOS.",
+        "Development"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/xtool-org/xtool/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/xtool-org/xtool/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/xtool-org/xtool",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/xtool-org/xtool",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/90",
+      "discovered_at": "2026-10-14T06:54:37Z",
+      "updated_at": "2026-12-11T17:20:41Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "status": "discovered",
+      "stars": 4252,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform GPU UI by treating every OS callback, cache key, and unsafe pointer as a future incident report.",
+      "file": "AGENTS.md",
+      "highlight": "Implement platform capabilities on every backend or explicitly document omissions and untested platforms.",
+      "highlights": [
+        "Implement platform capabilities on every backend or explicitly document omissions and untested platforms.",
+        "Never update App or a window synchronously from an OS callback; defer work to the foreground executor to avoid reentrancy panics and deadlocks.",
+        "Cached view reuse keys must include anything that affects painting, such as inherited opacity, and must be available during prepaint."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/zed-industries/gpui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zed-industries/gpui/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/zed-industries/gpui",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zed-industries/gpui",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-10T16:08:01Z",
+      "updated_at": "2026-12-11T17:20:38Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "status": "discovered",
+      "stars": 9309,
+      "language": "Python",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Agent Instructions",
+      "highlights": [
+        "Agent Instructions",
+        "You are working on the PraisonAI project.",
+        "Project Guidelines"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/mervinpraison/praisonai/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mervinpraison/praisonai/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/MervinPraison/PraisonAI",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mervinpraison/praisonai",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/219",
+      "discovered_at": "2026-10-31T07:42:58Z",
+      "updated_at": "2026-12-11T17:20:25Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "status": "discovered",
+      "stars": 20341,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship only across verified boundaries: architecture is the contract, evidence is the merge key.",
+      "file": "AGENTS.md, CLAUDE.md, skills/AGENTS.md",
+      "highlight": "Monorepo boundaries are explicit: Core, WebUI, docs, dev-docs, SDK, plugins, skills, tests, and tools have separate ownership and release lines.",
+      "highlights": [
+        "Monorepo boundaries are explicit: Core, WebUI, docs, dev-docs, SDK, plugins, skills, tests, and tools have separate ownership and release lines.",
+        "Architecture is enforced mechanically through module graph gates, storage boundary rules, and shrink-only legacy debt baselines.",
+        "Before-merge acceptance requires exercising the changed boundary, not merely passing unit or smoke checks; skipped or unrun cases are treated as unverified."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/langbot-app/langbot/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/langbot-app/langbot/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/CLAUDE.md"
+        },
+        {
+          "name": "skills/AGENTS.md",
+          "path": "discovered/langbot-app/langbot/skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langbot-app/langbot",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-09T13:54:42Z",
+      "updated_at": "2026-12-11T17:20:11Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "Significant-Gravitas/AutoGPT",
       "status": "discovered",
@@ -140,36 +585,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-10T16:08:05Z",
       "updated_at": "2026-12-10T16:08:05Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "zed-industries/gpui",
-      "status": "discovered",
-      "stars": 4252,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform GPU UI by treating every OS callback, cache key, and unsafe pointer as a future incident report.",
-      "file": "AGENTS.md",
-      "highlight": "Implement platform capabilities on every backend or explicitly document omissions and untested platforms.",
-      "highlights": [
-        "Implement platform capabilities on every backend or explicitly document omissions and untested platforms.",
-        "Never update App or a window synchronously from an OS callback; defer work to the foreground executor to avoid reentrancy panics and deadlocks.",
-        "Cached view reuse keys must include anything that affects painting, such as inherited opacity, and must be available during prepaint."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/zed-industries/gpui/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zed-industries/gpui/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/zed-industries/gpui",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zed-industries/gpui",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-10T16:08:01Z",
-      "updated_at": "2026-12-10T16:08:01Z",
       "latest_change": "New discovery"
     },
     {
@@ -448,46 +863,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "langbot-app/LangBot",
-      "status": "discovered",
-      "stars": 20341,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship only across verified boundaries: architecture is the contract, evidence is the merge key.",
-      "file": "AGENTS.md, CLAUDE.md, skills/AGENTS.md",
-      "highlight": "Monorepo boundaries are explicit: Core, WebUI, docs, dev-docs, SDK, plugins, skills, tests, and tools have separate ownership and release lines.",
-      "highlights": [
-        "Monorepo boundaries are explicit: Core, WebUI, docs, dev-docs, SDK, plugins, skills, tests, and tools have separate ownership and release lines.",
-        "Architecture is enforced mechanically through module graph gates, storage boundary rules, and shrink-only legacy debt baselines.",
-        "Before-merge acceptance requires exercising the changed boundary, not merely passing unit or smoke checks; skipped or unrun cases are treated as unverified."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/langbot-app/langbot/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/langbot-app/langbot/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/CLAUDE.md"
-        },
-        {
-          "name": "skills/AGENTS.md",
-          "path": "discovered/langbot-app/langbot/skills/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langbot-app/langbot/skills/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/langbot-app/LangBot",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langbot-app/langbot",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-09T13:54:42Z",
-      "updated_at": "2026-12-09T13:54:42Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "hindsightai/hindsight",
       "status": "discovered",
       "stars": 66993,
@@ -521,36 +896,6 @@
       "discovered_at": "2026-12-09T13:54:32Z",
       "updated_at": "2026-12-09T13:54:32Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "earendil-works/pi",
-      "status": "discovered",
-      "stars": 111438,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
-      "file": "AGENTS.md",
-      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-      "highlights": [
-        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
-        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
-      ],
-      "evolution_count": 4,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/earendil-works/pi/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/earendil-works/pi",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
-      "discovered_at": "2026-10-02T07:43:44Z",
-      "updated_at": "2026-12-09T13:54:23Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "lightpanda-io/browser",
@@ -2979,36 +3324,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "nightly-labs/openbot",
-      "status": "discovered",
-      "stars": 1696,
-      "language": "TypeScript",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md",
-      "highlight": "Repository guidance",
-      "highlights": [
-        "Repository guidance",
-        "Communication",
-        "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nightly-labs/openbot/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nightly-labs/openbot/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/nightly-labs/openbot",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nightly-labs/openbot",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/186",
-      "discovered_at": "2026-10-27T07:01:02Z",
-      "updated_at": "2026-11-28T09:36:04Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "rails/rails",
       "status": "discovered",
       "stars": 58853,
@@ -3156,36 +3471,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/20",
       "discovered_at": "2026-10-03T07:17:24Z",
       "updated_at": "2026-11-27T10:18:50Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "n8n-io/n8n",
-      "status": "discovered",
-      "stars": 211318,
-      "language": "TypeScript",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "This file provides guidance on how to work with the n8n repository.",
-        "Project Overview"
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/n8n-io/n8n/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/n8n-io/n8n/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/n8n-io/n8n",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/n8n-io/n8n",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/371",
-      "discovered_at": "2026-11-19T09:39:19Z",
-      "updated_at": "2026-11-27T10:17:41Z",
       "latest_change": "Rules updated"
     },
     {
@@ -3879,41 +4164,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/407",
       "discovered_at": "2026-11-23T09:59:13Z",
       "updated_at": "2026-11-23T09:59:13Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "status": "discovered",
-      "stars": 29861,
-      "language": "Dart",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "dsh-Go \u662f DeepSeek Harness \u7684\u624b\u673a\u5e94\u7528\uff1aFlutter \u539f\u751f\u754c\u9762 + \u7eaf Dart \u5ba2\u6237\u7aef + \u6253\u8fc7\u8865\u4e01\u7684 DSH \u5f15\u64ce\u8fd0\u884c\u65f6\u3002Android \u7248\u5728 PRoot \u91cc\u8fd0\u884c `dsh web`\uff1b\u9e3f\u8499\u7248\u5171\u7528\u540c\u4e00\u5957 Dart\uff0c\u5bbf\u4e3b\u662f ArkTS\uff08`app/ohos/`\uff09\uff0c\u5f15\u64ce\u8dd1\u5728 App \u8fdb\u7a0b\u5185\u7684 Node \u91cc\uff08`runtime/ohos/`\uff0c\u89c1 [docs/architecture.md \u00a73B](docs/architecture.md)\uff09\u3002\u6539\u52a8\u524d\u5148\u8bfb [CONTRIBUTING.md](CONTRIBUTING.md)\uff08\u8d21\u732e\u4e0e\u9a8c\u8bc1\u5951\u7ea6\uff09\u4e0e [docs/architecture.md](docs/architecture.md)\u3002",
-        "app/                         Flutter App\uff1a\u539f\u751f\u754c\u9762\u3001Riverpod \u72b6\u6001\u3001l10n\u3001\u624b\u673a\u64cd\u63a7"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/ccch1mneyyy/dsh-go/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-go/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/ccch1mneyyy/dsh-go/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-go/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ccch1mneyyy/dsh-go",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/401",
-      "discovered_at": "2026-11-22T09:02:23Z",
-      "updated_at": "2026-11-22T09:02:23Z",
       "latest_change": "New discovery"
     },
     {
@@ -5682,41 +5932,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "QwenLM/qwen-code",
-      "status": "discovered",
-      "stars": 30034,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "Working Principles",
-        "Simplicity First"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/qwenlm/qwen-code/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/qwenlm/qwen-code/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/qwenlm/qwen-code/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/qwenlm/qwen-code/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/QwenLM/qwen-code",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/qwenlm/qwen-code",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/312",
-      "discovered_at": "2026-11-13T08:53:22Z",
-      "updated_at": "2026-11-13T08:53:22Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "OneUptime/oneuptime",
       "status": "discovered",
       "stars": 7814,
@@ -7464,36 +7679,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/220",
       "discovered_at": "2026-10-31T07:43:03Z",
       "updated_at": "2026-10-31T07:43:03Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "MervinPraison/PraisonAI",
-      "status": "discovered",
-      "stars": 9309,
-      "language": "Python",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md",
-      "highlight": "Agent Instructions",
-      "highlights": [
-        "Agent Instructions",
-        "You are working on the PraisonAI project.",
-        "Project Guidelines"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/mervinpraison/praisonai/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mervinpraison/praisonai/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/MervinPraison/PraisonAI",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mervinpraison/praisonai",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/219",
-      "discovered_at": "2026-10-31T07:42:58Z",
-      "updated_at": "2026-10-31T07:42:58Z",
       "latest_change": "New discovery"
     },
     {
@@ -9630,36 +9815,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/91",
       "discovered_at": "2026-10-14T06:55:09Z",
       "updated_at": "2026-10-14T06:55:09Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "xtool-org/xtool",
-      "status": "discovered",
-      "stars": 9778,
-      "language": "Swift",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "xtool is a cross-platform replacement for Xcode (including build system, provisioning, deployment).",
-      "highlights": [
-        "xtool is a cross-platform replacement for Xcode (including build system, provisioning, deployment).",
-        "The `xtool` CLI supports macOS, Linux, WSL. The lower-level XKit (provisioning and device interaction) library additionally supports iOS.",
-        "Development"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/xtool-org/xtool/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/xtool-org/xtool/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/xtool-org/xtool",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/xtool-org/xtool",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/90",
-      "discovered_at": "2026-10-14T06:54:37Z",
-      "updated_at": "2026-10-14T06:54:37Z",
       "latest_change": "New discovery"
     },
     {
