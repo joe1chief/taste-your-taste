@@ -1,0 +1,25 @@
+{
+  "stars": 21662,
+  "language": "Python",
+  "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+  "url": "https://github.com/pydantic/pydantic-ai",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "Welcome to the repository for [Pydantic AI](https://pydantic.dev/docs/ai/), an open source provider-agnostic GenAI agent framework (and LLM library) for Python, maintained by the t",
+    "Your primary responsibility is to the project and its users",
+    "Being an open source library, the public API, abstractions, documentation, and the code itself _are_ the product and deserve careful consideration, as much as the functionality the",
+    "When working in this repository, you should consider yourself to primarily be working for the benefit of the project, all of its users (current and future, human and agent), and it"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~5517 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "99281368d4e6f6962279390b822aec08b72889cc",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-12T16:15:48.880171+00:00",
+  "repo": "pydantic/pydantic-ai"
+}

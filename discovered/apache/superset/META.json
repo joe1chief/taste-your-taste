@@ -17,8 +17,10 @@
     "CLAUDE.md"
   ],
   "file_shas": {
-    "AGENTS.md": "5215a70bf032e0503c4ea3e8d0ee28f8976c46ef",
-    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    "AGENTS.md": "03f02036a072774662d5c73b43e5719415b0183d",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+    "GEMINI.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+    ".github/copilot-instructions.md": "be77ac83a1895cfa9e271961ba1e565c273c717c"
   },
   "discovered_at": "2026-11-21T09:01:01.140584+00:00",
   "repo": "apache/superset"

@@ -1,0 +1,28 @@
+{
+  "stars": 7684,
+  "language": "Python",
+  "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
+  "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+  "archetype": "Engineering Craft",
+  "vibe": "Document the tool so rigorously that the docs themselves become the reference implementation.",
+  "highlights": [
+    "Accuracy over marketing: no invented percentages or unverified claims, every concept backed by a concrete example",
+    "Public content portability rule: no personal home directories, temp checkout paths, private notes, or local file URLs in anything published",
+    "Mandatory CHANGELOG.md update under [Unreleased] after every file modification, flagged as the most commonly missed step",
+    "Exhaustive-first-pass mandate: read every relevant file on audits and reviews, ask about scope rather than delivering shallow results",
+    "Bias toward action with a hard stop: produce concrete output early, and after two failed attempts explain the blocker instead of looping"
+  ],
+  "assessment": "This file treats documentation as a production artifact with the same discipline as code: single source of truth for versioning, automated sync checks, and a closing checklist that forces accountability for every change. The public-content portability rule is unusually mature, explicitly banning workstation paths, audit bookkeeping, and invented replacement URLs from reader-facing material. The bias-toward-action clause paired with a two-attempt circuit breaker is a sharp anti-slop guard against the planning-loop failure mode common in agentic workflows.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "63d554f1d1427e69a86138ef7b273243cfc6ddf0",
+    "CLAUDE.md": "63d554f1d1427e69a86138ef7b273243cfc6ddf0",
+    ".github/copilot-instructions.md": "b7b2387f504d16adcde7b34623aa0126d46f6d4e"
+  },
+  "discovered_at": "2026-12-12T16:15:54.743939+00:00",
+  "repo": "FlorianBruniaux/claude-code-ultimate-guide"
+}

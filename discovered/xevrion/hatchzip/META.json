@@ -1,0 +1,24 @@
+{
+  "stars": 3662,
+  "language": "Rust",
+  "description": "HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.",
+  "url": "https://github.com/xevrion/hatchzip",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Project coding standards",
+    "HatchZip extracts archives in place: it extracts an archive's units (ZIP entries, 7z solid blocks, tar entries) from the last to the first and truncates the archive behind itself, ",
+    "Be succinct. Prefer code over prose.",
+    "Do not summarise your changes afterwards unless asked."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1555 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "be504e48efff4bc7f0cb7ab09e50bd53f983eefa",
+    "CLAUDE.md": "8b7cbf4f6455fc2f4954fe839927252d6a4e6264"
+  },
+  "discovered_at": "2026-12-12T16:15:36.563058+00:00",
+  "repo": "xevrion/hatchzip"
+}

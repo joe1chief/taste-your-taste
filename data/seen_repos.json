@@ -297,7 +297,7 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "3f401615758e13594e580bee8d6a2bf3dcc08234"
+      "AGENTS.md": "6b874800719656a5a08548583959665b7678f1e8"
     },
     "evolution_history": [
       {
@@ -387,6 +387,22 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 8 added and 7 removed non-empty lines (net +2 lines, -48 est. tokens).",
         "timestamp": "2026-12-04T02:40:38.037292+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "3f401615758e13594e580bee8d6a2bf3dcc08234",
+        "new_sha": "6b874800719656a5a08548583959665b7678f1e8",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 36 added and 104 removed non-empty lines (net -81 lines, -2750 est. tokens).",
+        "key_changes": [
+          "Added section: `Working on OpenClaw`",
+          "Added: Start with what the user needs to do. A follow-up changes part of the task; keep the rest of the agreed outcome. If the proposed fix leaves ",
+          "Added rule: Before adding code, ask what work can disappear. Reproduce a bug at the real entry point. Trace the first wrong decision or write. If two ca",
+          "Added: Keep local fixes local. Before redesigning a shared path, compare reuse with removing the step entirely. Prove one complete path, then migra",
+          "Removed section: `AGENTS.md`",
+          "Removed: Keep this file under 20,000 characters, the size OpenClaw loads whole. Put long rules in their guide; link it here. Cite a new rule’s motiva"
+        ],
+        "timestamp": "2026-12-12T16:15:03.941858+00:00"
       }
     ]
   },
@@ -2254,7 +2270,7 @@
       "skills/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "64dc056677d86efdc5f46a7472321ca98dd8c7cc",
+      "AGENTS.md": "39b574ffeaec19424d348a73d7ec6d9d9a4509e5",
       "skills/AGENTS.md": "75dfce6fbc0db57a208532e2e6f1884ba7d477e3"
     },
     "source": "popular_stars",
@@ -2311,6 +2327,22 @@
           "No rules added or deleted: invariants, contribution rubric, footprint ladder, security policy, and code-health guidance are unchanged"
         ],
         "timestamp": "2026-12-09T13:54:15.894442+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "64dc056677d86efdc5f46a7472321ca98dd8c7cc",
+        "new_sha": "39b574ffeaec19424d348a73d7ec6d9d9a4509e5",
+        "vibe_shift": "No shift; the prompt is unchanged and continues to enforce the same narrow-waist, caching-sacred, edge-capability constraints.",
+        "summary": "The two versions are byte-for-byte identical across every section provided, from the hub framing and invariants through the contribution rubric, development environment, and project structure. No rules were added, removed, or reworded, so the author's prompt engineering taste and constraints did not evolve in this comparison. Any intended change is either absent or falls outside the truncated portion of the file.",
+        "key_changes": [
+          "Added rule: Tests: always `scripts/run_tests.sh`, never bare `pytest`; behaviour contracts (and",
+          "Added: Hypothesis for property/stateful contracts), never change-detectors or source-reading tests;",
+          "Added: OS-specific code runs on that OS via `@pytest.mark.platforms(...)`, never by faking",
+          "Added: `sys.platform`; never write to `~/.hermes/`.",
+          "Removed rule: Tests: always `scripts/run_tests.sh`, never bare `pytest`; behaviour contracts, never",
+          "Removed: change-detectors or source-reading tests; host-specific behaviour is tested on that host with"
+        ],
+        "timestamp": "2026-12-12T16:14:32.594280+00:00"
       }
     ]
   },
@@ -4992,7 +5024,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c76d48c0638e4a948fa153f637ae26dff3ec21d5"
+      "AGENTS.md": "aceb05814d96ad2dde7a9ecfb93b469cc885ca73"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -5017,6 +5049,22 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 132 added and 197 removed non-empty lines (net -88 lines, -1340 est. tokens).",
         "timestamp": "2026-12-06T09:38:55.221798+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "c76d48c0638e4a948fa153f637ae26dff3ec21d5",
+        "new_sha": "aceb05814d96ad2dde7a9ecfb93b469cc885ca73",
+        "vibe_shift": "Shifted towards a faster, cheaper agent inner loop — same invariants, but with an explicit opt-out from heavyweight builds when the change is JS-only.",
+        "summary": "The two versions are almost identical; the only substantive edit is a new escape hatch in Dev Setup that lets agents skip the Rust and Runner builds when the work is JavaScript-only. This is a small, targeted optimization of the agent feedback loop rather than a change in architectural philosophy. The rest of the document — purpose, doc routing, repo map, core engineering rules, and verification policy — is carried over verbatim.",
+        "key_changes": [
+          "Added: `node scripts/agent-preflight.mjs --deps-only` guidance for JavaScript-only work, explicitly skipping the Rust and Runner builds.",
+          "Added: framing that the lighter preflight is scoped to 'JavaScript-only work', keeping the full preflight as the default for other changes.",
+          "Unchanged: all five Core Engineering Rules (company scoping, contract sync, control-plane invariants, module boundaries, deployment policy out of Core).",
+          "Unchanged: the scoped `rules/*.mdc` header-grep workflow and the 'read the body only when…' escalation triggers.",
+          "Unchanged: `pnpm verify` as the default verification path, including `--base`, `--explain`, `--no-cache`, and Exit 2 semantics.",
+          "Minor regression: the final bullet's bold marker is unbalanced (`**Exit 2 … verification.*`), suggesting a truncated or malformed edit at the file tail."
+        ],
+        "timestamp": "2026-12-12T16:14:54.260977+00:00"
       }
     ]
   },
@@ -7174,8 +7222,10 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5215a70bf032e0503c4ea3e8d0ee28f8976c46ef",
-      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+      "AGENTS.md": "03f02036a072774662d5c73b43e5719415b0183d",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      "GEMINI.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      ".github/copilot-instructions.md": "be77ac83a1895cfa9e271961ba1e565c273c717c"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -7183,7 +7233,25 @@
     "discovered_at": "2026-11-21T09:01:01.589533+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/391",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5215a70bf032e0503c4ea3e8d0ee28f8976c46ef",
+        "new_sha": "03f02036a072774662d5c73b43e5719415b0183d",
+        "vibe_shift": "Shifted towards operational precision, aligning documented commands with the actual `prek` runner while leaving all engineering constraints untouched",
+        "summary": "The only substantive change is a tooling migration: the repository moved from invoking the `pre-commit` CLI to the `prek` runner, so every command example and the mypy validation instruction now call `prek run` instead of `pre-commit run`. The section heading and prose were also reworded from \"pre-commit\" to \"pre-commit hooks\" to distinguish the hook definitions from the runner that executes them. All architectural, testing, typing, UUID, and security guidance is unchanged, indicating the author is now maintaining operational accuracy rather than reshaping constraints.",
+        "key_changes": [
+          "Renamed section heading from \"Run Pre-commit Before Pushing\" to \"Run pre-commit hooks Before Pushing\"",
+          "Replaced `pre-commit run` with `prek run` in the staged-files workflow example",
+          "Replaced `pre-commit run --all-files` with `prek run --all-files` for repository-wide baseline audits",
+          "Updated the MyPy validation instruction from `pre-commit run mypy` to `prek run mypy`",
+          "Adjusted surrounding prose to say \"pre-commit hooks\" rather than \"pre-commit\" when referring to the checks being executed",
+          "No rules were deleted; frontend, testing, backend typing, UUID migration, and security threat-model sections are byte-identical"
+        ],
+        "timestamp": "2026-12-12T16:14:46.959207+00:00"
+      }
+    ]
   },
   "JosssphZhou/poki": {
     "stars": 1775,
@@ -8720,7 +8788,7 @@
       "skills/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "00b1858ec43734a1d726f13acb39d439d9904c1f",
+      "AGENTS.md": "7abe7981b9744b1e5130825a1db4cae9bd49e9f0",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
       "skills/AGENTS.md": "ac60f7a5aaad0762ff243d9aa86b12f9290eeedc"
     },
@@ -8741,6 +8809,21 @@
           "Added rule: Public product copy (README files, the docs home and features pages, `docs.json` description, `context7.json`, MCP `INSTRUCTIONS`) follows t"
         ],
         "timestamp": "2026-12-11T17:20:11.710584+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "00b1858ec43734a1d726f13acb39d439d9904c1f",
+        "new_sha": "7abe7981b9744b1e5130825a1db4cae9bd49e9f0",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 5 added and 1 removed non-empty lines (net +6 lines, +347 est. tokens).",
+        "key_changes": [
+          "Added: For fast feedback, run `python3 tools/ci_core_tests.py suggest --base origin/master` from the repo root (use the actual PR base, or `--paths",
+          "Added: For an existing full-stack behavior, [list and run one case](tools/README.md#run-one-regression-case). Read `regression_report diagnose` JSO",
+          "Added: Broader checks run on Linux to match CI (on Windows use Linux containers through `wslc` of WSL3).",
+          "Added rule: Apply the same dependency direction to dynamic imports and services reached through `ap`. Inject a narrow interface at startup when a lower ",
+          "Removed: Focused tests (run the narrowest useful one first, in Linux to match CI; on Windows use Linux containers through `wslc` of WSL3):"
+        ],
+        "timestamp": "2026-12-12T16:14:23.791892+00:00"
       }
     ]
   },
@@ -8786,14 +8869,29 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "1308e3e5a88092879bfa392b3b5b01f9386a336b"
+      "AGENTS.md": "255fe09bfd2a1b438aed5c21def41b59224fb25e"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
     "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
     "discovered_at": "2026-12-09T13:55:08.226791+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "1308e3e5a88092879bfa392b3b5b01f9386a336b",
+        "new_sha": "255fe09bfd2a1b438aed5c21def41b59224fb25e",
+        "vibe_shift": "Shifted toward more economical, targeted CI operations without loosening the existing review and verification discipline.",
+        "summary": "The guidance is nearly identical between versions, with the substantive addition being a new operational rule in the Review and completion section about re-running only failed CI jobs rather than the entire workflow. The previous version's trailing 'Module boundaries and configuration' section is absent in the new version, which ends mid-sentence in the pre-push hook paragraph, suggesting truncation rather than intentional deletion. Overall the author tightened CI cost-awareness while leaving the branching, review, and verification philosophy intact.",
+        "key_changes": [
+          "Added rule to re-run only failed CI jobs via `gh run rerun <run-id> --failed` or the Actions UI 'Re-run failed jobs' option",
+          "Added rationale that re-running the whole run repeats every job, roughly fifty in the Playwright workflow",
+          "The 'Module boundaries and configuration' section present at the end of the previous version is missing from the new version, which truncates mid-sentence in the pre-push hook paragraph"
+        ],
+        "timestamp": "2026-12-12T16:15:11.883238+00:00"
+      }
+    ]
   },
   "zed-industries/gpui": {
     "stars": 4252,
@@ -8803,7 +8901,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "416f8230e08f700dc0bcd1c4cf521173a02d83dc"
+      "AGENTS.md": "39db4b1da664f7918e39ce61953db9fb3b81647a"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -8826,6 +8924,19 @@
           "Removed rule: Never assert wall-clock durations in tests. Use the test scheduler's clock."
         ],
         "timestamp": "2026-12-11T17:20:38.549952+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "416f8230e08f700dc0bcd1c4cf521173a02d83dc",
+        "new_sha": "39db4b1da664f7918e39ce61953db9fb3b81647a",
+        "vibe_shift": "Shifted towards empirically validated tests, where a test must be proven to fail before it is trusted to pass",
+        "summary": "The two versions are nearly identical, with the only substantive change being a new rule in the Tests and benchmarks section requiring authors to verify that a new test actually exercises the intended branch by deliberately breaking the code and watching the test fail. This tightens the existing test-first guidance into a full mutation-style verification loop, reflecting a shift from merely writing tests to proving they have teeth. The differing trailing lines are truncation artifacts rather than intentional edits.",
+        "key_changes": [
+          "Added a rule that a passing new test does not prove it checks anything: break the covered code by hand (invert a condition, drop a call, return early), confirm the test fails, then revert",
+          "Clarified that if the test still passes after the deliberate break, it is not exercising the intended branch",
+          "No rules were deleted; the trailing line difference ('SCHED' vs 'The `gpui-test` and `gpui-bench`') appears to be a truncation artifact rather than a real change"
+        ],
+        "timestamp": "2026-12-12T16:14:11.825849+00:00"
       }
     ]
   },
@@ -8987,6 +9098,100 @@
     "archetype": "Engineering Craft",
     "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
     "discovered_at": "2026-12-11T17:21:53.089207+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "CopilotKit/OpenBot": {
+    "stars": 15386,
+    "language": "TypeScript",
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "f03bc6a57fdea9488b3abc77cb4d0db1783ae95d",
+      "CLAUDE.md": "f0213712c40538b5080c3056dffe38e8e8b1b3dd"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-12T16:15:20.233754+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "twobirdsfly/Hentai-Park": {
+    "stars": 9431,
+    "language": "TypeScript",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "bd6619ea64d0baf579da93a326a64d0d55822265"
+    },
+    "source": "trending",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "discovered_at": "2026-12-12T16:15:30.434120+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "xevrion/hatchzip": {
+    "stars": 3662,
+    "language": "Rust",
+    "description": "HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "be504e48efff4bc7f0cb7ab09e50bd53f983eefa",
+      "CLAUDE.md": "8b7cbf4f6455fc2f4954fe839927252d6a4e6264"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-12T16:15:36.563469+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "pydantic/pydantic-ai": {
+    "stars": 21662,
+    "language": "Python",
+    "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "99281368d4e6f6962279390b822aec08b72889cc",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-12T16:15:48.880819+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "FlorianBruniaux/claude-code-ultimate-guide": {
+    "stars": 7684,
+    "language": "Python",
+    "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "63d554f1d1427e69a86138ef7b273243cfc6ddf0",
+      "CLAUDE.md": "63d554f1d1427e69a86138ef7b273243cfc6ddf0",
+      ".github/copilot-instructions.md": "b7b2387f504d16adcde7b34623aa0126d46f6d4e"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Document the tool so rigorously that the docs themselves become the reference implementation.",
+    "discovered_at": "2026-12-12T16:15:54.748953+00:00",
     "pr_url": null,
     "status": "discovered"
   }

@@ -1,0 +1,25 @@
+{
+  "stars": 15386,
+  "language": "TypeScript",
+  "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+  "url": "https://github.com/CopilotKit/OpenBot",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "**Before you change the API or the database, read",
+    "[docs/api-and-migrations.md](docs/api-and-migrations.md). Not optional.** That means anything under",
+    "`api/`, an app's requests (web app, OpenBot Desktop, OpenBot Mobile, the Recorder), a database change,",
+    "or `release-policy.json`. OpenBot is live: anything a released app uses keeps working for 12 months,"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1891 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "f03bc6a57fdea9488b3abc77cb4d0db1783ae95d",
+    "CLAUDE.md": "f0213712c40538b5080c3056dffe38e8e8b1b3dd"
+  },
+  "discovered_at": "2026-12-12T16:15:20.233260+00:00",
+  "repo": "CopilotKit/OpenBot"
+}

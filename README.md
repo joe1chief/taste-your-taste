@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d569a3e2abe81268">
-    <img src="assets/almanac/masthead.svg?v=5eb8b6d7d45e1c24" alt="Taste Your Taste: 377 tracked projects, 26 curated, 351 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e284e650a4bf66fc">
+    <img src="assets/almanac/masthead.svg?v=d91f7da629888963" alt="Taste Your Taste: 382 tracked projects, 26 curated, 356 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -26,15 +26,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-11T17:21:53Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48835035129)
+Last completed scan: [`2026-12-12T16:15:54Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48996223382)
 
-`2026-12-11` UTC
+`2026-12-12` UTC
 
-- `elripalda/RecompLauncher` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/elripalda/recomplauncher)
-- `redis/ioredis` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/redis/ioredis)
-- `projectdiscovery/nuclei` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/projectdiscovery/nuclei)
-- `weave-os/router` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/weave-os/router)
-- `KKKKhazix/khazix-skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kkkkhazix/khazix-skills)
+- `FlorianBruniaux/claude-code-ultimate-guide` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/florianbruniaux/claude-code-ultimate-guide)
+- `pydantic/pydantic-ai` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/pydantic-ai)
+- `xevrion/hatchzip` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/xevrion/hatchzip)
+- `twobirdsfly/Hentai-Park` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twobirdsfly/hentai-park)
+- `CopilotKit/OpenBot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/copilotkit/openbot)
 <!-- TASTE:LATEST:END -->
 
 ## Key features
