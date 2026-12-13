@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e284e650a4bf66fc">
-    <img src="assets/almanac/masthead.svg?v=d91f7da629888963" alt="Taste Your Taste: 382 tracked projects, 26 curated, 356 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=14de9a08842f13f3">
+    <img src="assets/almanac/masthead.svg?v=eb3771306ba684f8" alt="Taste Your Taste: 387 tracked projects, 26 curated, 361 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -26,15 +26,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-12T16:15:54Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/48996223382)
+Last completed scan: [`2026-12-13T15:13:38Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/49126191490)
 
-`2026-12-12` UTC
+`2026-12-13` UTC
 
-- `FlorianBruniaux/claude-code-ultimate-guide` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/florianbruniaux/claude-code-ultimate-guide)
-- `pydantic/pydantic-ai` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/pydantic-ai)
-- `xevrion/hatchzip` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/xevrion/hatchzip)
-- `twobirdsfly/Hentai-Park` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twobirdsfly/hentai-park)
-- `CopilotKit/OpenBot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/copilotkit/openbot)
+- `goauthentik/authentik` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/goauthentik/authentik)
+- `daijro/camoucat` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/daijro/camoucat)
+- `mesa/mesa` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mesa/mesa)
+- `AlexsJones/llmfit` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alexsjones/llmfit)
+- `KeygraphHQ/shannon` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/keygraphhq/shannon)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

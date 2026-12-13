@@ -1,0 +1,25 @@
+{
+  "stars": 14433,
+  "language": "C",
+  "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
+  "url": "https://github.com/daijro/camoucat",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Instructions for any coding agent working in this repository or writing code",
+    "against Camoucat: Claude Code, Codex, Cursor, Copilot, Gemini or anything else.",
+    "`CLAUDE.md` and `GEMINI.md` only import this file, and `.aider.conf.yml` reads",
+    "it, so there is one set of rules. Edit them here."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~5173 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "1ff2f9e0e7efceba7f2886233df4a500d74644d9",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "GEMINI.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-13T15:13:32.182312+00:00",
+  "repo": "daijro/camoucat"
+}

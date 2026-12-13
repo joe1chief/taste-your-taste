@@ -1,0 +1,24 @@
+{
+  "stars": 40043,
+  "language": "Rust",
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "archetype": "Defensive Architect",
+  "vibe": "Keep the core pure, the boundaries explicit, and every user-facing failure handled.",
+  "highlights": [
+    "No unsafe code and no unwrap on user-facing paths; internal invariants may use descriptive expect only.",
+    "TUI rendering is stateless, with tui_events.rs as the sole mutation point for App state.",
+    "Fit analysis is VRAM-first with ordered fit levels and five explicit run modes, preventing ad hoc ranking changes.",
+    "The embedded model database is generated, not hand-edited, preserving schema and formula consistency.",
+    "All interfaces share the same core analysis flow while keeping CLI, TUI, Web, MCP, Desktop, and Python boundaries independent."
+  ],
+  "assessment": "This file is effective because it encodes architectural invariants, data flow, and interface boundaries rather than just style preferences. The safety and error-handling rules are concrete, and the stateless TUI plus single-mutation-point rule prevents a common class of state bugs. It also protects generated data and shared core logic from drift across many frontends.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "ce2a980314bddbaaafdcb37c938fde250d8aa00e"
+  },
+  "discovered_at": "2026-12-13T15:13:19.714138+00:00",
+  "repo": "AlexsJones/llmfit"
+}

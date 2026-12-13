@@ -297,7 +297,7 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "6b874800719656a5a08548583959665b7678f1e8"
+      "AGENTS.md": "5f1c717374334b3996bd448a4bd269e490aa2737"
     },
     "evolution_history": [
       {
@@ -403,6 +403,22 @@
           "Removed: Keep this file under 20,000 characters, the size OpenClaw loads whole. Put long rules in their guide; link it here. Cite a new rule’s motiva"
         ],
         "timestamp": "2026-12-12T16:15:03.941858+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "6b874800719656a5a08548583959665b7678f1e8",
+        "new_sha": "5f1c717374334b3996bd448a4bd269e490aa2737",
+        "vibe_shift": "Shifted from concrete code-smell examples toward stricter layer-ownership and anti-compensation principles.",
+        "summary": "The author kept the overall structure and most rules unchanged, but refined the opening guidance on fixing problems. The revision moves from a specific example about eliminating duplicate value reconstruction to a broader principle of fixing defects at the layer that owns them and avoiding cross-layer compensation.",
+        "key_changes": [
+          "Changed 'Reproduce a bug' to 'Reproduce the problem' and 'first wrong decision or write' to 'first wrong decision or operation'.",
+          "Added the rule to fix the first wrong decision or operation at the layer that owns it.",
+          "Added the rule not to compensate for a defect in one layer by adding complexity to another.",
+          "Removed the concrete example about two callers reconstructing a value the operation already returns and deleting both reconstructions.",
+          "Removed the statement that a reconciliation step would leave the cause intact.",
+          "Left the Working together, Authority and safety, Design, and Proof and delivery sections substantively unchanged."
+        ],
+        "timestamp": "2026-12-13T15:12:54.133479+00:00"
       }
     ]
   },
@@ -1727,7 +1743,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "6dc38f94b807d6e87abf22409263f58a61a4e165",
+      "AGENTS.md": "a449e0651b013facf61038500b2712f81460edd4",
       "CLAUDE.md": "894bdde5391a6e3369bb0d5403ff9a51f6675397"
     },
     "source": "trending",
@@ -1745,6 +1761,20 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-10T08:56:21.829274+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "6dc38f94b807d6e87abf22409263f58a61a4e165",
+        "new_sha": "a449e0651b013facf61038500b2712f81460edd4",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 2 added and 8 removed non-empty lines (net -6 lines, -133 est. tokens).",
+        "key_changes": [
+          "Added: Reviewers of an agent PR check, before approving, that the PR's `bin/ci`",
+          "Added: checklist item is ticked.",
+          "Removed rule: Agent pull requests need a sign-off. After a green `bin/ci` on a clean",
+          "Removed: tree, push and run `bin/ci --signoff`. That sets the `local-ci` status on the"
+        ],
+        "timestamp": "2026-12-13T15:13:06.568536+00:00"
       }
     ]
   },
@@ -4624,7 +4654,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "85468c3b798ab2d8d3f17a8f1fc8d8cef4250f0e"
+      "AGENTS.md": "7deb3e7058ba87292a4b941d17d52fa7184a5d48"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
@@ -4649,6 +4679,21 @@
           "Removed rule: TypeScript review routing: For TS/JS issues and PRs, read [`src/praisonai-ts/AGENTS.md`](src/praisonai-ts/AGENTS.md) (not just this file). C"
         ],
         "timestamp": "2026-12-11T17:20:25.100494+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "85468c3b798ab2d8d3f17a8f1fc8d8cef4250f0e",
+        "new_sha": "7deb3e7058ba87292a4b941d17d52fa7184a5d48",
+        "vibe_shift": "Shifted from an inline, self-contained review checklist toward a leaner prompt that delegates operational cadence and test-reporting detail to an external runbook, concentrating the agent file on routing and design judgment.",
+        "summary": "The rule file is largely stable, with the only substantive edit landing in the 'Reviewing a pull request' section. The author added an explicit pointer to a PR maintenance runbook for hourly queue reviews and merge verification, turning an ad-hoc review checklist into a documented, repeatable process. At the same time, the inline requirement to enumerate which tests ran, their results, and unavailable checks was dropped from the final bullet, suggesting that reporting detail has been delegated to the runbook rather than duplicated in the agent prompt.",
+        "key_changes": [
+          "Added a new first bullet under 'Reviewing a pull request': use the [PR maintenance runbook](.github/PR_MAINTENANCE.md) for hourly queue reviews and merge verification.",
+          "Removed the trailing clause from the findings bullet that required listing which tests ran, their results, and any unavailable checks, plus the note that a green shard establishes coverage only for that shard.",
+          "Left the Project Guidelines, the full Issue and PR routing table, and the TS/JS sync guidance unchanged, indicating the author considers package ownership and dependency direction already settled.",
+          "Retained the 'lightweight and powerful' anti-scope-creep directive verbatim, reinforcing it as the file's central design constraint.",
+          "Kept the review discipline of recording the reviewed PR head SHA and tracing public API changes into consuming packages and legacy paths."
+        ],
+        "timestamp": "2026-12-13T15:12:40.032338+00:00"
       }
     ]
   },
@@ -5406,7 +5451,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "79e8aeb5881d73b7f2341fe65de2038fd0a1612e"
+      "AGENTS.md": "b412e8c84e97fc088c4ec38f4d587465e34c2a75"
     },
     "source": "popular_stars",
     "archetype": "Hacker Velocity",
@@ -5414,7 +5459,25 @@
     "discovered_at": "2026-11-06T08:43:50.179978+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/265",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "79e8aeb5881d73b7f2341fe65de2038fd0a1612e",
+        "new_sha": "b412e8c84e97fc088c4ec38f4d587465e34c2a75",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 50 added and 500 removed non-empty lines (net -543 lines, -12688 est. tokens).",
+        "key_changes": [
+          "Added: AutoRAG (`@autorag/librarian`, TypeScript/Bun) is a local-first personal librarian agent built on Pi. Code is the source of truth; keep this",
+          "Added: These bind every agent and human working in this checkout. Force is CI, CODEOWNERS, and `main` rulesets; this file is the instruction.",
+          "Added rule: Sending corpus text to a remote provider without an explicit trusted-config opt-in (the local MinSync embedder remains the zero-config defau",
+          "Added section: `No Code Comments`",
+          "Removed: These bind every agent and human working in this checkout. Force is CI, CODEOWNERS, and the `main` rulesets; this file is the instruction. D",
+          "Removed rule: Sending corpus text to a remote provider without an explicit trusted-config opt-in (remote embedders and rerankers are supported; the local "
+        ],
+        "timestamp": "2026-12-13T15:13:01.229277+00:00"
+      }
+    ]
   },
   "zed-industries/zed": {
     "stars": 93894,
@@ -6636,7 +6699,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5effe6d23ff61918895821d902ce0b6616e9591b",
+      "AGENTS.md": "0b9c3aa13b21f1fe29f8c9340e39176c263709bd",
       "CLAUDE.md": "3959513407423e88db72a74fe398c9ff237e67e9",
       "GEMINI.md": "d86436b3b9826d21539ad4212b46f3be23fb4707",
       ".github/copilot-instructions.md": "c15e223256bd94cdbfa0ee39b80d2bc12c875059"
@@ -6664,6 +6727,22 @@
         "vibe_shift": "No shift detected; the prompt remains anchored on strict source-of-truth provenance and anti-fabrication constraints.",
         "summary": "The two versions are identical across the entire provided excerpt, from the Data Contract through the Source-of-Truth Boundary and into the Auto-memory scope section. No rules were added, removed, reworded, or reordered in the visible text. The author's prompt engineering taste and constraints appear unchanged in this snapshot.",
         "timestamp": "2026-12-07T10:43:04.887449+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5effe6d23ff61918895821d902ce0b6616e9591b",
+        "new_sha": "0b9c3aa13b21f1fe29f8c9340e39176c263709bd",
+        "vibe_shift": "No shift detected; the prompt holds its existing stance of strict provenance discipline and layered data separation.",
+        "summary": "The two versions are textually identical across every section provided: the Data Contract, the Source-of-Truth Boundary, the derived-tier provenance rules, the confirmation UX invariant, the intake exception, the authorship rule, and the truncated Auto-memory scope heading all match word for word. No rules were added, removed, reordered, or reworded in the visible portion of the file. The prompt's taste and constraints therefore appear unchanged in this diff.",
+        "key_changes": [
+          "Added: AGENTS.md loads into every session, so it stays under 40,000 characters (`tests/agents-md-size.test.mjs`). Codex loads all project instructi",
+          "Added: Before an evaluation, scan, application draft, tracker operation, or another career workflow that needs the user profile, and when the user'",
+          "Added rule: Act on `unpersonalized` even when `onboardingNeeded` is false. Entries are `{path, reason, impact}` for a personalization file that still ca",
+          "Added rule: If `onboardingNeeded` is true and `dataRootError` is absent, enter onboarding mode before an evaluation, scan, or application draft, or when",
+          "Removed: AGENTS.md loads into every session, so it stays under 40,000 characters (`tests/agents-md-size.test.mjs`). Reference one workflow needs goes",
+          "Removed: Before an evaluation, scan, application draft, tracker operation, or another career workflow that needs the user profile, check whether the "
+        ],
+        "timestamp": "2026-12-13T15:13:09.685128+00:00"
       }
     ]
   },
@@ -9192,6 +9271,94 @@
     "archetype": "Engineering Craft",
     "vibe": "Document the tool so rigorously that the docs themselves become the reference implementation.",
     "discovered_at": "2026-12-12T16:15:54.748953+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "KeygraphHQ/shannon": {
+    "stars": 53180,
+    "language": "TypeScript",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Build security tooling like a bunker: isolate every scan, bound every operation, and fail fast before ambiguity becomes a vulnerability.",
+    "discovered_at": "2026-12-13T15:13:15.059977+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "AlexsJones/llmfit": {
+    "stars": 40043,
+    "language": "Rust",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "ce2a980314bddbaaafdcb37c938fde250d8aa00e"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Keep the core pure, the boundaries explicit, and every user-facing failure handled.",
+    "discovered_at": "2026-12-13T15:13:19.714462+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "mesa/mesa": {
+    "stars": 4007,
+    "language": "Python",
+    "description": "Mesa is an open-source Python library for agent-based modeling, ideal for simulating complex systems and exploring emergent behaviors.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "2fe818db0794fa364a46711c6a09338093b32b09"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Problem first, tiny diffs, deterministic simulations, and no invented results.",
+    "discovered_at": "2026-12-13T15:13:23.994168+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "daijro/camoucat": {
+    "stars": 14433,
+    "language": "C",
+    "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "1ff2f9e0e7efceba7f2886233df4a500d74644d9",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      "GEMINI.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-13T15:13:32.182649+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "goauthentik/authentik": {
+    "stars": 26662,
+    "language": "Python",
+    "description": "The authentication glue you need.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "c8ef7d04563b9c91c716eb54ed33f4d22d0db8f7",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Keep the contract generated, the commands centralized, and every change inside its owning subtree.",
+    "discovered_at": "2026-12-13T15:13:38.555053+00:00",
     "pr_url": null,
     "status": "discovered"
   }

@@ -1,0 +1,24 @@
+{
+  "stars": 53180,
+  "language": "TypeScript",
+  "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "url": "https://github.com/KeygraphHQ/shannon",
+  "archetype": "Defensive Architect",
+  "vibe": "Build security tooling like a bunker: isolate every scan, bound every operation, and fail fast before ambiguity becomes a vulnerability.",
+  "highlights": [
+    "Dual CLI modes are auto-detected cleanly, with npx using Docker Hub and local mode using live-editable prompts and project-local state.",
+    "Workers are ephemeral per-scan containers with unique task queues, preselected workflow IDs, identity labels, and isolated volume mounts.",
+    "The CLI owns orchestration and read-only Temporal status, but explicitly contains no worker/pipeline business logic or prompts.",
+    "Stop behavior is bounded and defensive: cancellation first, a 10-second wait, termination only if necessary, then verified closure.",
+    "Terminal and platform edge cases are handled explicitly: off-TTY prompts fail fast, native Windows is refused at startup, and config files are persisted with 0o600 permissions."
+  ],
+  "assessment": "This file shows strong systems taste: it separates orchestration from business logic, makes lifecycle operations bounded and observable, and treats container isolation and credential handling as first-class architecture. The emphasis on mirrored types, stale-worker detection, and explicit failure modes suggests a team that values operational correctness over convenience. It is notably effective because the constraints are concrete and tied to real failure scenarios rather than vague style preferences.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5"
+  },
+  "discovered_at": "2026-12-13T15:13:15.059525+00:00",
+  "repo": "KeygraphHQ/shannon"
+}

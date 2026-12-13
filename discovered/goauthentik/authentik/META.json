@@ -1,0 +1,25 @@
+{
+  "stars": 26662,
+  "language": "Python",
+  "description": "The authentication glue you need.",
+  "url": "https://github.com/goauthentik/authentik",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Keep the contract generated, the commands centralized, and every change inside its owning subtree.",
+  "highlights": [
+    "Generated OpenAPI schema and clients are treated as immutable artifacts: change the Python API, then regenerate.",
+    "The root Makefile is the single command hub across Python, Go, Rust, TypeScript, and docs.",
+    "Subtree AGENTS.md files and CODEOWNERS enforce ownership boundaries and encourage splitting cross-team PRs.",
+    "Blueprints are preferred over ad-hoc data migrations for managed, idempotent system objects.",
+    "Strict naming and documentation-sync rules prevent small inconsistencies from drifting across a polyglot monorepo."
+  ],
+  "assessment": "This file shows strong systems taste: it makes contracts explicit, centralizes tooling, and routes work to the correct subtree before changes begin. The generated-client rule and Makefile hub are especially effective in a polyglot monorepo where drift and toolchain fragmentation are the default failure modes. Subtree guides plus CODEOWNERS-based PR splitting give the repository a scalable ownership model without overloading the root instructions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "c8ef7d04563b9c91c716eb54ed33f4d22d0db8f7",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-13T15:13:38.554672+00:00",
+  "repo": "goauthentik/authentik"
+}

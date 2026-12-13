@@ -1,0 +1,24 @@
+{
+  "stars": 4007,
+  "language": "Python",
+  "description": "Mesa is an open-source Python library for agent-based modeling, ideal for simulating complex systems and exploring emergent behaviors.",
+  "url": "https://github.com/mesa/mesa",
+  "archetype": "Engineering Craft",
+  "vibe": "Problem first, tiny diffs, deterministic simulations, and no invented results.",
+  "highlights": [
+    "Problem before code: features need prior maintainer agreement, and bugs must be reproduced before fixing.",
+    "One PR solves one agreed problem; no bundled refactors, drive-by cleanups, or unrelated formatting changes.",
+    "Determinism is non-negotiable: use the model RNG and never let results depend on set iteration order.",
+    "Optional dependencies stay optional via local imports, and stable APIs require deprecation cycles.",
+    "AI may help contributors understand and improve their own words, but must not ghostwrite PR rationale or fabricate benchmarks."
+  ],
+  "assessment": "This file treats AI as a disciplined collaborator rather than a code vending machine. Its strongest move is enforcing upstream agreement and reproducibility before implementation, which prevents plausible-but-unwanted patches. The determinism, optional-dependency, and deprecation rules protect Mesa's scientific credibility and API stability.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "2fe818db0794fa364a46711c6a09338093b32b09"
+  },
+  "discovered_at": "2026-12-13T15:13:23.993818+00:00",
+  "repo": "mesa/mesa"
+}

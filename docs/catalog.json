@@ -1,17 +1,318 @@
 {
   "schema_version": 2,
-  "source_sha256": "9da35bd9794ff6a338204efa3e6ffb82c74d30154d3c3bd13c44d35959f29cac",
+  "source_sha256": "d028a2e54a7d6fd7c58534a873eb82119f3e1c739eee28141695fd196d46159b",
   "last_scan": {
-    "completed_at": "2026-12-12T16:15:54Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/48996223382"
+    "completed_at": "2026-12-13T15:13:38Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/49126191490"
   },
-  "latest_update": "2026-12-12T16:15:54Z",
+  "latest_update": "2026-12-13T15:13:38Z",
   "counts": {
-    "total": 382,
+    "total": 387,
     "curated": 26,
-    "discovered": 356
+    "discovered": 361
   },
   "projects": [
+    {
+      "repo": "goauthentik/authentik",
+      "status": "discovered",
+      "stars": 26662,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Keep the contract generated, the commands centralized, and every change inside its owning subtree.",
+      "file": "AGENTS.md",
+      "highlight": "Generated OpenAPI schema and clients are treated as immutable artifacts: change the Python API, then regenerate.",
+      "highlights": [
+        "Generated OpenAPI schema and clients are treated as immutable artifacts: change the Python API, then regenerate.",
+        "The root Makefile is the single command hub across Python, Go, Rust, TypeScript, and docs.",
+        "Subtree AGENTS.md files and CODEOWNERS enforce ownership boundaries and encourage splitting cross-team PRs."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/goauthentik/authentik/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/goauthentik/authentik/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/goauthentik/authentik",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/goauthentik/authentik",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-13T15:13:38Z",
+      "updated_at": "2026-12-13T15:13:38Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "daijro/camoucat",
+      "status": "discovered",
+      "stars": 14433,
+      "language": "C",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Instructions for any coding agent working in this repository or writing code",
+      "highlights": [
+        "Instructions for any coding agent working in this repository or writing code",
+        "against Camoucat: Claude Code, Codex, Cursor, Copilot, Gemini or anything else.",
+        "`CLAUDE.md` and `GEMINI.md` only import this file, and `.aider.conf.yml` reads"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/daijro/camoucat/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/daijro/camoucat/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/daijro/camoucat",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/daijro/camoucat",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-13T15:13:32Z",
+      "updated_at": "2026-12-13T15:13:32Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "mesa/mesa",
+      "status": "discovered",
+      "stars": 4007,
+      "language": "Python",
+      "archetype": "Engineering Craft",
+      "vibe": "Problem first, tiny diffs, deterministic simulations, and no invented results.",
+      "file": "AGENTS.md",
+      "highlight": "Problem before code: features need prior maintainer agreement, and bugs must be reproduced before fixing.",
+      "highlights": [
+        "Problem before code: features need prior maintainer agreement, and bugs must be reproduced before fixing.",
+        "One PR solves one agreed problem; no bundled refactors, drive-by cleanups, or unrelated formatting changes.",
+        "Determinism is non-negotiable: use the model RNG and never let results depend on set iteration order."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/mesa/mesa/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mesa/mesa/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/mesa/mesa",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mesa/mesa",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-13T15:13:23Z",
+      "updated_at": "2026-12-13T15:13:23Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "status": "discovered",
+      "stars": 40043,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Keep the core pure, the boundaries explicit, and every user-facing failure handled.",
+      "file": "AGENTS.md",
+      "highlight": "No unsafe code and no unwrap on user-facing paths; internal invariants may use descriptive expect only.",
+      "highlights": [
+        "No unsafe code and no unwrap on user-facing paths; internal invariants may use descriptive expect only.",
+        "TUI rendering is stateless, with tui_events.rs as the sole mutation point for App state.",
+        "Fit analysis is VRAM-first with ordered fit levels and five explicit run modes, preventing ad hoc ranking changes."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/alexsjones/llmfit/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/alexsjones/llmfit/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/AlexsJones/llmfit",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alexsjones/llmfit",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-13T15:13:19Z",
+      "updated_at": "2026-12-13T15:13:19Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "status": "discovered",
+      "stars": 53180,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Build security tooling like a bunker: isolate every scan, bound every operation, and fail fast before ambiguity becomes a vulnerability.",
+      "file": "CLAUDE.md",
+      "highlight": "Dual CLI modes are auto-detected cleanly, with npx using Docker Hub and local mode using live-editable prompts and project-local state.",
+      "highlights": [
+        "Dual CLI modes are auto-detected cleanly, with npx using Docker Hub and local mode using live-editable prompts and project-local state.",
+        "Workers are ephemeral per-scan containers with unique task queues, preselected workflow IDs, identity labels, and isolated volume mounts.",
+        "The CLI owns orchestration and read-only Temporal status, but explicitly contains no worker/pipeline business logic or prompts."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/keygraphhq/shannon/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/keygraphhq/shannon/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/keygraphhq/shannon",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-13T15:13:15Z",
+      "updated_at": "2026-12-13T15:13:15Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "career-ops-hq/career-ops",
+      "status": "discovered",
+      "stars": 82870,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "career-ops: open-source AI job search agent",
+      "highlights": [
+        "career-ops: open-source AI job search agent",
+        "Built and used by [santifer](https://santifer.io) for his own job search: 740 listings evaluated, 68 applied, 12 interviews, 1 offer, a Head of Applied AI role. The archetypes, scoring, and negotiation scripts reflect that search; his portfolio is also open source: [cv-santiago](https://github.com/santifer/cv-santiago).",
+        "It works out of the box, but it's designed to be made yours.** You (AI Agent) can edit the user's files: they say \"change the archetypes to data engineering roles\" and you do it. That's the whole point."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/career-ops-hq/career-ops/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/career-ops-hq/career-ops/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/career-ops-hq/career-ops",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
+      "discovered_at": "2026-11-16T08:45:58Z",
+      "updated_at": "2026-12-13T15:13:09Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "trycua/cua",
+      "status": "discovered",
+      "stars": 28915,
+      "language": "Rust",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Treats GitHub as the source of truth and agents as disciplined workers, not planners.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Coding agents act as workers within the contribution contract, not as a planning authority; GitHub holds the durable record.",
+      "highlights": [
+        "Coding agents act as workers within the contribution contract, not as a planning authority; GitHub holds the durable record.",
+        "Each contract gets exactly one owner test at the strongest observable boundary; weaker duplicates are deleted.",
+        "Plain `cargo test` must be hermetic \u2014 no real input, clipboard, window, or per-user host state."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/trycua/cua/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/trycua/cua/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/trycua/cua",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/trycua/cua",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/52",
+      "discovered_at": "2026-10-08T08:09:36Z",
+      "updated_at": "2026-12-13T15:13:06Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "Marker-Inc-Korea/AutoRAG",
+      "status": "discovered",
+      "stars": 5348,
+      "language": "TypeScript",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md",
+      "highlight": "AutoRAG \u2014 Pi-Powered Personal Librarian Agent",
+      "highlights": [
+        "AutoRAG \u2014 Pi-Powered Personal Librarian Agent",
+        "Guardrails",
+        "These bind every agent and human working in this checkout. Force is CI, CODEOWNERS, and the `main` rulesets; this file is the instruction. Do not flatten the rest of this map into these four boxes."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/marker-inc-korea/autorag/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/marker-inc-korea/autorag/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/marker-inc-korea/autorag",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/265",
+      "discovered_at": "2026-11-06T08:43:50Z",
+      "updated_at": "2026-12-13T15:13:01Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "status": "curated",
+      "stars": 390800,
+      "language": "Rust / C",
+      "archetype": "Defensive Architect",
+      "vibe": "Archived agent instructions.",
+      "file": "AGENTS.md",
+      "highlight": "Explore the archived source instructions.",
+      "highlights": [],
+      "evolution_count": 13,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "curated/openclaw/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openclaw/openclaw",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2026-12-13T15:12:54Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "status": "discovered",
+      "stars": 9309,
+      "language": "Python",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Agent Instructions",
+      "highlights": [
+        "Agent Instructions",
+        "You are working on the PraisonAI project.",
+        "Project Guidelines"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/mervinpraison/praisonai/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mervinpraison/praisonai/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/MervinPraison/PraisonAI",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mervinpraison/praisonai",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/219",
+      "discovered_at": "2026-10-31T07:42:58Z",
+      "updated_at": "2026-12-13T15:12:40Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "FlorianBruniaux/claude-code-ultimate-guide",
       "status": "discovered",
@@ -210,32 +511,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-09T13:55:08Z",
       "updated_at": "2026-12-12T16:15:11Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "openclaw/openclaw",
-      "status": "curated",
-      "stars": 390800,
-      "language": "Rust / C",
-      "archetype": "Defensive Architect",
-      "vibe": "Archived agent instructions.",
-      "file": "AGENTS.md",
-      "highlight": "Explore the archived source instructions.",
-      "highlights": [],
-      "evolution_count": 12,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "curated/openclaw/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openclaw/openclaw",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-12-12T16:15:03Z",
       "latest_change": "Rules updated"
     },
     {
@@ -751,36 +1026,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/90",
       "discovered_at": "2026-10-14T06:54:37Z",
       "updated_at": "2026-12-11T17:20:41Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "MervinPraison/PraisonAI",
-      "status": "discovered",
-      "stars": 9309,
-      "language": "Python",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md",
-      "highlight": "Agent Instructions",
-      "highlights": [
-        "Agent Instructions",
-        "You are working on the PraisonAI project.",
-        "Project Guidelines"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/mervinpraison/praisonai/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mervinpraison/praisonai/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/MervinPraison/PraisonAI",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mervinpraison/praisonai",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/219",
-      "discovered_at": "2026-10-31T07:42:58Z",
-      "updated_at": "2026-12-11T17:20:25Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1672,41 +1917,6 @@
       "discovered_at": "2026-12-07T10:43:19Z",
       "updated_at": "2026-12-07T10:43:19Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "career-ops-hq/career-ops",
-      "status": "discovered",
-      "stars": 82870,
-      "language": "JavaScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "career-ops: open-source AI job search agent",
-      "highlights": [
-        "career-ops: open-source AI job search agent",
-        "Built and used by [santifer](https://santifer.io) for his own job search: 740 listings evaluated, 68 applied, 12 interviews, 1 offer, a Head of Applied AI role. The archetypes, scoring, and negotiation scripts reflect that search; his portfolio is also open source: [cv-santiago](https://github.com/santifer/cv-santiago).",
-        "It works out of the box, but it's designed to be made yours.** You (AI Agent) can edit the user's files: they say \"change the archetypes to data engineering roles\" and you do it. That's the whole point."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/career-ops-hq/career-ops/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/career-ops-hq/career-ops/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/career-ops-hq/career-ops",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
-      "discovered_at": "2026-11-16T08:45:58Z",
-      "updated_at": "2026-12-07T10:43:04Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "appwrite/appwrite",
@@ -6462,36 +6672,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "trycua/cua",
-      "status": "discovered",
-      "stars": 28915,
-      "language": "Rust",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Treats GitHub as the source of truth and agents as disciplined workers, not planners.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Coding agents act as workers within the contribution contract, not as a planning authority; GitHub holds the durable record.",
-      "highlights": [
-        "Coding agents act as workers within the contribution contract, not as a planning authority; GitHub holds the durable record.",
-        "Each contract gets exactly one owner test at the strongest observable boundary; weaker duplicates are deleted.",
-        "Plain `cargo test` must be hermetic \u2014 no real input, clipboard, window, or per-user host state."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/trycua/cua/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/trycua/cua/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/trycua/cua",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/trycua/cua",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/52",
-      "discovered_at": "2026-10-08T08:09:36Z",
-      "updated_at": "2026-11-10T08:56:21Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "ray-project/ray",
       "status": "discovered",
       "stars": 44241,
@@ -6890,36 +7070,6 @@
       "discovered_at": "2026-10-15T06:42:24Z",
       "updated_at": "2026-11-07T07:58:19Z",
       "latest_change": "Rules updated"
-    },
-    {
-      "repo": "Marker-Inc-Korea/AutoRAG",
-      "status": "discovered",
-      "stars": 5348,
-      "language": "TypeScript",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md",
-      "highlight": "AutoRAG \u2014 Pi-Powered Personal Librarian Agent",
-      "highlights": [
-        "AutoRAG \u2014 Pi-Powered Personal Librarian Agent",
-        "Guardrails",
-        "These bind every agent and human working in this checkout. Force is CI, CODEOWNERS, and the `main` rulesets; this file is the instruction. Do not flatten the rest of this map into these four boxes."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/marker-inc-korea/autorag/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/marker-inc-korea/autorag/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/marker-inc-korea/autorag",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/265",
-      "discovered_at": "2026-11-06T08:43:50Z",
-      "updated_at": "2026-11-06T08:43:50Z",
-      "latest_change": "New discovery"
     },
     {
       "repo": "supabase/cli",
