@@ -1,0 +1,24 @@
+{
+  "stars": 42530,
+  "language": "C++",
+  "description": "qBittorrent BitTorrent client",
+  "url": "https://github.com/qbittorrent/qBittorrent",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship nothing you cannot defend: correctness first, human accountability always.",
+  "highlights": [
+    "Correctness outranks performance and style in code review",
+    "AI must not submit issues, pull requests, or community engagement on the user's behalf",
+    "Respect repository exclusions and leave Qt .ts translation files untouched",
+    "Every review issue must explain impact and provide concrete, actionable fixes",
+    "Consult project documentation before working within subfolders"
+  ],
+  "assessment": "This file is notable for setting boundaries around AI participation rather than merely prescribing code style. It prioritizes correctness, memory safety, security, and API misuse, which fits a mature C++/Qt BitTorrent client where subtle defects are costly. The human-accountability rule prevents AI-generated community noise while still allowing assisted review.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "fbae693fd82f26c08485cc19b65e6b44bd40a3c1"
+  },
+  "discovered_at": "2026-12-14T16:35:31.202352+00:00",
+  "repo": "qbittorrent/qBittorrent"
+}

@@ -1,0 +1,24 @@
+{
+  "stars": 78008,
+  "language": "Jupyter Notebook",
+  "description": "Examples and guides for using the OpenAI API",
+  "url": "https://github.com/openai/openai-cookbook",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Keep the cookbook runnable, discoverable, and reproducible—no orphan notebooks, no hard-coded keys, no stale metadata.",
+  "highlights": [
+    "Content must be registered in `registry.yaml` and attributed through `authors.yaml` so it actually publishes correctly.",
+    "Notebooks are treated as executable artifacts: run top-to-bottom, clear execution counts, and validate structure before pushing.",
+    "Secrets belong in environment variables like `OPENAI_API_KEY`, never hard-coded in notebooks or scripts.",
+    "Editorial review is part of the merge gate via the `docs-editor` skill on changed articles, Markdown/MDX, and notebook Markdown cells.",
+    "Recent learnings capture concrete operational traps like `uv run` inheriting the wrong virtualenv and `shared` import collisions under pytest."
+  ],
+  "assessment": "This file shows strong pragmatic systems taste: it treats examples as published products with metadata, reproducibility, and editorial quality gates rather than loose snippets. The constraints are specific and operational, especially around notebook execution, secret handling, registry sync, and review priorities. The recent learnings section is notably effective because it converts past failures into reusable repository-specific guidance.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "958ac371367a5109344899d647cf2e5fd968bd7d"
+  },
+  "discovered_at": "2026-12-14T16:35:36.299701+00:00",
+  "repo": "openai/openai-cookbook"
+}

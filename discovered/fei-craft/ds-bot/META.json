@@ -1,0 +1,24 @@
+{
+  "stars": 10456,
+  "language": "JavaScript",
+  "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
+  "url": "https://github.com/Fei-Craft/DS-Bot",
+  "archetype": "Defensive Architect",
+  "vibe": "Build on the harness, never fork it — and if you need a second card component, you've already lost.",
+  "highlights": [
+    "Upstream is sacred: build on DSH through documented plugin APIs only, never patch it or reach into its install; if something is missing, stop and say so rather than working around it.",
+    "One card to rule them all: every request, approval, form and settled state renders through ViewCard — no second card component, no hand-drawn frames, no native selects, sliders, switches or hand-rolled modals.",
+    "Architectural rules are executable: ui-architecture-guard, composer-slot-guard, style-debt tests and a PR merge guard block allowlist expansion or debt-ceiling raises without explicit maintainer ui-slot-approved sign-off.",
+    "Generated artifacts are declared as such: client.js is built from src/client, committed alongside, and never hand-edited — with a --check that fails CI on staleness.",
+    "Data boundaries are explicit: the app's import only reads ~/.dsh and never writes there, tests live in .dsh-test-<name>/, and no test may ever point at a user's real DSH."
+  ],
+  "assessment": "This is a rare instruction file that converts taste into enforcement: instead of pleading for consistency, it names the canonical carriers and backs each rule with a guard test and a merge gate, so drift is caught mechanically rather than in review. The upstream-integrity rule ('never patch DSH; stop and say so') is the strongest signal — it deliberately trades agent velocity for long-term maintainability and refuses the silent-fork failure mode that kills plugin ecosystems. The agent-provenance and credit conventions are unusually precise too, keeping humans as authors while still making AI contributions auditable.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "4ac6486acd344d5f3abfd9bc24dbe7666c7ebdff"
+  },
+  "discovered_at": "2026-12-14T16:35:41.759338+00:00",
+  "repo": "Fei-Craft/DS-Bot"
+}

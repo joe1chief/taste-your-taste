@@ -1,0 +1,24 @@
+{
+  "stars": 1086,
+  "language": "JavaScript",
+  "description": "稳部落. 专业备份导出微博记录, 稳!",
+  "url": "https://github.com/YaoZeyuan/stablog",
+  "archetype": "Defensive Architect",
+  "vibe": "Document first, confirm twice, code only when the plan is unambiguous.",
+  "highlights": [
+    "Documentation-first communication is the default interface between human and agent.",
+    "Uncertainty is a hard stop: ambiguous tasks must be clarified before execution begins.",
+    "Task communication artifacts belong under the plan directory in a suitable subfolder when no task document exists.",
+    "Asynchronous Q&A is encoded with @todo(worker) and @todo(codex) tags inside documents.",
+    "The workflow prioritizes durable written context over ad hoc chat instructions."
+  ],
+  "assessment": "This taste is effective because it front-loads ambiguity resolution and creates durable, reviewable context before implementation. The plan-directory and todo-tag protocol turns agent collaboration into traceable artifacts rather than ephemeral chat. It is notably conservative, favoring correctness and alignment over raw velocity.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "decc36d1c5cc82d92bac9e35dc9e81d5ccb673a9"
+  },
+  "discovered_at": "2026-12-14T16:35:46.928342+00:00",
+  "repo": "YaoZeyuan/stablog"
+}

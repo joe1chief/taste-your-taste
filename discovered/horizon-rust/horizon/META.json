@@ -1,0 +1,25 @@
+{
+  "stars": 12546,
+  "language": "Rust",
+  "description": "Minecraft 26.3 rewritten in Rust.",
+  "url": "https://github.com/horizon-rust/horizon",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
+    "Crates, file map, `Game` layout, and server-thread details: [docs/architecture.md](docs/architecture.md).",
+    "Never commit Mojang files (game jars, assets, decompiled source, `.local/`). Checked by `tools/check_public_tree.py` (`git config core.hooksPath .githooks`).",
+    "Isolate all game/launcher runs. Never write to `~/.local/share/{applications,horizon,horizon-launcher}` or `~/.local/bin`. Put fresh `mktemp -d` dirs in `HORIZON_HOME`, `HORIZON_LA"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2429 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "7ac608986cf10eeb72fc28f54315de1bc7e01e00",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-14T16:35:16.772795+00:00",
+  "repo": "horizon-rust/horizon"
+}

@@ -525,8 +525,8 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c68e7c78b66688df1ab8c33b024f70c3b35d63eb",
-      "CLAUDE.md": "834c8cc8dc41b223133526ddae39c446186a004f"
+      "AGENTS.md": "fe741cdd2a3c37083e4a49d96ea24f9479c9bbc5",
+      "CLAUDE.md": "72ed36e6f0e17892da1a28ceded1df629ebed93d"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -567,6 +567,24 @@
         "vibe_shift": "Shifted towards encoding CI-environment edge cases as explicit, reproducible local procedures rather than leaving them to be discovered at failure time.",
         "summary": "The author added a single, tightly scoped paragraph to the Build & Test section documenting that CI runs package tests with the system clock set ten years ahead, and prescribing the fix (pin the clock to the fixture with `vi.setSystemTime`) plus an exact reproduction command. Everything else — skills guidance, triage policy, build ordering, lint/format tooling, composition validation — is carried over verbatim, so this is an incremental hardening pass rather than a restructure. The change encodes a non-obvious, previously tribal failure mode directly into the rule file so agents can diagnose it without rediscovering it.",
         "timestamp": "2026-12-04T02:40:31.417429+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "c68e7c78b66688df1ab8c33b024f70c3b35d63eb",
+        "new_sha": "fe741cdd2a3c37083e4a49d96ea24f9479c9bbc5",
+        "vibe_shift": "Shifted from an exhaustive in-file manual to a deliberately minimal single-source-of-truth pointer that treats duplication as a correctness risk.",
+        "summary": "The file collapsed from a long, self-contained operational manual into a three-line pointer to CLAUDE.md. The author traded inline completeness for a single source of truth, explicitly naming duplication drift as the reason. All concrete guidance (skills, build/test, linting, validation, structure) was removed from this file rather than rewritten.",
+        "key_changes": [
+          "Deleted the entire skills section, including the core-set default, install commands, and per-skill descriptions",
+          "Deleted the issue and PR triage section and its TRIAGE.md reference",
+          "Deleted build and test instructions: bun commands, package exports resolution, generated runtime note, per-file test invocation, producer runner exception, test-reachability check, and clock-ahead CI behavior",
+          "Deleted linting and formatting rules (oxlint/oxfmt, lefthook pre-commit)",
+          "Deleted composition validation steps (hyperframes lint and check)",
+          "Deleted the project structure package listing",
+          "Added an explicit pointer instructing every agent to read CLAUDE.md regardless of tool",
+          "Added a stated rationale that a pointer beats a copy because duplicated rule files drift with no signal of which is stale"
+        ],
+        "timestamp": "2026-12-14T16:34:37.744309+00:00"
       }
     ]
   },
@@ -1714,7 +1732,7 @@
     ],
     "file_shas": {
       "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
-      "CLAUDE.md": "0635076c2f6e7d0a8a2a5e2115296a80dd247f55"
+      "CLAUDE.md": "14e6b4861842e61d7c961053e052525522cddea7"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -1731,6 +1749,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated CLAUDE.md instructions.",
         "timestamp": "2026-11-03T08:48:50.838880+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "0635076c2f6e7d0a8a2a5e2115296a80dd247f55",
+        "new_sha": "14e6b4861842e61d7c961053e052525522cddea7",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `CLAUDE.md` with 6 added and 14 removed non-empty lines (net -8 lines, -125 est. tokens).",
+        "key_changes": [
+          "Added rule: A PR merges when an independent [review subagent](skills/cmux-review/SKILL.md) passes its",
+          "Added: head and it causes no red of its own; base reds, flakes and pending checks don't hold it, and",
+          "Added: no person approves it. Merge with `gh-merge-green`; [merge freezes](docs/ci/merge-freeze.md)",
+          "Added: still hold. A stuck, irrelevant or known red check is not a reason to stop: waive it with",
+          "Removed rule: A first implementation pass ends with passed scoped verification and an open PR;",
+          "Removed: do not watch CI or run speculative reviews by default."
+        ],
+        "timestamp": "2026-12-14T16:34:57.869535+00:00"
       }
     ]
   },
@@ -1895,7 +1929,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "be9c0676fe189f70f9ea5143f45828e6da1ab97a"
+      "AGENTS.md": "1e7a96b72c1d4c6260ef4b4c9cd25968ea7743af"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -1992,6 +2026,20 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 4 added and 10 removed non-empty lines (net -8 lines, -318 est. tokens).",
         "timestamp": "2026-12-06T09:38:49.388784+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "be9c0676fe189f70f9ea5143f45828e6da1ab97a",
+        "new_sha": "1e7a96b72c1d4c6260ef4b4c9cd25968ea7743af",
+        "vibe_shift": "Shifted towards stricter tooling boundaries by enumerating forbidden command spellings and mandating the project's typecheck wrapper.",
+        "summary": "The only substantive change is a new hard prohibition in the Checks section against invoking raw `tsc` in any form, with an explicit list of forbidden spellings and the sanctioned alternatives. This closes a loophole where an agent could bypass the project's parallel typecheck wrapper and hit inconsistent or slow results. Everything else in the file is unchanged.",
+        "key_changes": [
+          "Added rule: never run raw `tsc` (`tsc`, `npx tsc`, `node_modules/.bin/tsc`, `pnpm exec tsc`)",
+          "Added directive to use `pnpm tc:node|tc:web|tc:cli` instead, noting it runs `tsrs` locally and falls back to `bun`",
+          "Added escape hatch: invoke `config/scripts/typecheck/project-execution/run-typecheck-projects-in-parallel.mjs --project=...` when avoiding `pnpm`",
+          "No rules were deleted or reworded"
+        ],
+        "timestamp": "2026-12-14T16:35:04.812465+00:00"
       }
     ]
   },
@@ -9359,6 +9407,93 @@
     "archetype": "Pragmatic Systems",
     "vibe": "Keep the contract generated, the commands centralized, and every change inside its owning subtree.",
     "discovered_at": "2026-12-13T15:13:38.555053+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "horizon-rust/horizon": {
+    "stars": 12546,
+    "language": "Rust",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "7ac608986cf10eeb72fc28f54315de1bc7e01e00",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-14T16:35:16.773279+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "qbittorrent/qBittorrent": {
+    "stars": 42530,
+    "language": "C++",
+    "description": "qBittorrent BitTorrent client",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "fbae693fd82f26c08485cc19b65e6b44bd40a3c1"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Ship nothing you cannot defend: correctness first, human accountability always.",
+    "discovered_at": "2026-12-14T16:35:31.202715+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "openai/openai-cookbook": {
+    "stars": 78008,
+    "language": "Jupyter Notebook",
+    "description": "Examples and guides for using the OpenAI API",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "958ac371367a5109344899d647cf2e5fd968bd7d"
+    },
+    "source": "trending",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Keep the cookbook runnable, discoverable, and reproducible—no orphan notebooks, no hard-coded keys, no stale metadata.",
+    "discovered_at": "2026-12-14T16:35:36.300010+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "Fei-Craft/DS-Bot": {
+    "stars": 10456,
+    "language": "JavaScript",
+    "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "4ac6486acd344d5f3abfd9bc24dbe7666c7ebdff"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Build on the harness, never fork it — and if you need a second card component, you've already lost.",
+    "discovered_at": "2026-12-14T16:35:41.759648+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "YaoZeyuan/stablog": {
+    "stars": 1086,
+    "language": "JavaScript",
+    "description": "稳部落. 专业备份导出微博记录, 稳!",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "decc36d1c5cc82d92bac9e35dc9e81d5ccb673a9"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Document first, confirm twice, code only when the plan is unambiguous.",
+    "discovered_at": "2026-12-14T16:35:46.928642+00:00",
     "pr_url": null,
     "status": "discovered"
   }

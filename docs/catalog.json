@@ -1,17 +1,272 @@
 {
   "schema_version": 2,
-  "source_sha256": "d028a2e54a7d6fd7c58534a873eb82119f3e1c739eee28141695fd196d46159b",
+  "source_sha256": "358d20287dc6a231830b89f67a65f611b2985af4ad44ffd07f4528f00c714f9f",
   "last_scan": {
-    "completed_at": "2026-12-13T15:13:38Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/49126191490"
+    "completed_at": "2026-12-14T16:35:46Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/49336467087"
   },
-  "latest_update": "2026-12-13T15:13:38Z",
+  "latest_update": "2026-12-14T16:35:46Z",
   "counts": {
-    "total": 387,
+    "total": 392,
     "curated": 26,
-    "discovered": 361
+    "discovered": 366
   },
   "projects": [
+    {
+      "repo": "YaoZeyuan/stablog",
+      "status": "discovered",
+      "stars": 1086,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Document first, confirm twice, code only when the plan is unambiguous.",
+      "file": "AGENTS.md",
+      "highlight": "Documentation-first communication is the default interface between human and agent.",
+      "highlights": [
+        "Documentation-first communication is the default interface between human and agent.",
+        "Uncertainty is a hard stop: ambiguous tasks must be clarified before execution begins.",
+        "Task communication artifacts belong under the plan directory in a suitable subfolder when no task document exists."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/yaozeyuan/stablog/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yaozeyuan/stablog/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/YaoZeyuan/stablog",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yaozeyuan/stablog",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-14T16:35:46Z",
+      "updated_at": "2026-12-14T16:35:46Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "status": "discovered",
+      "stars": 10456,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Build on the harness, never fork it \u2014 and if you need a second card component, you've already lost.",
+      "file": "AGENTS.md",
+      "highlight": "Upstream is sacred: build on DSH through documented plugin APIs only, never patch it or reach into its install; if something is missing, stop and say so rather than working around it.",
+      "highlights": [
+        "Upstream is sacred: build on DSH through documented plugin APIs only, never patch it or reach into its install; if something is missing, stop and say so rather than working around it.",
+        "One card to rule them all: every request, approval, form and settled state renders through ViewCard \u2014 no second card component, no hand-drawn frames, no native selects, sliders, switches or hand-rolled modals.",
+        "Architectural rules are executable: ui-architecture-guard, composer-slot-guard, style-debt tests and a PR merge guard block allowlist expansion or debt-ceiling raises without explicit maintainer ui-slot-approved sign-off."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/fei-craft/ds-bot/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/fei-craft/ds-bot/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Fei-Craft/DS-Bot",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fei-craft/ds-bot",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-14T16:35:41Z",
+      "updated_at": "2026-12-14T16:35:41Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "openai/openai-cookbook",
+      "status": "discovered",
+      "stars": 78008,
+      "language": "Jupyter Notebook",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Keep the cookbook runnable, discoverable, and reproducible\u2014no orphan notebooks, no hard-coded keys, no stale metadata.",
+      "file": "AGENTS.md",
+      "highlight": "Content must be registered in `registry.yaml` and attributed through `authors.yaml` so it actually publishes correctly.",
+      "highlights": [
+        "Content must be registered in `registry.yaml` and attributed through `authors.yaml` so it actually publishes correctly.",
+        "Notebooks are treated as executable artifacts: run top-to-bottom, clear execution counts, and validate structure before pushing.",
+        "Secrets belong in environment variables like `OPENAI_API_KEY`, never hard-coded in notebooks or scripts."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/openai/openai-cookbook/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openai/openai-cookbook/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openai/openai-cookbook",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openai/openai-cookbook",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-14T16:35:36Z",
+      "updated_at": "2026-12-14T16:35:36Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "qbittorrent/qBittorrent",
+      "status": "discovered",
+      "stars": 42530,
+      "language": "C++",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship nothing you cannot defend: correctness first, human accountability always.",
+      "file": "AGENTS.md",
+      "highlight": "Correctness outranks performance and style in code review",
+      "highlights": [
+        "Correctness outranks performance and style in code review",
+        "AI must not submit issues, pull requests, or community engagement on the user's behalf",
+        "Respect repository exclusions and leave Qt .ts translation files untouched"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/qbittorrent/qbittorrent/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/qbittorrent/qbittorrent/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/qbittorrent/qBittorrent",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/qbittorrent/qbittorrent",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-14T16:35:31Z",
+      "updated_at": "2026-12-14T16:35:31Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "status": "discovered",
+      "stars": 12546,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
+      "highlights": [
+        "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
+        "Crates, file map, `Game` layout, and server-thread details: [docs/architecture.md](docs/architecture.md).",
+        "Never commit Mojang files (game jars, assets, decompiled source, `.local/`). Checked by `tools/check_public_tree.py` (`git config core.hooksPath .githooks`)."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/horizon-rust/horizon/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/horizon-rust/horizon/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/horizon-rust/horizon/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/horizon-rust/horizon/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/horizon-rust/horizon",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/horizon-rust/horizon",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-14T16:35:16Z",
+      "updated_at": "2026-12-14T16:35:16Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "stablyai/orca",
+      "status": "discovered",
+      "stars": 88175,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+      "highlights": [
+        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
+        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
+      ],
+      "evolution_count": 12,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/stablyai/orca/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/stablyai/orca",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
+      "discovered_at": "2026-10-09T08:09:37Z",
+      "updated_at": "2026-12-14T16:35:04Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "manaflow-ai/cmux",
+      "status": "discovered",
+      "stars": 27963,
+      "language": "Swift",
+      "archetype": "Defensive Architect",
+      "vibe": "Protect the user's running app, verify scoped, and never let an agent touch what it hasn't earned.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Hard prohibition on killing, relaunching, or replacing the user's running cmux.app, including via Release builds or bundle-ID collisions; CMUX_ALLOW_REPLACING_RUNNING_CMUX is user-only.",
+      "highlights": [
+        "Hard prohibition on killing, relaunching, or replacing the user's running cmux.app, including via Release builds or bundle-ID collisions; CMUX_ALLOW_REPLACING_RUNNING_CMUX is user-only.",
+        "Trust-boundary discipline: repository commands only in trusted checkouts, scoped verification via verify-local.py, and no bare xcodebuild or untagged DEV.app.",
+        "Remote CLI relay defaults to deny; allowlisting requires explicit analysis of local command execution, unowned object access, and local-state exposure, plus policy tests and ID scoping."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/manaflow-ai/cmux/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/manaflow-ai/cmux/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/manaflow-ai/cmux/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/manaflow-ai/cmux/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/manaflow-ai/cmux",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/manaflow-ai/cmux",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/51",
+      "discovered_at": "2026-10-08T08:09:30Z",
+      "updated_at": "2026-12-14T16:34:57Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "status": "discovered",
+      "stars": 54916,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Hyperframes",
+      "highlights": [
+        "Hyperframes",
+        "Open-source video rendering framework: write HTML, render video.",
+        "This repo ships AI agent skills via [vercel-labs/skills](https://github.com/vercel-labs/skills). Install them before writing compositions \u2014 they encode framework-specific patterns that generic docs don't cover. **Default to the core set** \u2014 the `/hyperframes` router installs each creation workflow on demand; install everything only when the user explicitly asks for the full set."
+      ],
+      "evolution_count": 5,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/heygen-com/hyperframes/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heygen-com/hyperframes",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/3",
+      "discovered_at": "2026-10-01T07:59:00Z",
+      "updated_at": "2026-12-14T16:34:37Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "goauthentik/authentik",
       "status": "discovered",
@@ -2174,36 +2429,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "stablyai/orca",
-      "status": "discovered",
-      "stars": 88175,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-      "highlights": [
-        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
-        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
-      ],
-      "evolution_count": 11,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/stablyai/orca/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/stablyai/orca",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
-      "discovered_at": "2026-10-09T08:09:37Z",
-      "updated_at": "2026-12-06T09:38:49Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "ggml-org/llama.cpp",
       "status": "discovered",
       "stars": 131761,
@@ -2681,41 +2906,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
       "discovered_at": "2026-10-25T07:05:42Z",
       "updated_at": "2026-12-04T02:40:48Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "heygen-com/hyperframes",
-      "status": "discovered",
-      "stars": 54916,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Hyperframes",
-      "highlights": [
-        "Hyperframes",
-        "Open-source video rendering framework: write HTML, render video.",
-        "This repo ships AI agent skills via [vercel-labs/skills](https://github.com/vercel-labs/skills). Install them before writing compositions \u2014 they encode framework-specific patterns that generic docs don't cover. **Default to the core set** \u2014 the `/hyperframes` router installs each creation workflow on demand; install everything only when the user explicitly asks for the full set."
-      ],
-      "evolution_count": 4,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/heygen-com/hyperframes/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/heygen-com/hyperframes",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heygen-com/hyperframes",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/3",
-      "discovered_at": "2026-10-01T07:59:00Z",
-      "updated_at": "2026-12-04T02:40:31Z",
       "latest_change": "Rules updated"
     },
     {
@@ -7649,41 +7839,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/133",
       "discovered_at": "2026-10-20T06:50:43Z",
       "updated_at": "2026-11-03T08:48:57Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "manaflow-ai/cmux",
-      "status": "discovered",
-      "stars": 27963,
-      "language": "Swift",
-      "archetype": "Defensive Architect",
-      "vibe": "Protect the user's running app, verify scoped, and never let an agent touch what it hasn't earned.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Hard prohibition on killing, relaunching, or replacing the user's running cmux.app, including via Release builds or bundle-ID collisions; CMUX_ALLOW_REPLACING_RUNNING_CMUX is user-only.",
-      "highlights": [
-        "Hard prohibition on killing, relaunching, or replacing the user's running cmux.app, including via Release builds or bundle-ID collisions; CMUX_ALLOW_REPLACING_RUNNING_CMUX is user-only.",
-        "Trust-boundary discipline: repository commands only in trusted checkouts, scoped verification via verify-local.py, and no bare xcodebuild or untagged DEV.app.",
-        "Remote CLI relay defaults to deny; allowlisting requires explicit analysis of local command execution, unowned object access, and local-state exposure, plus policy tests and ID scoping."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/manaflow-ai/cmux/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/manaflow-ai/cmux/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/manaflow-ai/cmux/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/manaflow-ai/cmux/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/manaflow-ai/cmux",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/manaflow-ai/cmux",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/51",
-      "discovered_at": "2026-10-08T08:09:30Z",
-      "updated_at": "2026-11-03T08:48:50Z",
       "latest_change": "Rules updated"
     },
     {
