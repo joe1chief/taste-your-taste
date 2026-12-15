@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=a080bb8b9c36c634">
-    <img src="assets/almanac/masthead.svg?v=51e1fb87b9a54c36" alt="Taste Your Taste: 392 tracked projects, 26 curated, 366 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=b6cf7c7679a1021b">
+    <img src="assets/almanac/masthead.svg?v=1dc2b5df29aec9d2" alt="Taste Your Taste: 397 tracked projects, 26 curated, 371 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -26,15 +26,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-14T16:35:46Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/49336467087)
+Last completed scan: [`2026-12-15T20:59:02Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/49645725542)
 
-`2026-12-14` UTC
+`2026-12-15` UTC
 
-- `YaoZeyuan/stablog` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yaozeyuan/stablog)
-- `Fei-Craft/DS-Bot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fei-craft/ds-bot)
-- `openai/openai-cookbook` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openai/openai-cookbook)
-- `qbittorrent/qBittorrent` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/qbittorrent/qbittorrent)
-- `horizon-rust/horizon` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/horizon-rust/horizon)
+- `NVIDIA-NeMo/Gym` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/gym)
+- `ardia-browser/ardia` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ardia-browser/ardia)
+- `openbot-hub/openbot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openbot-hub/openbot)
+- `mastra-ai/mastra` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mastra-ai/mastra)
+- `danieldaeschle/rusty-teams` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/danieldaeschle/rusty-teams)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

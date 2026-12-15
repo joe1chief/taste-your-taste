@@ -1,0 +1,23 @@
+{
+  "stars": 17156,
+  "language": "TypeScript",
+  "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+  "url": "https://github.com/openbot-hub/openbot",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "Repository guidance",
+    "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,",
+    "explanations, final answers, commit messages, PR descriptions, and review comments. Be as concise as",
+    "possible. Keep quotations, code, commands, paths, identifiers, and required technical terms unchanged."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~8768 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "63a77f8d17b7ce3fc70818f8e6408f01340b10e5"
+  },
+  "discovered_at": "2026-12-15T20:58:53.230610+00:00",
+  "repo": "openbot-hub/openbot"
+}

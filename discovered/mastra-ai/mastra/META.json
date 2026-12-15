@@ -1,0 +1,25 @@
+{
+  "stars": 30207,
+  "language": "TypeScript",
+  "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+  "url": "https://github.com/mastra-ai/mastra",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Monorepo discipline with sharp boundaries: schemas for invariants, execute for reality, and the narrowest command that proves it.",
+  "highlights": [
+    "Schema-backed execution split: deterministic shape/type/range/format/cross-field constraints belong in schemas, while authorization, existence, conflicts, and API responses stay in execute.",
+    "Tooling minimalism: use the narrowest pnpm --filter build/test/lint/typecheck, run unit/integration before E2E, avoid root setup/build scripts, and don't prebuild for Vitest because workspace imports resolve from source.",
+    "Hierarchical, just-in-time context: prefer the most-specific AGENTS.md, read package-level guidance first, and pull in targeted skills/commands only when relevant.",
+    "Documentation is part of done: new features/packages require docs following docs/AGENTS.md and styleguides, validated with pnpm check in docs/.",
+    "Canonical references over placeholders: use literal model IDs from docs/src/plugins/remark-model-tokens/models.ts in changesets and comments."
+  ],
+  "assessment": "This guidance is effective because it encodes architectural boundaries as enforceable rules rather than preferences: schemas own deterministic invariants, execute owns runtime reality, and tests resolve from source to keep feedback loops fast. The monorepo instructions are unusually precise about command scope and build/test ordering, which prevents the classic Turborepo failure modes of stale builds and root-script sprawl. Requiring docs and canonical model IDs keeps public-facing artifacts consistent without adding ceremony to internal work.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "313391c8ef5808eb84b948cf95b63ccc06671205",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-15T20:58:49.016239+00:00",
+  "repo": "mastra-ai/mastra"
+}

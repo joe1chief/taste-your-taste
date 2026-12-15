@@ -1,0 +1,25 @@
+{
+  "stars": 1424,
+  "language": "Python",
+  "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
+  "url": "https://github.com/NVIDIA-NeMo/Gym",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Unified root instructions for AI coding assistants (Cursor, Claude, Codex, OpenCode, Copilot, and similar).",
+    "`CLAUDE.md` is a symlink to this file so Claude Code and other tools share one source of truth.",
+    "Humans: see [Development Setup → Use of AI and LLM Tools](https://docs.nvidia.com/nemo/gym/latest/contribute/development-setup#use-of-ai-and-llm-tools) (maintainer response policy)",
+    "Prefer focused changes. Do not make unrelated \"drive-by\" edits. If a drive-by fix is worth keeping, open a separate issue or PR."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~7645 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "afcfa6dc68a805b23ad9a43bf2e92df23a441e3a",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-15T20:59:02.065587+00:00",
+  "repo": "NVIDIA-NeMo/Gym"
+}

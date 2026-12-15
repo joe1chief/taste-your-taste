@@ -17,7 +17,8 @@
     "AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "2828661a9909d8b3a9e0ba82380294bf10b9f0da"
+    "AGENTS.md": "35f68f6cb384004fe7aedc984b3cc316a6788237",
+    "GEMINI.md": "0dd2f585ecb2ee37c558c8233d72489bb2135856"
   },
   "discovered_at": "2026-10-02T07:43:33.195034+00:00",
   "repo": "obra/superpowers"

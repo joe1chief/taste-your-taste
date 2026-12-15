@@ -1,0 +1,24 @@
+{
+  "stars": 1751,
+  "language": "Rust",
+  "description": "A fast, native Microsoft Teams chat client.",
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
+    "`GUARDRAILS.md`: where the app must match Teams and where it may differ. It wins over everything else.",
+    "`CONTRIBUTING.md` before you start: scope, when to open an issue first, PR rules.",
+    "| Task | Command |"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1437 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "99b3ac9d5c61ecf0d461628aec21cd02426a8aae",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-15T20:58:45.419178+00:00",
+  "repo": "danieldaeschle/rusty-teams"
+}

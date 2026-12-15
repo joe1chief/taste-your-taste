@@ -479,8 +479,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
-      "CLAUDE.md": "cc3dbb34289bc045a896675bc71cca7bd8613c5b"
+      "AGENTS.md": "cc3dbb34289bc045a896675bc71cca7bd8613c5b"
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
@@ -513,6 +512,20 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated CLAUDE.md instructions.",
         "timestamp": "2026-10-31T07:42:25.348589+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+        "new_sha": "cc3dbb34289bc045a896675bc71cca7bd8613c5b",
+        "vibe_shift": "Shifted towards explicit cross-harness portability and context hygiene, with terser pointers to canonical docs instead of inline explanation.",
+        "summary": "The author tightened the install and marketplace story so non-Claude agents get automatic updates from the repo's own marketplace while Claude Code uses the official one, and trimmed the ADR reference to a terser pointer. The main new constraint is a fresh-context rule for subagent dispatch, plus a small new section anchoring triage labels and issue scope to canonical docs.",
+        "key_changes": [
+          "Rewrote the marketplace.json rule: it is now the repo's own marketplace used by every agent except Claude Code for automatic updates, while Claude Code installs from claude-plugins-official (previously described as an undocumented fallback).",
+          "Shortened the ADR 0002 reference from an explanatory sentence to a terse 'records why' pointer.",
+          "Added a rule that every skill dispatching a subagent must instruct it to start with a fresh context window, citing Codex's default forking behaviour as the reason.",
+          "Added an 'Agent skills' section pointing to docs/agents/triage-labels.md for canonical triage label names and SCOPE.md for judging issues."
+        ],
+        "timestamp": "2026-12-15T20:58:20.147772+00:00"
       }
     ]
   },
@@ -662,7 +675,8 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "2828661a9909d8b3a9e0ba82380294bf10b9f0da"
+      "AGENTS.md": "35f68f6cb384004fe7aedc984b3cc316a6788237",
+      "GEMINI.md": "0dd2f585ecb2ee37c558c8233d72489bb2135856"
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
@@ -679,6 +693,17 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-10-28T07:42:22.604446+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "2828661a9909d8b3a9e0ba82380294bf10b9f0da",
+        "new_sha": "35f68f6cb384004fe7aedc984b3cc316a6788237",
+        "vibe_shift": "No shift — the prompt is byte-for-byte unchanged, retaining the same adversarial, gatekeeping stance against low-quality agent PRs.",
+        "summary": "The two versions are identical: every section, rule, and even the truncated final line (\"If you cannot \") match exactly. No prompt engineering changes were made between these snapshots, so there is no observable evolution in the author's constraints or taste. The only plausible explanation is that the diff captured no edits, or the file was truncated at the same point in both versions.",
+        "key_changes": [
+          "Added rule: Maintainers cutting a release: follow `docs/releasing.md`"
+        ],
+        "timestamp": "2026-12-15T20:58:16.278089+00:00"
       }
     ]
   },
@@ -934,7 +959,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ca4a92502681c111439147d2aa88fc3d149f0ece",
+      "AGENTS.md": "9448eda2014d71be02ab90eb1399254cef58de33",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -943,7 +968,25 @@
     "discovered_at": "2026-10-03T07:17:18.977975+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/19",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "ca4a92502681c111439147d2aa88fc3d149f0ece",
+        "new_sha": "9448eda2014d71be02ab90eb1399254cef58de33",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 16 added and 7 removed non-empty lines (net +9 lines, +300 est. tokens).",
+        "key_changes": [
+          "Added: > AGENTS.md files are the source of truth for AI agent instructions. Always update the relevant AGENTS.md file when adding or modifying agen",
+          "Added: Run Python commands (pytest, mypy, prek, etc.) in the virtualenv, where the project's dependencies are installed. Prefix the full relative p",
+          "Added: .venv/bin/prek run -q ruff-check --files src/sentry/foo/bar.py",
+          "Added: Run `pnpm run typecheck` to check the frontend TypeScript projects with tsrs. It does not accept file paths. Run it separately from Rsbuild.",
+          "Removed: > **IMPORTANT**: AGENTS.md files are the source of truth for AI agent instructions. Always update the relevant AGENTS.md file when adding or",
+          "Removed rule: CRITICAL: Python commands (pytest, mypy, prek, etc.) MUST run in the virtualenv. Prefix the full relative path, or source the activate scrip"
+        ],
+        "timestamp": "2026-12-15T20:58:36.395897+00:00"
+      }
+    ]
   },
   "Effect-TS/effect": {
     "stars": 16625,
@@ -1929,7 +1972,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "1e7a96b72c1d4c6260ef4b4c9cd25968ea7743af"
+      "AGENTS.md": "7cf50d9c319c02ed16b43a0b79159b2145089335"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -2040,6 +2083,22 @@
           "No rules were deleted or reworded"
         ],
         "timestamp": "2026-12-14T16:35:04.812465+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "1e7a96b72c1d4c6260ef4b4c9cd25968ea7743af",
+        "new_sha": "7cf50d9c319c02ed16b43a0b79159b2145089335",
+        "vibe_shift": "Shifted toward stricter, more economical local verification with explicit escalation limits and clearer store-access boundaries.",
+        "summary": "The prompt tightened local verification discipline by framing checks as a pre-push safety net on a shared machine, adding explicit stop conditions for repeated failures, and forbidding unnecessary test runs. It also added a dedicated Renderer store rule that directs agents to the approved reactive store hooks and actions instead of ad hoc store access.",
+        "key_changes": [
+          "Reframed `pnpm check:changed` as a single pre-push gate rather than a general completion check.",
+          "Added shared-machine and CI context to explain why local checks should stay narrow.",
+          "Explicitly forbade running the full suite or tests for unchanged code.",
+          "Added failure-handling rule: fix the cause before re-running, and stop/report after two failures.",
+          "Simplified iteration commands to `pnpm test <file> --maxWorkers=2` and `oxlint`/`oxfmt` on touched files.",
+          "Added a Renderer store section requiring `useAppStoreKey`, `useAppStoreEntry`, `useAppStoreFields`, and `appStoreActions`, with a link to store-specific guidance."
+        ],
+        "timestamp": "2026-12-15T20:58:39.757856+00:00"
       }
     ]
   },
@@ -3117,7 +3176,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "66dd0879cd3526e7c96ad40d5a3d2539f7e5521f"
+      "AGENTS.md": "abd86a905e3e5ebbd297ef9e6130e3e525fc2ed9"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -3134,6 +3193,22 @@
         "vibe_shift": "Shifted toward stricter process enforcement and narrower, more auditable changes with explicit tooling guardrails",
         "summary": "The author added two new operational sections—Live Desktop Diagnostics and Pull Requests—that encode hard-won workflow knowledge into explicit guardrails. Commit/PR title rules were tightened to forbid multi-package scopes, and PR hygiene now demands template fidelity, issue linkage, and single-purpose diffs. The style guide itself is unchanged, so the evolution is about process discipline rather than code taste.",
         "timestamp": "2026-12-02T23:33:38.319277+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "66dd0879cd3526e7c96ad40d5a3d2539f7e5521f",
+        "new_sha": "abd86a905e3e5ebbd297ef9e6130e3e525fc2ed9",
+        "vibe_shift": "Shifted toward stricter Rust/desktop workspace boundaries and cross-language parity, with less emphasis on live desktop diagnostics and general style guidance.",
+        "summary": "The new version expands repository guidance around the Rust desktop workspace and cross-language parity, adding explicit instructions for `packages/desktop`, `packages/ai`/`packages/ai-rs`, and Rust client generation. It also removes the live desktop Playwright diagnostics section and appears to truncate the Style Guide, shifting focus toward workspace-specific operational constraints.",
+        "key_changes": [
+          "Updated the `bun run generate` instruction to note that it also regenerates Rust client API files in `packages/cli-rs` and requires `rustfmt`.",
+          "Added a rule requiring `@opencode/ai` (`packages/ai`) and `opencode-ai` (`packages/ai-rs`) to stay in sync, with references to their local `AGENTS.md` files.",
+          "Added a new `Desktop (OpenCode Rune)` section covering the self-contained Rust/Rune workspace, required working directory, local `AGENTS.md`, and Web bundle build requirements for CLI builds.",
+          "Removed the `Live Desktop Diagnostics` section, including Playwright CDP attachment and color-scheme emulation guidance.",
+          "Changed commit/PR scope examples from `app`, `desktop` to `tui`, `desktop`, and added `ui` as an example scope.",
+          "The `Style Guide` section is truncated to only its heading in the new version, removing the previously visible general principles guidance."
+        ],
+        "timestamp": "2026-12-15T20:58:27.365880+00:00"
       }
     ]
   },
@@ -8531,7 +8606,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "f021a14bf25184a7b52df0198c3233b213e899c1"
+      "AGENTS.md": "87df2c2da4b39e0077aedede748d3c27b507c375"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -8548,6 +8623,22 @@
         "vibe_shift": "Shifted from mandatory Entire tooling integration toward conditional, operator-scoped Entire usage with explicit GitHub protections.",
         "summary": "The prompt moved from unconditional Entire integration to conditional, operator-scoped usage by removing the embedded agent-guide include and softening mandatory mirror/gate language. It preserves GitHub review protections while clarifying that Entire-specific requirements apply only when Entire is enabled locally. The Brain no-egress rule is also scoped explicitly to the operator's environment.",
         "timestamp": "2026-12-07T10:42:49.821969+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "f021a14bf25184a7b52df0198c3233b213e899c1",
+        "new_sha": "87df2c2da4b39e0077aedede748d3c27b507c375",
+        "vibe_shift": "Shifted from manual changelog stewardship toward automation-owned release notes and more explicit, resource-safe local Rust build procedures.",
+        "summary": "The prompt shifted changelog ownership from the contributor to automation: agents must no longer edit CHAGELOG.md because a workflow appends Unreleased entries from merged PRs. It also added concrete local Rust build guidance to standardize worktree compilation, shared Cargo caching, and artifact safety. The duplicate changelog instruction in the Entire section was removed to keep a single source of truth.",
+        "key_changes": [
+          "Replaced the requirement to update and link CHAGELOG.md before every PR with an explicit prohibition on editing it, since a workflow appends Unreleased entries from merged PRs automatically.",
+          "Added the `skip-changelog` label as the documented opt-out mechanism.",
+          "Removed contributor instructions to preserve full changelog history and release automation, and to record user-visible changes, fixes, and compatibility notes with PR links under Unreleased.",
+          "Added Rust local runtime compilation rules: use `scripts/dev-rust.sh` from the task worktree, share one Cargo target under the Git common directory, default to incremental compilation off and two jobs, and use the local build-slot coordinator when installed.",
+          "Clarified that the shared Cargo target is a development cache rather than a release artifact, full release verification must remain, and existing Cargo caches or another task's artifacts must not be deleted.",
+          "Removed the duplicated CHAGELOG.md update instruction from the Entire development and privacy section."
+        ],
+        "timestamp": "2026-12-15T20:58:09.301108+00:00"
       }
     ]
   },
@@ -9419,7 +9510,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "7ac608986cf10eeb72fc28f54315de1bc7e01e00",
+      "AGENTS.md": "a61d489a567d986d7df7ed8da277e92915ce11c4",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
     "source": "trending",
@@ -9427,7 +9518,21 @@
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-14T16:35:16.773279+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "7ac608986cf10eeb72fc28f54315de1bc7e01e00",
+        "new_sha": "a61d489a567d986d7df7ed8da277e92915ce11c4",
+        "vibe_shift": "Shifted slightly towards explicit collective decision-making authority, adding a governance boundary on top of an otherwise stable rule set.",
+        "summary": "The prompt is nearly identical to the previous version, with a single new rule added under Rules establishing governance boundaries. This addition codifies that policy, licence, release, and CODEOWNERS decisions are made collectively by the council rather than by any individual agent or contributor.",
+        "key_changes": [
+          "Added a Governance rule referencing GOVERNANCE.md, stating that decisions on policy, licences, releases, and CODEOWNERS belong to the council of equals (.github/council.txt, @horizon-rust/council), not to any individual.",
+          "No rules were deleted or reworded; all existing Rules, Workflow, and Tests sections remain unchanged."
+        ],
+        "timestamp": "2026-12-15T20:58:13.056523+00:00"
+      }
+    ]
   },
   "qbittorrent/qBittorrent": {
     "stars": 42530,
@@ -9494,6 +9599,96 @@
     "archetype": "Defensive Architect",
     "vibe": "Document first, confirm twice, code only when the plan is unambiguous.",
     "discovered_at": "2026-12-14T16:35:46.928642+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "danieldaeschle/rusty-teams": {
+    "stars": 1751,
+    "language": "Rust",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "99b3ac9d5c61ecf0d461628aec21cd02426a8aae",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-15T20:58:45.419700+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "mastra-ai/mastra": {
+    "stars": 30207,
+    "language": "TypeScript",
+    "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "313391c8ef5808eb84b948cf95b63ccc06671205",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Monorepo discipline with sharp boundaries: schemas for invariants, execute for reality, and the narrowest command that proves it.",
+    "discovered_at": "2026-12-15T20:58:49.016787+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "openbot-hub/openbot": {
+    "stars": 17156,
+    "language": "TypeScript",
+    "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "63a77f8d17b7ce3fc70818f8e6408f01340b10e5"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-15T20:58:53.231059+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "ardia-browser/ardia": {
+    "stars": 4315,
+    "language": "Rust",
+    "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "b683d06fddbeef0fe11dbba79ce4e2b3eaba68b3",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-15T20:58:57.578399+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "NVIDIA-NeMo/Gym": {
+    "stars": 1424,
+    "language": "Python",
+    "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "afcfa6dc68a805b23ad9a43bf2e92df23a441e3a",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-15T20:59:02.066133+00:00",
     "pr_url": null,
     "status": "discovered"
   }

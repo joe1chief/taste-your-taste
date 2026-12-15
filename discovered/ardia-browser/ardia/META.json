@@ -1,0 +1,24 @@
+{
+  "stars": 4315,
+  "language": "Rust",
+  "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+  "url": "https://github.com/ardia-browser/ardia",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Ardia is a macOS-first Chromium browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, Expo phone app in `apps/phone/`, shared cores in `packages/`",
+    "This file holds universal rules and pointers. Read the domain guide in `.agents/guides/` or the nearest nested `AGENTS.md` before working in that area.",
+    "Knowledge & Anti-Scatter Rule",
+    "Everything that helps any contributor or agent belongs in this repo, never in private scratch files or local agent memory:"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3557 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "b683d06fddbeef0fe11dbba79ce4e2b3eaba68b3",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-15T20:58:57.577930+00:00",
+  "repo": "ardia-browser/ardia"
+}
