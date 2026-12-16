@@ -1,0 +1,23 @@
+{
+  "stars": 2099,
+  "language": "JavaScript",
+  "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
+  "url": "https://github.com/kubai087/kubai-icons",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "highlights": [
+    "这个 skill 自带三种风格的完整实现：每种都有规则、范例图标、自检脚本和导出脚本。你的工作是按规则写新图标，不是重写引擎。",
+    "| 风格 | 样子 | 交付 | 规则 | 适合 |",
+    "| --- | --- | --- | --- | --- |",
+    "| 分层动态（默认） | 文件夹式的后片、内容、前片分层，外描边，投影和内发光，悬停时形变 | 动态 SVG + JS，或静态 SVG | `PROMPT.md` | 网页、营销页、需要动效和质感的地方，常用 24–96px |"
+  ],
+  "assessment": "Structured `SKILL.md` specification (~1228 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "files": [
+    "SKILL.md"
+  ],
+  "file_shas": {
+    "SKILL.md": "a908febb04c7be9fcaec1732bf49176d08986642"
+  },
+  "discovered_at": "2026-12-16T12:59:10.597890+00:00",
+  "repo": "kubai087/kubai-icons"
+}

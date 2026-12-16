@@ -1,17 +1,372 @@
 {
   "schema_version": 2,
-  "source_sha256": "b70cf9493fec3373d661f115d5932c2b67bef1c71c508ef3c9952d1cdb0b156e",
+  "source_sha256": "da43390f524a04ee0315d6a5bf6872d4708f341679e7e6c0594b114e23a2783b",
   "last_scan": {
-    "completed_at": "2026-12-15T20:59:02Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/49645725542"
+    "completed_at": "2026-12-16T12:59:10Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/49802010657"
   },
-  "latest_update": "2026-12-15T20:59:02Z",
+  "latest_update": "2026-12-16T12:59:10Z",
   "counts": {
-    "total": 397,
+    "total": 402,
     "curated": 26,
-    "discovered": 371
+    "discovered": 376
   },
   "projects": [
+    {
+      "repo": "kubai087/kubai-icons",
+      "status": "discovered",
+      "stars": 2099,
+      "language": "JavaScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "file": "SKILL.md",
+      "highlight": "\u8fd9\u4e2a skill \u81ea\u5e26\u4e09\u79cd\u98ce\u683c\u7684\u5b8c\u6574\u5b9e\u73b0\uff1a\u6bcf\u79cd\u90fd\u6709\u89c4\u5219\u3001\u8303\u4f8b\u56fe\u6807\u3001\u81ea\u68c0\u811a\u672c\u548c\u5bfc\u51fa\u811a\u672c\u3002\u4f60\u7684\u5de5\u4f5c\u662f\u6309\u89c4\u5219\u5199\u65b0\u56fe\u6807\uff0c\u4e0d\u662f\u91cd\u5199\u5f15\u64ce\u3002",
+      "highlights": [
+        "\u8fd9\u4e2a skill \u81ea\u5e26\u4e09\u79cd\u98ce\u683c\u7684\u5b8c\u6574\u5b9e\u73b0\uff1a\u6bcf\u79cd\u90fd\u6709\u89c4\u5219\u3001\u8303\u4f8b\u56fe\u6807\u3001\u81ea\u68c0\u811a\u672c\u548c\u5bfc\u51fa\u811a\u672c\u3002\u4f60\u7684\u5de5\u4f5c\u662f\u6309\u89c4\u5219\u5199\u65b0\u56fe\u6807\uff0c\u4e0d\u662f\u91cd\u5199\u5f15\u64ce\u3002",
+        "| \u98ce\u683c | \u6837\u5b50 | \u4ea4\u4ed8 | \u89c4\u5219 | \u9002\u5408 |",
+        "| --- | --- | --- | --- | --- |"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "SKILL.md",
+          "path": "discovered/kubai087/kubai-icons/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kubai087/kubai-icons/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/kubai087/kubai-icons",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kubai087/kubai-icons",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:59:10Z",
+      "updated_at": "2026-12-16T12:59:10Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "gofiber/fiber",
+      "status": "discovered",
+      "stars": 40491,
+      "language": "Go",
+      "archetype": "Engineering Craft",
+      "vibe": "Write tests like shared infrastructure, enforce conventions in code, and never let lint or protocol drift slide.",
+      "file": "AGENTS.md, .github/copilot-instructions.md",
+      "highlight": "Test conventions are mechanically enforced by internal/testconventions, with explicit ignore markers that require a reason and fail if unused.",
+      "highlights": [
+        "Test conventions are mechanically enforced by internal/testconventions, with explicit ignore markers that require a reason and fail if unused.",
+        "Shared test packages (apptest, storagetest, clocktest, loggertest, tlstest) are mandated over duplicated plumbing and hand-written fakes.",
+        "Strict linter discipline is treated as a pre-commit blocker, especially around errcheck's type-assertion and blank-error rules."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/gofiber/fiber/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gofiber/fiber/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/gofiber/fiber/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gofiber/fiber/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/gofiber/fiber",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gofiber/fiber",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:59:04Z",
+      "updated_at": "2026-12-16T12:59:04Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "status": "discovered",
+      "stars": 3301,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md",
+      "highlight": "vLLM Ascend Development Guidelines",
+      "highlights": [
+        "vLLM Ascend Development Guidelines",
+        "This document provides instructions for contributors to the vLLM Ascend project. Please read and follow these guidelines to ensure code quality, maintainability, and consistency.",
+        "Read linked documentation when it applies to the current task, using the relevant sections. Continue authorized local implementation and validation while preparing the evidence nee"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/vllm-project/vllm-ascend/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/vllm-project/vllm-ascend/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/vllm-project/vllm-ascend/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/CLAUDE.md"
+        },
+        {
+          "name": "GEMINI.md",
+          "path": "discovered/vllm-project/vllm-ascend/GEMINI.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/GEMINI.md"
+        }
+      ],
+      "source_url": "https://github.com/vllm-project/vllm-ascend",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vllm-project/vllm-ascend",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:58:59Z",
+      "updated_at": "2026-12-16T12:58:59Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "status": "discovered",
+      "stars": 1688,
+      "language": "C#",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
+      "file": "CLAUDE.md",
+      "highlight": "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+      "highlights": [
+        "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+        "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
+        "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/zaneris/passenger/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zaneris/passenger/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Zaneris/passenger",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:58:54Z",
+      "updated_at": "2026-12-16T12:58:54Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "status": "discovered",
+      "stars": 70739,
+      "language": "HTML",
+      "archetype": "Engineering Craft",
+      "vibe": "Treats the agent's context window as a scarce engineering budget and the repo as the single source of truth.",
+      "file": "CLAUDE.md",
+      "highlight": "Context-budget discipline: keep CLAUDE.md under 200 lines, lazy-load path-scoped rules, run manual /compact at ~50% usage, and size subtasks to finish under 50% context.",
+      "highlights": [
+        "Context-budget discipline: keep CLAUDE.md under 200 lines, lazy-load path-scoped rules, run manual /compact at ~50% usage, and size subtasks to finish under 50% context.",
+        "Explicit tool semantics over vague verbs: subagents cannot spawn subagents via bash, so use Agent(subagent_type=...) and avoid words like 'launch' that could be misread as shell commands.",
+        "Repo-first answering: always search best-practice/, reports/, tips/, implementation/, and README.md before falling back to training knowledge or web search."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/shanraisshan/claude-code-best-practice/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/shanraisshan/claude-code-best-practice/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shanraisshan/claude-code-best-practice",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:58:49Z",
+      "updated_at": "2026-12-16T12:58:49Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "anomalyco/rune",
+      "status": "discovered",
+      "stars": 6426,
+      "language": "Rust",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "<!-- tallow -->",
+      "highlights": [
+        "<!-- tallow -->",
+        "A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web and iOS. Views are plain Rust. Apps pin `dev` revs.",
+        "`crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-kit`: components. `crates/rune-mermaid`: Mermaid diagrams (flowcharts, sequence and state diagrams). `crates/rune-i18n`: message catalogs generated from JSON, CLDR plurals and numbers, the system's languages. `crates/rune-motion`: springs and transitions. `crates/rune-fx`, `crates/rune-light`: effects. `crates/rune-ref`: reference renderer. `crates/procwatch`: an app's own memory and CPU (footprint, counting allocator, gauges, warnings, loopback JSON); libc only, no Rune dependency."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/rune/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/rune/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/rune",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/rune",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/299",
+      "discovered_at": "2026-11-11T08:37:29Z",
+      "updated_at": "2026-12-16T12:58:40Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "tw93/Mole",
+      "status": "discovered",
+      "stars": 76389,
+      "language": "Shell",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Mole Agent Guide",
+      "highlights": [
+        "Mole Agent Guide",
+        "This file is the shared source of truth for any AI agent working on this repo (Claude Code, Codex, etc.). Claude Code reads it directly, so there is no `CLAUDE.md`; do not add one ",
+        "Layout: this file is always loaded and holds the cross-cutting contract. Area rules live in `.claude/rules/<area>.md`; each starts with `paths:` frontmatter, and Claude Code inject"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/tw93/mole/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tw93/mole/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/tw93/Mole",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tw93/mole",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/438",
+      "discovered_at": "2026-11-27T10:20:20Z",
+      "updated_at": "2026-12-16T12:58:32Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "status": "discovered",
+      "stars": 3720,
+      "language": "C++",
+      "archetype": "Engineering Craft",
+      "vibe": "Design the whole system, prove every number, and never ship unasked-for tools.",
+      "file": "AGENTS.md",
+      "highlight": "Architecture-first rule: design the end state and reuse existing model logic before writing code.",
+      "highlights": [
+        "Architecture-first rule: design the end state and reuse existing model logic before writing code.",
+        "Evidence discipline: sanity-check results, flag odd numbers with suspected causes, and require verifiable ABBA/KLD run evidence.",
+        "PR hygiene: check open issues and PRs to prevent duplicates, avoid amends and force-pushes, and use rebase-and-merge."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/jesdga95/basalt/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/jesdga95/basalt/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/jesdga95/basalt",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jesdga95/basalt",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/478",
+      "discovered_at": "2026-12-07T10:43:19Z",
+      "updated_at": "2026-12-16T12:58:26Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "openbot-hub/openbot",
+      "status": "discovered",
+      "stars": 17156,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Repository guidance",
+      "highlights": [
+        "Repository guidance",
+        "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,",
+        "explanations, final answers, commit messages, PR descriptions, and review comments. Be as concise as"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/openbot-hub/openbot/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openbot-hub/openbot/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openbot-hub/openbot",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openbot-hub/openbot",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-15T20:58:53Z",
+      "updated_at": "2026-12-16T12:58:23Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "status": "discovered",
+      "stars": 7388,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Versioned change tracking",
+      "highlights": [
+        "Versioned change tracking",
+        "The user reported GitHub Actions account billing/spending limits and requires",
+        "local verification. Run applicable checks locally and record actual results and"
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/bittersecurity/decepticon/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/bittersecurity/decepticon/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/BitterSecurity/Decepticon",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/469",
+      "discovered_at": "2026-12-05T09:57:10Z",
+      "updated_at": "2026-12-16T12:58:09Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "status": "discovered",
+      "stars": 1751,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
+      "highlights": [
+        "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
+        "`GUARDRAILS.md`: where the app must match Teams and where it may differ. It wins over everything else.",
+        "`CONTRIBUTING.md` before you start: scope, when to open an issue first, PR rules."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/danieldaeschle/rusty-teams/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/danieldaeschle/rusty-teams/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/danieldaeschle/rusty-teams",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/danieldaeschle/rusty-teams",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-15T20:58:45Z",
+      "updated_at": "2026-12-16T12:58:03Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "NVIDIA-NeMo/Gym",
       "status": "discovered",
@@ -78,36 +433,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "openbot-hub/openbot",
-      "status": "discovered",
-      "stars": 17156,
-      "language": "TypeScript",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md",
-      "highlight": "Repository guidance",
-      "highlights": [
-        "Repository guidance",
-        "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,",
-        "explanations, final answers, commit messages, PR descriptions, and review comments. Be as concise as"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/openbot-hub/openbot/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openbot-hub/openbot/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openbot-hub/openbot",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openbot-hub/openbot",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-15T20:58:53Z",
-      "updated_at": "2026-12-15T20:58:53Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "mastra-ai/mastra",
       "status": "discovered",
       "stars": 30207,
@@ -135,36 +460,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-15T20:58:49Z",
       "updated_at": "2026-12-15T20:58:49Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "danieldaeschle/rusty-teams",
-      "status": "discovered",
-      "stars": 1751,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
-      "highlights": [
-        "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
-        "`GUARDRAILS.md`: where the app must match Teams and where it may differ. It wins over everything else.",
-        "`CONTRIBUTING.md` before you start: scope, when to open an issue first, PR rules."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/danieldaeschle/rusty-teams/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/danieldaeschle/rusty-teams/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/danieldaeschle/rusty-teams",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/danieldaeschle/rusty-teams",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-15T20:58:45Z",
-      "updated_at": "2026-12-15T20:58:45Z",
       "latest_change": "New discovery"
     },
     {
@@ -355,41 +650,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-14T16:35:16Z",
       "updated_at": "2026-12-15T20:58:13Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "status": "discovered",
-      "stars": 7388,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Versioned change tracking",
-      "highlights": [
-        "Versioned change tracking",
-        "The user reported GitHub Actions account billing/spending limits and requires",
-        "local verification. Run applicable checks locally and record actual results and"
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/bittersecurity/decepticon/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/bittersecurity/decepticon/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/BitterSecurity/Decepticon",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/469",
-      "discovered_at": "2026-12-05T09:57:10Z",
-      "updated_at": "2026-12-15T20:58:09Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1824,36 +2084,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "anomalyco/rune",
-      "status": "discovered",
-      "stars": 6426,
-      "language": "Rust",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "<!-- tallow -->",
-      "highlights": [
-        "<!-- tallow -->",
-        "A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web and iOS. Views are plain Rust. Apps pin `dev` revs.",
-        "`crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-kit`: components. `crates/rune-mermaid`: Mermaid diagrams (flowcharts, sequence and state diagrams). `crates/rune-i18n`: message catalogs generated from JSON, CLDR plurals and numbers, the system's languages. `crates/rune-motion`: springs and transitions. `crates/rune-fx`, `crates/rune-light`: effects. `crates/rune-ref`: reference renderer. `crates/procwatch`: an app's own memory and CPU (footprint, counting allocator, gauges, warnings, loopback JSON); libc only, no Rune dependency."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/rune/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/rune/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/rune",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/rune",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/299",
-      "discovered_at": "2026-11-11T08:37:29Z",
-      "updated_at": "2026-12-10T16:07:39Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "pingdotgg/t3code",
       "status": "discovered",
       "stars": 24826,
@@ -2456,36 +2686,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/479",
       "discovered_at": "2026-12-07T10:43:25Z",
       "updated_at": "2026-12-07T10:43:25Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "jesdga95/basalt",
-      "status": "discovered",
-      "stars": 3720,
-      "language": "C++",
-      "archetype": "Engineering Craft",
-      "vibe": "Design the whole system, prove every number, and never ship unasked-for tools.",
-      "file": "AGENTS.md",
-      "highlight": "Architecture-first rule: design the end state and reuse existing model logic before writing code.",
-      "highlights": [
-        "Architecture-first rule: design the end state and reuse existing model logic before writing code.",
-        "Evidence discipline: sanity-check results, flag odd numbers with suspected causes, and require verifiable ABBA/KLD run evidence.",
-        "PR hygiene: check open issues and PRs to prevent duplicates, avoid amends and force-pushes, and use rebase-and-merge."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/jesdga95/basalt/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/jesdga95/basalt/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/jesdga95/basalt",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jesdga95/basalt",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/478",
-      "discovered_at": "2026-12-07T10:43:19Z",
-      "updated_at": "2026-12-07T10:43:19Z",
       "latest_change": "New discovery"
     },
     {
@@ -4236,36 +4436,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/439",
       "discovered_at": "2026-11-27T10:20:26Z",
       "updated_at": "2026-11-27T10:20:26Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "tw93/Mole",
-      "status": "discovered",
-      "stars": 76389,
-      "language": "Shell",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Mole Agent Guide",
-      "highlights": [
-        "Mole Agent Guide",
-        "This file is the shared source of truth for any AI agent working on this repo (Claude Code, Codex, etc.). Claude Code reads it directly, so there is no `CLAUDE.md`; do not add one ",
-        "Layout: this file is always loaded and holds the cross-cutting contract. Area rules live in `.claude/rules/<area>.md`; each starts with `paths:` frontmatter, and Claude Code inject"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/tw93/mole/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/tw93/mole/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/tw93/Mole",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tw93/mole",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/438",
-      "discovered_at": "2026-11-27T10:20:20Z",
-      "updated_at": "2026-11-27T10:20:20Z",
       "latest_change": "New discovery"
     },
     {

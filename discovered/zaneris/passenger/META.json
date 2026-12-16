@@ -1,0 +1,24 @@
+{
+  "stars": 1688,
+  "language": "C#",
+  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+  "url": "https://github.com/Zaneris/passenger",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
+  "highlights": [
+    "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+    "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
+    "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE.",
+    "The repository dogfoods its own product: use Passenger's MCP server and Roslyn tools on itself, and verify UI changes with headless screenshots at --scale 2.",
+    "Documentation discipline: CLAUDE.md is kept short and only grows by adding a rule, a trap, or a pointer, never by describing what the code already does."
+  ],
+  "assessment": "This is unusually mature instruction design: it encodes the non-obvious traps (locked restores across all eight RIDs, headless dispatcher timers, state isolation for MCP runs) rather than restating architecture, which keeps the file short while preventing expensive rediscovery. The constraints are mostly mechanical and test-backed, so taste is enforced by CI instead of by reviewer memory. The result is a codebase that optimizes for long-term consistency and legal cleanliness over short-term velocity, which is exactly right for a cross-platform IDE with native, Roslyn, and third-party surface area.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "00760877b431db7bf0c2050012014458dd91f563"
+  },
+  "discovered_at": "2026-12-16T12:58:54.049845+00:00",
+  "repo": "Zaneris/passenger"
+}

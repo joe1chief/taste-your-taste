@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=b6cf7c7679a1021b">
-    <img src="assets/almanac/masthead.svg?v=1dc2b5df29aec9d2" alt="Taste Your Taste: 397 tracked projects, 26 curated, 371 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=4fef62257c65a411">
+    <img src="assets/almanac/masthead.svg?v=d73c54e762f25477" alt="Taste Your Taste: 402 tracked projects, 26 curated, 376 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -26,15 +26,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-15T20:59:02Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/49645725542)
+Last completed scan: [`2026-12-16T12:59:10Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/49802010657)
 
-`2026-12-15` UTC
+`2026-12-16` UTC
 
-- `NVIDIA-NeMo/Gym` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/gym)
-- `ardia-browser/ardia` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ardia-browser/ardia)
-- `openbot-hub/openbot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openbot-hub/openbot)
-- `mastra-ai/mastra` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mastra-ai/mastra)
-- `danieldaeschle/rusty-teams` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/danieldaeschle/rusty-teams)
+- `kubai087/kubai-icons` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kubai087/kubai-icons)
+- `gofiber/fiber` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gofiber/fiber)
+- `vllm-project/vllm-ascend` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vllm-project/vllm-ascend)
+- `Zaneris/passenger` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger)
+- `shanraisshan/claude-code-best-practice` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shanraisshan/claude-code-best-practice)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

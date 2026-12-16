@@ -1,0 +1,26 @@
+{
+  "stars": 40491,
+  "language": "Go",
+  "description": "⚡️ Express inspired web framework written in Go",
+  "url": "https://github.com/gofiber/fiber",
+  "archetype": "Engineering Craft",
+  "vibe": "Write tests like shared infrastructure, enforce conventions in code, and never let lint or protocol drift slide.",
+  "highlights": [
+    "Test conventions are mechanically enforced by internal/testconventions, with explicit ignore markers that require a reason and fail if unused.",
+    "Shared test packages (apptest, storagetest, clocktest, loggertest, tlstest) are mandated over duplicated plumbing and hand-written fakes.",
+    "Strict linter discipline is treated as a pre-commit blocker, especially around errcheck's type-assertion and blank-error rules.",
+    "Protocol correctness, hot-path performance, and secure-by-default hardening are explicit engineering constraints.",
+    "A full local verification gate (audit, generate, betteralign, format, lint, test) is required before presenting changes."
+  ],
+  "assessment": "This file treats test hygiene and lint compliance as first-class architecture, encoding conventions in executable checks rather than relying on reviewer memory. The emphasis on shared test infrastructure, justified exceptions, and full local verification reduces duplication and CI churn while preserving rigor around protocol correctness, security, and performance. It is notably effective because it turns taste into enforceable rules without banning legitimate exceptions.",
+  "files": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "363c02dfa9fa5ebbada466328354628039c3f654",
+    ".github/copilot-instructions.md": "16785a791e09b257d0a1253e745a39fa932e32e8"
+  },
+  "discovered_at": "2026-12-16T12:59:04.445317+00:00",
+  "repo": "gofiber/fiber"
+}

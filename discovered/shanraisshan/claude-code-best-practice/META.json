@@ -1,0 +1,24 @@
+{
+  "stars": 70739,
+  "language": "HTML",
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "archetype": "Engineering Craft",
+  "vibe": "Treats the agent's context window as a scarce engineering budget and the repo as the single source of truth.",
+  "highlights": [
+    "Context-budget discipline: keep CLAUDE.md under 200 lines, lazy-load path-scoped rules, run manual /compact at ~50% usage, and size subtasks to finish under 50% context.",
+    "Explicit tool semantics over vague verbs: subagents cannot spawn subagents via bash, so use Agent(subagent_type=...) and avoid words like 'launch' that could be misread as shell commands.",
+    "Repo-first answering: always search best-practice/, reports/, tips/, implementation/, and README.md before falling back to training knowledge or web search.",
+    "Progressive disclosure architecture: prefer feature-specific subagents with preloaded skills and commands for workflows over general-purpose agents.",
+    "One commit per file, so history stays reviewable, revertable, and cherry-pickable."
+  ],
+  "assessment": "This file is unusually disciplined about the meta-problem of agent reliability: it encodes context-window economics (line limits, lazy loading, compaction thresholds, subtask sizing) as hard rules rather than vague advice. It also documents the actual mechanics of the harness — frontmatter fields, config precedence, hook events — so the agent reasons from a precise model instead of guessing. The result is a reference implementation that doubles as its own operating manual, which is exactly the right shape for a best-practices repository.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "85a0dd6ee6babe5186b6190c1ba9311089b17096"
+  },
+  "discovered_at": "2026-12-16T12:58:49.253041+00:00",
+  "repo": "shanraisshan/claude-code-best-practice"
+}

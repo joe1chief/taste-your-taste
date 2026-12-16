@@ -1,0 +1,29 @@
+{
+  "stars": 3301,
+  "language": "Python",
+  "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+  "url": "https://github.com/vllm-project/vllm-ascend",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "vLLM Ascend Development Guidelines",
+    "This document provides instructions for contributors to the vLLM Ascend project. Please read and follow these guidelines to ensure code quality, maintainability, and consistency.",
+    "Read linked documentation when it applies to the current task, using the relevant sections. Continue authorized local implementation and validation while preparing the evidence nee",
+    "Before opening a PR — do these in order, they are not optional:"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~6825 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "951fa61555e258eb43fdfdcc01e8d6eb5b0673d0",
+    "CLAUDE.md": "6758dbd145399ac1dae0489c3ae616d286230c94",
+    "GEMINI.md": "f7645e2d4768a8155a7c31ee2f0a7e4efe6ac0bf",
+    ".github/copilot-instructions.md": "00b173f4486fae107ae0cd1231fb8042388b1c97"
+  },
+  "discovered_at": "2026-12-16T12:58:59.436415+00:00",
+  "repo": "vllm-project/vllm-ascend"
+}

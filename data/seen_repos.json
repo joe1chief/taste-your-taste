@@ -6151,7 +6151,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9a97990c01595e51a80ba17a9277c39883b4f75f",
+      "AGENTS.md": "749928fcb4f1f72cba3d12c935b8503d23e8778e",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -6185,6 +6185,22 @@
           "Removed rule: Core crates: `crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-core`: foundation primitives (colour, to"
         ],
         "timestamp": "2026-12-10T16:07:39.844136+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9a97990c01595e51a80ba17a9277c39883b4f75f",
+        "new_sha": "749928fcb4f1f72cba3d12c935b8503d23e8778e",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 16 added and 23 removed non-empty lines (net -7 lines, -2413 est. tokens).",
+        "key_changes": [
+          "Added: A Rust GPU UI framework (`rune-gpu`, `rune-window`) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web, iOS and An",
+          "Added rule: Layering: `rune-motion`, `rune-taffy`, `rune-justify`, `rune-preview` and `procwatch` have no Rune dependencies; `rune-core` depends on `run",
+          "Added rule: `crates/rune-window`: first-party cross-platform windowing backend (Win32, macOS AppKit, Linux Wayland/X11, Web, iOS, Android); replaces ven",
+          "Added rule: `crates/rune-gpu`: first-party direct GPU backends (Metal, DX12, Vulkan, WebGPU, Noop) and zero-dependency `#![forbid(unsafe_code)]` WGSL co",
+          "Removed: A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web, iOS and Android. Views a",
+          "Removed rule: Layering: `rune-motion`, `rune-staging`, `rune-taffy`, `rune-justify`, `rune-preview` and `procwatch` have no Rune dependencies; `rune-core`"
+        ],
+        "timestamp": "2026-12-16T12:58:40.664560+00:00"
       }
     ]
   },
@@ -7993,7 +8009,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "49a726d09bccb0c7b4fd85bd8ed3fcd8052153b8"
+      "AGENTS.md": "cfa609eb8593fd166c26282f2f109b85f1533944"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -8001,7 +8017,25 @@
     "discovered_at": "2026-11-27T10:20:20.174436+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/438",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "49a726d09bccb0c7b4fd85bd8ed3fcd8052153b8",
+        "new_sha": "cfa609eb8593fd166c26282f2f109b85f1533944",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 18 added and 27 removed non-empty lines (net -11 lines, -1781 est. tokens).",
+        "key_changes": [
+          "Added: Layout: this file is always loaded and holds the cross-cutting contract. Area rules live in `.claude/rules/<area>.md`; each starts with `pat",
+          "Added: | `.claude/rules/skill-distribution.md` | Published `mole` skill: `skills/`, `plugins/mole`, marketplaces, Gemini extension, `llms.txt`, ver",
+          "Added: Every checkout uses root `SYNC.md` as its synchronization entry point. Read `.claude/references/product-sync.md` before any sync pass, any `",
+          "Added rule: Keep `status` as a compact read-only health dashboard plus stable JSON/NDJSON automation output. It may surface actionable signals, but shou",
+          "Removed: Layout: this file is always loaded and holds the cross-cutting contract. Area rules live in `.claude/rules/<area>.md`; each starts with `pat",
+          "Removed: Every checkout uses root `SYNC.md` as its synchronization entry point. `AGENTS.md` owns the workflow, `SYNC.md` owns cross-product decisions"
+        ],
+        "timestamp": "2026-12-16T12:58:32.763536+00:00"
+      }
+    ]
   },
   "Droid-Deck/DroidDeck": {
     "stars": 22242,
@@ -8606,7 +8640,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "87df2c2da4b39e0077aedede748d3c27b507c375"
+      "AGENTS.md": "a44a8bdfb849504306e080b3296963c457a7029f"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -8639,6 +8673,22 @@
           "Removed the duplicated CHAGELOG.md update instruction from the Entire development and privacy section."
         ],
         "timestamp": "2026-12-15T20:58:09.301108+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "87df2c2da4b39e0077aedede748d3c27b507c375",
+        "new_sha": "a44a8bdfb849504306e080b3296963c457a7029f",
+        "vibe_shift": "Shifted from deferring changelog updates to merge-time automation toward stricter, mandatory per-PR changelog authorship with explicit duplicate reconciliation and filename discipline.",
+        "summary": "The author reversed the changelog policy from a hands-off rule (relying on merge-time automation) to a mandatory authoring rule requiring every PR to update the single root CHAGELOG.md. The new wording also hardens filename hygiene and adds explicit reconciliation guidance for duplicate automation entries, reflecting a shift from trusting automation to enforcing human-visible, PR-linked change records.",
+        "key_changes": [
+          "Replaced 'Do not edit CHAGELOG.md' with a requirement to update the single root CHAGELOG.md before opening or updating every PR, including docs and maintenance changes.",
+          "Added requirement to place proposed changes under Unreleased with their PR link and to distinguish proposed, merged, and released work.",
+          "Added explicit prohibition on creating alternate files named Chagelog.md or CHANGELOG.md (previously only 'do not create another changelog').",
+          "Added instruction to reconcile duplicates if changelog automation also appends entries on merge, without losing history.",
+          "Removed the skip-changelog label opt-out guidance tied to the old automation-only model.",
+          "Retained the release-time rules: move entries into a dated section using the actual version or immutable release identifier, no invented dates, no unrelated version bumps, no editing other dirty worktrees."
+        ],
+        "timestamp": "2026-12-16T12:58:09.752538+00:00"
       }
     ]
   },
@@ -8801,7 +8851,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ff4184cf4cfba9d0ed075f6b1780db6229b7a25b"
+      "AGENTS.md": "cbf73c1102b6b7f33664196b19fa244a19cf7b82"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -8809,7 +8859,22 @@
     "discovered_at": "2026-12-07T10:43:19.998085+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/478",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "ff4184cf4cfba9d0ed075f6b1780db6229b7a25b",
+        "new_sha": "cbf73c1102b6b7f33664196b19fa244a19cf7b82",
+        "vibe_shift": "Shifted slightly toward broader hardware and platform coverage while keeping the same strict, evidence-driven agent constraints.",
+        "summary": "The only substantive change is in the project description: the target hardware scope was broadened from NVIDIA Blackwell sm_120 on Linux and Windows x64 to also include sm_121 on the integrated Blackwell of an Arm64 machine, with the platform wording generalized from 'Windows x64' to 'Windows'. All agent rules are byte-for-byte identical, so this is a scope clarification rather than a behavioral prompt change.",
+        "key_changes": [
+          "Added sm_121 (integrated Blackwell on an Arm64 machine) to the supported GPU targets in the opening description",
+          "Changed platform wording from 'Linux and Windows x64' to 'Linux and Windows'",
+          "No rules were added, removed, or reworded; the Rules section is unchanged"
+        ],
+        "timestamp": "2026-12-16T12:58:26.454627+00:00"
+      }
+    ]
   },
   "RinDig/icm-architect": {
     "stars": 7828,
@@ -9610,7 +9675,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "99b3ac9d5c61ecf0d461628aec21cd02426a8aae",
+      "AGENTS.md": "38711a17a6cb1dba8c4ab14d912a3c5001ea9723",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -9618,7 +9683,25 @@
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-15T20:58:45.419700+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "99b3ac9d5c61ecf0d461628aec21cd02426a8aae",
+        "new_sha": "38711a17a6cb1dba8c4ab14d912a3c5001ea9723",
+        "vibe_shift": "Shifted toward stricter, more explicit PR hygiene with template-aligned structure and tighter issue-link semantics.",
+        "summary": "The prompt was refined to align PR descriptions more closely with the repository's PR template and to remove ambiguity around issue links. It now specifies section ordering, allows collapsed `<details>` blocks, and treats any issue link as requiring a `## Problem` section. The `feat` PR rule was also clarified so that any link to an accepted issue satisfies the requirement, not only a closing link.",
+        "key_changes": [
+          "Replaced the fixed body section list with template-aligned ordering: `## Summary` first, then `## Review`, `## Tests`, `## Problem`, and `## AI model`.",
+          "Moved the screenshot requirement into `## Summary` instead of a separate `## Screenshot` section.",
+          "Allowed `## Tests` and related sections to be collapsed as `<details><summary>Tests</summary>` blocks, while noting that plain `##` headings count the same.",
+          "Broadened item 2 from banning `Closes`/`Fixes`/`Resolves` issue links to banning any link to an issue on this repo unless the issue exists.",
+          "Added guidance to use `Closes #123` only when the PR finishes the issue and `Part of #123` otherwise.",
+          "Clarified item 3: a `feat` PR must link an issue labelled `status: accepted`, and any link is sufficient without needing `Closes`."
+        ],
+        "timestamp": "2026-12-16T12:58:03.030802+00:00"
+      }
+    ]
   },
   "mastra-ai/mastra": {
     "stars": 30207,
@@ -9646,14 +9729,30 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "63a77f8d17b7ce3fc70818f8e6408f01340b10e5"
+      "AGENTS.md": "68107ad14103bd85163b4afa89f8fa9a4cfb7b83"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
     "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
     "discovered_at": "2026-12-15T20:58:53.231059+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "63a77f8d17b7ce3fc70818f8e6408f01340b10e5",
+        "new_sha": "68107ad14103bd85163b4afa89f8fa9a4cfb7b83",
+        "vibe_shift": "Shifted towards finer-grained, per-surface redaction scoping, carving out a narrower whole-token masking exception for chat text while keeping strict masking on logs and exports.",
+        "summary": "The two versions are nearly identical; the only substantive change is a new dated exception appended to the **Redact secrets** non-negotiable rule. It narrows masking for chat reply and thinking text so that app server values (setting, header, and address query values) are masked only as whole tokens via `wholeTokenMask`, while logs, exports, and other send paths keep full masking. This continues the author's pattern of recording each developer decision with a date and an explicit scope boundary.",
+        "key_changes": [
+          "Added to the **Redact secrets** rule: chat reply and thinking text masks app server values (setting, header, and address query values) only as whole tokens, not inside a word, email address, or domain (`wholeTokenMask`).",
+          "Clarified that logs, exports, and other send paths still mask those app server values everywhere.",
+          "Recorded the change as a developer decision dated 2026-12-16, matching the existing dated-decision convention.",
+          "No rules were deleted; all other sections (communication, migrations, support window, trust boundary, license, product constraints) are unchanged."
+        ],
+        "timestamp": "2026-12-16T12:58:23.384927+00:00"
+      }
+    ]
   },
   "ardia-browser/ardia": {
     "stars": 4315,
@@ -9689,6 +9788,99 @@
     "archetype": "Defensive Architect",
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-15T20:59:02.066133+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "stars": 70739,
+    "language": "HTML",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "85a0dd6ee6babe5186b6190c1ba9311089b17096"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Treats the agent's context window as a scarce engineering budget and the repo as the single source of truth.",
+    "discovered_at": "2026-12-16T12:58:49.253358+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "Zaneris/passenger": {
+    "stars": 1688,
+    "language": "C#",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "00760877b431db7bf0c2050012014458dd91f563"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
+    "discovered_at": "2026-12-16T12:58:54.050547+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "vllm-project/vllm-ascend": {
+    "stars": 3301,
+    "language": "Python",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "GEMINI.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "951fa61555e258eb43fdfdcc01e8d6eb5b0673d0",
+      "CLAUDE.md": "6758dbd145399ac1dae0489c3ae616d286230c94",
+      "GEMINI.md": "f7645e2d4768a8155a7c31ee2f0a7e4efe6ac0bf",
+      ".github/copilot-instructions.md": "00b173f4486fae107ae0cd1231fb8042388b1c97"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-16T12:58:59.436873+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "gofiber/fiber": {
+    "stars": 40491,
+    "language": "Go",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "363c02dfa9fa5ebbada466328354628039c3f654",
+      ".github/copilot-instructions.md": "16785a791e09b257d0a1253e745a39fa932e32e8"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Write tests like shared infrastructure, enforce conventions in code, and never let lint or protocol drift slide.",
+    "discovered_at": "2026-12-16T12:59:04.445746+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "kubai087/kubai-icons": {
+    "stars": 2099,
+    "language": "JavaScript",
+    "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
+    "files": [
+      "SKILL.md"
+    ],
+    "file_shas": {
+      "SKILL.md": "a908febb04c7be9fcaec1732bf49176d08986642"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "discovered_at": "2026-12-16T12:59:10.598222+00:00",
     "pr_url": null,
     "status": "discovered"
   }
