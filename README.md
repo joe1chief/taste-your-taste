@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=4fef62257c65a411">
-    <img src="assets/almanac/masthead.svg?v=d73c54e762f25477" alt="Taste Your Taste: 402 tracked projects, 26 curated, 376 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=fa9a7e76068776ce">
+    <img src="assets/almanac/masthead.svg?v=58ed3c01032680c6" alt="Taste Your Taste: 402 tracked projects, 26 curated, 376 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -11,9 +11,13 @@
 
 <p align="center"><a href="https://joe1chief.github.io/taste-your-taste/"><img src="assets/almanac/web.svg" width="81" height="26" alt="Open the Taste Gallery"></a></p>
 
-## Quick start
+## Read the archive
 
-Inspect how open-source teams write coding-agent rules, then use the CLI to compare, check, or assemble your own.
+[Search the gallery](https://joe1chief.github.io/taste-your-taste/) to open real coding-agent rules. Curated projects and Radar discoveries are separate collections.
+
+## Work with your own rules
+
+Use the CLI to compare, check, or assemble agent instructions.
 
 ```sh
 npx taste-code init

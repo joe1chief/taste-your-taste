@@ -154,8 +154,8 @@ test('Page keeps the slot palette, focusable rules and bounded motion in its sou
   assert.match(js, /addEventListener\('cancel'/);
   assert.match(js, /selection !== previewSelection/);
   assert.match(css, /\.gallery-search \{ display: grid/);
-  assert.match(css, /\.project-title \{ color: var\(--accent-cobalt\); font: 500/);
-  assert.match(css, /\.project-archetype, \.revision-chip \{\s+background: var\(--bg-plate-plum\); color: var\(--accent-plum\)/);
+  assert.match(css, /\.project-title \{ color: var\(--ink-primary\); font: 500/);
+  assert.match(css, /\.project-archetype, \.revision-chip \{\s+background: var\(--wash-plum\); color: var\(--accent-plum\)/);
   assert.match(css, /\.style-filter\[aria-pressed="true"\] \{ background: var\(--accent-cobalt\)/);
   assert.match(css, /font-variant-numeric: lining-nums tabular-nums/);
   assert.match(css, /@media \(hover: hover\) and \(pointer: fine\)/);
