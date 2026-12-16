@@ -151,7 +151,7 @@ class AlmanacAssetTests(unittest.TestCase):
                 self.assertTrue(any(node.get("stroke") == "#ddd9d0" and node.get("rx") == "2"
                                     for node in svg.findall("{*}rect")))
                 if path.stem in ("web", "license", "radar", "npm", "taste-badge"):
-                    self.assertIn("#eaf1f8", raw)
+                    self.assertIn("#eaf1f8" if path.name == "taste-badge.svg" else "#dde8f5", raw)
                     self.assertRegex(raw, r'<text[^>]+fill="#181619"')
                 if path.stem.startswith("masthead"):
                     self.assertRegex(raw, r"\.meta \{ font:500 11px [^}]+fill:#626971")

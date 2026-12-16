@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="493" viewBox="0 0 480 493" role="img" aria-labelledby="title desc">
 <title id="title">Taste Your Taste</title>
-<desc id="desc">An archive of coding-agent rules and engineering practice. 402 tracked projects, 26 curated, 376 radar discoveries, 7 skill playbooks.</desc>
+<desc id="desc">How open-source teams write coding-agent rules. 402 tracked projects, 26 curated, 376 radar discoveries, 7 skill playbooks.</desc>
 <style>
   .meta { font:500 11px "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:.07em; fill:#626971; }
+  .eyebrow { fill:#5c4c69; }
   .figure { font:400 29px "Times New Roman", "Liberation Serif", "IBM Plex Mono", serif; font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1,"tnum" 1; fill:#181619; }
   .name { font:400 49px "Newsreader", "Source Serif 4", "Noto Serif SC", Georgia, "Songti SC", serif; letter-spacing:-.02em; fill:#181619; }
   .deck { font:italic 16px "Newsreader", "Source Serif 4", "Noto Serif SC", Georgia, "Songti SC", serif; letter-spacing:-.008em; fill:#4a4e54; }
@@ -36,9 +37,9 @@
 </svg>
 <text x="20" y="376" class="meta">PLATE 01 · TRAITÉ ÉLÉMENTAIRE DE CHIMIE, 1789</text>
 
-<text x="20" y="33" class="meta">DEVELOPER ALMANAC · DAILY RADAR</text>
+<text x="20" y="33" class="meta eyebrow">DEVELOPER ALMANAC</text>
 <text x="20" y="83" class="name">Taste Your Taste</text>
-<text x="20" y="111" class="deck">An archive of coding-agent rules and engineering practice.</text>
+<text x="20" y="111" class="deck">How open-source teams write coding-agent rules.</text>
 <rect x="20" y="382" width="440" height="94" fill="#ffffff" stroke="#ddd9d0"/>
 <path d="M240 382v94M20 429h440" fill="none" stroke="#ece9e2"/>
 <g transform="translate(20 382)" data-metric="tracked-projects"><text x="12" y="27" class="figure">402</text><text x="86" y="27" class="meta">TRACKED PROJECTS</text></g>

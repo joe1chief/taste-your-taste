@@ -29,8 +29,13 @@
   --status-active-ink: #faf9f5;
   --status-muted-bg: #f2f1ee;
   --status-muted-ink: #4a4e54;
-  --status-alert-bg: #faf0ed;
-  --status-alert-ink: #b54b3c;
+  --status-alert-bg: #f8e0d8;
+  --status-alert-ink: #9e3b2e;
+  --wash-coral: #f8e0d8;
+  --wash-plum: #e8e2ee;
+  --wash-cobalt: #dde8f5;
+  --wash-gold: #fcecb3;
+  --accent-terracotta-deep: #9e3b2e;
   --font-serif: "Newsreader", "Source Serif 4", "Noto Serif SC", Georgia, "Songti SC", serif;
   --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
   --font-lining: "Times New Roman", "Liberation Serif", "IBM Plex Mono", serif;
