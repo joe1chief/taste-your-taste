@@ -1,0 +1,23 @@
+{
+  "stars": 3304,
+  "language": "Rust",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "highlights": [
+    "UEFI 预驱动 GPU 解锁器——开发代理任务书（v1，2026-10-25）",
+    "> Deployment agents: use [AGENTS.deploy.md](AGENTS.deploy.md) for the installation workflow and current documentation index. This file remains the development task brief.",
+    "> 用法：把本文整篇作为新项目开发代理的首条指令（或放入其 AGENTS.md）。任务书自包含；所有外部仓库给公开 URL，需自行 clone 到本地 `reference/` 目录。本任务书源于 NVOC 项目的生态考察与规划（docs/reverse-engineering/uefi/windows-uefi-pre-driver-unlocker-de",
+    "你是一个 GPU 固件安全研究项目的全栈开发代理。目标：在 Windows 机器上开发一个 UEFI 应用（BOOTX64.EFI），在 NVIDIA 驱动加载之前执行预驱动事务——从只读冷态侦察到（门控后的）固件事务复刻——完成后链式交回 Windows Boot Manager。用户拥有全部目标硬件（自有研究，授权明确）。"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3511 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "58f74c1003ba60960a45083a5944373c599f53a3"
+  },
+  "discovered_at": "2026-12-17T07:55:28.360451+00:00",
+  "repo": "physicsdolphin/nv-uefi-unlocker"
+}

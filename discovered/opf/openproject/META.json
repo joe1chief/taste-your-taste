@@ -1,0 +1,28 @@
+{
+  "stars": 18384,
+  "language": "Ruby",
+  "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
+  "url": "https://github.com/opf/openproject",
+  "archetype": "Engineering Craft",
+  "vibe": "Zero comments, verified toolchains, and a doc link for every decision — discipline over improvisation.",
+  "highlights": [
+    "Default to zero comments: never restate what the code does or justify the approach, since that belongs in the commit message; only comment constraints the code cannot express (upstream workarounds, ordering, invariants) with a link to the work package or issue.",
+    "Toolchain versions are treated as facts to verify, not assumptions: check Ruby against .ruby-version, Node/npm against package.json engines, and Bundler against BUNDLED WITH in Gemfile.lock before building or running checks.",
+    "Checks are scoped to the changed files rather than run blindly, with lefthook.yml as the single source of truth for configured Ruby/ERB checks and a dedicated frontend typecheck for TS.",
+    "Generated artifacts must be generated: copyright notices come from copyright:update_* Rake tasks or ESLint autofix, with manual copying only as a last resort.",
+    "Personal agent preferences are isolated in git-ignored AGENTS.local.md / CLAUDE.local.md, keeping the committed instruction file team-canonical."
+  ],
+  "assessment": "This file is a routing layer rather than a rule dump: it states the few non-negotiable invariants (no narration comments, verified versions, scoped checks) and delegates everything else to maintained docs, which keeps it from rotting as the monorepo evolves. The comment policy is the standout — it explicitly bans the two most common forms of AI slop (restating code and rationalizing decisions) and reserves comments for genuinely inexpressible constraints with traceability. For a ~1M-line Rails monorepo with legacy Angular migration in flight, that restraint plus explicit setup/verification steps is exactly the taste that prevents plausible-but-wrong contributions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "940b1b80f6ce58e1abf2f5f805676e98ef3668e4",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+    ".github/copilot-instructions.md": "877e0a0c98bdd7f6c981a88c5af5c001266ebac7"
+  },
+  "discovered_at": "2026-12-17T07:55:21.587883+00:00",
+  "repo": "opf/openproject"
+}

@@ -1574,7 +1574,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "d45cf3f310adac7cd529ce8c4b8c3e960668d8cf"
+      "AGENTS.md": "3bf424b1f6d92bd75cb696a02f3b98a9b7c95301"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -1702,6 +1702,20 @@
           "No rules were deleted from the visible text; the Performance section present in the previous version is not visible in the new version before truncation."
         ],
         "timestamp": "2026-12-09T13:54:01.883656+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "d45cf3f310adac7cd529ce8c4b8c3e960668d8cf",
+        "new_sha": "3bf424b1f6d92bd75cb696a02f3b98a9b7c95301",
+        "vibe_shift": "No shift; the prompt remained unchanged.",
+        "summary": "The two versions are byte-for-byte identical in the provided content; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints therefore show no measurable evolution between these snapshots.",
+        "key_changes": [
+          "Added section: `Source comments`",
+          "Added: Use names, types, checks and tests to explain behavior. Do not add prose comments, including trailing notes, block comments or descriptive J",
+          "Added: When removing a note, check its claim against the owner and callers. If it describes a required rule the code misses, demonstrate the gap wi",
+          "Added: Run `npm run lint:comments -- --audit [path]` to locate existing JS/TS prose. `npm run lint:comments` checks local changes against HEAD. Pre"
+        ],
+        "timestamp": "2026-12-17T07:54:33.539282+00:00"
       }
     ]
   },
@@ -5192,7 +5206,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "aceb05814d96ad2dde7a9ecfb93b469cc885ca73"
+      "AGENTS.md": "87a1d847654c4d352c77a66cf3ea620ba382ef64"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -5233,6 +5247,22 @@
           "Minor regression: the final bullet's bold marker is unbalanced (`**Exit 2 … verification.*`), suggesting a truncated or malformed edit at the file tail."
         ],
         "timestamp": "2026-12-12T16:14:54.260977+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "aceb05814d96ad2dde7a9ecfb93b469cc885ca73",
+        "new_sha": "87a1d847654c4d352c77a66cf3ea620ba382ef64",
+        "vibe_shift": "Shifted toward stricter plugin-first architecture boundaries and stronger protection of Core from deployment-specific concerns.",
+        "summary": "The prompt tightened its architectural boundary around Core by turning a deployment-policy rule into a broader plugin-first rule. It now explicitly forbids hosted-only, vendor-specific, internal QA, and optional deployment integrations from living in Core, and directs contributors to external or private plugins unless a minimal generic contract is truly needed.",
+        "key_changes": [
+          "Renamed rule 5 from 'Keep deployment policy out of Core' to 'Default to plugins and keep deployment policy out of Core'.",
+          "Added an explicit prohibition against implementing hosted-only, vendor-specific, internal QA, or optional deployment integrations directly in Core.",
+          "Added guidance to build those capabilities as external or private plugins.",
+          "Restricted Core changes to minimal, generic, documented plugin contracts or configuration mechanisms only when no existing mechanism suffices.",
+          "Added a reference to `rules/prefer-plugins-over-core.mdc`.",
+          "No rules were deleted."
+        ],
+        "timestamp": "2026-12-17T07:54:27.205149+00:00"
       }
     ]
   },
@@ -6462,7 +6492,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "8bfbe82d69949ef87a7fc82371b178c97392232a",
+      "AGENTS.md": "af30369fa45bc621576e97c2c94772b1167d6eca",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
     "source": "trending",
@@ -6488,6 +6518,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-22T09:00:35.516162+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "8bfbe82d69949ef87a7fc82371b178c97392232a",
+        "new_sha": "af30369fa45bc621576e97c2c94772b1167d6eca",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 4 added and 2 removed non-empty lines (net +2 lines, +209 est. tokens).",
+        "key_changes": [
+          "Added rule: Most tests are not critical. Critical: data loss or corruption, sent twice or never, a security boundary, the release. Write a test only for",
+          "Added rule: No limits, no friction. The owner: \"I don't want any limits or friction ever.\" Never cap how many agents, machines, sandboxes or jobs run at",
+          "Added rule: CI is never the bottleneck. No test runs on pull requests or merges: merge when there are no conflicts, after running the tests your change ",
+          "Added rule: [`mobile.md`](docs/agent-guides/mobile.md): the phone contract (`apps/mobile/contract`, `scripts/mobile`): the reference a phone client is b",
+          "Removed rule: PR checks cover only what your change touches. A PR runs the tests its changed files can reach, not the whole suite. After your PR's checks ",
+          "Removed rule: [`mobile.md`](docs/agent-guides/mobile.md): the native iPhone app's contract kit (`apps/mobile/contract`, `scripts/mobile`): generators, che"
+        ],
+        "timestamp": "2026-12-17T07:54:52.968865+00:00"
       }
     ]
   },
@@ -7082,7 +7128,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "d0c654877f2a736b63ca83ae515221a15e272c1c"
+      "AGENTS.md": "87f02ce41e641ca409c8ac745973ebe00a0be9bb"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -7090,7 +7136,25 @@
     "discovered_at": "2026-11-18T09:28:01.718303+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/360",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "d0c654877f2a736b63ca83ae515221a15e272c1c",
+        "new_sha": "87f02ce41e641ca409c8ac745973ebe00a0be9bb",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 134 added and 29 removed non-empty lines (net +112 lines, +2436 est. tokens).",
+        "key_changes": [
+          "Added: | Weight loading, placement, checkpoint-backed shell materialization (`CheckpointSource`) | `weight_loader/` |",
+          "Added: | Packing, devices, P2P, threading and writers | `utils/` |",
+          "Added: Native extensions: `gptqmodel_ext/`, `gptqmodel_nfx/nf12/`. Tests: `tests/`",
+          "Added section: `Modeling vocabulary`",
+          "Removed: | LazyTurtle, loading, packing, devices, P2P, threading and writers | `utils/` |",
+          "Removed: Native extensions: `gptqmodel_ext/`, `gptqmodel_nf12/`. Tests: `tests/`"
+        ],
+        "timestamp": "2026-12-17T07:54:46.303325+00:00"
+      }
+    ]
   },
   "docling-project/docling": {
     "stars": 70736,
@@ -7139,7 +7203,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "608e1e29b59f94c6c11a22388313b313e7e7525f",
+      "AGENTS.md": "dc488106066b5c21fca3fa5348c4068aeb04932e",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -7157,6 +7221,19 @@
         "vibe_shift": "No shift; the prompt remains unchanged with the same architectural boundaries and command reference.",
         "summary": "The two versions are identical; no textual differences were detected between the previous and new AGENTS.md content. The author made no changes to commands, stack, layout, console guidance, or library boundaries in this revision.",
         "timestamp": "2026-12-07T10:42:56.157169+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "608e1e29b59f94c6c11a22388313b313e7e7525f",
+        "new_sha": "dc488106066b5c21fca3fa5348c4068aeb04932e",
+        "vibe_shift": "Shifted slightly toward broader polyglot awareness by explicitly documenting Rust crates alongside the PHP and JS application layers.",
+        "summary": "The rule file was updated to reflect the repository's expanding polyglot architecture by documenting a new Rust workspace under `crates/`. It also bumps the test framework reference from PHPUnit 12 to PHPUnit 13, keeping the stack section current.",
+        "key_changes": [
+          "Added `crates/` to the Layout section, describing Rust workspace crates (`appwrite`, `extension`, `tools`, `utopia`) that power Rust workers and tasks.",
+          "Updated the Stack section from PHPUnit 12 to PHPUnit 13.",
+          "Minor trailing text truncation changed `absorb PR lands` to `absorb PR land`."
+        ],
+        "timestamp": "2026-12-17T07:54:57.704574+00:00"
       }
     ]
   },
@@ -8640,7 +8717,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "a44a8bdfb849504306e080b3296963c457a7029f"
+      "AGENTS.md": "6c9de464b2503253237cca7e84f119a86cfd5537"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -8689,6 +8766,23 @@
           "Retained the release-time rules: move entries into a dated section using the actual version or immutable release identifier, no invented dates, no unrelated version bumps, no editing other dirty worktrees."
         ],
         "timestamp": "2026-12-16T12:58:09.752538+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "a44a8bdfb849504306e080b3296963c457a7029f",
+        "new_sha": "6c9de464b2503253237cca7e84f119a86cfd5537",
+        "vibe_shift": "Shifted from manual, per-PR changelog discipline to enforced automation with a single sanctioned tool and worktree workflow.",
+        "summary": "The only substantive change is in the changelog policy: the author replaced the manual per-PR changelog editing requirement with an explicit prohibition on hand-editing and a prescribed automation command (`scripts/changelog/sync.py`) run from a dedicated sync/release worktree. This removes the ambiguity of dual-write reconciliation and centralizes changelog generation from merged PR metadata, while keeping the single-root-history and release-dating invariants intact.",
+        "key_changes": [
+          "Added explicit rule: do not hand-edit `CHAGELOG.md` in feature, fix, documentation or maintenance PRs.",
+          "Added prescribed command `python3 scripts/changelog/sync.py` to generate Unreleased entries from merged PR metadata.",
+          "Added requirement to run the sync in a dedicated changelog sync or release worktree, with the sync PR following ordinary review and branch protections.",
+          "Removed the rule requiring every PR to update the root changelog before opening or updating it.",
+          "Removed the instruction to add proposed changes under Unreleased with PR links and to distinguish proposed, merged and released work.",
+          "Removed the clause about reconciling duplicate entries if changelog automation also appends on merge.",
+          "Retained single root history, no `Chagelog.md`/`CHANGELOG.md` creation, release dating with actual version/immutable identifier, and no invented dates or unrelated version bumps."
+        ],
+        "timestamp": "2026-12-17T07:54:08.570142+00:00"
       }
     ]
   },
@@ -9762,7 +9856,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "b683d06fddbeef0fe11dbba79ce4e2b3eaba68b3",
+      "AGENTS.md": "6e6b80a8d9ffcb6653c3cecae4c45ad9e62b0cee",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -9770,7 +9864,23 @@
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-15T20:58:57.578399+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "b683d06fddbeef0fe11dbba79ce4e2b3eaba68b3",
+        "new_sha": "6e6b80a8d9ffcb6653c3cecae4c45ad9e62b0cee",
+        "vibe_shift": "Shifted toward autonomous, self-directed repo maintenance with persistent follow-up on open decisions, while relaxing prescriptive execution-tempo rules.",
+        "summary": "The new version adds a proactive autonomy rule under the Knowledge & Anti-Scatter section, instructing agents to fix outdated workflows, scripts, and docs on their own judgment and to keep re-raising unresolved decisions until settled. At the same time, the execution-tempo guidance in 'Standard for Every Change' was trimmed: the parallel-work and 'goals run until met' bullets were dropped and the preamble lost its 'pipe cleanly' clause. Net effect: more emphasis on self-directed repo hygiene and persistent follow-up, less on prescribed working cadence.",
+        "key_changes": [
+          "Added rule: 'Fix discrepancies without being asked' — fix outdated workflows, scripts, docs, or wasteful discrepancies in the current PR or a new PR to main on own judgment; stop only for genuine product, safety, or anti-abuse decisions; re-raise unanswered decisions every later turn or tick until settled.",
+          "Removed bullet: 'Move fast & work in parallel' (no artificial phases, run independent checks/builds/subagents in parallel, timing measurements sequential).",
+          "Removed bullet: 'Goals run until met' (keep iterating until a stated target like '10/10' or 'green' is reached).",
+          "Trimmed the 'Standard for Every Change' preamble from 'look right, run faster, fail gracefully, and pipe cleanly' to 'look right, run faster, fail gracefully'."
+        ],
+        "timestamp": "2026-12-17T07:54:40.799813+00:00"
+      }
+    ]
   },
   "NVIDIA-NeMo/Gym": {
     "stars": 1424,
@@ -9816,14 +9926,32 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "CLAUDE.md": "00760877b431db7bf0c2050012014458dd91f563"
+      "CLAUDE.md": "4c3ee67c8f067bd101ee7eaa32423e2e690b060c"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
     "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
     "discovered_at": "2026-12-16T12:58:54.050547+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "00760877b431db7bf0c2050012014458dd91f563",
+        "new_sha": "4c3ee67c8f067bd101ee7eaa32423e2e690b060c",
+        "vibe_shift": "No shift: the prompt is unchanged, retaining its terse, rule-and-trap-oriented style with the same emphasis on consistency, short entries, and using Passenger's own MCP tools.",
+        "summary": "The two versions are byte-for-byte identical in the supplied text, including the same truncation point mid-sentence in the 'Look at UI changes' rule. No rules were added, removed, or reworded, so the author's prompt engineering taste and constraints show no measurable evolution between these snapshots.",
+        "key_changes": [
+          "Added: reaches every referenced project's restore). A path under `$(NuGetPackageRoot)` is joined through `EnsureTrailingSlash`: `NUGET_PACKAGES` gi",
+          "Added: crosses from another thread only through `UiThread` (`Post`, `Marshal`, `InvokeAsync`). An open text is held to its window's thread (`TextDo",
+          "Added: fails a copy), no .NET found through `Refusals.DotnetNotFound`, never `NoDotnet`. Work that takes a while holds a `Working` (`ActionWork.Beg",
+          "Added rule: `Passenger.Core` (no UI), where each of these is the one way: a command's program `Programs.Command`/`CommandIn` (never a Windows `.exe` or ",
+          "Removed: reaches every referenced project's restore). A path under `$(NuGetPackageRoot)` is joined through `EnsureTrailingSlash`: `NUGET_PACKAGES` gi",
+          "Removed: crosses from another thread only through `UiThread` (`Post`, `Marshal`, `InvokeAsync`)."
+        ],
+        "timestamp": "2026-12-17T07:54:12.388797+00:00"
+      }
+    ]
   },
   "vllm-project/vllm-ascend": {
     "stars": 3301,
@@ -9881,6 +10009,100 @@
     "archetype": "Pragmatic Systems",
     "vibe": "Clean and practical instructions tailored for real-world development.",
     "discovered_at": "2026-12-16T12:59:10.598222+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "ovis-sh/ovis": {
+    "stars": 2426,
+    "language": "TypeScript",
+    "description": "Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "f0905e1f3ef8d148a22893978e7b3990889c4b59",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Keep the terminal as the source of truth, bridge carefully, and never guess when an action could hit the wrong target.",
+    "discovered_at": "2026-12-17T07:55:03.705241+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "open-metadata/OpenMetadata": {
+    "stars": 16073,
+    "language": "Java",
+    "description": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "2ba5535a6a08f355c04fab2ec515f4f7a51ea579",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      ".github/copilot-instructions.md": "be77ac83a1895cfa9e271961ba1e565c273c717c"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-17T07:55:10.447312+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "nachifur/MulimgViewer": {
+    "stars": 1414,
+    "language": "Python",
+    "description": "MulimgViewer is a viewer for multiple images and videos, supporting side-by-side comparison, synchronized playback, detail inspection, and image stitching.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "972fbd45d1ac1f041a834a5bb82bf5c9cc92c4f5"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Leave the worktree cleaner than you found it—every byte, hook, and hunk accounted for.",
+    "discovered_at": "2026-12-17T07:55:15.298271+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "opf/openproject": {
+    "stars": 18384,
+    "language": "Ruby",
+    "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "940b1b80f6ce58e1abf2f5f805676e98ef3668e4",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+      ".github/copilot-instructions.md": "877e0a0c98bdd7f6c981a88c5af5c001266ebac7"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Zero comments, verified toolchains, and a doc link for every decision — discipline over improvisation.",
+    "discovered_at": "2026-12-17T07:55:21.588559+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "stars": 3304,
+    "language": "Rust",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "58f74c1003ba60960a45083a5944373c599f53a3"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "discovered_at": "2026-12-17T07:55:28.360933+00:00",
     "pr_url": null,
     "status": "discovered"
   }

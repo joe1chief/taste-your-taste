@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=fa9a7e76068776ce">
-    <img src="assets/almanac/masthead.svg?v=58ed3c01032680c6" alt="Taste Your Taste: 402 tracked projects, 26 curated, 376 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d0b786220ee9cfa7">
+    <img src="assets/almanac/masthead.svg?v=e93c5044f2e84710" alt="Taste Your Taste: 407 tracked projects, 26 curated, 381 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-16T12:59:10Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/49802010657)
+Last completed scan: [`2026-12-17T07:55:28Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50004811159)
 
-`2026-12-16` UTC
+`2026-12-17` UTC
 
-- `kubai087/kubai-icons` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kubai087/kubai-icons)
-- `gofiber/fiber` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gofiber/fiber)
-- `vllm-project/vllm-ascend` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vllm-project/vllm-ascend)
-- `Zaneris/passenger` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger)
-- `shanraisshan/claude-code-best-practice` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shanraisshan/claude-code-best-practice)
+- `physicsdolphin/nv-uefi-unlocker` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/physicsdolphin/nv-uefi-unlocker)
+- `opf/openproject` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/opf/openproject)
+- `nachifur/MulimgViewer` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nachifur/mulimgviewer)
+- `open-metadata/OpenMetadata` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/open-metadata/openmetadata)
+- `ovis-sh/ovis` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ovis-sh/ovis)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

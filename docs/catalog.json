@@ -1,17 +1,437 @@
 {
   "schema_version": 2,
-  "source_sha256": "da43390f524a04ee0315d6a5bf6872d4708f341679e7e6c0594b114e23a2783b",
+  "source_sha256": "7340195b4d7f240a3779108b3bbf41847dffda7d1b4efec3c7b4390abc573008",
   "last_scan": {
-    "completed_at": "2026-12-16T12:59:10Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/49802010657"
+    "completed_at": "2026-12-17T07:55:28Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50004811159"
   },
-  "latest_update": "2026-12-16T12:59:10Z",
+  "latest_update": "2026-12-17T07:55:28Z",
   "counts": {
-    "total": 402,
+    "total": 407,
     "curated": 26,
-    "discovered": 376
+    "discovered": 381
   },
   "projects": [
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "status": "discovered",
+      "stars": 3304,
+      "language": "Rust",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "file": "AGENTS.md",
+      "highlight": "UEFI \u9884\u9a71\u52a8 GPU \u89e3\u9501\u5668\u2014\u2014\u5f00\u53d1\u4ee3\u7406\u4efb\u52a1\u4e66\uff08v1\uff0c2026-10-25\uff09",
+      "highlights": [
+        "UEFI \u9884\u9a71\u52a8 GPU \u89e3\u9501\u5668\u2014\u2014\u5f00\u53d1\u4ee3\u7406\u4efb\u52a1\u4e66\uff08v1\uff0c2026-10-25\uff09",
+        "> Deployment agents: use [AGENTS.deploy.md](AGENTS.deploy.md) for the installation workflow and current documentation index. This file remains the development task brief.",
+        "> \u7528\u6cd5\uff1a\u628a\u672c\u6587\u6574\u7bc7\u4f5c\u4e3a\u65b0\u9879\u76ee\u5f00\u53d1\u4ee3\u7406\u7684\u9996\u6761\u6307\u4ee4\uff08\u6216\u653e\u5165\u5176 AGENTS.md\uff09\u3002\u4efb\u52a1\u4e66\u81ea\u5305\u542b\uff1b\u6240\u6709\u5916\u90e8\u4ed3\u5e93\u7ed9\u516c\u5f00 URL\uff0c\u9700\u81ea\u884c clone \u5230\u672c\u5730 `reference/` \u76ee\u5f55\u3002\u672c\u4efb\u52a1\u4e66\u6e90\u4e8e NVOC \u9879\u76ee\u7684\u751f\u6001\u8003\u5bdf\u4e0e\u89c4\u5212\uff08docs/reverse-engineering/uefi/windows-uefi-pre-driver-unlocker-de"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/physicsdolphin/nv-uefi-unlocker/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/physicsdolphin/nv-uefi-unlocker/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/physicsdolphin/nv-uefi-unlocker",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-17T07:55:28Z",
+      "updated_at": "2026-12-17T07:55:28Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "opf/openproject",
+      "status": "discovered",
+      "stars": 18384,
+      "language": "Ruby",
+      "archetype": "Engineering Craft",
+      "vibe": "Zero comments, verified toolchains, and a doc link for every decision \u2014 discipline over improvisation.",
+      "file": "AGENTS.md, CLAUDE.md, .github/copilot-instructions.md",
+      "highlight": "Default to zero comments: never restate what the code does or justify the approach, since that belongs in the commit message; only comment constraints the code cannot express (upstream workarounds, ordering, invariants) with a link to the work package or issue.",
+      "highlights": [
+        "Default to zero comments: never restate what the code does or justify the approach, since that belongs in the commit message; only comment constraints the code cannot express (upstream workarounds, ordering, invariants) with a link to the work package or issue.",
+        "Toolchain versions are treated as facts to verify, not assumptions: check Ruby against .ruby-version, Node/npm against package.json engines, and Bundler against BUNDLED WITH in Gemfile.lock before building or running checks.",
+        "Checks are scoped to the changed files rather than run blindly, with lefthook.yml as the single source of truth for configured Ruby/ERB checks and a dedicated frontend typecheck for TS."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/opf/openproject/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/opf/openproject/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/opf/openproject/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/opf/openproject/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/opf/openproject/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/opf/openproject/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/opf/openproject",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/opf/openproject",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-17T07:55:21Z",
+      "updated_at": "2026-12-17T07:55:21Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "nachifur/MulimgViewer",
+      "status": "discovered",
+      "stars": 1414,
+      "language": "Python",
+      "archetype": "Engineering Craft",
+      "vibe": "Leave the worktree cleaner than you found it\u2014every byte, hook, and hunk accounted for.",
+      "file": "AGENTS.md",
+      "highlight": "Preserves pre-existing worktree changes instead of resetting or staging them.",
+      "highlights": [
+        "Preserves pre-existing worktree changes instead of resetting or staging them.",
+        "Keeps probes, benchmarks, screenshots, and reports out of Git with explicit ignored/default locations.",
+        "Anchors regressions and fixtures in stable test directories and requires reusable CLI performance tools."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nachifur/mulimgviewer/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nachifur/mulimgviewer/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/nachifur/MulimgViewer",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nachifur/mulimgviewer",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-17T07:55:15Z",
+      "updated_at": "2026-12-17T07:55:15Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "open-metadata/OpenMetadata",
+      "status": "discovered",
+      "stars": 16073,
+      "language": "Java",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, .github/copilot-instructions.md",
+      "highlight": "Always-loaded guidance for every session, whatever the harness \u2014 the only instruction file: every `CLAUDE.md` and `.github/copilot-instructions.md` is a symlink to the",
+      "highlights": [
+        "Always-loaded guidance for every session, whatever the harness \u2014 the only instruction file: every `CLAUDE.md` and `.github/copilot-instructions.md` is a symlink to the",
+        "`AGENTS.md` beside it (ADR:2026-10-09-agents-md-is-the-one-instruction-file), so edit this file, never a copy. **Language- and path-specific rules live in `.claude/rules/*.md`",
+        "(Claude Code auto-loads them on matching files; other harnesses read the matching one before editing); procedures live in skills (loaded on invoke).** This file is the map \u2014 see"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/open-metadata/openmetadata/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/open-metadata/openmetadata/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/open-metadata/openmetadata/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/open-metadata/openmetadata/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/open-metadata/openmetadata/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/open-metadata/openmetadata/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/open-metadata/OpenMetadata",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/open-metadata/openmetadata",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-17T07:55:10Z",
+      "updated_at": "2026-12-17T07:55:10Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "ovis-sh/ovis",
+      "status": "discovered",
+      "stars": 2426,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Keep the terminal as the source of truth, bridge carefully, and never guess when an action could hit the wrong target.",
+      "file": "AGENTS.md",
+      "highlight": "Clear ownership boundary: herdr owns every pty, scrollback and agent state; Ovis is only a bridge.",
+      "highlights": [
+        "Clear ownership boundary: herdr owns every pty, scrollback and agent state; Ovis is only a bridge.",
+        "Terminal-first default preserves native launch, daemon, permissions and recovery behavior, with backend changes requiring explicit opt-in.",
+        "Chat discovery stays off terminal input/output paths, and ambiguous conversations fall back to Terminal with actions held against unverified targets."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ovis-sh/ovis/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ovis-sh/ovis/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/ovis-sh/ovis",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ovis-sh/ovis",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-17T07:55:03Z",
+      "updated_at": "2026-12-17T07:55:03Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "appwrite/appwrite",
+      "status": "discovered",
+      "stars": 58361,
+      "language": "TypeScript",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
+      "highlights": [
+        "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
+        "Commands",
+        "| Command | Purpose |"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/appwrite/appwrite/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/appwrite/appwrite/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/appwrite/appwrite",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/370",
+      "discovered_at": "2026-11-19T09:39:17Z",
+      "updated_at": "2026-12-17T07:54:57Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "status": "discovered",
+      "stars": 10590,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Plannotator agent guidance",
+      "highlights": [
+        "Plannotator agent guidance",
+        "Plannotator is a plan review UI for Claude Code that intercepts `ExitPlanMode` via hooks, letting users approve or request changes with annotated feedback. It also provides code review for git diffs and annotation of arbitrary Markdown files.",
+        "This file is a map. The full guidance lives in focused guides under [`docs/agent-guides/`](docs/agent-guides/). Read the hard rules below, then the guide for the code or behavior you are changing. `CLAUDE.md` is a symlink to this file; `packages/ui/AGENTS.md` adds guidance scoped to `packages/ui/`."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/backnotprop/plannotator/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/backnotprop/plannotator/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/backnotprop/plannotator",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/backnotprop/plannotator",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/318",
+      "discovered_at": "2026-11-14T08:17:16Z",
+      "updated_at": "2026-12-17T07:54:52Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "ModelCloud/GPTQModel",
+      "status": "discovered",
+      "stars": 1293,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "<!-- SPDX-FileCopyrightText: 2026 ModelCloud.ai",
+      "highlights": [
+        "<!-- SPDX-FileCopyrightText: 2026 ModelCloud.ai",
+        "SPDX-License-Identifier: Apache-2.0 -->",
+        "GPT-QModel agent guide"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/modelcloud/gptqmodel/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/modelcloud/gptqmodel/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/ModelCloud/GPTQModel",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/modelcloud/gptqmodel",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/360",
+      "discovered_at": "2026-11-18T09:28:01Z",
+      "updated_at": "2026-12-17T07:54:46Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "ardia-browser/ardia",
+      "status": "discovered",
+      "stars": 4315,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Ardia is a macOS-first Chromium browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, Expo phone app in `apps/phone/`, shared cores in `packages/`",
+      "highlights": [
+        "Ardia is a macOS-first Chromium browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, Expo phone app in `apps/phone/`, shared cores in `packages/`",
+        "This file holds universal rules and pointers. Read the domain guide in `.agents/guides/` or the nearest nested `AGENTS.md` before working in that area.",
+        "Knowledge & Anti-Scatter Rule"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ardia-browser/ardia/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ardia-browser/ardia/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/ardia-browser/ardia",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ardia-browser/ardia",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-15T20:58:57Z",
+      "updated_at": "2026-12-17T07:54:40Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "morluto/rea",
+      "status": "discovered",
+      "stars": 10787,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
+      "file": "AGENTS.md",
+      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+      "highlights": [
+        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
+        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
+      ],
+      "evolution_count": 15,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/morluto/rea/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/morluto/rea",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
+      "discovered_at": "2026-10-07T07:53:49Z",
+      "updated_at": "2026-12-17T07:54:33Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "status": "discovered",
+      "stars": 110622,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "Guidance for human and AI contributors working in this repository.",
+        "1. Purpose"
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/paperclipai/paperclip/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/paperclipai/paperclip/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/paperclipai/paperclip",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paperclipai/paperclip",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/240",
+      "discovered_at": "2026-11-03T08:49:19Z",
+      "updated_at": "2026-12-17T07:54:27Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "status": "discovered",
+      "stars": 1688,
+      "language": "C#",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
+      "file": "CLAUDE.md",
+      "highlight": "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+      "highlights": [
+        "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+        "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
+        "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/zaneris/passenger/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zaneris/passenger/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Zaneris/passenger",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:58:54Z",
+      "updated_at": "2026-12-17T07:54:12Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "status": "discovered",
+      "stars": 7388,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Versioned change tracking",
+      "highlights": [
+        "Versioned change tracking",
+        "The user reported GitHub Actions account billing/spending limits and requires",
+        "local verification. Run applicable checks locally and record actual results and"
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/bittersecurity/decepticon/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/bittersecurity/decepticon/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/BitterSecurity/Decepticon",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/469",
+      "discovered_at": "2026-12-05T09:57:10Z",
+      "updated_at": "2026-12-17T07:54:08Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "kubai087/kubai-icons",
       "status": "discovered",
@@ -120,36 +540,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-16T12:58:59Z",
       "updated_at": "2026-12-16T12:58:59Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "Zaneris/passenger",
-      "status": "discovered",
-      "stars": 1688,
-      "language": "C#",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
-      "file": "CLAUDE.md",
-      "highlight": "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
-      "highlights": [
-        "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
-        "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
-        "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/zaneris/passenger/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zaneris/passenger/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/Zaneris/passenger",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-16T12:58:54Z",
-      "updated_at": "2026-12-16T12:58:54Z",
       "latest_change": "New discovery"
     },
     {
@@ -303,41 +693,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "status": "discovered",
-      "stars": 7388,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Versioned change tracking",
-      "highlights": [
-        "Versioned change tracking",
-        "The user reported GitHub Actions account billing/spending limits and requires",
-        "local verification. Run applicable checks locally and record actual results and"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/bittersecurity/decepticon/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/bittersecurity/decepticon/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/bittersecurity/decepticon/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/BitterSecurity/Decepticon",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bittersecurity/decepticon",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/469",
-      "discovered_at": "2026-12-05T09:57:10Z",
-      "updated_at": "2026-12-16T12:58:09Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "danieldaeschle/rusty-teams",
       "status": "discovered",
       "stars": 1751,
@@ -400,36 +755,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-15T20:59:02Z",
       "updated_at": "2026-12-15T20:59:02Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "ardia-browser/ardia",
-      "status": "discovered",
-      "stars": 4315,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Ardia is a macOS-first Chromium browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, Expo phone app in `apps/phone/`, shared cores in `packages/`",
-      "highlights": [
-        "Ardia is a macOS-first Chromium browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, Expo phone app in `apps/phone/`, shared cores in `packages/`",
-        "This file holds universal rules and pointers. Read the domain guide in `.agents/guides/` or the nearest nested `AGENTS.md` before working in that area.",
-        "Knowledge & Anti-Scatter Rule"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/ardia-browser/ardia/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ardia-browser/ardia/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/ardia-browser/ardia",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ardia-browser/ardia",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-15T20:58:57Z",
-      "updated_at": "2026-12-15T20:58:57Z",
       "latest_change": "New discovery"
     },
     {
@@ -1341,36 +1666,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-09T13:55:08Z",
       "updated_at": "2026-12-12T16:15:11Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "paperclipai/paperclip",
-      "status": "discovered",
-      "stars": 110622,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "Guidance for human and AI contributors working in this repository.",
-        "1. Purpose"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/paperclipai/paperclip/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/paperclipai/paperclip/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/paperclipai/paperclip",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/paperclipai/paperclip",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/240",
-      "discovered_at": "2026-11-03T08:49:19Z",
-      "updated_at": "2026-12-12T16:14:54Z",
       "latest_change": "Rules updated"
     },
     {
@@ -2299,36 +2594,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "morluto/rea",
-      "status": "discovered",
-      "stars": 10787,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
-      "file": "AGENTS.md",
-      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-      "highlights": [
-        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
-        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
-      ],
-      "evolution_count": 14,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/morluto/rea/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/morluto/rea",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
-      "discovered_at": "2026-10-07T07:53:49Z",
-      "updated_at": "2026-12-09T13:54:01Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "magnitudedev/magnitude",
       "status": "discovered",
       "stars": 12428,
@@ -2687,36 +2952,6 @@
       "discovered_at": "2026-12-07T10:43:25Z",
       "updated_at": "2026-12-07T10:43:25Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "appwrite/appwrite",
-      "status": "discovered",
-      "stars": 58361,
-      "language": "TypeScript",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
-      "highlights": [
-        "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
-        "Commands",
-        "| Command | Purpose |"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/appwrite/appwrite/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/appwrite/appwrite/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/appwrite/appwrite",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/370",
-      "discovered_at": "2026-11-19T09:39:17Z",
-      "updated_at": "2026-12-07T10:42:56Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "metasequoiaime/msime",
@@ -5317,41 +5552,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "backnotprop/plannotator",
-      "status": "discovered",
-      "stars": 10590,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Plannotator agent guidance",
-      "highlights": [
-        "Plannotator agent guidance",
-        "Plannotator is a plan review UI for Claude Code that intercepts `ExitPlanMode` via hooks, letting users approve or request changes with annotated feedback. It also provides code review for git diffs and annotation of arbitrary Markdown files.",
-        "This file is a map. The full guidance lives in focused guides under [`docs/agent-guides/`](docs/agent-guides/). Read the hard rules below, then the guide for the code or behavior you are changing. `CLAUDE.md` is a symlink to this file; `packages/ui/AGENTS.md` adds guidance scoped to `packages/ui/`."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/backnotprop/plannotator/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/backnotprop/plannotator/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/backnotprop/plannotator",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/backnotprop/plannotator",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/318",
-      "discovered_at": "2026-11-14T08:17:16Z",
-      "updated_at": "2026-11-22T09:00:35Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "anomalyco/hex",
       "status": "discovered",
       "stars": 3676,
@@ -6014,36 +6214,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/361",
       "discovered_at": "2026-11-18T09:28:03Z",
       "updated_at": "2026-11-18T09:28:03Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "ModelCloud/GPTQModel",
-      "status": "discovered",
-      "stars": 1293,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "<!-- SPDX-FileCopyrightText: 2026 ModelCloud.ai",
-      "highlights": [
-        "<!-- SPDX-FileCopyrightText: 2026 ModelCloud.ai",
-        "SPDX-License-Identifier: Apache-2.0 -->",
-        "GPT-QModel agent guide"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/modelcloud/gptqmodel/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/modelcloud/gptqmodel/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/ModelCloud/GPTQModel",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/modelcloud/gptqmodel",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/360",
-      "discovered_at": "2026-11-18T09:28:01Z",
-      "updated_at": "2026-11-18T09:28:01Z",
       "latest_change": "New discovery"
     },
     {

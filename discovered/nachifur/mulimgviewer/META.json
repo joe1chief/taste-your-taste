@@ -1,0 +1,24 @@
+{
+  "stars": 1414,
+  "language": "Python",
+  "description": "MulimgViewer is a viewer for multiple images and videos, supporting side-by-side comparison, synchronized playback, detail inspection, and image stitching.",
+  "url": "https://github.com/nachifur/MulimgViewer",
+  "archetype": "Engineering Craft",
+  "vibe": "Leave the worktree cleaner than you found it—every byte, hook, and hunk accounted for.",
+  "highlights": [
+    "Preserves pre-existing worktree changes instead of resetting or staging them.",
+    "Keeps probes, benchmarks, screenshots, and reports out of Git with explicit ignored/default locations.",
+    "Anchors regressions and fixtures in stable test directories and requires reusable CLI performance tools.",
+    "Treats translation catalogs and documentation checks as part of the change surface.",
+    "Enforces pre-commit parity, encoding, line endings, YAML width, and autofix completion before handoff."
+  ],
+  "assessment": "This is effective because it treats the repository as shared mutable state and prevents accidental clobbering, noisy artifacts, and CI drift. The rules are unusually precise about handoff hygiene, staging only authorized hunks, and rerunning checks after autofixes. It is notable for operational discipline rather than vague style advice, which makes reviews and automation more predictable.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "972fbd45d1ac1f041a834a5bb82bf5c9cc92c4f5"
+  },
+  "discovered_at": "2026-12-17T07:55:15.297805+00:00",
+  "repo": "nachifur/MulimgViewer"
+}

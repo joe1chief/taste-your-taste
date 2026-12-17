@@ -1,0 +1,25 @@
+{
+  "stars": 2426,
+  "language": "TypeScript",
+  "description": "Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.",
+  "url": "https://github.com/ovis-sh/ovis",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Keep the terminal as the source of truth, bridge carefully, and never guess when an action could hit the wrong target.",
+  "highlights": [
+    "Clear ownership boundary: herdr owns every pty, scrollback and agent state; Ovis is only a bridge.",
+    "Terminal-first default preserves native launch, daemon, permissions and recovery behavior, with backend changes requiring explicit opt-in.",
+    "Chat discovery stays off terminal input/output paths, and ambiguous conversations fall back to Terminal with actions held against unverified targets.",
+    "Explicit test coverage for new launches, resumes and runtime moves.",
+    "Operational discipline around shared machines: one Windows VM run at a time, CI lease awareness, and owner machines excluded from automation."
+  ],
+  "assessment": "This instruction file is effective because it prevents the UI from becoming a second source of truth and protects native agent behavior instead of reimplementing it. The explicit opt-in and ambiguity-handling rules are strong defensive constraints against destructive or misdirected actions. The machine and lease notes make testing reproducible while avoiding collisions with shared infrastructure and the owner's personal machines.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "f0905e1f3ef8d148a22893978e7b3990889c4b59",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-17T07:55:03.704799+00:00",
+  "repo": "ovis-sh/ovis"
+}
