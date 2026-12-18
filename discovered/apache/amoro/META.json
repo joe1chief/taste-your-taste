@@ -1,0 +1,24 @@
+{
+  "stars": 1225,
+  "language": "Java",
+  "description": "Apache Amoro(incubating) is a Lakehouse management system built on open data lake formats.",
+  "url": "https://github.com/apache/amoro",
+  "archetype": "Defensive Architect",
+  "vibe": "Trust nothing you haven't validated — prove the test ran, prove the diff is yours, and never generalize one format's semantics to another.",
+  "highlights": [
+    "Evidence-based validation: a build with skipped tests or zero matching tests is explicitly declared 'not test evidence', and bug fixes must show the regression test failing before and passing after.",
+    "Compatibility matrix as a pre-submit checklist — Java 11, Thrift field IDs, Derby/MySQL/PostgreSQL SQL parity, OpenAPI/SDK alignment, and shaded-dependency rules each carry concrete obligations.",
+    "Anti-overreach discipline: 'do not generalize one format's compaction or metadata semantics to all formats' and 'do not infer support for an entire matrix from one local run'.",
+    "Git hygiene guardrails: verify the actual remote and base branch, never assume `origin` is the user's fork, and never use destructive cleanup to bypass failing checks.",
+    "Honest reporting: separate passed, failed, skipped, and environment-blocked checks, and never label a CI failure flaky without evidence."
+  ],
+  "assessment": "This is a mature, process-literate instruction file that treats the agent as a contributor with real blast radius rather than a code generator. Its strongest taste signal is epistemic: it repeatedly forbids unverified claims — no consensus without evidence, no performance claims without measurements, no cross-database compatibility from Derby-only tests — which directly counters the classic AI slop of confident but unproven assertions. The compatibility table converts tribal knowledge about a multi-format lakehouse (Thrift interop, shaded deps, three SQL dialects, generated OpenAPI) into actionable pre-submit checks, which is exactly where agents most often break things.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "740a8bb2662e2b24f7bab4e12903acb29293e053"
+  },
+  "discovered_at": "2026-12-18T07:29:53.125170+00:00",
+  "repo": "apache/amoro"
+}

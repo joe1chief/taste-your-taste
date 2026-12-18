@@ -1,6 +1,8 @@
 {
   "file_shas": {
-    "AGENTS.md": "5f1c717374334b3996bd448a4bd269e490aa2737"
+    "AGENTS.md": "6d39b2329a3df1ed2cc5bec7316a3f72241eeb96",
+    "skills/AGENTS.md": "5869cb51b45c16719a2dcbbb82c18a6e02271729",
+    "skills/CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "repo": "openclaw/openclaw"
 }

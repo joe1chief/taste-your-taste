@@ -1,0 +1,23 @@
+{
+  "stars": 6952,
+  "language": "C++",
+  "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
+  "url": "https://github.com/google/perfetto",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "Perfetto Project Development Guidelines for AI Agents",
+    "This document provides essential instructions and best practices for developing in the Perfetto codebase. Adhere to these guidelines to ensure consistency and quality.",
+    "Where to Land Changes",
+    "All Perfetto changes must be landed in the upstream repository at"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3591 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "dd20853b659ee48b804c93bb9b1661e0f9779cf9"
+  },
+  "discovered_at": "2026-12-18T07:30:10.056047+00:00",
+  "repo": "google/perfetto"
+}

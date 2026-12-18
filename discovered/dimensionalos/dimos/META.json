@@ -1,0 +1,24 @@
+{
+  "stars": 4868,
+  "language": "Python",
+  "description": "Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators).",
+  "url": "https://github.com/dimensionalOS/dimos",
+  "archetype": "Defensive Architect",
+  "vibe": "Typed streams, explicit contracts, and a documented failure mode for every rule you might break.",
+  "highlights": [
+    "@skill implies @rpc and exposes the method to the LLM; stacking both decorators is explicitly forbidden, and a missing docstring raises ValueError at startup so the module fails to register and all skills vanish.",
+    "Modules are autonomous subsystems that communicate only through typed In[T]/Out[T] streams; blueprints compose them with autoconnect(), which wires streams by (name, type) matching and resolves ChoiceAtoms via .solidify()/.build().",
+    "all_blueprints.py is an auto-generated registry that must never be hand-edited; in-repo blueprints are regenerated via pytest, while external packages must expose blueprints through the dimos.blueprints entry point group.",
+    "GlobalConfig has a strict cascade order (defaults → blueprint → JSON config → .env → env vars → CLI flags), with module-specific settings pushed onto module configs via --module.field or MODULE__FIELD.",
+    "MCP tooling is conditional: it only works when the blueprint includes McpServer, and agentic blueprints must pair McpServer.blueprint() with Agent.blueprint() so the agent fetches tools from the server."
+  ],
+  "assessment": "This is a systems-level instruction file that treats documentation as an interface contract rather than a tutorial: every rule is paired with its concrete failure mode (ValueError at startup, missing schema type, silently disappearing skills), which makes violations self-evident instead of mysterious. The architecture is unusually coherent — typed streams, declarative blueprint composition, and a single cascading config source — and the file resists slop by naming the exact files, decorators, and regeneration commands involved. It also respects boundaries, telling external packages what not to touch and pointing coding agents to dedicated docs rather than bloating the root file.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9c0519132a5a3b1e0100dba8f3b5122c0d09218b"
+  },
+  "discovered_at": "2026-12-18T07:29:48.173560+00:00",
+  "repo": "dimensionalOS/dimos"
+}

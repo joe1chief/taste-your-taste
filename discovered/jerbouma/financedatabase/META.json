@@ -1,0 +1,24 @@
+{
+  "stars": 9734,
+  "language": "Python",
+  "description": "This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets.",
+  "url": "https://github.com/JerBouma/FinanceDatabase",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats a ticker file like a ledger: never guess, never silently corrupt, never let one bad source take down the pipeline.",
+  "highlights": [
+    "Correctness-first review ordering (correctness → data quality → clarity) with an explicit skip list so reviewers don't burn cycles on formatting that CI already enforces.",
+    "Data-integrity landmines called out concretely: read CSVs with dtype=str and keep_default_na=False because default pandas settings turn the ticker `NA` into NaN and corrupt the file on write.",
+    "Anti-hallucination rule for data: categories must come from scripts/categories.json and stay blank when unknown — 'A guessed category is worse than a blank one' — and every changed fact needs a named public source.",
+    "Resilience over completeness: a failing data source is skipped and the run continues; flag anything that lets one bad source halt the update or mass-delist rows.",
+    "Rules must be derived from the data (frequencies, ISIN/name links, a few named thresholds), never hard-coded lists of exchanges, names, or exceptions."
+  ],
+  "assessment": "This is a rare instruction file that encodes domain-specific failure modes rather than generic style advice: the `NA` ticker corruption, the delist-vs-rename rule for ticker changes, ISIN check digits, and the ban on guessed categories are all real bugs this repo has clearly been bitten by. It also respects reviewer attention by declaring what to skip (formatting, generated stats, bulk diffs) and by demanding sampling instead of line-by-line review of 300k-row changes. The result is a review rubric that is falsifiable and actionable — every bullet says what to change and why it matters.",
+  "files": [
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    ".github/copilot-instructions.md": "1a7e6e81559ea97d0e99e4c5ad2b818d37de8fb9"
+  },
+  "discovered_at": "2026-12-18T07:30:03.855329+00:00",
+  "repo": "JerBouma/FinanceDatabase"
+}

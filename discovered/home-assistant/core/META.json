@@ -1,0 +1,24 @@
+{
+  "stars": 92994,
+  "language": "Python",
+  "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+  "url": "https://github.com/home-assistant/core",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship small, reviewable, contract-honest code—and never let an AI narrate the obvious.",
+  "highlights": [
+    "Review culture explicitly bans style nitpicks and AI-style over-explanation, keeping comments to non-obvious 'why' only.",
+    "Contract-first error handling: direct dict access when validation guarantees keys, minimal try blocks, and no stringified exceptions in translated errors.",
+    "Testing discipline: typed test parameters, no branching in tests, parametrization over duplication, and Syrupy snapshots for repetitive data.",
+    "Python 3.14 baseline is treated as a feature, not a compatibility burden: lazy annotations and modern syntax are expected.",
+    "AI policy enforces human accountability: no autonomous PRs, issues, or comments without explicit user instruction."
+  ],
+  "assessment": "This file encodes review heuristics and architectural contracts rather than vague style preferences, which makes it unusually effective for both humans and agents. It separates real risks—silent contract violations, over-broad exception handling, untranslated errors, noisy PRs—from low-value formatting noise. The result is a codebase culture that rewards small, explainable changes and explicit failure modes while keeping AI contributions accountable.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "142e590f7ce0367c6d07302fdc514f2ddd8f108d"
+  },
+  "discovered_at": "2026-12-18T07:29:57.735454+00:00",
+  "repo": "home-assistant/core"
+}

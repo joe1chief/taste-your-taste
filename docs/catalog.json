@@ -1,17 +1,313 @@
 {
   "schema_version": 2,
-  "source_sha256": "7340195b4d7f240a3779108b3bbf41847dffda7d1b4efec3c7b4390abc573008",
+  "source_sha256": "08089ffec59ba396e10975310cb8afa9a97b2af9c6df48101d9b918c1e0e3723",
   "last_scan": {
-    "completed_at": "2026-12-17T07:55:28Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50004811159"
+    "completed_at": "2026-12-18T07:30:10Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50248421968"
   },
-  "latest_update": "2026-12-17T07:55:28Z",
+  "latest_update": "2026-12-18T07:30:10Z",
   "counts": {
-    "total": 407,
+    "total": 412,
     "curated": 26,
-    "discovered": 381
+    "discovered": 386
   },
   "projects": [
+    {
+      "repo": "google/perfetto",
+      "status": "discovered",
+      "stars": 6952,
+      "language": "C++",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Perfetto Project Development Guidelines for AI Agents",
+      "highlights": [
+        "Perfetto Project Development Guidelines for AI Agents",
+        "This document provides essential instructions and best practices for developing in the Perfetto codebase. Adhere to these guidelines to ensure consistency and quality.",
+        "Where to Land Changes"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/google/perfetto/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/google/perfetto/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/google/perfetto",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/google/perfetto",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-18T07:30:10Z",
+      "updated_at": "2026-12-18T07:30:10Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "JerBouma/FinanceDatabase",
+      "status": "discovered",
+      "stars": 9734,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Treats a ticker file like a ledger: never guess, never silently corrupt, never let one bad source take down the pipeline.",
+      "file": ".github/copilot-instructions.md",
+      "highlight": "Correctness-first review ordering (correctness \u2192 data quality \u2192 clarity) with an explicit skip list so reviewers don't burn cycles on formatting that CI already enforces.",
+      "highlights": [
+        "Correctness-first review ordering (correctness \u2192 data quality \u2192 clarity) with an explicit skip list so reviewers don't burn cycles on formatting that CI already enforces.",
+        "Data-integrity landmines called out concretely: read CSVs with dtype=str and keep_default_na=False because default pandas settings turn the ticker `NA` into NaN and corrupt the file on write.",
+        "Anti-hallucination rule for data: categories must come from scripts/categories.json and stay blank when unknown \u2014 'A guessed category is worse than a blank one' \u2014 and every changed fact needs a named public source."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/jerbouma/financedatabase/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/jerbouma/financedatabase/.github/copilot-instructions.md"
+        }
+      ],
+      "source_url": "https://github.com/JerBouma/FinanceDatabase",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jerbouma/financedatabase",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-18T07:30:03Z",
+      "updated_at": "2026-12-18T07:30:03Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "home-assistant/core",
+      "status": "discovered",
+      "stars": 92994,
+      "language": "Python",
+      "archetype": "Engineering Craft",
+      "vibe": "Ship small, reviewable, contract-honest code\u2014and never let an AI narrate the obvious.",
+      "file": "AGENTS.md",
+      "highlight": "Review culture explicitly bans style nitpicks and AI-style over-explanation, keeping comments to non-obvious 'why' only.",
+      "highlights": [
+        "Review culture explicitly bans style nitpicks and AI-style over-explanation, keeping comments to non-obvious 'why' only.",
+        "Contract-first error handling: direct dict access when validation guarantees keys, minimal try blocks, and no stringified exceptions in translated errors.",
+        "Testing discipline: typed test parameters, no branching in tests, parametrization over duplication, and Syrupy snapshots for repetitive data."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/home-assistant/core/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/home-assistant/core/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/home-assistant/core",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/home-assistant/core",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-18T07:29:57Z",
+      "updated_at": "2026-12-18T07:29:57Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "apache/amoro",
+      "status": "discovered",
+      "stars": 1225,
+      "language": "Java",
+      "archetype": "Defensive Architect",
+      "vibe": "Trust nothing you haven't validated \u2014 prove the test ran, prove the diff is yours, and never generalize one format's semantics to another.",
+      "file": "AGENTS.md",
+      "highlight": "Evidence-based validation: a build with skipped tests or zero matching tests is explicitly declared 'not test evidence', and bug fixes must show the regression test failing before and passing after.",
+      "highlights": [
+        "Evidence-based validation: a build with skipped tests or zero matching tests is explicitly declared 'not test evidence', and bug fixes must show the regression test failing before and passing after.",
+        "Compatibility matrix as a pre-submit checklist \u2014 Java 11, Thrift field IDs, Derby/MySQL/PostgreSQL SQL parity, OpenAPI/SDK alignment, and shaded-dependency rules each carry concrete obligations.",
+        "Anti-overreach discipline: 'do not generalize one format's compaction or metadata semantics to all formats' and 'do not infer support for an entire matrix from one local run'."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/apache/amoro/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/amoro/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/apache/amoro",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/amoro",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-18T07:29:53Z",
+      "updated_at": "2026-12-18T07:29:53Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "dimensionalOS/dimos",
+      "status": "discovered",
+      "stars": 4868,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Typed streams, explicit contracts, and a documented failure mode for every rule you might break.",
+      "file": "AGENTS.md",
+      "highlight": "@skill implies @rpc and exposes the method to the LLM; stacking both decorators is explicitly forbidden, and a missing docstring raises ValueError at startup so the module fails to register and all skills vanish.",
+      "highlights": [
+        "@skill implies @rpc and exposes the method to the LLM; stacking both decorators is explicitly forbidden, and a missing docstring raises ValueError at startup so the module fails to register and all skills vanish.",
+        "Modules are autonomous subsystems that communicate only through typed In[T]/Out[T] streams; blueprints compose them with autoconnect(), which wires streams by (name, type) matching and resolves ChoiceAtoms via .solidify()/.build().",
+        "all_blueprints.py is an auto-generated registry that must never be hand-edited; in-repo blueprints are regenerated via pytest, while external packages must expose blueprints through the dimos.blueprints entry point group."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/dimensionalos/dimos/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/dimensionalos/dimos/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/dimensionalOS/dimos",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/dimensionalos/dimos",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-18T07:29:48Z",
+      "updated_at": "2026-12-18T07:29:48Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "status": "curated",
+      "stars": 390800,
+      "language": "Rust / C",
+      "archetype": "Defensive Architect",
+      "vibe": "Archived agent instructions.",
+      "file": "AGENTS.md",
+      "highlight": "Explore the archived source instructions.",
+      "highlights": [],
+      "evolution_count": 14,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "curated/openclaw/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openclaw/openclaw",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2026-12-18T07:29:37Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "coollabsio/coolify",
+      "status": "discovered",
+      "stars": 64687,
+      "language": "PHP",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "This file provides guidance to agentic coding tools when working with code in this repository.",
+        "Project Overview"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/coollabsio/coolify/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/coollabsio/coolify/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/coollabsio/coolify",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/coollabsio/coolify",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/176",
+      "discovered_at": "2026-10-26T07:13:14Z",
+      "updated_at": "2026-12-18T07:29:31Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "status": "discovered",
+      "stars": 24826,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+      "highlights": [
+        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
+        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
+      ],
+      "evolution_count": 14,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pingdotgg/t3code/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
+      "discovered_at": "2026-10-04T07:34:07Z",
+      "updated_at": "2026-12-18T07:29:22Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "status": "discovered",
+      "stars": 1688,
+      "language": "C#",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
+      "file": "CLAUDE.md",
+      "highlight": "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+      "highlights": [
+        "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+        "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
+        "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/zaneris/passenger/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zaneris/passenger/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Zaneris/passenger",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:58:54Z",
+      "updated_at": "2026-12-18T07:29:12Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "status": "discovered",
+      "stars": 1751,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
+      "highlights": [
+        "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
+        "`GUARDRAILS.md`: where the app must match Teams and where it may differ. It wins over everything else.",
+        "`CONTRIBUTING.md` before you start: scope, when to open an issue first, PR rules."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/danieldaeschle/rusty-teams/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/danieldaeschle/rusty-teams/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/danieldaeschle/rusty-teams",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/danieldaeschle/rusty-teams",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-15T20:58:45Z",
+      "updated_at": "2026-12-18T07:29:07Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "status": "discovered",
@@ -368,36 +664,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "Zaneris/passenger",
-      "status": "discovered",
-      "stars": 1688,
-      "language": "C#",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
-      "file": "CLAUDE.md",
-      "highlight": "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
-      "highlights": [
-        "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
-        "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
-        "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/zaneris/passenger/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zaneris/passenger/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/Zaneris/passenger",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-16T12:58:54Z",
-      "updated_at": "2026-12-17T07:54:12Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "BitterSecurity/Decepticon",
       "status": "discovered",
       "stars": 7388,
@@ -690,36 +956,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-15T20:58:53Z",
       "updated_at": "2026-12-16T12:58:23Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "danieldaeschle/rusty-teams",
-      "status": "discovered",
-      "stars": 1751,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
-      "highlights": [
-        "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
-        "`GUARDRAILS.md`: where the app must match Teams and where it may differ. It wins over everything else.",
-        "`CONTRIBUTING.md` before you start: scope, when to open an issue first, PR rules."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/danieldaeschle/rusty-teams/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/danieldaeschle/rusty-teams/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/danieldaeschle/rusty-teams",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/danieldaeschle/rusty-teams",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-15T20:58:45Z",
-      "updated_at": "2026-12-16T12:58:03Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1410,32 +1646,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/265",
       "discovered_at": "2026-11-06T08:43:50Z",
       "updated_at": "2026-12-13T15:13:01Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "openclaw/openclaw",
-      "status": "curated",
-      "stars": 390800,
-      "language": "Rust / C",
-      "archetype": "Defensive Architect",
-      "vibe": "Archived agent instructions.",
-      "file": "AGENTS.md",
-      "highlight": "Explore the archived source instructions.",
-      "highlights": [],
-      "evolution_count": 13,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "curated/openclaw/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openclaw/openclaw",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-12-13T15:12:54Z",
       "latest_change": "Rules updated"
     },
     {
@@ -2376,36 +2586,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/148",
       "discovered_at": "2026-10-22T06:48:51Z",
       "updated_at": "2026-12-10T16:07:44Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "pingdotgg/t3code",
-      "status": "discovered",
-      "stars": 24826,
-      "language": "TypeScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-      "highlights": [
-        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
-        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
-      ],
-      "evolution_count": 13,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/pingdotgg/t3code/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/pingdotgg/t3code",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
-      "discovered_at": "2026-10-04T07:34:07Z",
-      "updated_at": "2026-12-10T16:07:24Z",
       "latest_change": "Rules updated"
     },
     {
@@ -9425,36 +9605,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/177",
       "discovered_at": "2026-10-26T07:13:22Z",
       "updated_at": "2026-10-26T07:13:22Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "coollabsio/coolify",
-      "status": "discovered",
-      "stars": 64687,
-      "language": "PHP",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "This file provides guidance to agentic coding tools when working with code in this repository.",
-        "Project Overview"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/coollabsio/coolify/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/coollabsio/coolify/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/coollabsio/coolify",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/coollabsio/coolify",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/176",
-      "discovered_at": "2026-10-26T07:13:14Z",
-      "updated_at": "2026-10-26T07:13:14Z",
       "latest_change": "New discovery"
     },
     {

@@ -297,7 +297,9 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "5f1c717374334b3996bd448a4bd269e490aa2737"
+      "AGENTS.md": "6d39b2329a3df1ed2cc5bec7316a3f72241eeb96",
+      "skills/AGENTS.md": "5869cb51b45c16719a2dcbbb82c18a6e02271729",
+      "skills/CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
     "evolution_history": [
       {
@@ -419,6 +421,19 @@
           "Left the Working together, Authority and safety, Design, and Proof and delivery sections substantively unchanged."
         ],
         "timestamp": "2026-12-13T15:12:54.133479+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5f1c717374334b3996bd448a4bd269e490aa2737",
+        "new_sha": "6d39b2329a3df1ed2cc5bec7316a3f72241eeb96",
+        "vibe_shift": "Shifted from a blanket refusal-bypass prohibition toward a scoped, policy-driven distinction between product failover behavior and agent conduct.",
+        "summary": "The prompt moved from a blanket prohibition on switching models to bypass refusals toward an explicit product policy that allows replay-safe safety-classifier refusals to fail over to the configured fallback model. It also scopes the security-triage guidance to the agent's own work and updates a testing documentation path.",
+        "key_changes": [
+          "Replaced 'Never switch models to bypass refusals' with an owner-decided product policy: replay-safe provider safety-classifier refusals, including `bio` or `cyber`, go to the configured fallback model, with a link to safety refusal failover docs.",
+          "Scoped the security-triage instruction to 'your own agent work,' separating product failover behavior from agent conduct.",
+          "Updated the testing documentation link from `docs/help/testing/writing-tests.md` to `contributing/help/testing/writing-tests.md`."
+        ],
+        "timestamp": "2026-12-18T07:29:37.951558+00:00"
       }
     ]
   },
@@ -1071,7 +1086,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "276b41cf4b6decad5ad3b9fd018f36035ee71fbd",
+      "AGENTS.md": "bf78174afd7914e84f1069adaea19c6d87e671f3",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -1191,6 +1206,20 @@
           "Removed rule: Body: the problem in a sentence or two, then how you fixed it. End with the model and harness that did the work."
         ],
         "timestamp": "2026-12-10T16:07:24.413789+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "276b41cf4b6decad5ad3b9fd018f36035ee71fbd",
+        "new_sha": "bf78174afd7914e84f1069adaea19c6d87e671f3",
+        "vibe_shift": "No shift — the prompt is unchanged, retaining the same minimal-systems, multi-surface, and safety-first framing.",
+        "summary": "The two versions of AGENTS.md are byte-for-byte identical in the provided content; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints therefore show no measurable evolution between these snapshots.",
+        "key_changes": [
+          "Added rule: Before you push, run `vp run check:changed`. Do not run repo-wide checks (`vp run -r test`) unless asked—CI owns the full suite.",
+          "Added rule: Iterate with `vp test run <files>` (add `-t \"<name>\"` for large files) and `vp run check <paths>` (format, lint, type errors and the Effect ",
+          "Removed rule: Before you push, run `vp run check:changed`. Do not run repo-wide checks (`vp check`, `vp run -r test`, `vp run -r typecheck`) unless asked—",
+          "Removed rule: Iterate with `vp test run <files>` (add `-t \"<name>\"` for large files) and `vp run typecheck` (`effect-tsgo tsrs --noEmit`). Run `node -e` s"
+        ],
+        "timestamp": "2026-12-18T07:29:22.649627+00:00"
       }
     ]
   },
@@ -4202,7 +4231,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "1ab68ce6b8f9edd7b520140d96beceae35c9db12"
+      "AGENTS.md": "b94b9171ab2b8c6b4a525f3e29ad767308f0b8b3"
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
@@ -4210,7 +4239,25 @@
     "discovered_at": "2026-10-26T07:13:14.087618+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/176",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "1ab68ce6b8f9edd7b520140d96beceae35c9db12",
+        "new_sha": "b94b9171ab2b8c6b4a525f3e29ad767308f0b8b3",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 139 added and 17 removed non-empty lines (net +152 lines, +4544 est. tokens).",
+        "key_changes": [
+          "Added: node --test resources/js/*.test.js                   # JavaScript unit tests",
+          "Added: scripts/test-ratchet                                # CI check: Feature + Unit + Golden; fails on a failure not in tests/known-failures.txt ",
+          "Added section: `Writing tests`",
+          "Added: A test states behavior that a user, an API client, or a server can observe. Coolify can move to another stack later. After such a move, a te",
+          "Removed rule: Do not add a `TRUSTED_PROXIES` setting or change `TrustProxies` to use one. This caused problems in supported Coolify deployments. Fix IP-ba",
+          "Removed rule: PHP 8.5: constructor property promotion, explicit return types, type hints"
+        ],
+        "timestamp": "2026-12-18T07:29:31.023913+00:00"
+      }
+    ]
   },
   "AgriciDaniel/claude-seo": {
     "stars": 21343,
@@ -9769,7 +9816,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "38711a17a6cb1dba8c4ab14d912a3c5001ea9723",
+      "AGENTS.md": "a34fa4b5ab7ce250b00d8f611f37b27529442eea",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -9794,6 +9841,20 @@
           "Clarified item 3: a `feat` PR must link an issue labelled `status: accepted`, and any link is sufficient without needing `Closes`."
         ],
         "timestamp": "2026-12-16T12:58:03.030802+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "38711a17a6cb1dba8c4ab14d912a3c5001ea9723",
+        "new_sha": "a34fa4b5ab7ce250b00d8f611f37b27529442eea",
+        "vibe_shift": "Shifted toward stricter CI awareness and broader visual-evidence requirements for UI changes.",
+        "summary": "The new version adds explicit CI guidance for macOS-only changes, clarifying when the macOS check runs on pull requests and how to compensate when it is skipped. It also broadens the screenshot requirement to cover additional UI-related paths, making visual evidence mandatory for more changes. Overall, the rules become more precise about CI coverage and visual verification rather than changing the core workflow.",
+        "key_changes": [
+          "Added a note that the macOS check on pull requests runs only when a changed file looks like macOS code, while main checks every code change.",
+          "Added guidance to run the Test workflow manually via workflow_dispatch or mention the gap in the PR when changing code used only by macOS code elsewhere.",
+          "Expanded the screenshot requirement to include changes under `agents/`, the toast and call card files in `notify/`, and `crates/app-ui-kit/src/`.",
+          "No rules were deleted; the provided new version cuts off item 9 mid-command, so its full wording cannot be compared."
+        ],
+        "timestamp": "2026-12-18T07:29:07.381107+00:00"
       }
     ]
   },
@@ -9926,7 +9987,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "CLAUDE.md": "4c3ee67c8f067bd101ee7eaa32423e2e690b060c"
+      "CLAUDE.md": "96a522ae4320224510a6eabeb53f4df400065948"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -9950,6 +10011,22 @@
           "Removed: crosses from another thread only through `UiThread` (`Post`, `Marshal`, `InvokeAsync`)."
         ],
         "timestamp": "2026-12-17T07:54:12.388797+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "4c3ee67c8f067bd101ee7eaa32423e2e690b060c",
+        "new_sha": "96a522ae4320224510a6eabeb53f4df400065948",
+        "vibe_shift": "No shift: the prompt is unchanged, retaining its terse, rule-and-trap-oriented style with the same emphasis on one-mechanism consistency and using Passenger's own MCP tools.",
+        "summary": "The two versions are identical in the supplied excerpt: every section (the framing preamble, \"What this is\", the Consistency rule, the full Commands block, and the MCP/self-hosting guidance) matches line for line, including the truncated final sentence about headless screenshots. No rules were added, removed, or reworded, so this comparison shows no prompt-engineering drift rather than a deliberate tightening or loosening.",
+        "key_changes": [
+          "Added: key (a download), begun once however many ask, an ask that stops waiting never letting it go, `SharedWork` (`unheld` where any window asks, ",
+          "Added: (`AnchorAt`), never your own `TextEditing.Map*`; an end tag typed over by hand `EndTagTyping`, never a caret jump; an editor's chip (a hint'",
+          "Added: `ChildPreviewHost`, a previewer's or designer's process spoken to only through `PreviewerProcess` (its end said through `PreviewerLog`, the ",
+          "Added: one `InterfaceScale` transform per window, which its popups take from it, never below `Declared.LeastDisplayScale` (75%, measured from the t",
+          "Removed: key (a download), begun once however many ask, an ask that stops waiting never letting it go, `SharedWork` (`unheld` where any window asks, ",
+          "Removed: (`AnchorAt`), never your own `TextEditing.Map*`; an end tag typed over by hand `EndTagTyping`, never a caret jump; an editor's chip (a hint'"
+        ],
+        "timestamp": "2026-12-18T07:29:12.054776+00:00"
       }
     ]
   },
@@ -10103,6 +10180,91 @@
     "archetype": "Pragmatic Systems",
     "vibe": "Clean and practical instructions tailored for real-world development.",
     "discovered_at": "2026-12-17T07:55:28.360933+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "dimensionalOS/dimos": {
+    "stars": 4868,
+    "language": "Python",
+    "description": "Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators).",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9c0519132a5a3b1e0100dba8f3b5122c0d09218b"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Typed streams, explicit contracts, and a documented failure mode for every rule you might break.",
+    "discovered_at": "2026-12-18T07:29:48.173997+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "apache/amoro": {
+    "stars": 1225,
+    "language": "Java",
+    "description": "Apache Amoro(incubating) is a Lakehouse management system built on open data lake formats.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "740a8bb2662e2b24f7bab4e12903acb29293e053"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Trust nothing you haven't validated — prove the test ran, prove the diff is yours, and never generalize one format's semantics to another.",
+    "discovered_at": "2026-12-18T07:29:53.125538+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "home-assistant/core": {
+    "stars": 92994,
+    "language": "Python",
+    "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "142e590f7ce0367c6d07302fdc514f2ddd8f108d"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Ship small, reviewable, contract-honest code—and never let an AI narrate the obvious.",
+    "discovered_at": "2026-12-18T07:29:57.735877+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "JerBouma/FinanceDatabase": {
+    "stars": 9734,
+    "language": "Python",
+    "description": "This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets.",
+    "files": [
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      ".github/copilot-instructions.md": "1a7e6e81559ea97d0e99e4c5ad2b818d37de8fb9"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Treats a ticker file like a ledger: never guess, never silently corrupt, never let one bad source take down the pipeline.",
+    "discovered_at": "2026-12-18T07:30:03.855750+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "google/perfetto": {
+    "stars": 6952,
+    "language": "C++",
+    "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "dd20853b659ee48b804c93bb9b1661e0f9779cf9"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-18T07:30:10.056382+00:00",
     "pr_url": null,
     "status": "discovered"
   }
