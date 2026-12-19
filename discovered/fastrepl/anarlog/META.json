@@ -1,0 +1,23 @@
+{
+  "stars": 10704,
+  "language": "Rust",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "url": "https://github.com/fastrepl/anarlog",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
+    "`apps/desktop-gpui/`: Native Rust desktop app built on GPUI with its own Cargo workspace (`apps/desktop-gpui/Cargo.toml`), lockfile, `rust-toolchain.toml`, locales, and native pack",
+    "`apps/web/`: React with TanStack Start/Router, Vite, and Tailwind; deployed through Vercel.",
+    "`apps/mobile/` and `apps/watch/apple/`: Expo/React Native with a Rust UniFFI bridge, plus a native watchOS app. Use the versions in `apps/mobile/package.json` and the mobile instru"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~6043 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "649b4ec20f8f5d5fa8c94651f372637d68074387"
+  },
+  "discovered_at": "2026-12-19T07:12:05.199489+00:00",
+  "repo": "fastrepl/anarlog"
+}

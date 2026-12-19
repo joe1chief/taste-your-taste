@@ -1,17 +1,407 @@
 {
   "schema_version": 2,
-  "source_sha256": "08089ffec59ba396e10975310cb8afa9a97b2af9c6df48101d9b918c1e0e3723",
+  "source_sha256": "87842b7f70a69085dada918f0e128822e471e85bb19f5c3d4812c782a3ec4f83",
   "last_scan": {
-    "completed_at": "2026-12-18T07:30:10Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50248421968"
+    "completed_at": "2026-12-19T07:12:17Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50458360132"
   },
-  "latest_update": "2026-12-18T07:30:10Z",
+  "latest_update": "2026-12-19T07:12:16Z",
   "counts": {
-    "total": 412,
+    "total": 417,
     "curated": 26,
-    "discovered": 386
+    "discovered": 391
   },
   "projects": [
+    {
+      "repo": "Wox-launcher/Wox",
+      "status": "discovered",
+      "stars": 27821,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Build features like load-bearing walls: cohesive, boundary-pure, and safe to migrate.",
+      "file": "AGENTS.md",
+      "highlight": "Concurrency is standardized around `util.HashMap` with atomic helpers, explicitly banning ad hoc raw-map-plus-mutex patterns.",
+      "highlights": [
+        "Concurrency is standardized around `util.HashMap` with atomic helpers, explicitly banning ad hoc raw-map-plus-mutex patterns.",
+        "Feature cohesion and dependency boundaries are treated as architectural law: shared infrastructure must not import or depend on feature implementations.",
+        "Persisted data upgrades are centralized in `wox.core/migration/`, ordered, repeatable, and forbidden from initialization, config loading, query handlers, or UI code."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/wox-launcher/wox/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/wox-launcher/wox/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Wox-launcher/Wox",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/wox-launcher/wox",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-19T07:12:16Z",
+      "updated_at": "2026-12-19T07:12:16Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "gogoymh/ontology-anything",
+      "status": "discovered",
+      "stars": 1264,
+      "language": "Rust",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Four lines of law: the agent may not edit its own rulebook, must obey the PRD, and must write a README worthy of #1 on GitHub Trending.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Human-only edit lock: the AGENTS.md file itself is explicitly off-limits to AI modification, preventing instruction drift and self-serving rule rewrites.",
+      "highlights": [
+        "Human-only edit lock: the AGENTS.md file itself is explicitly off-limits to AI modification, preventing instruction drift and self-serving rule rewrites.",
+        "Single source of truth delegation: all planning and implementation standards live in one PRD document that must be read before work begins, keeping the agent file from duplicating or contradicting specs.",
+        "Presentation as a first-class requirement: the README is held to a 'GitHub Trending #1' quality bar, treating documentation as a product surface rather than an afterthought."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/gogoymh/ontology-anything/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gogoymh/ontology-anything/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/gogoymh/ontology-anything/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gogoymh/ontology-anything/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/gogoymh/ontology-anything",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gogoymh/ontology-anything",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-19T07:12:12Z",
+      "updated_at": "2026-12-19T07:12:12Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "status": "discovered",
+      "stars": 13469,
+      "language": "Python",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ship the smallest harness that lets the model think \u2014 every convenience feature is a leash on a frontier model.",
+      "file": "AGENTS.md",
+      "highlight": "Constitutional ban on model-pampering features: no plan mode, todo tool, sub-agent tool, automatic compaction, or approval prompts \u2014 the model decides, the harness only executes.",
+      "highlights": [
+        "Constitutional ban on model-pampering features: no plan mode, todo tool, sub-agent tool, automatic compaction, or approval prompts \u2014 the model decides, the harness only executes.",
+        "The model-visible surface (prompt.md, tool_specs, status line, harness notes, context block) is treated as a frozen API: never touched as a side effect of another task, ask first.",
+        "Hard portability constraint: src/freehand/runtime/ is stdlib-only and must import on Python 3.9 because it gets copied into benchmark containers \u2014 verified with an explicit isolated import check."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/microsoft/freehand/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/microsoft/freehand/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/microsoft/FreeHand",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/microsoft/freehand",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-19T07:12:08Z",
+      "updated_at": "2026-12-19T07:12:08Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "status": "discovered",
+      "stars": 10704,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
+      "highlights": [
+        "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
+        "`apps/desktop-gpui/`: Native Rust desktop app built on GPUI with its own Cargo workspace (`apps/desktop-gpui/Cargo.toml`), lockfile, `rust-toolchain.toml`, locales, and native pack",
+        "`apps/web/`: React with TanStack Start/Router, Vite, and Tailwind; deployed through Vercel."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/fastrepl/anarlog/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/fastrepl/anarlog/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fastrepl/anarlog",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-19T07:12:05Z",
+      "updated_at": "2026-12-19T07:12:05Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "unitycatalog/unitycatalog",
+      "status": "discovered",
+      "stars": 4118,
+      "language": "Java",
+      "archetype": "Engineering Craft",
+      "vibe": "Treat every diff as security-sensitive, spec-first, and reviewable line by line \u2014 if you can't defend it, don't ship it.",
+      "file": "AGENTS.md",
+      "highlight": "Spec-first discipline: API models and clients are generated from the OpenAPI spec, so you edit the spec, regenerate, and commit both together \u2014 never hand-edit generated code.",
+      "highlights": [
+        "Spec-first discipline: API models and clients are generated from the OpenAPI spec, so you edit the spec, regenerate, and commit both together \u2014 never hand-edit generated code.",
+        "Authorization is declarative, not imperative: privileges are bound to handlers via SpEL @AuthorizeExpression and @AuthorizeResourceKey, with the narrowest privilege preferred.",
+        "Tests are part of the change, not a follow-up: new behavior and bug fixes ship with tests in the correct module covering both success and failure paths."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/unitycatalog/unitycatalog/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/unitycatalog/unitycatalog/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/unitycatalog/unitycatalog",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/unitycatalog/unitycatalog",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-19T07:12:00Z",
+      "updated_at": "2026-12-19T07:12:00Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "yetone/magpie",
+      "status": "discovered",
+      "stars": 20364,
+      "language": "Go",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Notes for coding agents",
+      "highlights": [
+        "Notes for coding agents",
+        "Subsystem design and review",
+        "Before changing a documented subsystem, read its"
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/yetone/magpie/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yetone/magpie/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/yetone/magpie",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yetone/magpie",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/164",
+      "discovered_at": "2026-10-24T06:40:18Z",
+      "updated_at": "2026-12-19T07:11:56Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "HD838A/remote-mic-app",
+      "status": "discovered",
+      "stars": 3073,
+      "language": "Swift",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "\u89c4\u8303\u5c42\u7ea7\u4e0e\u6587\u6863\u8fb9\u754c",
+      "highlights": [
+        "\u89c4\u8303\u5c42\u7ea7\u4e0e\u6587\u6863\u8fb9\u754c",
+        "```governance-policy",
+        "G-DOC.entry=DOCUMENTATION.md"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/hd838a/remote-mic-app/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hd838a/remote-mic-app/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/HD838A/remote-mic-app",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hd838a/remote-mic-app",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/389",
+      "discovered_at": "2026-11-21T09:00:27Z",
+      "updated_at": "2026-12-19T07:11:48Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "morluto/rea",
+      "status": "discovered",
+      "stars": 10787,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
+      "file": "AGENTS.md",
+      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+      "highlights": [
+        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
+        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
+      ],
+      "evolution_count": 16,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/morluto/rea/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/morluto/rea",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
+      "discovered_at": "2026-10-07T07:53:49Z",
+      "updated_at": "2026-12-19T07:11:41Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "status": "discovered",
+      "stars": 131761,
+      "language": "C++",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Instructions for llama.cpp",
+      "highlights": [
+        "Instructions for llama.cpp",
+        "> [!IMPORTANT]",
+        "> AI-generated code is allowed. What is **not** allowed is submitting code you do not understand. You are 100% responsible for every line, however it was produced."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ggml-org/llama.cpp/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ggml-org/llama.cpp/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ggml-org/llama.cpp",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/134",
+      "discovered_at": "2026-10-20T06:50:51Z",
+      "updated_at": "2026-12-19T07:11:36Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "kirodotdev/KiroCrew",
+      "status": "discovered",
+      "stars": 4484,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "A router, not a manual \u2014 every rule here exists because its violation already caused damage.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
+      "highlights": [
+        "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
+        "A massive 'Read before you touch' table maps every subsystem (security, config, ACP, sessions, memory, MCP, voice, connectors, tests) to the exact doc that must be loaded first and updated in the same commit.",
+        "Security invariants are stated as OS-layer enforcement, not text matching: the agent cannot write its own ceiling in any sandbox mode, and hiding a ceiling REMOVES it instead of protecting it."
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/kirodotdev/kirocrew/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/kirodotdev/kirocrew/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/kirodotdev/KiroCrew",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kirodotdev/kirocrew",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/127",
+      "discovered_at": "2026-10-19T07:06:20Z",
+      "updated_at": "2026-12-19T07:11:33Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "status": "discovered",
+      "stars": 3301,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md",
+      "highlight": "vLLM Ascend Development Guidelines",
+      "highlights": [
+        "vLLM Ascend Development Guidelines",
+        "This document provides instructions for contributors to the vLLM Ascend project. Please read and follow these guidelines to ensure code quality, maintainability, and consistency.",
+        "Read linked documentation when it applies to the current task, using the relevant sections. Continue authorized local implementation and validation while preparing the evidence nee"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/vllm-project/vllm-ascend/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/vllm-project/vllm-ascend/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/vllm-project/vllm-ascend/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/CLAUDE.md"
+        },
+        {
+          "name": "GEMINI.md",
+          "path": "discovered/vllm-project/vllm-ascend/GEMINI.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/GEMINI.md"
+        }
+      ],
+      "source_url": "https://github.com/vllm-project/vllm-ascend",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vllm-project/vllm-ascend",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:58:59Z",
+      "updated_at": "2026-12-19T07:11:26Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "php/php-src",
+      "status": "discovered",
+      "stars": 41321,
+      "language": "C",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "file": "AGENTS.md",
+      "highlight": "Vulnerability reports",
+      "highlights": [
+        "Vulnerability reports",
+        "When scanning php-src for vulnerabilities, please respect our security policy",
+        "summarized in `./SECURITY.md`. You can find the full policy"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/php/php-src/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/php/php-src/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/php/php-src",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/php/php-src",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/154",
+      "discovered_at": "2026-10-23T06:42:40Z",
+      "updated_at": "2026-12-19T07:11:17Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "google/perfetto",
       "status": "discovered",
@@ -604,36 +994,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "morluto/rea",
-      "status": "discovered",
-      "stars": 10787,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
-      "file": "AGENTS.md",
-      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-      "highlights": [
-        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
-        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
-      ],
-      "evolution_count": 15,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/morluto/rea/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/morluto/rea",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
-      "discovered_at": "2026-10-07T07:53:49Z",
-      "updated_at": "2026-12-17T07:54:33Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "paperclipai/paperclip",
       "status": "discovered",
       "stars": 110622,
@@ -761,51 +1121,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-16T12:59:04Z",
       "updated_at": "2026-12-16T12:59:04Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "vllm-project/vllm-ascend",
-      "status": "discovered",
-      "stars": 3301,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md",
-      "highlight": "vLLM Ascend Development Guidelines",
-      "highlights": [
-        "vLLM Ascend Development Guidelines",
-        "This document provides instructions for contributors to the vLLM Ascend project. Please read and follow these guidelines to ensure code quality, maintainability, and consistency.",
-        "Read linked documentation when it applies to the current task, using the relevant sections. Continue authorized local implementation and validation while preparing the evidence nee"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": ".github/copilot-instructions.md",
-          "path": "discovered/vllm-project/vllm-ascend/.github/copilot-instructions.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/.github/copilot-instructions.md"
-        },
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/vllm-project/vllm-ascend/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/vllm-project/vllm-ascend/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/CLAUDE.md"
-        },
-        {
-          "name": "GEMINI.md",
-          "path": "discovered/vllm-project/vllm-ascend/GEMINI.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm-ascend/GEMINI.md"
-        }
-      ],
-      "source_url": "https://github.com/vllm-project/vllm-ascend",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vllm-project/vllm-ascend",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-16T12:58:59Z",
-      "updated_at": "2026-12-16T12:58:59Z",
       "latest_change": "New discovery"
     },
     {
@@ -2494,41 +2809,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "kirodotdev/KiroCrew",
-      "status": "discovered",
-      "stars": 4484,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "A router, not a manual \u2014 every rule here exists because its violation already caused damage.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
-      "highlights": [
-        "The file is explicitly a ROUTER, not a manual: it carries only rules whose violation causes damage before a pointer could be read, and everything else is a mandatory link to open before touching that subsystem.",
-        "A massive 'Read before you touch' table maps every subsystem (security, config, ACP, sessions, memory, MCP, voice, connectors, tests) to the exact doc that must be loaded first and updated in the same commit.",
-        "Security invariants are stated as OS-layer enforcement, not text matching: the agent cannot write its own ceiling in any sandbox mode, and hiding a ceiling REMOVES it instead of protecting it."
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/kirodotdev/kirocrew/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/kirodotdev/kirocrew/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kirodotdev/kirocrew/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/kirodotdev/KiroCrew",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kirodotdev/kirocrew",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/127",
-      "discovered_at": "2026-10-19T07:06:20Z",
-      "updated_at": "2026-12-10T16:07:54Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "anomalyco/opencode-rune",
       "status": "discovered",
       "stars": 1686,
@@ -3321,41 +3601,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/225",
       "discovered_at": "2026-11-01T08:22:37Z",
       "updated_at": "2026-12-06T09:39:03Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "ggml-org/llama.cpp",
-      "status": "discovered",
-      "stars": 131761,
-      "language": "C++",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Instructions for llama.cpp",
-      "highlights": [
-        "Instructions for llama.cpp",
-        "> [!IMPORTANT]",
-        "> AI-generated code is allowed. What is **not** allowed is submitting code you do not understand. You are 100% responsible for every line, however it was produced."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/ggml-org/llama.cpp/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/ggml-org/llama.cpp/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ggml-org/llama.cpp/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/ggml-org/llama.cpp",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ggml-org/llama.cpp",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/134",
-      "discovered_at": "2026-10-20T06:50:51Z",
-      "updated_at": "2026-12-06T09:38:34Z",
       "latest_change": "Rules updated"
     },
     {
@@ -5832,36 +6077,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "HD838A/remote-mic-app",
-      "status": "discovered",
-      "stars": 3073,
-      "language": "Swift",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "\u89c4\u8303\u5c42\u7ea7\u4e0e\u6587\u6863\u8fb9\u754c",
-      "highlights": [
-        "\u89c4\u8303\u5c42\u7ea7\u4e0e\u6587\u6863\u8fb9\u754c",
-        "```governance-policy",
-        "G-DOC.entry=DOCUMENTATION.md"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/hd838a/remote-mic-app/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hd838a/remote-mic-app/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/HD838A/remote-mic-app",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hd838a/remote-mic-app",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/389",
-      "discovered_at": "2026-11-21T09:00:27Z",
-      "updated_at": "2026-11-21T09:00:27Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "azuyalabs/yasumi",
       "status": "discovered",
       "stars": 1105,
@@ -6329,36 +6544,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/280",
       "discovered_at": "2026-11-09T08:50:36Z",
       "updated_at": "2026-11-19T09:39:09Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "yetone/magpie",
-      "status": "discovered",
-      "stars": 20364,
-      "language": "Go",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Notes for coding agents",
-      "highlights": [
-        "Notes for coding agents",
-        "Subsystem design and review",
-        "Before changing a documented subsystem, read its"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/yetone/magpie/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yetone/magpie/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/yetone/magpie",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yetone/magpie",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/164",
-      "discovered_at": "2026-10-24T06:40:18Z",
-      "updated_at": "2026-11-19T09:39:01Z",
       "latest_change": "Rules updated"
     },
     {
@@ -9974,36 +10159,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/155",
       "discovered_at": "2026-10-23T06:42:44Z",
       "updated_at": "2026-10-23T06:42:44Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "php/php-src",
-      "status": "discovered",
-      "stars": 41321,
-      "language": "C",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Clean and practical instructions tailored for real-world development.",
-      "file": "AGENTS.md",
-      "highlight": "Vulnerability reports",
-      "highlights": [
-        "Vulnerability reports",
-        "When scanning php-src for vulnerabilities, please respect our security policy",
-        "summarized in `./SECURITY.md`. You can find the full policy"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/php/php-src/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/php/php-src/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/php/php-src",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/php/php-src",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/154",
-      "discovered_at": "2026-10-23T06:42:40Z",
-      "updated_at": "2026-10-23T06:42:40Z",
       "latest_change": "New discovery"
     },
     {

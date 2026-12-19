@@ -1,0 +1,25 @@
+{
+  "stars": 4118,
+  "language": "Java",
+  "description": "Open, Multi-modal Catalog for Data & AI",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "archetype": "Engineering Craft",
+  "vibe": "Treat every diff as security-sensitive, spec-first, and reviewable line by line — if you can't defend it, don't ship it.",
+  "highlights": [
+    "Spec-first discipline: API models and clients are generated from the OpenAPI spec, so you edit the spec, regenerate, and commit both together — never hand-edit generated code.",
+    "Authorization is declarative, not imperative: privileges are bound to handlers via SpEL @AuthorizeExpression and @AuthorizeResourceKey, with the narrowest privilege preferred.",
+    "Tests are part of the change, not a follow-up: new behavior and bug fixes ship with tests in the correct module covering both success and failure paths.",
+    "PR hygiene is enforced culturally: small, single-purpose PRs; refactor PRs contain zero behavior changes; format, test, and self-review before requesting review.",
+    "The public contract is a compatibility surface: REST API, OpenAPI spec, released property/config names, and public client interfaces are not broken casually."
+  ],
+  "assessment": "This is a mature, high-trust operating manual that treats the repository as a security boundary rather than a codebase — it explicitly frames authorization and correctness mistakes as having direct consequences for protected data. Its strength is that every principle is made concrete with real commands, real file paths, and real code idioms (the @AuthorizeExpression example, the module map, the CI matrix), so an agent can act on it rather than interpret it. The 'understand every line you submit' rule and the 'why?' review question are unusually strong anti-slop guardrails that push back against unreviewed generated code without banning generation outright.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "ff347d162dfe31f4341b4af580456bcbb081db9e",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-19T07:12:00.845306+00:00",
+  "repo": "unitycatalog/unitycatalog"
+}

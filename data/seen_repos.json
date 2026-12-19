@@ -1603,7 +1603,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "3bf424b1f6d92bd75cb696a02f3b98a9b7c95301"
+      "AGENTS.md": "5fe56735aadb2ea5f5be930f9931559f06a855ea"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -1745,6 +1745,19 @@
           "Added: Run `npm run lint:comments -- --audit [path]` to locate existing JS/TS prose. `npm run lint:comments` checks local changes against HEAD. Pre"
         ],
         "timestamp": "2026-12-17T07:54:33.539282+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "3bf424b1f6d92bd75cb696a02f3b98a9b7c95301",
+        "new_sha": "5fe56735aadb2ea5f5be930f9931559f06a855ea",
+        "vibe_shift": "No shift; the prompt remains unchanged, preserving the same emphasis on ownership, fail-closed integration, and agent-first tool design.",
+        "summary": "The two versions are byte-for-byte identical in the provided content; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints therefore show no measurable evolution between these snapshots.",
+        "key_changes": [
+          "Added: Run `npm run lint:comments -- --audit [path]` to locate existing prose in JavaScript, TypeScript, YAML, Python, C, C++, Objective-C, C#, Jav",
+          "Added: `npm run lint:comments` checks local changes against HEAD. Pre-commit checks the index and PR CI compares the tested merge with its first pa",
+          "Removed: Run `npm run lint:comments -- --audit [path]` to locate existing JS/TS prose. `npm run lint:comments` checks local changes against HEAD. Pre"
+        ],
+        "timestamp": "2026-12-19T07:11:41.861805+00:00"
       }
     ]
   },
@@ -3376,7 +3389,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "b5c13853bb8166230a3f2aaddaf186585af1a49a",
+      "AGENTS.md": "9c1e77926a8f57fabafb27936cb9291026585f54",
       "CLAUDE.md": "df25292eb1e951374aba704bce3c2831104670f0"
     },
     "source": "popular_stars",
@@ -3418,6 +3431,22 @@
           "No rules were deleted; the router framing, doc-sync-in-same-commit requirement, and existing subsystem rows are unchanged"
         ],
         "timestamp": "2026-12-10T16:07:54.612611+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "b5c13853bb8166230a3f2aaddaf186585af1a49a",
+        "new_sha": "9c1e77926a8f57fabafb27936cb9291026585f54",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 57 added and 51 removed non-empty lines (net +3 lines, +188 est. tokens).",
+        "key_changes": [
+          "Added: | `channel_host/`, `kirocrew_channel_slack/`, a chat app served as a channel MCP server | [channel-host](docs/system-specs/modules/channel-h",
+          "Added: | `kas_workflows/`, `acp/workflow_sink.py`, `dashboard/handlers/kas_workflows.py` (Kiro Agent's own workflow engine) | [kas-workflows](docs/",
+          "Added rule: Computer use is governed by two on/off rows only: the operator opt-in on the",
+          "Added: appendix \"Desktop control\"), for what it may do; and the keystone's",
+          "Removed: Kiro Crew is an open-source personal AI agent: chat from the web dashboard, the",
+          "Removed: CLI, or a messaging channel like Slack and Discord; run multi-step tasks"
+        ],
+        "timestamp": "2026-12-19T07:11:33.521892+00:00"
       }
     ]
   },
@@ -3526,8 +3555,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "eac59136b0e436ac50d933f4a72bd95fa127a951",
-      "CLAUDE.md": "302cdeab99cfd3661740427eb97391e7b573bac1"
+      "AGENTS.md": "4bb0cf7f0df492f4afbdfc271ab92bc4fe7c32d3"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
@@ -3544,6 +3572,21 @@
         "vibe_shift": "Tightened token economy and anti-slop response brevity.",
         "summary": "Updated `AGENTS.md` with 91 added and 96 removed non-empty lines (net -1 lines, -34 est. tokens).",
         "timestamp": "2026-12-06T09:38:34.044633+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "eac59136b0e436ac50d933f4a72bd95fa127a951",
+        "new_sha": "4bb0cf7f0df492f4afbdfc271ab92bc4fe7c32d3",
+        "vibe_shift": "Shifted toward stricter public-interaction hygiene and stronger maintainer-gated contribution boundaries.",
+        "summary": "The author consolidated the anti-spam rationale into a top-level warning that rule violations can lead to a ban, making the social contract more explicit. They also added stricter boundaries around unsolicited public interactions and new CLI tools, pushing agents to avoid noisy or fragmenting contributions.",
+        "key_changes": [
+          "Added a preamble stating the rules exist to reduce upstream spam and that violations can result in a ban.",
+          "Removed the inline explanation that automated or batch submissions are spam and can result in a ban, since the ban warning moved to the preamble.",
+          "Added a rule forbidding unsolicited third-party code reviews on PRs; only maintainers and the OP should initiate automated reviews.",
+          "Added a rule forbidding unsolicited test reports on PRs unless they demonstrate a concrete problem introduced by the PR.",
+          "Added a planning rule requiring prior discussion with maintainers before adding a new CLI tool, and preferring extension of existing tools."
+        ],
+        "timestamp": "2026-12-19T07:11:36.597691+00:00"
       }
     ]
   },
@@ -3858,7 +3901,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "2cf3915754b123fb06d9a0cae18e8b0d89b1661b"
+      "AGENTS.md": "a09b5681ec2127f74073401cd6537e464d8284ae"
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
@@ -3866,7 +3909,23 @@
     "discovered_at": "2026-10-23T06:42:40.021408+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/154",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "2cf3915754b123fb06d9a0cae18e8b0d89b1661b",
+        "new_sha": "a09b5681ec2127f74073401cd6537e464d8284ae",
+        "vibe_shift": "Shifted from a single-purpose security-scope reminder toward proactive contribution-workflow discipline that prevents duplicate effort.",
+        "summary": "The file previously contained only a single security-policy pointer for vulnerability scanning. The new version adds a workflow guardrail for pull requests, requiring agents to check for existing PRs both before starting work and before opening one, and to avoid duplicates. This broadens the file from a narrow security-scope note into a lightweight contribution-hygiene rule set.",
+        "key_changes": [
+          "Added a new 'Pull requests' section instructing agents to check for existing pull requests before starting work and again before opening a PR.",
+          "Added a reference to CONTRIBUTING.md#pull-requests as the source of truth for the PR check procedure.",
+          "Added an explicit prohibition on opening duplicate pull requests unless there is a very good reason.",
+          "No rules were deleted; the existing 'Vulnerability reports' section and its SECURITY.md/policy links remain unchanged."
+        ],
+        "timestamp": "2026-12-19T07:11:17.294836+00:00"
+      }
+    ]
   },
   "luongnv89/claude-howto": {
     "stars": 43509,
@@ -3996,7 +4055,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "e32389a3daf501443bf5a66c3636a0da052493c4",
+      "AGENTS.md": "79102cfd40899ef633c69538ffdf3365164ea68d",
       "CLAUDE.md": "abed7dc1c45eb8842bedc3262321c9d1ef55e72d"
     },
     "source": "popular_stars",
@@ -4030,6 +4089,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-19T09:39:01.179145+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "e32389a3daf501443bf5a66c3636a0da052493c4",
+        "new_sha": "79102cfd40899ef633c69538ffdf3365164ea68d",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 17 added and 4 removed non-empty lines (net +15 lines, +208 est. tokens).",
+        "key_changes": [
+          "Added section: `Translations`",
+          "Added: Before adding or changing a string the user sees, read",
+          "Added: [translating](docs/translating.md): where each language's words live,",
+          "Added: what checks them, and the Korean glossary.",
+          "Removed: and points to Antigravity (local agy CLI),",
+          "Removed: `@magpie-community/opencode-agy-cli-auth`, which runs the user's own agy"
+        ],
+        "timestamp": "2026-12-19T07:11:56.747592+00:00"
       }
     ]
   },
@@ -7527,7 +7602,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "7d79bd2318f76207306784fce27ffee7484365b8"
+      "AGENTS.md": "3cc3f8ac39fc7f95eed676b5536f7e3447d3a79f"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -7535,7 +7610,26 @@
     "discovered_at": "2026-11-21T09:00:27.184151+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/389",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "7d79bd2318f76207306784fce27ffee7484365b8",
+        "new_sha": "3cc3f8ac39fc7f95eed676b5536f7e3447d3a79f",
+        "vibe_shift": "Shifted toward more empirical, incident-driven constraints that harden test isolation and system-level side-effect hygiene.",
+        "summary": "The new version adds a dedicated section that turns a specific cfprefsd/UserDefaults incident into permanent testing and agent-staging constraints. The existing governance, naming, dependency, and local packaging rules remain unchanged in the visible content, so the evolution is additive and incident-driven rather than a broad rewrite.",
+        "key_changes": [
+          "Added a new section: '测试临时偏好与 cfprefsd 经验' documenting the 2026-12-08 Onboarding misdisplay incident caused by real UserDefaults(suiteName:) preference accumulation and cfprefsd file-descriptor exhaustion.",
+          "Added a hard rule that tests, screenshot renderers, and agent staging must use in-memory UserDefaults implementations such as InMemoryUserDefaults or TestUserDefaults instead of real UserDefaults(suiteName:) for temporary isolation.",
+          "Added a warning that removePersistentDomain(forName:) only clears the in-memory domain and deletes the plist, while cfprefsd may write back after process exit, so deleting the plist cannot be treated as the only cleanup method.",
+          "Added verification requirements to confirm no new repository test-prefix entries appear in ~/Library/Preferences before and after full test and screenshot flows, and to preserve TestUserDefaultsTests static checks.",
+          "Added incident-response guidance for cfprefsd 'Too many open files' or empty preference reads: back up com.hd838a.RemoteMic.plist, restart user-level cfprefsd, and verify business keys with NSUserDefaults before blaming the installer or asking for reinstall.",
+          "Added cleanup constraints requiring historical test preferences to be checked by explicit prefix and moved to a recoverable backup, without deleting or touching other apps' preferences.",
+          "No deletions are visible in the compared content; the earlier governance, naming, dependency, and local packaging sections remain intact."
+        ],
+        "timestamp": "2026-12-19T07:11:48.630813+00:00"
+      }
+    ]
   },
   "keploy/keploy": {
     "stars": 19923,
@@ -10041,17 +10135,35 @@
       ".github/copilot-instructions.md"
     ],
     "file_shas": {
-      "AGENTS.md": "951fa61555e258eb43fdfdcc01e8d6eb5b0673d0",
-      "CLAUDE.md": "6758dbd145399ac1dae0489c3ae616d286230c94",
-      "GEMINI.md": "f7645e2d4768a8155a7c31ee2f0a7e4efe6ac0bf",
-      ".github/copilot-instructions.md": "00b173f4486fae107ae0cd1231fb8042388b1c97"
+      "AGENTS.md": "fccbb93c6e8d28ad6d676e1a3767e5b801c85813",
+      "CLAUDE.md": "2d709ca0d07c7c4d9a3469b04ec677a0c4d3ff01",
+      "GEMINI.md": "f0c96e18e168d0bf7237a192b0c24ad6cd9c5093",
+      ".github/copilot-instructions.md": "7e76b71d6e03d0f4ff750370f6eacdd3f5f5122e"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-16T12:58:59.436873+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "951fa61555e258eb43fdfdcc01e8d6eb5b0673d0",
+        "new_sha": "fccbb93c6e8d28ad6d676e1a3767e5b801c85813",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 23 added and 177 removed non-empty lines (net -238 lines, -4131 est. tokens).",
+        "key_changes": [
+          "Added rule: If the PR adds a test file, register it as described under [Testing](tests/AGENTS.md) (`estimated_times.yaml`, plus `test_config.yaml` for A",
+          "Added rule: Decide on a release note by writing the user sentence in [Release Notes](release_notes/AGENTS.md). No user sentence means no fragment.",
+          "Added rule: [Domain-specific instructions](#domain-specific-instructions)",
+          "Added section: `Domain-specific instructions`",
+          "Removed rule: If the PR adds a test file, register it as described under [Testing](#testing) (`estimated_times.yaml`, plus `test_config.yaml` for A5)",
+          "Removed rule: Decide on a release note by writing the user sentence in [Release Notes](#release-notes). No user sentence means no fragment."
+        ],
+        "timestamp": "2026-12-19T07:11:26.953277+00:00"
+      }
+    ]
   },
   "gofiber/fiber": {
     "stars": 40491,
@@ -10265,6 +10377,94 @@
     "archetype": "Anti-Slop Minimalist",
     "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
     "discovered_at": "2026-12-18T07:30:10.056382+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "unitycatalog/unitycatalog": {
+    "stars": 4118,
+    "language": "Java",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "ff347d162dfe31f4341b4af580456bcbb081db9e",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Treat every diff as security-sensitive, spec-first, and reviewable line by line — if you can't defend it, don't ship it.",
+    "discovered_at": "2026-12-19T07:12:00.845779+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "fastrepl/anarlog": {
+    "stars": 10704,
+    "language": "Rust",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "649b4ec20f8f5d5fa8c94651f372637d68074387"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-19T07:12:05.199910+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "microsoft/FreeHand": {
+    "stars": 13469,
+    "language": "Python",
+    "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "bf451c5e3b268591c410eee0cc871f660ed3e0bb"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ship the smallest harness that lets the model think — every convenience feature is a leash on a frontier model.",
+    "discovered_at": "2026-12-19T07:12:08.770943+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "gogoymh/ontology-anything": {
+    "stars": 1264,
+    "language": "Rust",
+    "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "f7b0c825c5b310a49cfab9a1a72a35d6e6882ead",
+      "CLAUDE.md": "971fdba56f3c8a8e524b8378ec70c3588404531a"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Four lines of law: the agent may not edit its own rulebook, must obey the PRD, and must write a README worthy of #1 on GitHub Trending.",
+    "discovered_at": "2026-12-19T07:12:12.914718+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "Wox-launcher/Wox": {
+    "stars": 27821,
+    "language": "Go",
+    "description": "A cross-platform launcher that simply works",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "d46d6cae051f74238f222b531ea3bcb4d81c6fc5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Build features like load-bearing walls: cohesive, boundary-pure, and safe to migrate.",
+    "discovered_at": "2026-12-19T07:12:16.982666+00:00",
     "pr_url": null,
     "status": "discovered"
   }

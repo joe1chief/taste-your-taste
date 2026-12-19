@@ -1,0 +1,26 @@
+{
+  "stars": 1264,
+  "language": "Rust",
+  "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+  "url": "https://github.com/gogoymh/ontology-anything",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Four lines of law: the agent may not edit its own rulebook, must obey the PRD, and must write a README worthy of #1 on GitHub Trending.",
+  "highlights": [
+    "Human-only edit lock: the AGENTS.md file itself is explicitly off-limits to AI modification, preventing instruction drift and self-serving rule rewrites.",
+    "Single source of truth delegation: all planning and implementation standards live in one PRD document that must be read before work begins, keeping the agent file from duplicating or contradicting specs.",
+    "Presentation as a first-class requirement: the README is held to a 'GitHub Trending #1' quality bar, treating documentation as a product surface rather than an afterthought.",
+    "Language boundary discipline: README is English-only despite a Korean-language PRD and authoring context, forcing a deliberate split between internal spec language and public-facing prose.",
+    "Radical brevity: no style guides, no lint rules, no architecture essays — the file refuses to become a second, rotting spec."
+  ],
+  "assessment": "This is an unusually disciplined agent file for a 1,264-star Rust project: instead of accumulating hundreds of lines of redundant coding conventions, it establishes governance (humans own the rules), a single authoritative spec (the PRD), and an explicit quality bar for the public artifact (the README). The human-only edit lock is the standout move — it treats the instruction file as a constitution rather than a mutable scratchpad, which is exactly the failure mode that makes most AGENTS.md files decay into contradictory noise. The trade-off is that technical taste is entirely outsourced to the PRD, so the agent file alone tells you nothing about Rust idioms, error handling, or testing philosophy — effective only if the PRD is genuinely rigorous.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "f7b0c825c5b310a49cfab9a1a72a35d6e6882ead",
+    "CLAUDE.md": "971fdba56f3c8a8e524b8378ec70c3588404531a"
+  },
+  "discovered_at": "2026-12-19T07:12:12.914255+00:00",
+  "repo": "gogoymh/ontology-anything"
+}

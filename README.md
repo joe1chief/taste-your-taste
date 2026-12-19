@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d45cee82fbbd6680">
-    <img src="assets/almanac/masthead.svg?v=ba026c38063590a1" alt="Taste Your Taste: 412 tracked projects, 26 curated, 386 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e7bd50dc97403e59">
+    <img src="assets/almanac/masthead.svg?v=dc653a34ae563e68" alt="Taste Your Taste: 417 tracked projects, 26 curated, 391 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-18T07:30:10Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50248421968)
+Last completed scan: [`2026-12-19T07:12:17Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50458360132) · Last archive change: `2026-12-19T07:12:16Z`
 
-`2026-12-18` UTC
+`2026-12-19` UTC
 
-- `google/perfetto` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/google/perfetto)
-- `JerBouma/FinanceDatabase` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/jerbouma/financedatabase)
-- `home-assistant/core` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/home-assistant/core)
-- `apache/amoro` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/amoro)
-- `dimensionalOS/dimos` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/dimensionalos/dimos)
+- `Wox-launcher/Wox` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/wox-launcher/wox)
+- `gogoymh/ontology-anything` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gogoymh/ontology-anything)
+- `microsoft/FreeHand` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/microsoft/freehand)
+- `fastrepl/anarlog` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fastrepl/anarlog)
+- `unitycatalog/unitycatalog` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/unitycatalog/unitycatalog)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

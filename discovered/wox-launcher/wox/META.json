@@ -1,0 +1,24 @@
+{
+  "stars": 27821,
+  "language": "Go",
+  "description": "A cross-platform launcher that simply works",
+  "url": "https://github.com/Wox-launcher/Wox",
+  "archetype": "Defensive Architect",
+  "vibe": "Build features like load-bearing walls: cohesive, boundary-pure, and safe to migrate.",
+  "highlights": [
+    "Concurrency is standardized around `util.HashMap` with atomic helpers, explicitly banning ad hoc raw-map-plus-mutex patterns.",
+    "Feature cohesion and dependency boundaries are treated as architectural law: shared infrastructure must not import or depend on feature implementations.",
+    "Persisted data upgrades are centralized in `wox.core/migration/`, ordered, repeatable, and forbidden from initialization, config loading, query handlers, or UI code.",
+    "Public plugin/SDK APIs evolve through backward-compatible option/result structs rather than breaking published signatures.",
+    "Cross-platform UI rules are unusually concrete: DPI scaling must distinguish logical units from physical pixels, and Linux desktop environments get separate implementation files."
+  ],
+  "assessment": "This is a strong, opinionated architecture file because it converts broad engineering values into enforceable local rules that prevent common failure modes in Go, native UI, plugin SDKs, and cross-platform desktop code. The emphasis on feature ownership, narrow dependency boundaries, idempotent migrations, and backward-compatible public contracts shows mature systems judgment rather than generic style advice. It is notably effective at keeping refactors and platform-specific changes from leaking across module boundaries.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "d46d6cae051f74238f222b531ea3bcb4d81c6fc5"
+  },
+  "discovered_at": "2026-12-19T07:12:16.981980+00:00",
+  "repo": "Wox-launcher/Wox"
+}
