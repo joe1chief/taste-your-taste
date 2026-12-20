@@ -1,17 +1,392 @@
 {
   "schema_version": 2,
-  "source_sha256": "87842b7f70a69085dada918f0e128822e471e85bb19f5c3d4812c782a3ec4f83",
+  "source_sha256": "e67fad286a3cc70d752018a3c042c0683cb90e63e1c32be2a81ef8d53f258904",
   "last_scan": {
-    "completed_at": "2026-12-19T07:12:17Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50458360132"
+    "completed_at": "2026-12-20T07:21:39Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50595846055"
   },
-  "latest_update": "2026-12-19T07:12:16Z",
+  "latest_update": "2026-12-20T07:21:39Z",
   "counts": {
-    "total": 417,
+    "total": 422,
     "curated": 26,
-    "discovered": 391
+    "discovered": 396
   },
   "projects": [
+    {
+      "repo": "anywhere-labs/Agents-Anywhere",
+      "status": "discovered",
+      "stars": 4188,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship across six platforms without breaking the one running on last month's build \u2014 contracts first, expand before you shrink, and never claim what you didn't actually test.",
+      "file": "AGENTS.md",
+      "highlight": "Backward-compatibility red lines for a fleet of mixed-version clients: responses and events are additive-only, new fields must be optional, and Swift/Kotlin decoders must degrade gracefully instead of throwing keyNotFound.",
+      "highlights": [
+        "Backward-compatibility red lines for a fleet of mixed-version clients: responses and events are additive-only, new fields must be optional, and Swift/Kotlin decoders must degrade gracefully instead of throwing keyNotFound.",
+        "Expand-first database migrations (add nullable/defaulted columns only) plus forward-tolerant request parsing and graceful UNIMPLEMENTED fallback when a new client calls an old peer.",
+        "Contract-first workflow: edit the source service definition or contracts/aa-v3/ SSOT, regenerate, and commit every generated artifact across Connector, Server, Web, Desktop, iOS, and Android in the same change."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anywhere-labs/agents-anywhere/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anywhere-labs/agents-anywhere/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anywhere-labs/Agents-Anywhere",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anywhere-labs/agents-anywhere",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-20T07:21:39Z",
+      "updated_at": "2026-12-20T07:21:39Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "traycerai/traycer",
+      "status": "discovered",
+      "stars": 1912,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Default branch: `main`. Bun 1.4.4 workspaces + Nx.",
+      "highlights": [
+        "Default branch: `main`. Bun 1.4.4 workspaces + Nx.",
+        "Open-source clients, CLI, and protocol. The Traycer Host and cloud backends",
+        "are not here \u2014 the CLI provisions a signed host from GitHub Releases; see"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/traycerai/traycer/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/traycerai/traycer/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/traycerai/traycer/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/traycerai/traycer/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/traycerai/traycer",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/traycerai/traycer",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-20T07:21:34Z",
+      "updated_at": "2026-12-20T07:21:34Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "status": "discovered",
+      "stars": 9988,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Rules for agents in Craft repositories",
+      "highlights": [
+        "Rules for agents in Craft repositories",
+        "Source: `standards/app-agents.md` in storytold/craft-contrib; do not edit this copy. Standards are https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
+        "The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/storytold/effectcraft/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/storytold/effectcraft/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/storytold/effectcraft",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/storytold/effectcraft",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-20T07:21:30Z",
+      "updated_at": "2026-12-20T07:21:30Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "legeling/awesome-codex-pet",
+      "status": "discovered",
+      "stars": 1363,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ship only the three runtime files, generate everything else, and keep process sludge out of Git.",
+      "file": "AGENTS.md",
+      "highlight": "Each pet directory is locked to exactly three files: submission.json, pet.json, and spritesheet.webp.",
+      "highlights": [
+        "Each pet directory is locked to exactly three files: submission.json, pet.json, and spritesheet.webp.",
+        "Generated artifacts such as README files, pets.json, install-manifest.json, and previews are regenerated from scripts rather than hand-maintained.",
+        "v1 and v2 sprite pipelines are explicitly separated by atlas dimensions, row counts, and spriteVersionNumber, preventing silent version drift."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/legeling/awesome-codex-pet/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/legeling/awesome-codex-pet/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/legeling/awesome-codex-pet",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/legeling/awesome-codex-pet",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-20T07:21:25Z",
+      "updated_at": "2026-12-20T07:21:25Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "immich-app/immich",
+      "status": "discovered",
+      "stars": 122478,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Human-owned code, zero comments, generated files untouched, and every task through mise.",
+      "file": "AGENTS.md",
+      "highlight": "Explicit anti-LLM contribution gate: no LLM-generated PRs, and the human must understand and explain every change.",
+      "highlights": [
+        "Explicit anti-LLM contribution gate: no LLM-generated PRs, and the human must understand and explain every change.",
+        "No code comments allowed; naming and structure must carry the explanation instead.",
+        "Generated artifacts are immutable by hand, including OpenAPI specs, SDK clients, SQL queries, and Dart codegen."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/immich-app/immich/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/immich-app/immich",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/immich-app/immich",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-20T07:21:21Z",
+      "updated_at": "2026-12-20T07:21:21Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "status": "discovered",
+      "stars": 12546,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
+      "highlights": [
+        "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
+        "Crates, file map, `Game` layout, and server-thread details: [docs/architecture.md](docs/architecture.md).",
+        "Never commit Mojang files (game jars, assets, decompiled source, `.local/`). Checked by `tools/check_public_tree.py` (`git config core.hooksPath .githooks`)."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/horizon-rust/horizon/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/horizon-rust/horizon/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/horizon-rust/horizon/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/horizon-rust/horizon/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/horizon-rust/horizon",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/horizon-rust/horizon",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-14T16:35:16Z",
+      "updated_at": "2026-12-20T07:21:17Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "stablyai/orca",
+      "status": "discovered",
+      "stars": 88175,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+      "highlights": [
+        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
+        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
+      ],
+      "evolution_count": 14,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/stablyai/orca/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/stablyai/orca",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
+      "discovered_at": "2026-10-09T08:09:37Z",
+      "updated_at": "2026-12-20T07:21:06Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "career-ops-hq/career-ops",
+      "status": "discovered",
+      "stars": 82870,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "career-ops: open-source AI job search agent",
+      "highlights": [
+        "career-ops: open-source AI job search agent",
+        "Built and used by [santifer](https://santifer.io) for his own job search: 740 listings evaluated, 68 applied, 12 interviews, 1 offer, a Head of Applied AI role. The archetypes, scoring, and negotiation scripts reflect that search; his portfolio is also open source: [cv-santiago](https://github.com/santifer/cv-santiago).",
+        "It works out of the box, but it's designed to be made yours.** You (AI Agent) can edit the user's files: they say \"change the archetypes to data engineering roles\" and you do it. That's the whole point."
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/career-ops-hq/career-ops/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/career-ops-hq/career-ops/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/career-ops-hq/career-ops",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
+      "discovered_at": "2026-11-16T08:45:58Z",
+      "updated_at": "2026-12-20T07:21:02Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "anomalyco/opencode",
+      "status": "discovered",
+      "stars": 215674,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Write code that reads like a well-argued essay: minimal, typed, and honest about its boundaries.",
+      "file": "AGENTS.md",
+      "highlight": "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
+      "highlights": [
+        "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
+        "No speculative complexity: before adding robustness for unlikely races or security edges, explain the concrete failure mode and get user buy-in.",
+        "Validate unknown values once at the boundary that owns them; never defensively revalidate schema-guaranteed values."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/opencode/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/opencode",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/120",
+      "discovered_at": "2026-10-18T06:47:28Z",
+      "updated_at": "2026-12-20T07:20:59Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "maziyarpanahi/openmed",
+      "status": "discovered",
+      "stars": 5724,
+      "language": "Python",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Repository Guidelines",
+      "highlights": [
+        "Repository Guidelines",
+        "Project Structure & Module Organization",
+        "Core Python package code lives in `openmed/`. Keep existing privacy and registry code in `openmed/core/`; add genuinely new capability in top-level packages already present or planned: `clinical/`, `eval/`, `multimodal/`, `structured/`, `risk/`, and `interop/`. Backend adapters live in `mlx/`, `coreml/`, and `torch/`; the REST surface is in `service/`; Swift code and demos are in `swift/`. Tests are under `tests/unit`, `tests/integration`, and `tests/fixtures`; docs are in `docs/`; examples are in `examples/`; release and maintenance scripts are in `scripts/`."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/maziyarpanahi/openmed/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/maziyarpanahi/openmed/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/maziyarpanahi/openmed",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/maziyarpanahi/openmed",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/209",
+      "discovered_at": "2026-10-30T07:53:10Z",
+      "updated_at": "2026-12-20T07:20:56Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "status": "discovered",
+      "stars": 10704,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
+      "highlights": [
+        "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
+        "`apps/desktop-gpui/`: Native Rust desktop app built on GPUI with its own Cargo workspace (`apps/desktop-gpui/Cargo.toml`), lockfile, `rust-toolchain.toml`, locales, and native pack",
+        "`apps/web/`: React with TanStack Start/Router, Vite, and Tailwind; deployed through Vercel."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/fastrepl/anarlog/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/fastrepl/anarlog/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fastrepl/anarlog",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-19T07:12:05Z",
+      "updated_at": "2026-12-20T07:20:47Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "status": "discovered",
+      "stars": 48212,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Repository Guidelines",
+      "highlights": [
+        "Repository Guidelines",
+        "Project Structure & Module Organization",
+        "This repository publishes an installable library of agent skills and plugin bundles. Canonical skill sources live in `skills/<skill-id>/SKILL.md`; use lowercase, hyphenated skill IDs. Mirrored plugin distributions live under `plugins/`. Contributor and user docs live in `docs/`; localized docs live in `docs_zh-CN/` and `docs/vietnamese/`. Maintenance scripts and tests are in `tools/scripts/` and `tools/scripts/tests/`. The hosted catalog app is in `apps/web-app/`. Registry outputs such as `CATALOG.md`, `skills_index.json`, and `data/catalog.json` are generated artifacts. Editorial inputs in `data/` remain source files; use `tools/scripts/generated_files.js` for the exact generated-file classification."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/sickn33/agentic-awesome-skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sickn33/agentic-awesome-skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sickn33/agentic-awesome-skills",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/140",
+      "discovered_at": "2026-10-21T06:45:58Z",
+      "updated_at": "2026-12-20T07:20:41Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "Wox-launcher/Wox",
       "status": "discovered",
@@ -105,36 +480,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-19T07:12:08Z",
       "updated_at": "2026-12-19T07:12:08Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "fastrepl/anarlog",
-      "status": "discovered",
-      "stars": 10704,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
-      "highlights": [
-        "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
-        "`apps/desktop-gpui/`: Native Rust desktop app built on GPUI with its own Cargo workspace (`apps/desktop-gpui/Cargo.toml`), lockfile, `rust-toolchain.toml`, locales, and native pack",
-        "`apps/web/`: React with TanStack Start/Router, Vite, and Tailwind; deployed through Vercel."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/fastrepl/anarlog/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/fastrepl/anarlog/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/fastrepl/anarlog",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fastrepl/anarlog",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-19T07:12:05Z",
-      "updated_at": "2026-12-19T07:12:05Z",
       "latest_change": "New discovery"
     },
     {
@@ -1339,36 +1684,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "stablyai/orca",
-      "status": "discovered",
-      "stars": 88175,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-      "highlights": [
-        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
-        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
-      ],
-      "evolution_count": 13,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/stablyai/orca/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/stablyai/orca",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
-      "discovered_at": "2026-10-09T08:09:37Z",
-      "updated_at": "2026-12-15T20:58:39Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "getsentry/sentry",
       "status": "discovered",
       "stars": 45074,
@@ -1396,36 +1711,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/19",
       "discovered_at": "2026-10-03T07:17:18Z",
       "updated_at": "2026-12-15T20:58:36Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "anomalyco/opencode",
-      "status": "discovered",
-      "stars": 215674,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Write code that reads like a well-argued essay: minimal, typed, and honest about its boundaries.",
-      "file": "AGENTS.md",
-      "highlight": "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
-      "highlights": [
-        "Strict dependency direction: Schema \u2192 Core/Protocol \u2192 Server, with Client runtime forbidden from touching Core or Server.",
-        "No speculative complexity: before adding robustness for unlikely races or security edges, explain the concrete failure mode and get user buy-in.",
-        "Validate unknown values once at the boundary that owns them; never defensively revalidate schema-guaranteed values."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/opencode/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/opencode/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/opencode",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/opencode",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/120",
-      "discovered_at": "2026-10-18T06:47:28Z",
-      "updated_at": "2026-12-15T20:58:27Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1491,41 +1776,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/9",
       "discovered_at": "2026-10-02T07:43:33Z",
       "updated_at": "2026-12-15T20:58:16Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "horizon-rust/horizon",
-      "status": "discovered",
-      "stars": 12546,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
-      "highlights": [
-        "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
-        "Crates, file map, `Game` layout, and server-thread details: [docs/architecture.md](docs/architecture.md).",
-        "Never commit Mojang files (game jars, assets, decompiled source, `.local/`). Checked by `tools/check_public_tree.py` (`git config core.hooksPath .githooks`)."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/horizon-rust/horizon/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/horizon-rust/horizon/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/horizon-rust/horizon/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/horizon-rust/horizon/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/horizon-rust/horizon",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/horizon-rust/horizon",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-14T16:35:16Z",
-      "updated_at": "2026-12-15T20:58:13Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1867,41 +2117,6 @@
       "discovered_at": "2026-12-13T15:13:15Z",
       "updated_at": "2026-12-13T15:13:15Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "career-ops-hq/career-ops",
-      "status": "discovered",
-      "stars": 82870,
-      "language": "JavaScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "career-ops: open-source AI job search agent",
-      "highlights": [
-        "career-ops: open-source AI job search agent",
-        "Built and used by [santifer](https://santifer.io) for his own job search: 740 listings evaluated, 68 applied, 12 interviews, 1 offer, a Head of Applied AI role. The archetypes, scoring, and negotiation scripts reflect that search; his portfolio is also open source: [cv-santiago](https://github.com/santifer/cv-santiago).",
-        "It works out of the box, but it's designed to be made yours.** You (AI Agent) can edit the user's files: they say \"change the archetypes to data engineering roles\" and you do it. That's the whole point."
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/career-ops-hq/career-ops/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/career-ops-hq/career-ops/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/career-ops-hq/career-ops/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/career-ops-hq/career-ops",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/career-ops-hq/career-ops",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
-      "discovered_at": "2026-11-16T08:45:58Z",
-      "updated_at": "2026-12-13T15:13:09Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "trycua/cua",
@@ -5007,36 +5222,6 @@
       "discovered_at": "2026-11-28T09:36:17Z",
       "updated_at": "2026-11-28T09:36:17Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "sickn33/agentic-awesome-skills",
-      "status": "discovered",
-      "stars": 48212,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Repository Guidelines",
-      "highlights": [
-        "Repository Guidelines",
-        "Project Structure & Module Organization",
-        "This repository publishes an installable library of agent skills and plugin bundles. Canonical skill sources live in `skills/<skill-id>/SKILL.md`; use lowercase, hyphenated skill IDs. Mirrored plugin distributions live under `plugins/`. Contributor and user docs live in `docs/`; localized docs live in `docs_zh-CN/` and `docs/vietnamese/`. Maintenance scripts and tests are in `tools/scripts/` and `tools/scripts/tests/`. The hosted catalog app is in `apps/web-app/`. Registry outputs such as `CATALOG.md`, `skills_index.json`, and `data/catalog.json` are generated artifacts. Editorial inputs in `data/` remain source files; use `tools/scripts/generated_files.js` for the exact generated-file classification."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/sickn33/agentic-awesome-skills/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sickn33/agentic-awesome-skills/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sickn33/agentic-awesome-skills",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/140",
-      "discovered_at": "2026-10-21T06:45:58Z",
-      "updated_at": "2026-11-28T09:36:10Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "rails/rails",
@@ -9209,36 +9394,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/210",
       "discovered_at": "2026-10-30T07:53:18Z",
       "updated_at": "2026-10-30T07:53:18Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "maziyarpanahi/openmed",
-      "status": "discovered",
-      "stars": 5724,
-      "language": "Python",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md",
-      "highlight": "Repository Guidelines",
-      "highlights": [
-        "Repository Guidelines",
-        "Project Structure & Module Organization",
-        "Core Python package code lives in `openmed/`. Keep existing privacy and registry code in `openmed/core/`; add genuinely new capability in top-level packages already present or planned: `clinical/`, `eval/`, `multimodal/`, `structured/`, `risk/`, and `interop/`. Backend adapters live in `mlx/`, `coreml/`, and `torch/`; the REST surface is in `service/`; Swift code and demos are in `swift/`. Tests are under `tests/unit`, `tests/integration`, and `tests/fixtures`; docs are in `docs/`; examples are in `examples/`; release and maintenance scripts are in `scripts/`."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/maziyarpanahi/openmed/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/maziyarpanahi/openmed/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/maziyarpanahi/openmed",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/maziyarpanahi/openmed",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/209",
-      "discovered_at": "2026-10-30T07:53:10Z",
-      "updated_at": "2026-10-30T07:53:10Z",
       "latest_change": "New discovery"
     },
     {

@@ -2028,7 +2028,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "7cf50d9c319c02ed16b43a0b79159b2145089335"
+      "AGENTS.md": "ec8b33b66639efd989784b65508757414ba89b4c"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -2155,6 +2155,18 @@
           "Added a Renderer store section requiring `useAppStoreKey`, `useAppStoreEntry`, `useAppStoreFields`, and `appStoreActions`, with a link to store-specific guidance."
         ],
         "timestamp": "2026-12-15T20:58:39.757856+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "7cf50d9c319c02ed16b43a0b79159b2145089335",
+        "new_sha": "ec8b33b66639efd989784b65508757414ba89b4c",
+        "vibe_shift": "Shifted slightly toward simpler, implementation-agnostic tooling guidance while preserving the same strict typecheck boundaries.",
+        "summary": "The two versions are nearly identical; the only substantive edit is in the Checks section, where the typecheck wrapper's implementation detail changed from running `tsrs` locally with a `bun` fallback to running an incremental `bun check`. This reflects a tooling migration behind the same `pnpm tc:*` interface, with the prompt simplified to match the new reality rather than adding new constraints.",
+        "key_changes": [
+          "Modified the `Never run raw tsc` rule: the wrapper now 'runs incremental `bun check`' instead of 'runs `tsrs` locally and falls back to `bun`'.",
+          "No rules were added or deleted; all other sections (focus policy, test philosophy, design system, Electron UI validation, first-class citizens, footguns) are unchanged."
+        ],
+        "timestamp": "2026-12-20T07:21:06.359286+00:00"
       }
     ]
   },
@@ -3232,7 +3244,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "abd86a905e3e5ebbd297ef9e6130e3e525fc2ed9"
+      "AGENTS.md": "dc821b9a34850d3bb3338d47d3bd3fb834f955d4"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -3265,6 +3277,17 @@
           "The `Style Guide` section is truncated to only its heading in the new version, removing the previously visible general principles guidance."
         ],
         "timestamp": "2026-12-15T20:58:27.365880+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "abd86a905e3e5ebbd297ef9e6130e3e525fc2ed9",
+        "new_sha": "dc821b9a34850d3bb3338d47d3bd3fb834f955d4",
+        "vibe_shift": "No shift — the rule file is unchanged.",
+        "summary": "The two versions of AGENTS.md are identical; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints remain unchanged across this revision.",
+        "key_changes": [
+          "Added rule: While iterating on a change, don't run compile checks (`cargo check`, `clippy`, `bun typecheck`) or guardrail scripts. The build or run that"
+        ],
+        "timestamp": "2026-12-20T07:20:59.109003+00:00"
       }
     ]
   },
@@ -3656,7 +3679,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "7209601868749f8a5834dc440d2b72f08896848a"
+      "AGENTS.md": "3240e8100c24ff592f75d044ed9fe4efeb661a49"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -3673,6 +3696,22 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 31 added and 2 removed non-empty lines (net +41 lines, +946 est. tokens).",
         "timestamp": "2026-11-28T09:36:10.110736+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "7209601868749f8a5834dc440d2b72f08896848a",
+        "new_sha": "3240e8100c24ff592f75d044ed9fe4efeb661a49",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 10 added and 30 removed non-empty lines (net -23 lines, -99 est. tokens).",
+        "key_changes": [
+          "Added: On strict main, use `npm run pr:consolidate` for three or more independent, conflict-free PRs after intake and review at their full heads. P",
+          "Added: Every stable or prerelease version must finish with the full-release-alignment gate. GitHub Release and Pages are the public release target.",
+          "Added: Follow the [maintenance cycle](docs/maintainers/maintenance-cycle.md) for private state, measured source batches, bounded continuation and e",
+          "Added section: `Required end-of-cycle cleanup`",
+          "Removed: Every stable or prerelease version must finish with the full-release-alignment gate. Verify the immutable released commit and public bytes e",
+          "Removed: Use `maintenance:cycle start/intake/merge/verify` for a measured source batch (its merge delegates to `merge:batch`); finish this no-release"
+        ],
+        "timestamp": "2026-12-20T07:20:41.642354+00:00"
       }
     ]
   },
@@ -4840,7 +4879,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "aca90987c3a244b3236c1a69abc5328a3e16fb55"
+      "AGENTS.md": "82c583b89a3c02db5cda6be8d3a589201feb4d95"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
@@ -4848,7 +4887,22 @@
     "discovered_at": "2026-10-30T07:53:10.176510+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/209",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "aca90987c3a244b3236c1a69abc5328a3e16fb55",
+        "new_sha": "82c583b89a3c02db5cda6be8d3a589201feb4d95",
+        "vibe_shift": "Shifted from descriptive PR-template guidance toward an enforced, script-verified repository policy gate before pushing or merging.",
+        "summary": "The two versions are almost identical, with the only substantive change appearing in the Commit & Pull Request Guidelines section. The author replaced the descriptive pointer to `.github/PULL_REQUEST_TEMPLATE.md` with an explicit, executable pre-push/pre-merge gate that runs `scripts/release/check_repo_policy.py --commits origin/master HEAD`. This shifts the guidance from documentation-oriented advice to an enforced, scriptable verification step.",
+        "key_changes": [
+          "Added a mandatory pre-push/pre-merge command: `python scripts/release/check_repo_policy.py --commits origin/master HEAD` (with instruction to substitute the actual target branch).",
+          "Removed the line instructing contributors to follow `.github/PULL_REQUEST_TEMPLATE.md` (description, change type, tests run, docs/changelog updates, dependency justification).",
+          "No changes to project structure, build/test commands, linting, coding style, testing gates, or PyPI release guardrails."
+        ],
+        "timestamp": "2026-12-20T07:20:56.636522+00:00"
+      }
+    ]
   },
   "telegramdesktop/tdesktop": {
     "stars": 33399,
@@ -7006,7 +7060,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "0b9c3aa13b21f1fe29f8c9340e39176c263709bd",
+      "AGENTS.md": "793766cbb78423dc0cbaf9fd8581693a4750b8f4",
       "CLAUDE.md": "3959513407423e88db72a74fe398c9ff237e67e9",
       "GEMINI.md": "d86436b3b9826d21539ad4212b46f3be23fb4707",
       ".github/copilot-instructions.md": "c15e223256bd94cdbfa0ee39b80d2bc12c875059"
@@ -7050,6 +7104,21 @@
           "Removed: Before an evaluation, scan, application draft, tracker operation, or another career workflow that needs the user profile, check whether the "
         ],
         "timestamp": "2026-12-13T15:13:09.685128+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "0b9c3aa13b21f1fe29f8c9340e39176c263709bd",
+        "new_sha": "793766cbb78423dc0cbaf9fd8581693a4750b8f4",
+        "vibe_shift": "No shift detected; the prompt's constraints and tone remain unchanged in the provided excerpt.",
+        "summary": "The two provided excerpts are identical: every section, rule, and phrasing in the previous and new versions of AGENTS.md matches, including the Data Contract, Source-of-Truth Boundary, provenance markers, confirmation UX invariant, intake exception, and authorship rule. No rules were added, removed, or reworded in the supplied text, so no taste or constraint evolution can be inferred from this comparison.",
+        "key_changes": [
+          "Added: | Wants to turn company names into scannable ATS boards in `portals.yml`, or to share one with the registry | `discover` |",
+          "Added section: `career-ops Map: ask first`",
+          "Added rule: No `consent` in `data/.career-ops-index.json`: ask \"Search the career-ops Map too? Only your search filters are sent, never your CV.\" and wa",
+          "Added rule: Never call the career-ops Map server yourself (curl, fetch, any HTTP client).",
+          "Removed: | Wants to turn company names into scannable ATS boards in `portals.yml` | `discover` |"
+        ],
+        "timestamp": "2026-12-20T07:21:02.308628+00:00"
       }
     ]
   },
@@ -9810,7 +9879,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "a61d489a567d986d7df7ed8da277e92915ce11c4",
+      "AGENTS.md": "3722b68baf29cb58e0097e5377d5243c4ef9af43",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
     "source": "trending",
@@ -9831,6 +9900,21 @@
           "No rules were deleted or reworded; all existing Rules, Workflow, and Tests sections remain unchanged."
         ],
         "timestamp": "2026-12-15T20:58:13.056523+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "a61d489a567d986d7df7ed8da277e92915ce11c4",
+        "new_sha": "3722b68baf29cb58e0097e5377d5243c4ef9af43",
+        "vibe_shift": "Shifted towards stricter end-to-end ownership of the PR lifecycle, with less prescriptive micro-guidance on test review.",
+        "summary": "The two versions are nearly identical apart from a Minecraft version bump (26.3 to 26.4.1) and one new workflow rule requiring agents to stay with their PR until CI is green and CodeRabbit's initial review is addressed. At the same time, the Tests section was trimmed: the guidance about avoiding implementation-detail pinning, speeding up slow tests, and only requesting tests for real regressions is gone. The net effect is a prompt that tightens end-to-end ownership of the PR lifecycle while loosening prescriptive test-review advice.",
+        "key_changes": [
+          "Added workflow rule **Stay with your PR**: monitor after opening/pushing until CI passes and CodeRabbit's initial review comments are fixed or answered and resolved; no handing off red or unreviewed PRs.",
+          "Removed test guidance: 'Avoid pinning implementation details; speed up slow tests without dropping cases or weakening coverage.'",
+          "Removed review guidance: 'In review, ask for a test only to catch a real regression, and flag tes…' (truncated in previous version).",
+          "Bumped target version reference from Minecraft: Java Edition 26.3 to 26.4.1.",
+          "All other rules (Mojang file hygiene, run isolation, agent post marking, claiming, layers, PR size/labels, i18n, controllers, HDR, tabular figures, governance) unchanged."
+        ],
+        "timestamp": "2026-12-20T07:21:17.014111+00:00"
       }
     ]
   },
@@ -10406,14 +10490,32 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "649b4ec20f8f5d5fa8c94651f372637d68074387"
+      "AGENTS.md": "44bd4517889088b3e8fe7e9a0fd0de482f6b7ca1"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-19T07:12:05.199910+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "649b4ec20f8f5d5fa8c94651f372637d68074387",
+        "new_sha": "44bd4517889088b3e8fe7e9a0fd0de482f6b7ca1",
+        "vibe_shift": "No philosophical shift; the prompt stayed equally strict and merely normalized a directory name to match the repository's new layout.",
+        "summary": "The only substantive change is a repository path rename: every reference to `apps/desktop-gpui/` was updated to `apps/desktop/`. No rules, constraints, or verification guidance were added, removed, or reworded. The prompt's engineering philosophy is unchanged; this is a mechanical synchronization with the codebase layout.",
+        "key_changes": [
+          "Renamed component path `apps/desktop-gpui/` to `apps/desktop/` in the workspace overview, including its Cargo workspace, lockfile, toolchain, locales, and packaging paths.",
+          "Updated the db transport reference from `apps/desktop-gpui/runtime/` to `apps/desktop/runtime/`.",
+          "Updated the Rust typecheck caveat so a root `cargo check` is noted as not covering `apps/desktop`.",
+          "Updated the desktop dev command hint to `cargo run --locked` from `apps/desktop`.",
+          "Updated the CI packaging test path to `python3 -m unittest discover -s apps/desktop/packaging`.",
+          "No rules were added or deleted; all formatting, lint, zizmor, testing, and license-boundary constraints remain identical."
+        ],
+        "timestamp": "2026-12-20T07:20:47.647793+00:00"
+      }
+    ]
   },
   "microsoft/FreeHand": {
     "stars": 13469,
@@ -10465,6 +10567,95 @@
     "archetype": "Defensive Architect",
     "vibe": "Build features like load-bearing walls: cohesive, boundary-pure, and safe to migrate.",
     "discovered_at": "2026-12-19T07:12:16.982666+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "immich-app/immich": {
+    "stars": 122478,
+    "language": "TypeScript",
+    "description": "High performance self-hosted photo and video management solution.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "f23d4eead044f0b7d0989ba340eef6ef22fc8755"
+    },
+    "source": "trending",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Human-owned code, zero comments, generated files untouched, and every task through mise.",
+    "discovered_at": "2026-12-20T07:21:21.786567+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "legeling/awesome-codex-pet": {
+    "stars": 1363,
+    "language": "TypeScript",
+    "description": "A curated gallery of community-made Codex pets, with generated action previews and one-command installation. codex宠物，codex 小宠物，像素宠物，桌宠，桌面宠物",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a8d2d28011a925f2608f38e5a1dbb2968e3c5c55"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ship only the three runtime files, generate everything else, and keep process sludge out of Git.",
+    "discovered_at": "2026-12-20T07:21:25.667736+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "storytold/effectcraft": {
+    "stars": 9988,
+    "language": "Rust",
+    "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "542fb8d276e3ef88404cb222f5d161a2b127d308",
+      "CLAUDE.md": "fd25442bfe103cc8139958f676ef2fa1e743f313"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-20T07:21:30.204332+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "traycerai/traycer": {
+    "stars": 1912,
+    "language": "TypeScript",
+    "description": "Traycer: Nerve Center for Agentic Coding",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "031e9ce25fd48090a72f0c3701903bfdb07e6d05",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-20T07:21:34.722127+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "anywhere-labs/Agents-Anywhere": {
+    "stars": 4188,
+    "language": "TypeScript",
+    "description": "跨设备的开源Agent工作台",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "4dcd4204f0adbfbebd3cfde7b1e49632dc8f5479",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Ship across six platforms without breaking the one running on last month's build — contracts first, expand before you shrink, and never claim what you didn't actually test.",
+    "discovered_at": "2026-12-20T07:21:39.155784+00:00",
     "pr_url": null,
     "status": "discovered"
   }

@@ -1,0 +1,24 @@
+{
+  "stars": 1363,
+  "language": "TypeScript",
+  "description": "A curated gallery of community-made Codex pets, with generated action previews and one-command installation. codex宠物，codex 小宠物，像素宠物，桌宠，桌面宠物",
+  "url": "https://github.com/legeling/awesome-codex-pet",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ship only the three runtime files, generate everything else, and keep process sludge out of Git.",
+  "highlights": [
+    "Each pet directory is locked to exactly three files: submission.json, pet.json, and spritesheet.webp.",
+    "Generated artifacts such as README files, pets.json, install-manifest.json, and previews are regenerated from scripts rather than hand-maintained.",
+    "v1 and v2 sprite pipelines are explicitly separated by atlas dimensions, row counts, and spriteVersionNumber, preventing silent version drift.",
+    "Local process directories and QA artifacts are allowed on disk but must be ignored, not committed or deleted by default.",
+    "Licensing and source provenance are treated as collection boundaries, not afterthoughts: downloadable does not mean redistributable."
+  ],
+  "assessment": "This guide has unusually strong artifact hygiene: it defines the final package shape, separates source from generated output, and makes validation part of the definition of done. The v1/v2 sprite rules and install-chain checks show real operational awareness, while the licensing boundary prevents common gallery-repo mistakes. Its taste is effective because it optimizes for a clean, installable distribution surface rather than for preserving every intermediate production artifact.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a8d2d28011a925f2608f38e5a1dbb2968e3c5c55"
+  },
+  "discovered_at": "2026-12-20T07:21:25.667302+00:00",
+  "repo": "legeling/awesome-codex-pet"
+}

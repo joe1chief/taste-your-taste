@@ -1,0 +1,25 @@
+{
+  "stars": 4188,
+  "language": "TypeScript",
+  "description": "跨设备的开源Agent工作台",
+  "url": "https://github.com/anywhere-labs/Agents-Anywhere",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship across six platforms without breaking the one running on last month's build — contracts first, expand before you shrink, and never claim what you didn't actually test.",
+  "highlights": [
+    "Backward-compatibility red lines for a fleet of mixed-version clients: responses and events are additive-only, new fields must be optional, and Swift/Kotlin decoders must degrade gracefully instead of throwing keyNotFound.",
+    "Expand-first database migrations (add nullable/defaulted columns only) plus forward-tolerant request parsing and graceful UNIMPLEMENTED fallback when a new client calls an old peer.",
+    "Contract-first workflow: edit the source service definition or contracts/aa-v3/ SSOT, regenerate, and commit every generated artifact across Connector, Server, Web, Desktop, iOS, and Android in the same change.",
+    "Explicit honesty rule: passing headless checks does not mean install, OAuth callback, or remote agent sessions were verified — reports must separate tested from untested, including exact Android System WebView versions exercised.",
+    "Structural discipline by positive guidance rather than bureaucracy: only two hard walls (fail-fast on insecure server defaults, no always-vacuous guard tests), with 'touch it, move a block' nudges for >1500-line files and generators for new services/agents."
+  ],
+  "assessment": "This is a rare instruction file that treats multi-platform drift as the primary engineering hazard rather than an afterthought: it encodes wire-compatibility, migration ordering, and generated-contract hygiene as non-negotiable rules, which is exactly what a repo with six independently released clients needs. The taste is notably restrained — it explicitly limits itself to two hard walls and pushes everything else through scaffolding tools and advisory workflows, avoiding the usual AGENTS.md bloat of arbitrary style mandates. The insistence on distinguishing verified from unverified work, and on scoping mobile-embed CSS hacks behind a test-enforced boundary, shows a team that has been burned by silent regressions and has converted each scar into a durable guardrail.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "4dcd4204f0adbfbebd3cfde7b1e49632dc8f5479",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-20T07:21:39.155305+00:00",
+  "repo": "anywhere-labs/Agents-Anywhere"
+}

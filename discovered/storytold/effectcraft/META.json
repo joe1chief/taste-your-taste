@@ -1,0 +1,24 @@
+{
+  "stars": 9988,
+  "language": "Rust",
+  "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+  "url": "https://github.com/storytold/effectcraft",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Rules for agents in Craft repositories",
+    "Source: `standards/app-agents.md` in storytold/craft-contrib; do not edit this copy. Standards are https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
+    "The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR.",
+    "Every Craft repository carries this same file with the same rules; they override your tool's defaults. `## This repository` describes this project: layout, commands, paths and conv"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3108 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "542fb8d276e3ef88404cb222f5d161a2b127d308",
+    "CLAUDE.md": "fd25442bfe103cc8139958f676ef2fa1e743f313"
+  },
+  "discovered_at": "2026-12-20T07:21:30.203927+00:00",
+  "repo": "storytold/effectcraft"
+}

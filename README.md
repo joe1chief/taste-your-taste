@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e7bd50dc97403e59">
-    <img src="assets/almanac/masthead.svg?v=dc653a34ae563e68" alt="Taste Your Taste: 417 tracked projects, 26 curated, 391 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=0e7e0013e036fc0d">
+    <img src="assets/almanac/masthead.svg?v=8198d56ec248394b" alt="Taste Your Taste: 422 tracked projects, 26 curated, 396 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-19T07:12:17Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50458360132) · Last archive change: `2026-12-19T07:12:16Z`
+Last completed scan: [`2026-12-20T07:21:39Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50595846055)
 
-`2026-12-19` UTC
+`2026-12-20` UTC
 
-- `Wox-launcher/Wox` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/wox-launcher/wox)
-- `gogoymh/ontology-anything` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gogoymh/ontology-anything)
-- `microsoft/FreeHand` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/microsoft/freehand)
-- `fastrepl/anarlog` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/fastrepl/anarlog)
-- `unitycatalog/unitycatalog` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/unitycatalog/unitycatalog)
+- `anywhere-labs/Agents-Anywhere` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anywhere-labs/agents-anywhere)
+- `traycerai/traycer` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/traycerai/traycer)
+- `storytold/effectcraft` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/storytold/effectcraft)
+- `legeling/awesome-codex-pet` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/legeling/awesome-codex-pet)
+- `immich-app/immich` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/immich-app/immich)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

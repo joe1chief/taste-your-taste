@@ -1,0 +1,24 @@
+{
+  "stars": 122478,
+  "language": "TypeScript",
+  "description": "High performance self-hosted photo and video management solution.",
+  "url": "https://github.com/immich-app/immich",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Human-owned code, zero comments, generated files untouched, and every task through mise.",
+  "highlights": [
+    "Explicit anti-LLM contribution gate: no LLM-generated PRs, and the human must understand and explain every change.",
+    "No code comments allowed; naming and structure must carry the explanation instead.",
+    "Generated artifacts are immutable by hand, including OpenAPI specs, SDK clients, SQL queries, and Dart codegen.",
+    "All build, lint, test, and codegen work is routed through mise tasks, making the monorepo reproducible.",
+    "Strict scope discipline: one focused change per PR, conventional commit titles, and feature-frozen areas."
+  ],
+  "assessment": "This file has unusually strong engineering taste because it treats generated code, CI drift, and human accountability as first-class constraints rather than afterthoughts. The no-comments rule is aggressive but coherent with a codebase that values self-explanatory structure and automated regeneration. Its terse, rule-based tone is effective for a large monorepo where ambiguity creates maintenance debt.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "f23d4eead044f0b7d0989ba340eef6ef22fc8755"
+  },
+  "discovered_at": "2026-12-20T07:21:21.785795+00:00",
+  "repo": "immich-app/immich"
+}

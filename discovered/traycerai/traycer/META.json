@@ -1,0 +1,25 @@
+{
+  "stars": 1912,
+  "language": "TypeScript",
+  "description": "Traycer: Nerve Center for Agentic Coding",
+  "url": "https://github.com/traycerai/traycer",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Default branch: `main`. Bun 1.4.4 workspaces + Nx.",
+    "Open-source clients, CLI, and protocol. The Traycer Host and cloud backends",
+    "are not here — the CLI provisions a signed host from GitHub Releases; see",
+    "[`clients/traycer-cli/README.md`](clients/traycer-cli/README.md). Setup,"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3177 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "031e9ce25fd48090a72f0c3701903bfdb07e6d05",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-20T07:21:34.721474+00:00",
+  "repo": "traycerai/traycer"
+}
