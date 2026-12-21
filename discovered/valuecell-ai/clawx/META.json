@@ -1,0 +1,24 @@
+{
+  "stars": 7585,
+  "language": "TypeScript",
+  "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
+  "url": "https://github.com/ValueCell-ai/ClawX",
+  "archetype": "Defensive Architect",
+  "vibe": "Ships desktop AI infrastructure behind hard boundaries, explicit release gates, and specs that outlive tribal knowledge.",
+  "highlights": [
+    "Renderer/Main boundary is enforced through host-api/api-client, with no direct IPC or Gateway HTTP calls from UI code.",
+    "Release and signing workflows are treated as high-risk operations with explicit branch, quota, and publication guardrails.",
+    "Backend communication changes require task specs and harness validation before review.",
+    "User-visible UI changes must ship with Playwright E2E coverage plus full i18n and design-token compliance.",
+    "Non-obvious runtime constraints—Node floor, pnpm pinning, headless Electron behavior, Gateway startup—are documented as operational caveats."
+  ],
+  "assessment": "This file has strong defensive taste: it encodes failure modes, ownership boundaries, and release hazards instead of assuming contributors will rediscover them. The spec-driven harness and doc-sync rules turn recurring AI-coding constraints into durable validation, while the renderer/Main boundary prevents architectural drift. It is notably effective for a cross-platform Electron app where packaging, signing, and runtime orchestration are easy to get subtly wrong.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "3191f5f3dec9fe6a07d5ca25ab9801742f515964"
+  },
+  "discovered_at": "2026-12-21T08:04:38.611121+00:00",
+  "repo": "ValueCell-ai/ClawX"
+}

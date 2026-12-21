@@ -1,0 +1,26 @@
+{
+  "stars": 97493,
+  "language": "Rust",
+  "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+  "url": "https://github.com/oven-sh/bun",
+  "archetype": "Engineering Craft",
+  "vibe": "Build the real binary, test the real condition, and never let a stale build or flaky test lie to you.",
+  "highlights": [
+    "Build-then-exec discipline: `bun bd` builds and runs the debug binary, and builds must never be wrapped in a timeout.",
+    "Test validity gate: a test is only valid if it fails with the system Bun and passes with the debug build.",
+    "Anti-flake rules: no sleeps for synchronization, no hardcoded ports, no public internet, and no meaningless panic-output assertions.",
+    "Test placement discipline: extend the existing test file for the affected module; reserve regression files for real, issue-numbered regressions.",
+    "Architecture map with clear crate boundaries, generated bindings, and explicit guidance on Rust vs C++ vs TypeScript ownership."
+  ],
+  "assessment": "This instruction file encodes hard-won operational knowledge from a large native codebase: it prevents the most common false signals in build, test, and debugging workflows. Its constraints are unusually concrete and enforceable, especially around test validity, determinism, and avoiding flaky synchronization. The tone is direct and pragmatic, favoring reproducible evidence over ceremony.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+    "CLAUDE.md": "dcce45589946be9e19fcbdf957bd064628e92e82"
+  },
+  "discovered_at": "2026-12-21T08:04:48.643039+00:00",
+  "repo": "oven-sh/bun"
+}

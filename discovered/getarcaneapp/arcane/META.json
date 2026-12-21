@@ -16,7 +16,8 @@
     "AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "61654fa5e8af84191908305d791494d1e599e08e"
+    "AGENTS.md": "be46669c434c6c53038c4e7634036ef1c298720c",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-17T09:53:19.335725+00:00",
   "repo": "getarcaneapp/arcane"

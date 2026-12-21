@@ -1,17 +1,473 @@
 {
   "schema_version": 2,
-  "source_sha256": "e67fad286a3cc70d752018a3c042c0683cb90e63e1c32be2a81ef8d53f258904",
+  "source_sha256": "b03a07f54209ff4648ce808a480c927279d8be9d122fe6d2905dcbfd7f005dba",
   "last_scan": {
-    "completed_at": "2026-12-20T07:21:39Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50595846055"
+    "completed_at": "2026-12-21T08:04:48Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/50756409024"
   },
-  "latest_update": "2026-12-20T07:21:39Z",
+  "latest_update": "2026-12-21T08:04:48Z",
   "counts": {
-    "total": 422,
+    "total": 427,
     "curated": 26,
-    "discovered": 396
+    "discovered": 401
   },
   "projects": [
+    {
+      "repo": "oven-sh/bun",
+      "status": "discovered",
+      "stars": 97493,
+      "language": "Rust",
+      "archetype": "Engineering Craft",
+      "vibe": "Build the real binary, test the real condition, and never let a stale build or flaky test lie to you.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Build-then-exec discipline: `bun bd` builds and runs the debug binary, and builds must never be wrapped in a timeout.",
+      "highlights": [
+        "Build-then-exec discipline: `bun bd` builds and runs the debug binary, and builds must never be wrapped in a timeout.",
+        "Test validity gate: a test is only valid if it fails with the system Bun and passes with the debug build.",
+        "Anti-flake rules: no sleeps for synchronization, no hardcoded ports, no public internet, and no meaningless panic-output assertions."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/oven-sh/bun/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/oven-sh/bun/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/oven-sh/bun/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/oven-sh/bun/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/oven-sh/bun",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/oven-sh/bun",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-21T08:04:48Z",
+      "updated_at": "2026-12-21T08:04:48Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "ValueCell-ai/ClawX",
+      "status": "discovered",
+      "stars": 7585,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ships desktop AI infrastructure behind hard boundaries, explicit release gates, and specs that outlive tribal knowledge.",
+      "file": "AGENTS.md",
+      "highlight": "Renderer/Main boundary is enforced through host-api/api-client, with no direct IPC or Gateway HTTP calls from UI code.",
+      "highlights": [
+        "Renderer/Main boundary is enforced through host-api/api-client, with no direct IPC or Gateway HTTP calls from UI code.",
+        "Release and signing workflows are treated as high-risk operations with explicit branch, quota, and publication guardrails.",
+        "Backend communication changes require task specs and harness validation before review."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/valuecell-ai/clawx/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/valuecell-ai/clawx/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/ValueCell-ai/ClawX",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/valuecell-ai/clawx",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-21T08:04:38Z",
+      "updated_at": "2026-12-21T08:04:38Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "KittyCAD/modeling-app",
+      "status": "discovered",
+      "stars": 1388,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Ship the feature, not the ceremony \u2014 keep code in its owning package, keep PRs honest, and never bend CI to fit your bug.",
+      "file": "AGENTS.md",
+      "highlight": "Package-by-concern architecture: feature code lives in src/lib/<concern>/ with its Plankton entrypoint, contracts, factories, and contributions under registry/, and new code is barred from src/registry/.",
+      "highlights": [
+        "Package-by-concern architecture: feature code lives in src/lib/<concern>/ with its Plankton entrypoint, contracts, factories, and contributions under registry/, and new code is barred from src/registry/.",
+        "Anti-boilerplate PR culture: descriptions must carry what changed, why, risks, and non-obvious testing context \u2014 routine lint/test/formatter recaps are explicitly banned because CI already reports them.",
+        "CI integrity as a hard line: never edit CI configuration to make a feature or fix PR pass; fix the implementation or tests, and raise a separate issue/PR if the CI config itself is wrong."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/kittycad/modeling-app/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/kittycad/modeling-app/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/KittyCAD/modeling-app",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kittycad/modeling-app",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-21T08:04:33Z",
+      "updated_at": "2026-12-21T08:04:33Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "status": "discovered",
+      "stars": 3322,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "OpenHack v2 guidance",
+      "highlights": [
+        "OpenHack v2 guidance",
+        "This repository contains the local Bun/TypeScript CLI, its React/Vite dashboard, and two harnesses. The dashboard binds to loopback and stores scans, pentests, findings, settings, ",
+        "`src/harnesses/code-scanning/`: the source-scanning harness (TypeScript). Keep source scanning here. It reads code and never runs it: the proof of concept it writes for a confirmed"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/openhackai/openhack/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openhackai/openhack/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openhackai/OpenHack",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openhackai/openhack",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-21T08:04:28Z",
+      "updated_at": "2026-12-21T08:04:28Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "status": "discovered",
+      "stars": 23220,
+      "language": "Rust",
+      "archetype": "Pragmatic Systems",
+      "vibe": "A build is a rumor, a deploy is a fact \u2014 verify against the live daemon or it didn't happen.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Deploy-as-you-go doctrine: a hosted change is not done until it is live, health-checked, and verified on the real revision, with standing permission to roll out and an explicit ban on calling an undeployed fix complete.",
+      "highlights": [
+        "Deploy-as-you-go doctrine: a hosted change is not done until it is live, health-checked, and verified on the real revision, with standing permission to roll out and an explicit ban on calling an undeployed fix complete.",
+        "Runtime-truth discipline: 'cargo build alone proves nothing about behavior' \u2014 the shared daemon symlink must be repointed and restarted, and isolated test runs need private JCODE_HOME, TMPDIR, and socket so benchmarks never pollute user session history.",
+        "Model discovery treated as a live capability rather than a release allowlist: cached prefetch plus forced refresh, last-good catalog preservation on network/auth/malformed failures, endpoint-scoped caches, and regression tests that must discover an arbitrary future model absent from all fallback arrays."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/1jehuang/jcode/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/1jehuang/jcode/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/1jehuang/jcode/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/1jehuang/jcode/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/1jehuang/jcode",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/1jehuang/jcode",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-21T08:04:22Z",
+      "updated_at": "2026-12-21T08:04:22Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "GoogleCloudPlatform/scion",
+      "status": "discovered",
+      "stars": 2155,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, GEMINI.md, claude.md",
+      "highlight": "Alpha: changing or removing behavior needs no deprecation path.",
+      "highlights": [
+        "Alpha: changing or removing behavior needs no deprecation path.",
+        "`scion` orchestrates concurrent LLM code agents in containers (Go/Cobra backend, Lit web frontend). Every agent runs through a Hub: locally the workstation server (`scion server st",
+        "| Go build, test or lint in a container; OOM, VCS-status or `fmt-check` failures | `docs-repo/agents/sandbox-go-toolchain.md` |"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/googlecloudplatform/scion/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/AGENTS.md"
+        },
+        {
+          "name": "GEMINI.md",
+          "path": "discovered/googlecloudplatform/scion/GEMINI.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/GEMINI.md"
+        },
+        {
+          "name": "claude.md",
+          "path": "discovered/googlecloudplatform/scion/claude.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/claude.md"
+        }
+      ],
+      "source_url": "https://github.com/GoogleCloudPlatform/scion",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/googlecloudplatform/scion",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/460",
+      "discovered_at": "2026-12-02T23:34:01Z",
+      "updated_at": "2026-12-21T08:04:14Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "getarcaneapp/arcane",
+      "status": "discovered",
+      "stars": 8995,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Arcane agent guide",
+      "highlights": [
+        "Arcane agent guide",
+        "Arcane is a Docker management platform.",
+        "Backend:** Go"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/getarcaneapp/arcane/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getarcaneapp/arcane/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/getarcaneapp/arcane",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getarcaneapp/arcane",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/345",
+      "discovered_at": "2026-11-17T09:53:19Z",
+      "updated_at": "2026-12-21T08:04:08Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "makecindy/cindy",
+      "status": "discovered",
+      "stars": 4272,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
+      "highlights": [
+        "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
+        "> \u672c\u6587\u4ef6\u662f Codex \u4e0e Claude Code \u5171\u7528\u7684\u9879\u76ee\u6307\u4ee4\u6b63\u672c\u3002`CLAUDE.md` \u53ea\u4fdd\u7559",
+        "> `@AGENTS.md`\uff0c\u4e0d\u8981\u5728\u4e24\u5904\u91cd\u590d\u7ef4\u62a4\u89c4\u5219\u3002"
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/makecindy/cindy/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/makecindy/cindy",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/makecindy/cindy",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
+      "discovered_at": "2026-10-25T07:05:42Z",
+      "updated_at": "2026-12-21T08:04:00Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "status": "discovered",
+      "stars": 252918,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/AGENTS.md",
+      "highlight": "Hermes Agent - Development Guide",
+      "highlights": [
+        "Hermes Agent - Development Guide",
+        "For AI coding assistants and developers working on hermes-agent. This root file is a hub: what",
+        "applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work"
+      ],
+      "evolution_count": 7,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nousresearch/hermes-agent/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/AGENTS.md"
+        },
+        {
+          "name": "skills/AGENTS.md",
+          "path": "discovered/nousresearch/hermes-agent/skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/skills/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nousresearch/hermes-agent",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/78",
+      "discovered_at": "2026-10-12T08:16:33Z",
+      "updated_at": "2026-12-21T08:03:53Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "multica-ai/multica",
+      "status": "discovered",
+      "stars": 57425,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Repository Instructions",
+      "highlights": [
+        "Repository Instructions",
+        "This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.",
+        "Multica is a task management platform where people and agents collaborate on issues. These instructions apply to all coding agents working in this repository."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/multica-ai/multica/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/multica-ai/multica/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/multica-ai/multica",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/multica-ai/multica",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/409",
+      "discovered_at": "2026-11-23T09:59:18Z",
+      "updated_at": "2026-12-21T08:03:47Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "status": "discovered",
+      "stars": 24826,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+      "highlights": [
+        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
+        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
+      ],
+      "evolution_count": 15,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pingdotgg/t3code/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
+      "discovered_at": "2026-10-04T07:34:07Z",
+      "updated_at": "2026-12-21T08:03:40Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "getpaseo/paseo",
+      "status": "discovered",
+      "stars": 26190,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
+      "highlights": [
+        "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
+        "Supported agents: Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity, and Muse Code.",
+        "This is an npm workspace monorepo:"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/getpaseo/paseo/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/getpaseo/paseo/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/getpaseo/paseo",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getpaseo/paseo",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
+      "discovered_at": "2026-11-29T09:38:29Z",
+      "updated_at": "2026-12-21T08:03:31Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "status": "curated",
+      "stars": 49880,
+      "language": "Python / Electron",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Archived agent instructions.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explore the archived source instructions.",
+      "highlights": [],
+      "evolution_count": 5,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "curated/VoiceStudio/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "curated/VoiceStudio/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/debpalash/VoiceStudio",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/debpalash/voicestudio",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/VoiceStudio",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2026-12-21T08:03:24Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "status": "discovered",
+      "stars": 17484,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "<!-- nx configuration start-->",
+      "highlights": [
+        "<!-- nx configuration start-->",
+        "<!-- Leave the start & end comments to automatically receive updates. -->",
+        "General Guidelines for working with Nx"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ag-ui-protocol/ag-ui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ag-ui-protocol/ag-ui/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ag-ui-protocol/ag-ui/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ag-ui-protocol/ag-ui/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ag-ui-protocol/ag-ui",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ag-ui-protocol/ag-ui",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/331",
+      "discovered_at": "2026-11-15T08:37:15Z",
+      "updated_at": "2026-12-21T08:03:13Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "anywhere-labs/Agents-Anywhere",
       "status": "discovered",
@@ -951,36 +1407,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/176",
       "discovered_at": "2026-10-26T07:13:14Z",
       "updated_at": "2026-12-18T07:29:31Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "pingdotgg/t3code",
-      "status": "discovered",
-      "stars": 24826,
-      "language": "TypeScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-      "highlights": [
-        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
-        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
-      ],
-      "evolution_count": 14,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/pingdotgg/t3code/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/pingdotgg/t3code",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
-      "discovered_at": "2026-10-04T07:34:07Z",
-      "updated_at": "2026-12-18T07:29:22Z",
       "latest_change": "Rules updated"
     },
     {
@@ -2441,41 +2867,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/391",
       "discovered_at": "2026-11-21T09:01:01Z",
       "updated_at": "2026-12-12T16:14:46Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "status": "discovered",
-      "stars": 252918,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, skills/AGENTS.md",
-      "highlight": "Hermes Agent - Development Guide",
-      "highlights": [
-        "Hermes Agent - Development Guide",
-        "For AI coding assistants and developers working on hermes-agent. This root file is a hub: what",
-        "applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work"
-      ],
-      "evolution_count": 6,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nousresearch/hermes-agent/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/AGENTS.md"
-        },
-        {
-          "name": "skills/AGENTS.md",
-          "path": "discovered/nousresearch/hermes-agent/skills/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nousresearch/hermes-agent/skills/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/NousResearch/hermes-agent",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nousresearch/hermes-agent",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/78",
-      "discovered_at": "2026-10-12T08:16:33Z",
-      "updated_at": "2026-12-12T16:14:32Z",
       "latest_change": "Rules updated"
     },
     {
@@ -4234,36 +4625,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "makecindy/cindy",
-      "status": "discovered",
-      "stars": 4272,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
-      "highlights": [
-        "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
-        "> \u672c\u6587\u4ef6\u662f Codex \u4e0e Claude Code \u5171\u7528\u7684\u9879\u76ee\u6307\u4ee4\u6b63\u672c\u3002`CLAUDE.md` \u53ea\u4fdd\u7559",
-        "> `@AGENTS.md`\uff0c\u4e0d\u8981\u5728\u4e24\u5904\u91cd\u590d\u7ef4\u62a4\u89c4\u5219\u3002"
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/makecindy/cindy/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/makecindy/cindy",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/makecindy/cindy",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
-      "discovered_at": "2026-10-25T07:05:42Z",
-      "updated_at": "2026-12-04T02:40:48Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "openvinotoolkit/openvino",
       "status": "discovered",
       "stars": 12725,
@@ -4411,46 +4772,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/461",
       "discovered_at": "2026-12-02T23:34:08Z",
       "updated_at": "2026-12-02T23:34:08Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "GoogleCloudPlatform/scion",
-      "status": "discovered",
-      "stars": 2155,
-      "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, GEMINI.md, claude.md",
-      "highlight": "Alpha: changing or removing behavior needs no deprecation path.",
-      "highlights": [
-        "Alpha: changing or removing behavior needs no deprecation path.",
-        "`scion` orchestrates concurrent LLM code agents in containers (Go/Cobra backend, Lit web frontend). Every agent runs through a Hub: locally the workstation server (`scion server st",
-        "| Go build, test or lint in a container; OOM, VCS-status or `fmt-check` failures | `docs-repo/agents/sandbox-go-toolchain.md` |"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/googlecloudplatform/scion/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/AGENTS.md"
-        },
-        {
-          "name": "GEMINI.md",
-          "path": "discovered/googlecloudplatform/scion/GEMINI.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/GEMINI.md"
-        },
-        {
-          "name": "claude.md",
-          "path": "discovered/googlecloudplatform/scion/claude.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/googlecloudplatform/scion/claude.md"
-        }
-      ],
-      "source_url": "https://github.com/GoogleCloudPlatform/scion",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/googlecloudplatform/scion",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/460",
-      "discovered_at": "2026-12-02T23:34:01Z",
-      "updated_at": "2026-12-02T23:34:01Z",
       "latest_change": "New discovery"
     },
     {
@@ -4961,41 +5282,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/446",
       "discovered_at": "2026-11-29T09:38:52Z",
       "updated_at": "2026-11-29T09:38:52Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "getpaseo/paseo",
-      "status": "discovered",
-      "stars": 26190,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
-      "highlights": [
-        "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
-        "Supported agents: Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity, and Muse Code.",
-        "This is an npm workspace monorepo:"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/getpaseo/paseo/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/getpaseo/paseo/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/getpaseo/paseo",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getpaseo/paseo",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
-      "discovered_at": "2026-11-29T09:38:29Z",
-      "updated_at": "2026-11-29T09:38:29Z",
       "latest_change": "New discovery"
     },
     {
@@ -5939,36 +6225,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/410",
       "discovered_at": "2026-11-23T09:59:20Z",
       "updated_at": "2026-11-23T09:59:20Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "multica-ai/multica",
-      "status": "discovered",
-      "stars": 57425,
-      "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Repository Instructions",
-      "highlights": [
-        "Repository Instructions",
-        "This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.",
-        "Multica is a task management platform where people and agents collaborate on issues. These instructions apply to all coding agents working in this repository."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/multica-ai/multica/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/multica-ai/multica/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/multica-ai/multica",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/multica-ai/multica",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/409",
-      "discovered_at": "2026-11-23T09:59:18Z",
-      "updated_at": "2026-11-23T09:59:18Z",
       "latest_change": "New discovery"
     },
     {
@@ -7062,36 +7318,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "getarcaneapp/arcane",
-      "status": "discovered",
-      "stars": 8995,
-      "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Arcane agent guide",
-      "highlights": [
-        "Arcane agent guide",
-        "Arcane is a Docker management platform.",
-        "Backend:** Go"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/getarcaneapp/arcane/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getarcaneapp/arcane/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/getarcaneapp/arcane",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getarcaneapp/arcane",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/345",
-      "discovered_at": "2026-11-17T09:53:19Z",
-      "updated_at": "2026-11-17T09:53:19Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "pytorch/pytorch",
       "status": "discovered",
       "stars": 104214,
@@ -7254,41 +7480,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/333",
       "discovered_at": "2026-11-15T08:37:19Z",
       "updated_at": "2026-11-15T08:37:19Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "ag-ui-protocol/ag-ui",
-      "status": "discovered",
-      "stars": 17484,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "<!-- nx configuration start-->",
-      "highlights": [
-        "<!-- nx configuration start-->",
-        "<!-- Leave the start & end comments to automatically receive updates. -->",
-        "General Guidelines for working with Nx"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/ag-ui-protocol/ag-ui/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ag-ui-protocol/ag-ui/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/ag-ui-protocol/ag-ui/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ag-ui-protocol/ag-ui/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/ag-ui-protocol/ag-ui",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ag-ui-protocol/ag-ui",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/331",
-      "discovered_at": "2026-11-15T08:37:15Z",
-      "updated_at": "2026-11-15T08:37:15Z",
       "latest_change": "New discovery"
     },
     {
@@ -9850,37 +10041,6 @@
       "discovered_at": "2026-10-27T07:01:09Z",
       "updated_at": "2026-10-27T07:01:09Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "debpalash/VoiceStudio",
-      "status": "curated",
-      "stars": 49880,
-      "language": "Python / Electron",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Archived agent instructions.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explore the archived source instructions.",
-      "highlights": [],
-      "evolution_count": 4,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "curated/VoiceStudio/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "curated/VoiceStudio/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/debpalash/VoiceStudio",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/debpalash/voicestudio",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/VoiceStudio",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-10-27T07:00:23Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "supabase-community/postgres-language-server",

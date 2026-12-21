@@ -82,8 +82,8 @@
     "archetype": "Anti-Slop Minimalist",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "169bda3206c65fda0788fadaf98aecf719906c1f",
-      "CLAUDE.md": "1aece91b1e28d854b0d0c4585644a0c86f6327e2"
+      "AGENTS.md": "9f10e363dd36872aa8eef8a0cbeb9786bc24ce4d",
+      "CLAUDE.md": "0100d36169adee64d6e3c955235a51b22826f027"
     },
     "evolution_history": [
       {
@@ -117,6 +117,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-10-27T07:00:23.838224+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "169bda3206c65fda0788fadaf98aecf719906c1f",
+        "new_sha": "9f10e363dd36872aa8eef8a0cbeb9786bc24ce4d",
+        "vibe_shift": "Shifted toward tighter, explicitly enumerated exceptions: cheaper CI for non-runtime changes and a more precisely bounded network allowlist.",
+        "summary": "The new version adds an owner-dated CI cost-control policy that skips runtime tests and product builds for documentation-only or test-only changes while keeping the required check green via an explicit detected skip. It also tightens the local-first network allowlist by enumerating the exact sanctioned package-download paths (uv.lock-pinned URLs, regional mirrors, parallel wheel prefetch, Auto-region speed check) and a bounded user-clicked setup connection check.",
+        "key_changes": [
+          "Added 'Documentation/test-only CI policy (owner-set 2026-10-31)': skip runtime tests and product builds for docs-only/test-only changes, keep required check green through an explicit detected skip, run changed tests locally.",
+          "Clarified that mixed runtime/config/dependency changes still run CI, as do bundled app assets and licence/catalog data.",
+          "Stated that CLA, identity and secret checks remain enabled regardless of the skip policy.",
+          "Expanded sanctioned network calls to include uv.lock-pinned package downloads from locked URLs or the chosen/auto-selected regional mirror, including the parallel wheel prefetch.",
+          "Added the Auto region's one-wheel PyPI vs Aliyun speed check as an explicitly sanctioned call.",
+          "Added a user-clicked setup connection check (256 KiB from the affected pinned package URL, 15-second limit, no uploads) to the allowlist."
+        ],
+        "timestamp": "2026-12-21T08:03:24.748069+00:00"
       }
     ]
   },
@@ -1086,7 +1102,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "bf78174afd7914e84f1069adaea19c6d87e671f3",
+      "AGENTS.md": "146dba6194c8fc892f645ac27316e9e14ec3c863",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -1220,6 +1236,22 @@
           "Removed rule: Iterate with `vp test run <files>` (add `-t \"<name>\"` for large files) and `vp run typecheck` (`effect-tsgo tsrs --noEmit`). Run `node -e` s"
         ],
         "timestamp": "2026-12-18T07:29:22.649627+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "bf78174afd7914e84f1069adaea19c6d87e671f3",
+        "new_sha": "146dba6194c8fc892f645ac27316e9e14ec3c863",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 6 added and 4 removed non-empty lines (net +2 lines, +281 est. tokens).",
+        "key_changes": [
+          "Added: The most common defect in this repo is a change that works on the path you tested and is missing everywhere else. Before calling any feature",
+          "Added rule: Clients. Web, desktop (Electron shell/IPC), `apps/mobile` (React Native, shipping today) and `apps/mobile-nitro` (Nitro UI, the future mobil",
+          "Added rule: Shared logic. Non-rendering logic goes in `packages/client-runtime`, never a new copy in an app, even if only one client uses it today. Befo",
+          "Added rule: Agents. Capabilities a user triggers are service methods reachable by MCP tools and scheduled tasks, not inline handler code. A new field on",
+          "Removed: The most common defect in this repo is a change that works on the path you tested and is missing everywhere else. Before calling frontend wo",
+          "Removed rule: Clients. Web, desktop (Electron shell/IPC), and both mobile clients (`apps/mobile` React Native and `apps/mobile-nitro` Nitro UI). Shared lo"
+        ],
+        "timestamp": "2026-12-21T08:03:40.248364+00:00"
       }
     ]
   },
@@ -2475,7 +2507,7 @@
       "skills/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "39b574ffeaec19424d348a73d7ec6d9d9a4509e5",
+      "AGENTS.md": "43421901ae1aeb97076afd59b7d4db7ba5c8bc85",
       "skills/AGENTS.md": "75dfce6fbc0db57a208532e2e6f1884ba7d477e3"
     },
     "source": "popular_stars",
@@ -2548,6 +2580,22 @@
           "Removed: change-detectors or source-reading tests; host-specific behaviour is tested on that host with"
         ],
         "timestamp": "2026-12-12T16:14:32.594280+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "39b574ffeaec19424d348a73d7ec6d9d9a4509e5",
+        "new_sha": "43421901ae1aeb97076afd59b7d4db7ba5c8bc85",
+        "vibe_shift": "Shifted toward stricter operational conservatism, emphasizing backward compatibility and user-workflow preservation alongside the existing architectural invariants.",
+        "summary": "The guide was tightened and reframed from a descriptive product overview into a more explicit design-and-review rule set. The main substantive addition is a backward-compatibility rule requiring changes and PR reviews to preserve existing user workflows, including unattended jobs and security fixes. At the same time, the Hermes overview and contribution-rubric preamble were compressed without changing the core invariants or contribution standards.",
+        "key_changes": [
+          "Added a new rule: make every effort to keep existing workflows working across updates, including undocumented workflows and unattended jobs, and weigh unavoidable disruption against the benefit.",
+          "Renamed 'What Hermes Is' to 'Design and review rules' and reframed the invariants as review criteria.",
+          "Condensed the Hermes product description from a detailed multi-surface overview into a shorter statement: one core serves CLI, TUI, Desktop, web, ACP and messaging, extended via plugins and skills.",
+          "Condensed the contribution-rubric preamble while preserving the triage sweeper closure criteria and maintainer discretion.",
+          "Retained the prompt-caching invariant, narrow-waist/core-surface rule, prompt-surface snapshot requirement, contribution rubric, security process, footprint ladder, development environment, and project structure guidance.",
+          "No substantive rules were deleted; the changes are primarily compression plus one new workflow-preservation constraint."
+        ],
+        "timestamp": "2026-12-21T08:03:53.023667+00:00"
       }
     ]
   },
@@ -4232,7 +4280,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "6473b1f0813982d796b17128e3178beaecfcf7e5",
+      "AGENTS.md": "89877ac07bab6ff559ec98a74cedce7f6e293ad8",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -4258,6 +4306,22 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 74 added and 186 removed non-empty lines (net -108 lines, -1431 est. tokens).",
         "timestamp": "2026-12-04T02:40:48.323665+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "6473b1f0813982d796b17128e3178beaecfcf7e5",
+        "new_sha": "89877ac07bab6ff559ec98a74cedce7f6e293ad8",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 20 added and 105 removed non-empty lines (net -98 lines, -982 est. tokens).",
+        "key_changes": [
+          "Added section: `Cindy 客户端仓：Agent 入口`",
+          "Added: 本仓含 `apps/`（desktop/mobile/harmony/host/cindy-headless/remote-daemon）与共享 `packages/*`（服务端另仓，勿跨仓改；入口见 [repo-map.md](docs/dev-rules/repo-map.m",
+          "Added: Cindy 是面向大众用户的开源 AI 助手，连接模型、工具与设备，帮助用户在自己的文件与应用中完成工作。我们追求极致的体验：用户面前的每一分简单，都是产品在背后承担的复杂和匠心。产品、UI 与架构的取舍，以[产品原则](docs/product-rules/core-produ",
+          "Added section: `自动化门禁（以代码与 CI 为准）`",
+          "Removed section: `Cindy 客户端仓：Agent 工作入口`",
+          "Removed: Cindy 是面向大众用户的开源 AI 助手，连接模型、工具与设备，帮助用户在自己的文件和"
+        ],
+        "timestamp": "2026-12-21T08:04:00.852426+00:00"
       }
     ]
   },
@@ -6836,8 +6900,8 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "a786d3f662c0e7395ef7e721debf88cdfa2abb70",
-      "CLAUDE.md": "2fe0d66356b2b531170b8c97f0fa150cb440dff2"
+      "AGENTS.md": "2016bbc10477452abd1a428de6969a6fa35e22d8",
+      "CLAUDE.md": "86d9c12495d96e5268709f871dfcb9d8f58ac2cd"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -6845,7 +6909,36 @@
     "discovered_at": "2026-11-15T08:37:15.437190+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/331",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "a786d3f662c0e7395ef7e721debf88cdfa2abb70",
+        "new_sha": "2016bbc10477452abd1a428de6969a6fa35e22d8",
+        "vibe_shift": "Shifted from pure tooling/workflow guidance toward stricter, reviewable PR communication standards that police visual evidence, audience respect and brand restraint.",
+        "summary": "The file previously contained only the auto-generated Nx workspace guidance, focused on how an agent should invoke tooling and inspect the project graph. The new version keeps that block intact and appends two substantial PR governance sections: mandatory before/after visual evidence for any user-visible change, and a required PMM review that audits audience respect, loudness, brand, copy and tracking. The author is now constraining not just how work is executed but how it is presented and marketed, treating PR descriptions as a reviewed artifact with explicit failure conditions.",
+        "key_changes": [
+          "Added a 'Pull requests' section requiring before/after screenshots for any change people can see (docs pages, docs site styles/banners/navigation, Dojo and apps under `apps/`, example apps, rendered integration UI).",
+          "Required GIF/MP4 recordings when the change concerns motion or interaction (animation, hover, multi-step flows).",
+          "Mandated identical framing for before/after (same page, viewport width, theme, scroll position), plus dark-mode and narrow/mobile rows when relevant.",
+          "Defined provenance rules: 'before' from production or `main`, 'after' from preview deploy or local branch build, with labeled fallback renders when neither can show the change.",
+          "Specified a two-column markdown table layout for image pairs.",
+          "Specified image hosting: paste/drag in GitHub UI, otherwise commit to the orphan `pr-assets` branch under a PR-numbered folder and link by commit SHA; explicitly forbids committing screenshots to the PR branch.",
+          "Added an explicit exemption: SDK internals, tests and CI changes need no images, but must state 'No visual changes'.",
+          "Added a mandatory `## PMM review` section enforced by the `pmm-review` check in `.github/workflows/pr-description.yml`.",
+          "Added audience-respect rule: product mentions (OpenBot, CopilotKit, etc.) must be useful to AG-UI builders, never ad-like, spammy or growth-hacky.",
+          "Added proportionality rule: wider reach demands quieter treatment; bans oversized/gradient banners, pop-ups and flashing elements.",
+          "Added 'explain before you redirect': no off-site links from site-wide placements; link to an explaining docs page instead.",
+          "Added placement rule: put promotions where reader intent is (e.g. after Quickstart), not between core concepts.",
+          "Added brand rule: each product uses its own name/logo design language; surrounding surface follows docs and CopilotKit's minimal visual language.",
+          "Added quality bar referencing best developer sites (Vercel) with light mode, dark mode and mobile checks.",
+          "Added copy rule: plain, direct, specific, no hype, every claim true and checkable.",
+          "Added measurability rule: outbound product links carry UTM tags with per-placement `utm_content`.",
+          "Defined the expected PMM review format (who sees it, loudness rationale, brand/copy notes, click tracking) and the `No user-facing impact: <why>` escape hatch."
+        ],
+        "timestamp": "2026-12-21T08:03:13.788732+00:00"
+      }
+    ]
   },
   "Tencent/LoopForge": {
     "stars": 1046,
@@ -7130,7 +7223,8 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "61654fa5e8af84191908305d791494d1e599e08e"
+      "AGENTS.md": "be46669c434c6c53038c4e7634036ef1c298720c",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -7138,7 +7232,25 @@
     "discovered_at": "2026-11-17T09:53:19.863623+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/345",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "61654fa5e8af84191908305d791494d1e599e08e",
+        "new_sha": "be46669c434c6c53038c4e7634036ef1c298720c",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 62 added and 257 removed non-empty lines (net -245 lines, -463 est. tokens).",
+        "key_changes": [
+          "Added section: `Arcane`",
+          "Added: Arcane is a container management platform primarily supporting Docker and Podman. The goal of this project is for everyone's features to be ",
+          "Added section: `Ground rules`",
+          "Added rule: Follow [AI_POLICY.md](AI_POLICY.md), including the maintainer exemption. Outside contributors must disclose AI use and meet its dev and huma",
+          "Removed section: `Arcane agent guide`",
+          "Removed: Arcane is a Docker management platform."
+        ],
+        "timestamp": "2026-12-21T08:04:08.010040+00:00"
+      }
+    ]
   },
   "mvanhorn/last30days-skill": {
     "stars": 68462,
@@ -7931,7 +8043,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ace6878443ac873f68dac0d27f1d578d48a443e4",
+      "AGENTS.md": "6cf842b844378911a0fd5f05266e50a39b5f66dd",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -7940,7 +8052,25 @@
     "discovered_at": "2026-11-23T09:59:18.498997+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/409",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "ace6878443ac873f68dac0d27f1d578d48a443e4",
+        "new_sha": "6cf842b844378911a0fd5f05266e50a39b5f66dd",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 54 added and 114 removed non-empty lines (net -78 lines, -2530 est. tokens).",
+        "key_changes": [
+          "Added: Multica is a task management platform where people and agents collaborate on issues. Architecture boundaries, icon imports, visual/radius/fo",
+          "Added section: `Engineering Restraint`",
+          "Added rule: Challenge premises before building: If a literal constraint drives disproportionate complexity, surface the trade-off and simpler alternativ",
+          "Added rule: Reuse before inventing: Prefer existing repo mechanisms and mature libraries over hand-rolled parsers, engines, or parallel/dual-written sta",
+          "Removed: This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.",
+          "Removed: Multica is a task management platform where people and agents collaborate on issues. These instructions apply to all coding agents working i"
+        ],
+        "timestamp": "2026-12-21T08:03:47.173785+00:00"
+      }
+    ]
   },
   "Nano-Collective/nanocoder": {
     "stars": 2583,
@@ -8444,7 +8574,7 @@
     ],
     "file_shas": {
       "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
-      "CLAUDE.md": "e08e1afb61e781726c88225ca672be7a807dafb1"
+      "CLAUDE.md": "5962101e3eea008bcb0112041fb5e52468168fa0"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -8452,7 +8582,24 @@
     "discovered_at": "2026-11-29T09:38:29.115264+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "e08e1afb61e781726c88225ca672be7a807dafb1",
+        "new_sha": "5962101e3eea008bcb0112041fb5e52468168fa0",
+        "vibe_shift": "Shifted from a flat \"here is the binding table\" description toward a more precise, registry-and-scope architectural vocabulary for the keyboard system.",
+        "summary": "The rule file is nearly identical between versions; the only substantive edit is a rewritten one-line description of `docs/keyboard-shortcuts.md` in the docs index table. The author replaced the older \"binding table / per-platform key sources / badges vs routing\" phrasing with a registry-centric vocabulary (action and keybinding registries, action scopes, overlay covers, plugin actions), reflecting that the keyboard system has grown into a layered, extensible architecture. The rest of the file (repo map, docs-as-source-of-truth framing, all other doc entries) is untouched.",
+        "key_changes": [
+          "Rewrote the `docs/keyboard-shortcuts.md` summary from \"The binding table, per-platform key sources, badges vs routing, iOS `UIKeyCommand` limits\" to \"Action and keybinding registries, action scopes, overlay covers, plugin actions, key sources, badges, iOS `UIKeyCommand` limits\"",
+          "Added new concepts to the index: action registry, keybinding registry, action scopes, overlay covers, plugin actions",
+          "Dropped the \"binding table\" and \"per-platform\" framing, and collapsed \"badges vs routing\" into just \"badges\"",
+          "Minor table column-width reformatting to accommodate the longer description",
+          "No changes to the repository map, the docs-as-source-of-truth rule, or any other doc entry"
+        ],
+        "timestamp": "2026-12-21T08:03:31.735516+00:00"
+      }
+    ]
   },
   "moeru-ai/airi": {
     "stars": 51880,
@@ -8765,7 +8912,7 @@
       "claude.md"
     ],
     "file_shas": {
-      "AGENTS.md": "3ab2f0192641ae77ba5fe23a1fc0a105e22337a3",
+      "AGENTS.md": "7541869c9e21c47adaa89c9f93182e61fe3d018d",
       "GEMINI.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
       "claude.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
@@ -8775,7 +8922,25 @@
     "discovered_at": "2026-12-02T23:34:01.743485+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/460",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "3ab2f0192641ae77ba5fe23a1fc0a105e22337a3",
+        "new_sha": "7541869c9e21c47adaa89c9f93182e61fe3d018d",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 7 added and 21 removed non-empty lines (net -19 lines, -348 est. tokens).",
+        "key_changes": [
+          "Added: | Experimental features | `docs-site/src/content/docs/reference/experiments.md`; retiring: `docs-site/src/content/docs/contributing/removing",
+          "Added rule: Local `main` is the source of truth. Don't check it out; use `git diff main...HEAD`, `git show main:path`, `git rebase main`. Use remotes on",
+          "Added rule: Stall fallback: if a worker launched with `--harness antigravity` makes no model progress for 20 minutes or more and a `continue` nudge does",
+          "Added rule: Hub subpackages: new hub features and helpers live in `pkg/hub/<area>` (or `pkg/hub/internal/<leaf>`) subpackages registered in `hack/areada",
+          "Removed: | Experimental features | `docs-site/src/content/docs/reference/experiments.md` |",
+          "Removed rule: Local `main` is the source of truth. Don't check it out; use `git diff main...HEAD`, `git show main:path`, `git rebase main`. Use remotes on"
+        ],
+        "timestamp": "2026-12-21T08:04:14.646789+00:00"
+      }
+    ]
   },
   "doop-design/doop": {
     "stars": 2485,
@@ -10656,6 +10821,95 @@
     "archetype": "Defensive Architect",
     "vibe": "Ship across six platforms without breaking the one running on last month's build — contracts first, expand before you shrink, and never claim what you didn't actually test.",
     "discovered_at": "2026-12-20T07:21:39.155784+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "1jehuang/jcode": {
+    "stars": 23220,
+    "language": "Rust",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "b0a9b4e8e10206917e3044906c082632f7120592",
+      "CLAUDE.md": "cf7bd05a56f349cba72a6f5d2f51c273ff8ea321"
+    },
+    "source": "trending",
+    "archetype": "Pragmatic Systems",
+    "vibe": "A build is a rumor, a deploy is a fact — verify against the live daemon or it didn't happen.",
+    "discovered_at": "2026-12-21T08:04:22.585373+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "openhackai/OpenHack": {
+    "stars": 3322,
+    "language": "TypeScript",
+    "description": "The #1 Open Source Pentest Harness",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "0ae6d586fa4bc2f9b0f798ec09e818b087a3cb49"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-21T08:04:28.675993+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "KittyCAD/modeling-app": {
+    "stars": 1388,
+    "language": "TypeScript",
+    "description": "The Zoo Design Studio app.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "dc5f7b4e43bf331ba6e9db7330069e98069ad023"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Ship the feature, not the ceremony — keep code in its owning package, keep PRs honest, and never bend CI to fit your bug.",
+    "discovered_at": "2026-12-21T08:04:33.919232+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "ValueCell-ai/ClawX": {
+    "stars": 7585,
+    "language": "TypeScript",
+    "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "3191f5f3dec9fe6a07d5ca25ab9801742f515964"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Ships desktop AI infrastructure behind hard boundaries, explicit release gates, and specs that outlive tribal knowledge.",
+    "discovered_at": "2026-12-21T08:04:38.611571+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "oven-sh/bun": {
+    "stars": 97493,
+    "language": "Rust",
+    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "CLAUDE.md": "dcce45589946be9e19fcbdf957bd064628e92e82"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Build the real binary, test the real condition, and never let a stale build or flaky test lie to you.",
+    "discovered_at": "2026-12-21T08:04:48.643660+00:00",
     "pr_url": null,
     "status": "discovered"
   }

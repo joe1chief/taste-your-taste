@@ -1,0 +1,26 @@
+{
+  "stars": 23220,
+  "language": "Rust",
+  "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+  "url": "https://github.com/1jehuang/jcode",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A build is a rumor, a deploy is a fact — verify against the live daemon or it didn't happen.",
+  "highlights": [
+    "Deploy-as-you-go doctrine: a hosted change is not done until it is live, health-checked, and verified on the real revision, with standing permission to roll out and an explicit ban on calling an undeployed fix complete.",
+    "Runtime-truth discipline: 'cargo build alone proves nothing about behavior' — the shared daemon symlink must be repointed and restarted, and isolated test runs need private JCODE_HOME, TMPDIR, and socket so benchmarks never pollute user session history.",
+    "Model discovery treated as a live capability rather than a release allowlist: cached prefetch plus forced refresh, last-good catalog preservation on network/auth/malformed failures, endpoint-scoped caches, and regression tests that must discover an arbitrary future model absent from all fallback arrays.",
+    "TUI correctness at the cell level: chrome must never wrap, truncate with ellipsis, count Unicode display cells rather than characters, and reuse the existing limit-bar renderer instead of inventing a new glyph or used/remaining convention.",
+    "Human-centered git hygiene: commit with the user's real identity (never a fabricated agent email), welcome PRs from anyone on their merits, and default to working on master/main rather than reflexively branching."
+  ],
+  "assessment": "This file is unusually strong because it encodes the failure modes that actually waste engineer-hours — stale daemon binaries, symlink reads mistaken for program inspection, log-file writes mistaken for stderr, and synthetic benchmarks leaking into real session storage — rather than generic style advice. The provider-discovery section is a genuine architectural rule: it forbids the hardcoded-allowlist anti-pattern and demands a test that proves future models work without a release, which is the kind of constraint that prevents silent rot. The tone is directive and operational without being preachy, and it explicitly documents limitations instead of papering over them.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "b0a9b4e8e10206917e3044906c082632f7120592",
+    "CLAUDE.md": "cf7bd05a56f349cba72a6f5d2f51c273ff8ea321"
+  },
+  "discovered_at": "2026-12-21T08:04:22.584262+00:00",
+  "repo": "1jehuang/jcode"
+}

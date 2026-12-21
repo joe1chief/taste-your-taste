@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=0e7e0013e036fc0d">
-    <img src="assets/almanac/masthead.svg?v=8198d56ec248394b" alt="Taste Your Taste: 422 tracked projects, 26 curated, 396 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=c6e4cbd7ae10374a">
+    <img src="assets/almanac/masthead.svg?v=304c41083700e3d1" alt="Taste Your Taste: 427 tracked projects, 26 curated, 401 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-20T07:21:39Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50595846055)
+Last completed scan: [`2026-12-21T08:04:48Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50756409024)
 
-`2026-12-20` UTC
+`2026-12-21` UTC
 
-- `anywhere-labs/Agents-Anywhere` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anywhere-labs/agents-anywhere)
-- `traycerai/traycer` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/traycerai/traycer)
-- `storytold/effectcraft` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/storytold/effectcraft)
-- `legeling/awesome-codex-pet` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/legeling/awesome-codex-pet)
-- `immich-app/immich` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/immich-app/immich)
+- `oven-sh/bun` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/oven-sh/bun)
+- `ValueCell-ai/ClawX` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/valuecell-ai/clawx)
+- `KittyCAD/modeling-app` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kittycad/modeling-app)
+- `openhackai/OpenHack` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openhackai/openhack)
+- `1jehuang/jcode` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/1jehuang/jcode)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

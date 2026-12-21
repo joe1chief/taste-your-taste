@@ -1,0 +1,24 @@
+{
+  "stars": 1388,
+  "language": "TypeScript",
+  "description": "The Zoo Design Studio app.",
+  "url": "https://github.com/KittyCAD/modeling-app",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship the feature, not the ceremony — keep code in its owning package, keep PRs honest, and never bend CI to fit your bug.",
+  "highlights": [
+    "Package-by-concern architecture: feature code lives in src/lib/<concern>/ with its Plankton entrypoint, contracts, factories, and contributions under registry/, and new code is barred from src/registry/.",
+    "Anti-boilerplate PR culture: descriptions must carry what changed, why, risks, and non-obvious testing context — routine lint/test/formatter recaps are explicitly banned because CI already reports them.",
+    "CI integrity as a hard line: never edit CI configuration to make a feature or fix PR pass; fix the implementation or tests, and raise a separate issue/PR if the CI config itself is wrong.",
+    "Human-in-the-loop agent workflow: agent-created PRs open as drafts and stay draft until the requesting human self-reviews and marks them ready, with CI green as the minimum bar.",
+    "Version discipline for domain code: new KCL programs must use the latest stable version (3.0 sketch blocks), with kclVersion 1.0 startSketchOn() allowed only when explicitly testing legacy behavior."
+  ],
+  "assessment": "This file is unusually disciplined about the two places AI agents most often degrade a codebase: architecture drift and review noise. By pinning code placement to owning packages, forbidding CI edits as a shortcut, and stripping validation boilerplate from PR descriptions, it forces agents to produce changes that are structurally correct and reviewer-legible rather than merely green. The draft-PR-until-human-review rule is a pragmatic guardrail that keeps accountability with the person who requested the work.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "dc5f7b4e43bf331ba6e9db7330069e98069ad023"
+  },
+  "discovered_at": "2026-12-21T08:04:33.914646+00:00",
+  "repo": "KittyCAD/modeling-app"
+}

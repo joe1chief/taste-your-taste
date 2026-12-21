@@ -1,0 +1,23 @@
+{
+  "stars": 3322,
+  "language": "TypeScript",
+  "description": "The #1 Open Source Pentest Harness",
+  "url": "https://github.com/openhackai/OpenHack",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "OpenHack v2 guidance",
+    "This repository contains the local Bun/TypeScript CLI, its React/Vite dashboard, and two harnesses. The dashboard binds to loopback and stores scans, pentests, findings, settings, ",
+    "`src/harnesses/code-scanning/`: the source-scanning harness (TypeScript). Keep source scanning here. It reads code and never runs it: the proof of concept it writes for a confirmed",
+    "`src/harnesses/pentest/`: the pentest harness. `engine/` is the Python engine (its own `pyproject.toml`, tests, and Dockerfiles). The engine runs in its own container (`docker/runn"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2393 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "0ae6d586fa4bc2f9b0f798ec09e818b087a3cb49"
+  },
+  "discovered_at": "2026-12-21T08:04:28.675535+00:00",
+  "repo": "openhackai/OpenHack"
+}

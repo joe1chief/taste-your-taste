@@ -17,8 +17,8 @@
     "CLAUDE.md"
   ],
   "file_shas": {
-    "AGENTS.md": "a786d3f662c0e7395ef7e721debf88cdfa2abb70",
-    "CLAUDE.md": "2fe0d66356b2b531170b8c97f0fa150cb440dff2"
+    "AGENTS.md": "2016bbc10477452abd1a428de6969a6fa35e22d8",
+    "CLAUDE.md": "86d9c12495d96e5268709f871dfcb9d8f58ac2cd"
   },
   "discovered_at": "2026-11-15T08:37:14.915859+00:00",
   "repo": "ag-ui-protocol/ag-ui"
