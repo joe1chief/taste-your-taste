@@ -22,7 +22,6 @@ skyboxes, 3D, and custom models, for games, entertainment, and any creative vert
 - `pnpm format && pnpm validate`: before committing. `format` rewrites files locally; `validate`
   runs the checks CI runs, `format:check` included.
 - `pnpm test`: after touching a script.
-
 - `/skills:validate <name>` (`$skills-validate` in Codex): the application test, before merging a
   skill change.
 
@@ -77,7 +76,7 @@ Skills reference validator), plus house-style greps, prettier, cspell, and suppo
 Spec-validate one skill with:
 
 ```bash
-uvx --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref" skills-ref validate skills/<name>
+uvx --python 3.12 --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref" skills-ref validate skills/<name>
 ```
 
 ### Frontmatter and budget
@@ -96,9 +95,8 @@ uvx --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skil
 - Why a budget: agents load only `name` and `description` at startup. The body enters context only
   when the skill triggers, and then every word competes with the user's task. Spend words on facts
   an agent would otherwise guess wrong, not on prose.
-- Why these numbers: after compaction, Claude Code re-attaches the first 5000 tokens of each invoked
-  skill from a 25,000-token pool they share. 2500 words is about 4400 tokens, inside that share. The
-  cap is the guardrail; the mean protects the pool. The full derivation, and why no line cap, is in
+- Why these numbers: after compaction, Claude Code re-attaches each invoked skill's first 5000
+  tokens from a shared 25,000-token pool. Derivation, and why no line cap:
   [docs/decisions.md](docs/decisions.md#word-budget).
 - Over budget? Trim first, split last.
   - The body loads on every trigger. A linked file loads only when the agent follows the link.
@@ -114,9 +112,13 @@ uvx --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skil
 
 - Ground every tool and parameter claim in the
   [tool reference](https://mcp.scenario.com/docs/tools).
-- Never name a generative model, whoever built it: availability differs per team, and the generation
-  named today is superseded within months.
-- Name a model id in two cases only:
+- Prefer `recommend` to a named model: availability differs per team, and the generation named today
+  is superseded within months.
+- Name a model when the skill targets it, or when the person asking for the skill wants one:
+  - **Model family**: a family skill names its family and members (`scenario-seedance`). Versions
+    stay data (see Scope and surface).
+  - **Dedicated member**: a skill built around one model names its id outright
+    (scenario-caption-studio runs `model_scenario-caption-studio`).
   - **Platform utility**: Scenario ships exactly one deterministic tool for the operation, and
     nothing third-party does the same job, so discovery would only re-derive the id. These are the
     compositors (`model_scenario-compose-video`, `model_scenario-compose-image`), the timeline tools
@@ -128,27 +130,10 @@ uvx --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skil
     `model_scenario-image-slicer`, `model_scenario-padding-remover`), and the
     `model_scenario-postprocessing-*` effects. Say in the body why the id is fixed, so the next
     author does not read it as an oversight.
-  - **Dedicated member**: a skill built around one first-party tool model names its id outright
-    (scenario-caption-studio runs `model_scenario-caption-studio`). Running that member is the
-    skill's whole purpose, so a discovery step would only re-derive the subject. The contested-lane
-    test below governs skills reaching the capability, never the skill dedicated to the member.
-- Being Scenario's own is necessary, not sufficient:
-  - Check the provider first. `modelProvider: "Scenario"` on a `tool`-tagged model is the marker,
-    and an upstream vendor there means the operation is a market: the FLUX upscale variants report
-    BFL, and upscaling has competitors.
-  - Then confirm nothing third-party does the job. These lanes are Scenario-built and still
-    contested:
-    - reframing and expanding: `model_scenario-smart-reframe` and `model_scenario-gemini-reframe`,
-      against Photoroom Expand and Uncrop;
-    - splitting an image into layers: `model_scenario-image-layers-extractor`, against Ideogram and
-      Seedream;
-    - transcription: `model_scenario-audio-to-text`, against Gemini Transcribe;
-    - subtitles: `model_scenario-caption-studio` and `model_scenario-video-subtitles`, two Scenario
-      tools for one job, so the lane fails the test internally;
-    - segmentation: `model_scenario-detection` is unique for ControlNet preprocessor maps, but SAM
-      covers object masks.
-  - Ids split across `model_scenario-` and `model_sc-`: confirm one against the catalog, never
-    reconstruct it.
+- Confirm a named id against the catalog, never reconstruct it: ids split across `model_scenario-`
+  and `model_sc-`.
+- A `model_scenario-*` id outside that list may have competitors: a skill runs `recommend`, unless
+  it targets the id.
 - Discovery:
   - `recommend` when the skill needs a capability. It takes the capability plus the user's own
     words, ranks members on measured cost and latency, names the purpose-built pick, and warns when
@@ -204,6 +189,14 @@ uvx --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skil
   dependencies (issue #49 tracks the upstream work), so this sentence is the mechanism. It names no
   install command; `pnpm style` fails on one in a skill
   ([why](docs/decisions.md#no-install-commands-in-skills)).
+  - `skill_get` serves core skills only. A core skill naming an expert tool says it installs
+    locally, so `skill_get` cannot fetch it (`pnpm style` checks).
+- A skill that depends entirely on a Scenario plugin for another application lives in that plugin's
+  repository, never here ([why](docs/decisions.md#plugin-skills-live-in-the-plugin-repository)).
+  Today: `scenario-blender`, in the Scenario for Blender extension's repository.
+  - A skill that uses the plugin as one channel among others stays here. Each of its files naming
+    the plugin's skill links that repository and says `skill_get` cannot fetch it (`pnpm style`
+    checks).
 - Every ask, approval, and paid step says what happens unattended: the task's answer, else a named
   default or stop and report.
   - Unattended, billed work starts only inside a budget or count the task states; otherwise report
@@ -290,10 +283,10 @@ steps, procedure, or pipeline.
 
 ## Expert tools
 
-`skills/dcc/` (ZBrush, Blender, Maya) and `skills/game-engines/` (Unreal Engine, Unity, Godot,
-Roblox Studio) hold teams of skills, ported from Emmanuel de Maistre's expert-skill build projects.
-They drive applications installed on the user's machine through their Python, bridges, MCP servers,
-and command lines.
+`skills/dcc/` (ZBrush, Blender, Maya, 3ds Max, After Effects) and `skills/game-engines/` (Unreal
+Engine, Unity, Godot, Roblox Studio) hold teams of skills, ported from Emmanuel de Maistre's
+expert-skill build projects. They drive applications installed on the user's machine through their
+Python, bridges, MCP servers, and command lines.
 
 - Each family is a lead `scenario-<app>-expert` plus specialists named `scenario-<app>-<topic>`. The
   specialists import the lead's `scripts/`, so a family installs as one set.
@@ -340,14 +333,17 @@ and command lines.
   the `pr-name-linter` workflow on the PR title.
 - Valid scopes: the skill directory names (derived from `skills/`) plus `skills`, `agents`, `ci`,
   `deps`, `docs`, and `tooling`.
+- Never skip the hooks (`--no-verify`, another `core.hooksPath`). Claude Code's `guard-commit` hook
+  refuses such a commit; Codex has no guard.
 - The husky `pre-commit` hook runs, in order:
   1. `pnpm words:sort`: sorts `project-words.txt` in place, re-staging it only when it is part of
      the commit.
   2. `pnpm manifest`: regenerates `.claude-plugin/marketplace.json` from `skills.sh.json` and the
      skill folders, and stages the copy rendered from their staged versions, so unstaged moves and
      edits never reach the commit.
-  3. `pnpm bugbot`: the same for `.cursor/BUGBOT.md`, a copy of `REVIEW.md`.
-  4. `pnpm validate`: the checks CI runs as separate steps, spec validation on staged skills only.
+  3. `pnpm skills-manifest`: the same for `skills-manifest.json`, the list of skills consumers read.
+  4. `pnpm bugbot`: the same for `.cursor/BUGBOT.md`, a copy of `REVIEW.md`.
+  5. `pnpm validate`: the checks CI runs as separate steps, spec validation on staged skills only.
 - The husky `post-commit` hook runs `scripts/sync-generated-index.mjs`. A path-limited commit
   (`git commit <paths>`) stages those files in a temporary index, and this step copies them into the
   real one.
@@ -372,6 +368,8 @@ and command lines.
   outcome bullet when it leads one), and any goal it leads or serves. Add any sibling it names that
   a command lacks, then update the "N skills." counts.
 - An expert skill joins its family README's install command.
+- A core skill the agent built into the Scenario app cannot run joins `scenario-agent.json`
+  ([docs/skills-manifest.md](docs/skills-manifest.md)).
 - How skills.sh, the installer picker, and the install commands work:
   [docs/listing-and-install.md](docs/listing-and-install.md).
 
@@ -386,8 +384,8 @@ and command lines.
   - `/pr-handle-comments` answers review threads.
 - `/skills:pr-handle <PR>` (`.claude/commands/skills/`) handles a whole PR: it adds the fork
   quarantine, the discovery and script audits, and the validation decision to `/pr-handle-comments`.
-- A PR body follows the template, "What and why" in two sentences at most. It links the report
-  `/skills:validate` posts as a PR comment.
+- A PR body follows the template, "What and why" in two sentences at most. Link each verified
+  [validation artifact](docs/validation-evidence.md) with its mode, tested SHA and verdict.
 - Update a pushed PR branch by merging its base into it. Never rebase or force-push a pushed branch.
 - A branch built on an open PR's branch targets that branch, never `main`, and its body names the
   parent. After the parent lands, merge `main` into it.
@@ -399,7 +397,7 @@ and command lines.
     also refactor, test, style, and build. A release window holding only those cuts no release at
     all, so a change to shipped skill content must be typed feat, fix, or docs.
 - release-please owns `CHANGELOG.md`, `version.txt`, and `.release-please-manifest.json`, like the
-  marketplace manifest: never hand-edit them.
+  generated manifests: never hand-edit them.
 - Forcing a version, the tag format, the changelog post, and Dependabot:
   [docs/ci-and-releases.md](docs/ci-and-releases.md).
 
@@ -434,24 +432,18 @@ never its copy `.cursor/BUGBOT.md`.
   every push and PR, on two ffmpeg versions ([docs/ci-and-releases.md](docs/ci-and-releases.md#ci)).
   It is not in the pre-commit hook, since suites may need system tools such as ffmpeg.
 - A `tests/<name>/requirements.txt` declares extra Python dependencies.
-  - Locally, `pnpm test` runs that suite under uv with them on the `python3` on PATH, and falls back
-    to the bare `python3` only when uv is missing.
+  - Locally, `pnpm test` runs that suite under uv with them on Python 3.12, CI's version, and falls
+    back to the bare `python3` only when uv is missing.
   - CI installs only hashed locks: after changing a suite's requirements, regenerate the locks
     covering it ([docs/ci-and-releases.md](docs/ci-and-releases.md#ci)).
-- `pnpm test` runs the command, plugin-manifest, Bugbot-copy, index-sync, style, hook, readme, and
-  test-runner regression suites as well as the shipped-script suites.
+- `pnpm test` also runs `pnpm test:meta`, the regression suites of the repo's scripts and hooks.
 - `pnpm test:coverage` runs the shipped-script suites with line coverage of core skills, report only
   ([docs/ci-and-releases.md](docs/ci-and-releases.md#ci)).
 - Before merging a new or changed skill, run the application test. Mechanical validation checks the
   format; the application test checks whether the skill actually teaches. When it may be skipped:
   [docs/application-test.md](docs/application-test.md#when-to-run-it).
-- `/skills:validate <name>` (`.claude/commands/skills/`) drives that test:
-  - it writes a use case for the skill;
-  - installs the working-tree copy into a clean-room agent with no repository context;
-  - runs it end to end against the real MCP server, in a team and project you choose;
-  - grades the transcript;
-  - posts the report to the current branch's PR, or asks what to do with it when there is none.
-  - `--plan-only` runs the zero-cost planning variant of the protocol instead of live generation.
+- `/skills:validate <name>` runs a clean-room test in the chosen scope. Publish the report and
+  evidence together as a PR artifact. `--plan-only` costs nothing. `--no-post` keeps files local.
 - Before running or grading an application test, read
   [docs/application-test.md](docs/application-test.md): the protocol, plus the rules learned from
   past runs (MCP argument traps, `usage` and CU attribution, video checks, paid-run discipline).
@@ -470,7 +462,6 @@ never its copy `.cursor/BUGBOT.md`.
 
 ## Conventions
 
-- PRs target `main`, unless stacked; see Repo tooling.
 - `CLAUDE.md` is a symlink to this file, so Claude Code and Codex read the same conventions.
 - This file stays under 32 KiB, all Codex reads by default (`pnpm style` fails past it, and prints a
   notice past 30 KiB). Content only some tasks need goes in `docs/`, behind a pointer saying when to

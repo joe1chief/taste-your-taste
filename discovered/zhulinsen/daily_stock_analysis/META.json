@@ -18,9 +18,10 @@
     "SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "9d54d78f2162b4e8f3540538f5e5722204610648",
+    "AGENTS.md": "92f5809ac35757c127ad5790ded054dab3626349",
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
-    "SKILL.md": "405e9fb25389c5044c32f712fb76fe7ede4bfca8"
+    "SKILL.md": "1c110dc96905b3ba7df21a6c400f15a7fee97ef6",
+    ".github/copilot-instructions.md": "0c2922686eacd473caaf0b7bcf85213cb76938d5"
   },
   "discovered_at": "2026-11-10T08:56:26.525594+00:00",
   "repo": "ZhuLinsen/daily_stock_analysis"

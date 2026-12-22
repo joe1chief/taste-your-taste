@@ -1056,8 +1056,9 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "e1640cae57ba4c22fede540577c354589571c14a",
-      "CLAUDE.md": "f514243e4b43d3a2394c80f9e22eda206c6823b0"
+      "AGENTS.md": "7a82314eb70fe1e07e24f461d212c7e4f37941d7",
+      "CLAUDE.md": "f514243e4b43d3a2394c80f9e22eda206c6823b0",
+      ".github/copilot-instructions.md": "3761648a9e1a20913a4e5ccb399a1e21f8f8a68e"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -1090,6 +1091,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-18T09:27:34.546759+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "e1640cae57ba4c22fede540577c354589571c14a",
+        "new_sha": "7a82314eb70fe1e07e24f461d212c7e4f37941d7",
+        "vibe_shift": "Shifted only in bookkeeping accuracy, not in prompt intent — the guidance remains a static agent catalog with unchanged principles and constraints.",
+        "summary": "The two versions are nearly identical; the only substantive change is an inventory refresh in the header, bumping skills from 327 to 329 and commands from 98 to 99. No principles, agent roster, or behavioral constraints were added, removed, or reworded. The edit is a mechanical metadata sync rather than a prompt-engineering refinement, and it introduces a minor formatting regression (the final table row lost its closing pipe) while leaving the version number at 2.2.3 despite the content change.",
+        "key_changes": [
+          "Updated skill count from 327 to 329 in the plugin description line",
+          "Updated command count from 98 to 99 in the plugin description line",
+          "No new rules, constraints, or agent entries were added",
+          "No rules were deleted",
+          "Formatting regression: the final table row (chief-of-staff) is missing its trailing pipe character",
+          "Version string remains 2.2.3 even though the advertised inventory changed"
+        ],
+        "timestamp": "2026-12-22T08:09:54.264283+00:00"
       }
     ]
   },
@@ -4748,8 +4765,8 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "52d68d42361b1167386d903063fba91f9415c616",
-      "CLAUDE.md": "88a47ef52cf6d732d70eb4786ccd0ec8170a8338"
+      "AGENTS.md": "595e9fef68344b42507bc5736dfa06ae0b8538a8",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -4757,7 +4774,25 @@
     "discovered_at": "2026-10-28T07:43:11.423359+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/197",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "52d68d42361b1167386d903063fba91f9415c616",
+        "new_sha": "595e9fef68344b42507bc5736dfa06ae0b8538a8",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 50 added and 20 removed non-empty lines (net +41 lines, +1218 est. tokens).",
+        "key_changes": [
+          "Added: This file provides guidance to coding agents when working with code in this repository.",
+          "Added: `src-tauri/` 是 Cargo workspace，`default-members = [\".\"]`：不带 `-p`/`--workspace` 的命令只作用于根包 `codeg`。根包与中间层五个包（`codeg-core`、`codeg-acp`、`codeg-w",
+          "Added: APP=\"-p codeg -p codeg-core -p codeg-acp -p codeg-work -p codeg-harness -p codeg-personal-agent\"",
+          "Added: cargo test $APP --features codeg/test-utils",
+          "Removed: This file provides guidance to Code Agent when working with code in this repository.",
+          "Removed: cargo test --features test-utils"
+        ],
+        "timestamp": "2026-12-22T08:10:28.418146+00:00"
+      }
+    ]
   },
   "macro-inc/macro": {
     "stars": 5576,
@@ -5720,7 +5755,7 @@
       ".claude/CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "d6662e170e3a92f7b1bf28a828c244b03ec7855f",
+      "AGENTS.md": "0a72fa2fdefc430d71fa9229cbe7280d8af8283c",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
       ".claude/CLAUDE.md": "7fe663b0f013dab2b25026b7eb1689cf43dbc76a"
     },
@@ -5739,6 +5774,20 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-06T08:43:33.768083+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "d6662e170e3a92f7b1bf28a828c244b03ec7855f",
+        "new_sha": "0a72fa2fdefc430d71fa9229cbe7280d8af8283c",
+        "vibe_shift": "Shifted from explaining the reasoning inline to prescribing the procedure, with rationale offloaded to anchored links in docs/decisions.md.",
+        "summary": "The revision is a small, surgical tightening rather than a rewrite: the validator command now pins Python 3.12 for reproducibility, the word-budget rationale was compressed from a multi-sentence derivation into a single anchored link to docs/decisions.md, and a new remediation section was added telling agents to trim before splitting when a skill exceeds budget. The overall effect is less explanatory prose in the rule file and more actionable procedure, with evidence pushed into the linked decisions doc.",
+        "key_changes": [
+          "Pinned the validator invocation to `uvx --python 3.12` so the spec check runs on a known interpreter version.",
+          "Collapsed the 'Why these numbers' paragraph (token-share math, cap-vs-mean rationale) into one sentence plus a deep link to `docs/decisions.md#word-budget`.",
+          "Added a new 'Over budget? Trim first, split last.' subsection giving a decision order for over-budget skills, starting with the observation that the body loads on every trigger while a linked file does not.",
+          "Removed the inline explanation of why 2500 words fits the 5000-token re-attach share, deferring it to the decisions doc."
+        ],
+        "timestamp": "2026-12-22T08:09:50.180234+00:00"
       }
     ]
   },
@@ -6252,9 +6301,10 @@
       "SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9d54d78f2162b4e8f3540538f5e5722204610648",
+      "AGENTS.md": "92f5809ac35757c127ad5790ded054dab3626349",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
-      "SKILL.md": "405e9fb25389c5044c32f712fb76fe7ede4bfca8"
+      "SKILL.md": "1c110dc96905b3ba7df21a6c400f15a7fee97ef6",
+      ".github/copilot-instructions.md": "0c2922686eacd473caaf0b7bcf85213cb76938d5"
     },
     "source": "trending",
     "archetype": "Hacker Velocity",
@@ -6271,6 +6321,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-21T08:59:12.911957+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9d54d78f2162b4e8f3540538f5e5722204610648",
+        "new_sha": "92f5809ac35757c127ad5790ded054dab3626349",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 16 added and 6 removed non-empty lines (net +12 lines, +352 est. tokens).",
+        "key_changes": [
+          "Added section: `0. 产品演进原则（做减法，重核心价值）`",
+          "Added rule: 做减法优先于做加法：产品主链路已完整，后续迭代以收敛、精简、做深核心体验为主，避免堆砌边角料功能、平行入口、重复模板或低频兼容开关。",
+          "Added rule: 聚焦必要且高价值的改动：新增能力须有清晰的用户价值；能通过复用或精简现有能力解决的，默认不新增开关、入口或独立模板。",
+          "Added rule: 把核心功能做简单、做可靠：优先提升分析质量、数据与调度稳定性、交互简洁度及排障效率；每新增一个配置项、CLI 参数、页面入口或文档文件，都应审视是否真有必要、能否删旧替新。",
+          "Removed rule: 涉及用户可见能力、CLI/API 行为、部署方式、通知方式、报告结构变化时，必须同步更新相关 `docs/*.md` 与 `docs/CHANGELOG.md`：",
+          "Removed rule: `docs/CHANGELOG.md` 的 `[Unreleased]` 段使用扁平格式：每条一行 `- [类型] 描述`（类型取值：`新功能`/`改进`/`修复`/`文档`/`测试`/`chore`），禁止新增 `### 类目标题`。"
+        ],
+        "timestamp": "2026-12-22T08:10:07.061479+00:00"
       }
     ]
   },
@@ -6421,7 +6487,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "749928fcb4f1f72cba3d12c935b8503d23e8778e",
+      "AGENTS.md": "abcdc305550bcfaee97022e3120f62ab55b50fa7",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -6471,6 +6537,22 @@
           "Removed rule: Layering: `rune-motion`, `rune-staging`, `rune-taffy`, `rune-justify`, `rune-preview` and `procwatch` have no Rune dependencies; `rune-core`"
         ],
         "timestamp": "2026-12-16T12:58:40.664560+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "749928fcb4f1f72cba3d12c935b8503d23e8778e",
+        "new_sha": "abcdc305550bcfaee97022e3120f62ab55b50fa7",
+        "vibe_shift": "Shifted toward stricter crate decomposition and dependency-boundary enforcement, with a clearer zero-dependency foundation and explicit CPU fallback architecture.",
+        "summary": "The rule file evolved to reflect a finer-grained crate architecture: media was split into surface and AV crates, a CPU boot rasterizer was added, and a new zero-dependency allocation crate became the foundation beneath motion and core. The layering rules were tightened to make dependency boundaries more explicit, especially around `rune-alloc`, `rune-motion`, and the new CPU fallback path.",
+        "key_changes": [
+          "Added `rune-alloc` as a zero-dependency `#![no_std]` + `alloc` helper crate and made it the base dependency for `rune-motion` and `rune-core`.",
+          "Changed `rune-motion` from having no Rune dependencies to depending only on `rune-alloc`.",
+          "Split `rune-media` into `rune-media-surface` and `rune-media-av`, with explicit layering for each.",
+          "Added `rune-cpu-boot` for software CPU rasterization, first-frame startup, GPU-less fallback, permanent CPU overlays, and synchronous subtree captures.",
+          "Updated the no-Rune-dependency list to include `rune-alloc` and remove `rune-motion`.",
+          "Expanded layering documentation for `rune-media-surface` and `rune-media-av`, including their dependencies on `rune-core`, `rune-gpu`, `rune-image`, `rune-staging`, and `rune-media-surface`."
+        ],
+        "timestamp": "2026-12-22T08:10:00.576122+00:00"
       }
     ]
   },
@@ -10260,7 +10342,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "6e6b80a8d9ffcb6653c3cecae4c45ad9e62b0cee",
+      "AGENTS.md": "7edcc2d224cf4535274c6a0da1fc9e1d7808ac17",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
@@ -10283,6 +10365,22 @@
           "Trimmed the 'Standard for Every Change' preamble from 'look right, run faster, fail gracefully, and pipe cleanly' to 'look right, run faster, fail gracefully'."
         ],
         "timestamp": "2026-12-17T07:54:40.799813+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "6e6b80a8d9ffcb6653c3cecae4c45ad9e62b0cee",
+        "new_sha": "7edcc2d224cf4535274c6a0da1fc9e1d7808ac17",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 24 added and 15 removed non-empty lines (net +9 lines, +1336 est. tokens).",
+        "key_changes": [
+          "Added: Ardia is a macOS, windows, linux, ios, android browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, nativ",
+          "Added rule: Local multi-agent guards are opt-in (`scripts/agent/guard-launch --enable`, off for contributors): no push to `main` from another branch, no",
+          "Added rule: Stay on the user's chosen provider and harness. Keep repo guidance provider-agnostic. Never spawn cross-provider subagents unless the user e",
+          "Added rule: No comments in code. Never write comments (`//`, `/* */`, `#`, `<!-- -->`, doc comments) in any source, script, or config file. Name things ",
+          "Removed: Ardia is a macOS-first Chromium browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, Expo phone app in `a",
+          "Removed rule: Local multi-agent guards are opt-in. `scripts/agent/guard-git`, `scripts/agent/guard-kill`, and the pre-push hook do nothing until a clone o"
+        ],
+        "timestamp": "2026-12-22T08:10:19.955031+00:00"
       }
     ]
   },
@@ -10910,6 +11008,93 @@
     "archetype": "Engineering Craft",
     "vibe": "Build the real binary, test the real condition, and never let a stale build or flaky test lie to you.",
     "discovered_at": "2026-12-21T08:04:48.643660+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "NVIDIA/garak": {
+    "stars": 12143,
+    "language": "Python",
+    "description": "the LLM vulnerability scanner",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "5c38b51716e0dc557565681121a3f8af4e6f0a7b"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Security-grade rigor: fail closed, prove no duplication, and make a human own every AI-assisted line.",
+    "discovered_at": "2026-12-22T08:10:34.684569+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "deepseek-ai/3FS": {
+    "stars": 11833,
+    "language": "C++",
+    "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a858add3b3b96778e6342d007dc413629873f8cc"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+    "discovered_at": "2026-12-22T08:10:41.989400+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "MengTo/Skills": {
+    "stars": 12731,
+    "language": "HTML",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "4452ee6bc63bf7fa203ecafd73369704d19e204e"
+    },
+    "source": "trending",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Docs are checklists, not essays — constrain everything, explain nothing twice.",
+    "discovered_at": "2026-12-22T08:10:47.046920+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "pocket-nexus/pocketjs": {
+    "stars": 2208,
+    "language": "TypeScript",
+    "description": "Bringing modern JavaScript UI everywhere: an open-source native UI runtime with SolidJS built in by default and an open Adapter SDK for bringing modern JavaScript frameworks to devices of all shapes, sizes, and capabilities.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "CLAUDE.md": "c8dd79fbfad7f489ad61531368b5e14176583f7d"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Ships native UI with a clean git history, explicit API ownership, and prose that states mechanisms instead of slogans.",
+    "discovered_at": "2026-12-22T08:10:54.337348+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "DIYgod/RSSHub": {
+    "stars": 47754,
+    "language": "TypeScript",
+    "description": "🧡 Everything is RSSible",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "e908c693c047d81c60c30903555e609a40569339"
+    },
+    "source": "popular_stars",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Every route should do one thing, fetch it once, and never invent a feature RSSHub already ships.",
+    "discovered_at": "2026-12-22T08:11:00.181572+00:00",
     "pr_url": null,
     "status": "discovered"
   }

@@ -1,0 +1,24 @@
+{
+  "stars": 12143,
+  "language": "Python",
+  "description": "the LLM vulnerability scanner",
+  "url": "https://github.com/NVIDIA/garak",
+  "archetype": "Defensive Architect",
+  "vibe": "Security-grade rigor: fail closed, prove no duplication, and make a human own every AI-assisted line.",
+  "highlights": [
+    "Human accountability is mandatory: pure code-agent PRs are banned, and the submitter must review every changed line and run tests.",
+    "Duplicate-work checks are required before proposing a PR, with fail-closed behavior for duplicate or trivial busywork.",
+    "Dependency discipline is strict: avoid new dependencies and use extra_dependency_names when essential.",
+    "Testing rules are targeted and non-redundant: module-specific test files, descriptive asserts, no tests for configurable defaults or parent-class coverage.",
+    "Domain and style precision: garak assesses 'targets', not 'models'; use specific exceptions, pathlib, and British English where possible."
+  ],
+  "assessment": "This file treats AI contributions as production security work rather than code generation: it gates on duplicate checks, human accountability, cohesive scope, and fail-closed behavior. The constraints are unusually concrete—dependency avoidance, specific exceptions, targeted tests, and domain vocabulary—which reduces slop and review burden. The tone is firm but practical, with clear escalation paths and documentation pointers.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "5c38b51716e0dc557565681121a3f8af4e6f0a7b"
+  },
+  "discovered_at": "2026-12-22T08:10:34.684003+00:00",
+  "repo": "NVIDIA/garak"
+}

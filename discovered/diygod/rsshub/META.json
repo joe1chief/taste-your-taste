@@ -1,0 +1,24 @@
+{
+  "stars": 47754,
+  "language": "TypeScript",
+  "description": "🧡 Everything is RSSible",
+  "url": "https://github.com/DIYgod/RSSHub",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Every route should do one thing, fetch it once, and never invent a feature RSSHub already ships.",
+  "highlights": [
+    "Aggressively deletes surface area: no custom pagination, no custom tag filtering, no custom limit params, no per-route README/radar files, no tests for routes — core already owns all of it.",
+    "Data integrity over convenience: no `new Date()` fallbacks for `pubDate`, no title trimming, no duplicate `guid` links, no fake MIME types, no empty-array escapes to dodge internal checks.",
+    "Browser automation treated as a scarce resource: explicit allowlist via `page.route()`, `waitForSelector()` instead of `setTimeout`, and no `playwright()` inside `Promise.all()` loops.",
+    "Performance hygiene baked into review: cache detail fetches with `cache.tryGet()`, reuse the cheerio `$` object, hoist functions to module scope, avoid `await` in loops.",
+    "Prefer the upstream API over scraping, and prefer path params over query strings — the route is a thin adapter, not a product."
+  ],
+  "assessment": "This is a mature maintainer's rulebook written from accumulated scar tissue: nearly every constraint maps to a real failure mode (stale route tests, duplicate GUIDs, browser session storms, feeds that silently return empty). The taste is notably anti-feature — it pushes complexity back into RSSHub core and common parameters rather than letting 47k-star-scale contributors fork behavior per route. The result is a low-variance contribution surface where review comments are mechanical and correctness is enforced by convention plus live route testing.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "e908c693c047d81c60c30903555e609a40569339"
+  },
+  "discovered_at": "2026-12-22T08:11:00.181224+00:00",
+  "repo": "DIYgod/RSSHub"
+}

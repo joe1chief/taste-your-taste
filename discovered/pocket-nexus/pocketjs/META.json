@@ -1,0 +1,26 @@
+{
+  "stars": 2208,
+  "language": "TypeScript",
+  "description": "Bringing modern JavaScript UI everywhere: an open-source native UI runtime with SolidJS built in by default and an open Adapter SDK for bringing modern JavaScript frameworks to devices of all shapes, sizes, and capabilities.",
+  "url": "https://github.com/pocket-nexus/pocketjs",
+  "archetype": "Engineering Craft",
+  "vibe": "Ships native UI with a clean git history, explicit API ownership, and prose that states mechanisms instead of slogans.",
+  "highlights": [
+    "Validation artifacts (screenshots, logs, traces, benchmark dumps) live in ignored `.pocket-build/validation/<task>/<run>/` or an artifact store — never committed by default; only maintained fixtures or intentional product assets earn a place in Git.",
+    "Documentation prose must state the mechanism directly and bold concrete engineering facts: no meta-framing, no imported architecture jargon, no personification, no empty intensifiers, and no adverbs standing in for facts.",
+    "Explicit API ownership in examples: PocketJS runtime, host components, lifecycle, input, and animation APIs come from `@pocketjs/framework/*`; Solid primitives and control flow come directly from `solid-js`.",
+    "PRs and primary commits follow Conventional Commits (`type(scope): summary`), with reproducible commands, build identities, and acceptance limits recorded in the PR description.",
+    "Pre-staging hygiene: inspect the file list, strip unintended validation artifacts, preserve originals outside Git, and remove stale documentation links — never infer a commit requirement from a prior session's actions."
+  ],
+  "assessment": "This file treats repository hygiene and documentation voice as first-class engineering constraints rather than afterthoughts. The artifact policy is unusually precise: it distinguishes maintained fixtures and intentional assets from temporary evidence, which prevents the common drift of binary clutter and stale screenshots accumulating in version control. The prose rules are equally sharp — banning adverbs and jargon while explicitly preserving mechanism-carrying prepositional phrases shows a writer who understands the difference between style preference and factual precision.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+    "CLAUDE.md": "c8dd79fbfad7f489ad61531368b5e14176583f7d"
+  },
+  "discovered_at": "2026-12-22T08:10:54.337010+00:00",
+  "repo": "pocket-nexus/pocketjs"
+}

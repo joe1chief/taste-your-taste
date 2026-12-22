@@ -1,0 +1,23 @@
+{
+  "stars": 11833,
+  "language": "C++",
+  "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+  "url": "https://github.com/deepseek-ai/3FS",
+  "archetype": "Engineering Craft",
+  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "highlights": [
+    "A distributed storage system built with C++20 coroutines, RDMA networking, and a Rust-based chunk engine.",
+    "Project Structure",
+    "`src/` - Main source code",
+    "`src/client/` - Client libraries: storage, meta, mgmtd, fs"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1301 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a858add3b3b96778e6342d007dc413629873f8cc"
+  },
+  "discovered_at": "2026-12-22T08:10:41.989103+00:00",
+  "repo": "deepseek-ai/3FS"
+}

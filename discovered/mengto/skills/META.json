@@ -1,0 +1,24 @@
+{
+  "stars": 12731,
+  "language": "HTML",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "url": "https://github.com/MengTo/Skills",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Docs are checklists, not essays — constrain everything, explain nothing twice.",
+  "highlights": [
+    "Explicit folder contract: SKILL.md required, REFERENCES.md/ARTICLE.md/assets/scripts optional — structure is enforced, not suggested.",
+    "REFERENCES.md is links only, no big explanations; SKILL.md must be concise and actionable.",
+    "Style rule 'Prefer constraints and defaults (durations, spacing, hierarchy)' — pushes agents toward concrete numbers instead of vague advice.",
+    "Ordered edit workflow: identify the most specific skill folder, update SKILL.md first, then refresh REFERENCES.md, keep changes small.",
+    "Hard safety boundary: no secrets, API keys, tokens, or private client info in a public skills repo."
+  ],
+  "assessment": "This is a tight, low-ceremony guide that treats documentation as a product with a schema: required vs. optional files, link-only reference files, and procedural content (checklists, recipes, pitfalls). The insistence on constraints, defaults, and 'when to use' triggers is exactly the anti-slop posture needed for agent-consumed docs, since vague prose is what agents hallucinate around. The prescribed edit order and small-commit workflow also reduce the chance of an agent rewriting a whole skill when a one-line trigger fix would do.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "4452ee6bc63bf7fa203ecafd73369704d19e204e"
+  },
+  "discovered_at": "2026-12-22T08:10:47.046609+00:00",
+  "repo": "MengTo/Skills"
+}

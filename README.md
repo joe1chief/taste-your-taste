@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=c6e4cbd7ae10374a">
-    <img src="assets/almanac/masthead.svg?v=304c41083700e3d1" alt="Taste Your Taste: 427 tracked projects, 26 curated, 401 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e75227ab03159759">
+    <img src="assets/almanac/masthead.svg?v=37eb4f15dd111589" alt="Taste Your Taste: 432 tracked projects, 26 curated, 406 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-21T08:04:48Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/50756409024)
+Last completed scan: [`2026-12-22T08:11:00Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51007440408)
 
-`2026-12-21` UTC
+`2026-12-22` UTC
 
-- `oven-sh/bun` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/oven-sh/bun)
-- `ValueCell-ai/ClawX` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/valuecell-ai/clawx)
-- `KittyCAD/modeling-app` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kittycad/modeling-app)
-- `openhackai/OpenHack` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openhackai/openhack)
-- `1jehuang/jcode` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/1jehuang/jcode)
+- `DIYgod/RSSHub` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/diygod/rsshub)
+- `pocket-nexus/pocketjs` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pocket-nexus/pocketjs)
+- `MengTo/Skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mengto/skills)
+- `deepseek-ai/3FS` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/deepseek-ai/3fs)
+- `NVIDIA/garak` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/garak)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

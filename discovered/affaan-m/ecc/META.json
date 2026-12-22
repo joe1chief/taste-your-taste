@@ -18,8 +18,9 @@
     "CLAUDE.md"
   ],
   "file_shas": {
-    "AGENTS.md": "e1640cae57ba4c22fede540577c354589571c14a",
-    "CLAUDE.md": "f514243e4b43d3a2394c80f9e22eda206c6823b0"
+    "AGENTS.md": "7a82314eb70fe1e07e24f461d212c7e4f37941d7",
+    "CLAUDE.md": "f514243e4b43d3a2394c80f9e22eda206c6823b0",
+    ".github/copilot-instructions.md": "3761648a9e1a20913a4e5ccb399a1e21f8f8a68e"
   },
   "discovered_at": "2026-10-04T07:34:00.781981+00:00",
   "repo": "affaan-m/ECC"
