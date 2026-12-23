@@ -1,17 +1,299 @@
 {
   "schema_version": 2,
-  "source_sha256": "766294c73f8e9999b61973bcd2b86d46940c68ad7f471cfa45f3a0f3ad7f1c31",
+  "source_sha256": "20be90c2137eb84d7d843343bca727f1bf6b378d7cae8bbf09e6760ccbdaa589",
   "last_scan": {
-    "completed_at": "2026-12-22T08:11:00Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51007440408"
+    "completed_at": "2026-12-23T08:01:42Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51281544973"
   },
-  "latest_update": "2026-12-22T08:11:00Z",
+  "latest_update": "2026-12-23T08:01:42Z",
   "counts": {
-    "total": 432,
+    "total": 437,
     "curated": 26,
-    "discovered": 406
+    "discovered": 411
   },
   "projects": [
+    {
+      "repo": "zheznanohana/nekodrop",
+      "status": "discovered",
+      "stars": 4622,
+      "language": "Rust",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Never touch the maintainer's SSD \u2014 push the work to CI and solve it yourself before asking.",
+      "file": "CLAUDE.md",
+      "highlight": "Hard ban on local `cargo build` / `cargo test` / `cargo check` because `rust/target` eats 12+ GB and hammers the SSD; all compilation, unit tests, selftests and version checks run through GitHub Actions.",
+      "highlights": [
+        "Hard ban on local `cargo build` / `cargo test` / `cargo check` because `rust/target` eats 12+ GB and hammers the SSD; all compilation, unit tests, selftests and version checks run through GitHub Actions.",
+        "On-demand cloud verification via `gh workflow run verify.yml --ref <branch>`, with a `-f crates=\"...\"` escape hatch for targeted fast tests instead of full workspace runs.",
+        "A 'find your own way first' rule born from a real incident: when a tag push returned 403, the agent kept asking the maintainer to do it manually instead of routing the tag through a merged PR and GitHub Actions."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/zheznanohana/nekodrop/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zheznanohana/nekodrop/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/zheznanohana/nekodrop",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zheznanohana/nekodrop",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-23T08:01:42Z",
+      "updated_at": "2026-12-23T08:01:42Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "pipeshub-ai/pipeshub-ai",
+      "status": "discovered",
+      "stars": 4222,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Every abstraction is a contract, every guide is a test, and every backend gets its day in CI.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Hierarchical AGENTS.md guides must be read before planning or editing, with nearer guides overriding parent rules.",
+      "highlights": [
+        "Hierarchical AGENTS.md guides must be read before planning or editing, with nearer guides overriding parent rules.",
+        "Storage is pluggable by mandate: feature code must use provider interfaces and factories, never vendor clients directly.",
+        "Cross-store parity is enforced: document, vector, and graph changes must cover every supported backend or explicitly document and test refusal."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pipeshub-ai/pipeshub-ai/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pipeshub-ai/pipeshub-ai/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/pipeshub-ai/pipeshub-ai/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pipeshub-ai/pipeshub-ai/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/pipeshub-ai/pipeshub-ai",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pipeshub-ai/pipeshub-ai",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-23T08:01:32Z",
+      "updated_at": "2026-12-23T08:01:32Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "vitejs/vite",
+      "status": "discovered",
+      "stars": 84882,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Ship fast tooling only after proving the problem can't be solved with smarter defaults, existing options, or a plugin.",
+      "file": ".github/copilot-instructions.md",
+      "highlight": "Config-surface gate: any new config option must first be justified against smarter defaults, existing options, or a plugin",
+      "highlights": [
+        "Config-surface gate: any new config option must first be justified against smarter defaults, existing options, or a plugin",
+        "PR descriptions must state the problem, the rationale, and for bug fixes the root cause with code links",
+        "Comments explain 'why', not 'what' \u2014 intent over narration"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/vitejs/vite/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vitejs/vite/.github/copilot-instructions.md"
+        }
+      ],
+      "source_url": "https://github.com/vitejs/vite",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vitejs/vite",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-23T08:01:20Z",
+      "updated_at": "2026-12-23T08:01:20Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "status": "discovered",
+      "stars": 167730,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Route before you render: query the design database first, then ship token-driven, accessible UI.",
+      "file": "AGENTS.md, CLAUDE.md, .github/copilot-instructions.md",
+      "highlight": "A skill routing matrix forces domain selection (styling, design-system, brand, slides, banner, design) before any code is generated, preventing generic one-size-fits-all output.",
+      "highlights": [
+        "A skill routing matrix forces domain selection (styling, design-system, brand, slides, banner, design) before any code is generated, preventing generic one-size-fits-all output.",
+        "Design decisions are grounded in bundled search scripts over curated datasets (51 styles, 194 palettes, 74 font pairings, 141 UX guidelines, 22 stacks) rather than model improvisation.",
+        "Accessibility is a hard default, not a checklist item: WCAG AA contrast ratios, full keyboard navigation with visible :focus-visible outlines, ARIA only where semantics fall short, and graceful IME composition handling."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/nextlevelbuilder/ui-ux-pro-max-skill/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nextlevelbuilder/ui-ux-pro-max-skill/.github/copilot-instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nextlevelbuilder/ui-ux-pro-max-skill/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nextlevelbuilder/ui-ux-pro-max-skill/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/nextlevelbuilder/ui-ux-pro-max-skill/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nextlevelbuilder/ui-ux-pro-max-skill/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nextlevelbuilder/ui-ux-pro-max-skill",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-23T08:01:14Z",
+      "updated_at": "2026-12-23T08:01:14Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "twbs/bootstrap",
+      "status": "discovered",
+      "stars": 175494,
+      "language": "JavaScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Ship the diff, not the diary \u2014 and write every line like the next maintainer is reading it.",
+      "file": "AGENTS.md",
+      "highlight": "Reply discipline is codified: 75-word target, 150-word hard cap, answer in the first sentence, no process narration, no restating the diff, no unsolicited next steps.",
+      "highlights": [
+        "Reply discipline is codified: 75-word target, 150-word hard cap, answer in the first sentence, no process narration, no restating the diff, no unsolicited next steps.",
+        "Prose is governed by ASD-STE100 Simplified Technical English \u2014 short sentences, active voice, one term per thing \u2014 applied to replies, docs, comments, commits, and PRs alike.",
+        "SCSS rules are opinionated and enforceable: @use/@forward only, component tokens as maps of CSS custom properties, banned raw border-radius/transition, banned lighten()/darken(), banned border: none."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/twbs/bootstrap/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/twbs/bootstrap/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/twbs/bootstrap",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twbs/bootstrap",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-23T08:01:03Z",
+      "updated_at": "2026-12-23T08:01:03Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "status": "curated",
+      "stars": 390800,
+      "language": "Rust / C",
+      "archetype": "Defensive Architect",
+      "vibe": "Archived agent instructions.",
+      "file": "AGENTS.md",
+      "highlight": "Explore the archived source instructions.",
+      "highlights": [],
+      "evolution_count": 15,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "curated/openclaw/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openclaw/openclaw",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2026-12-23T08:00:48Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "status": "curated",
+      "stars": 49880,
+      "language": "Python / Electron",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Archived agent instructions.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explore the archived source instructions.",
+      "highlights": [],
+      "evolution_count": 6,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "curated/VoiceStudio/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "curated/VoiceStudio/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/debpalash/VoiceStudio",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/debpalash/voicestudio",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/VoiceStudio",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2026-12-23T08:00:21Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "status": "discovered",
+      "stars": 111438,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
+      "file": "AGENTS.md",
+      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+      "highlights": [
+        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
+        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
+      ],
+      "evolution_count": 6,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/earendil-works/pi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/earendil-works/pi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
+      "discovered_at": "2026-10-02T07:43:44Z",
+      "updated_at": "2026-12-23T08:00:12Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "status": "discovered",
+      "stars": 45566,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Agent Guidelines for open-code-review",
+      "highlights": [
+        "Agent Guidelines for open-code-review",
+        "This file provides instructions for AI coding assistants working on this project.",
+        "Development Assistance"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/alibaba/open-code-review/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/alibaba/open-code-review/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alibaba/open-code-review",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/65",
+      "discovered_at": "2026-10-10T07:53:45Z",
+      "updated_at": "2026-12-23T08:00:03Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "DIYgod/RSSHub",
       "status": "discovered",
@@ -765,37 +1047,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
       "discovered_at": "2026-11-29T09:38:29Z",
       "updated_at": "2026-12-21T08:03:31Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "debpalash/VoiceStudio",
-      "status": "curated",
-      "stars": 49880,
-      "language": "Python / Electron",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Archived agent instructions.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explore the archived source instructions.",
-      "highlights": [],
-      "evolution_count": 5,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "curated/VoiceStudio/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "curated/VoiceStudio/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/VoiceStudio/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/debpalash/VoiceStudio",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/debpalash/voicestudio",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/VoiceStudio",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-12-21T08:03:24Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1717,32 +1968,6 @@
       "discovered_at": "2026-12-18T07:29:48Z",
       "updated_at": "2026-12-18T07:29:48Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "openclaw/openclaw",
-      "status": "curated",
-      "stars": 390800,
-      "language": "Rust / C",
-      "archetype": "Defensive Architect",
-      "vibe": "Archived agent instructions.",
-      "file": "AGENTS.md",
-      "highlight": "Explore the archived source instructions.",
-      "highlights": [],
-      "evolution_count": 14,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "curated/openclaw/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openclaw/openclaw",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-12-18T07:29:37Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "coollabsio/coolify",
@@ -3432,36 +3657,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/401",
       "discovered_at": "2026-11-22T09:02:23Z",
       "updated_at": "2026-12-11T17:21:16Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "earendil-works/pi",
-      "status": "discovered",
-      "stars": 111438,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
-      "file": "AGENTS.md",
-      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-      "highlights": [
-        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
-        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
-      ],
-      "evolution_count": 5,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/earendil-works/pi/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/earendil-works/pi",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
-      "discovered_at": "2026-10-02T07:43:44Z",
-      "updated_at": "2026-12-11T17:21:11Z",
       "latest_change": "Rules updated"
     },
     {
@@ -12140,36 +12335,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/67",
       "discovered_at": "2026-10-10T07:54:02Z",
       "updated_at": "2026-10-10T07:54:02Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "alibaba/open-code-review",
-      "status": "discovered",
-      "stars": 45566,
-      "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Agent Guidelines for open-code-review",
-      "highlights": [
-        "Agent Guidelines for open-code-review",
-        "This file provides instructions for AI coding assistants working on this project.",
-        "Development Assistance"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/alibaba/open-code-review/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/alibaba/open-code-review/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/alibaba/open-code-review",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alibaba/open-code-review",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/65",
-      "discovered_at": "2026-10-10T07:53:45Z",
-      "updated_at": "2026-10-10T07:53:45Z",
       "latest_change": "New discovery"
     },
     {

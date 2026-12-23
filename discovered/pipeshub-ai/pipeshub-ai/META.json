@@ -1,0 +1,26 @@
+{
+  "stars": 4222,
+  "language": "Python",
+  "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
+  "url": "https://github.com/pipeshub-ai/pipeshub-ai",
+  "archetype": "Defensive Architect",
+  "vibe": "Every abstraction is a contract, every guide is a test, and every backend gets its day in CI.",
+  "highlights": [
+    "Hierarchical AGENTS.md guides must be read before planning or editing, with nearer guides overriding parent rules.",
+    "Storage is pluggable by mandate: feature code must use provider interfaces and factories, never vendor clients directly.",
+    "Cross-store parity is enforced: document, vector, and graph changes must cover every supported backend or explicitly document and test refusal.",
+    "Documentation drift is treated as a defect: stale guides and OpenAPI mismatches are blocking and must be fixed in the same PR.",
+    "Guide creation is tightly governed: only boundary modules with at least three non-obvious rules qualify, and agents must ask before adding one."
+  ],
+  "assessment": "This file demonstrates unusually strong architectural discipline: it encodes invariants, failure modes, and rejected decisions as enforceable rules rather than folklore. The cross-backend parity requirements and explicit refusal patterns prevent partial implementations from silently shipping, while the same-PR guide maintenance rule keeps agent context from rotting. The tone is precise and defensive without being bureaucratic, because every constraint is tied to a concrete failure mode or review gate.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a271a2e076aacb3cbeb008b0663d0c565ae6e4c3",
+    "CLAUDE.md": "ae1634d3fb885ccc0c9d2982fb18a6a15ea4e186"
+  },
+  "discovered_at": "2026-12-23T08:01:32.388107+00:00",
+  "repo": "pipeshub-ai/pipeshub-ai"
+}

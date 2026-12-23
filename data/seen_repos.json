@@ -82,8 +82,8 @@
     "archetype": "Anti-Slop Minimalist",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "9f10e363dd36872aa8eef8a0cbeb9786bc24ce4d",
-      "CLAUDE.md": "0100d36169adee64d6e3c955235a51b22826f027"
+      "AGENTS.md": "d7c0422c17934cd61d206a6ccd42e97bc94814ea",
+      "CLAUDE.md": "c4a9cd87e11951f02ae1b52ad6bbd3d39ed436b8"
     },
     "evolution_history": [
       {
@@ -133,6 +133,21 @@
           "Added a user-clicked setup connection check (256 KiB from the affected pinned package URL, 15-second limit, no uploads) to the allowlist."
         ],
         "timestamp": "2026-12-21T08:03:24.748069+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9f10e363dd36872aa8eef8a0cbeb9786bc24ce4d",
+        "new_sha": "d7c0422c17934cd61d206a6ccd42e97bc94814ea",
+        "vibe_shift": "No shift — the operating contract is unchanged.",
+        "summary": "The two versions are byte-for-byte identical in the provided content; no rules were added, removed, or reworded. The author's prompt engineering taste and constraints therefore show no measurable evolution between these snapshots.",
+        "key_changes": [
+          "Added: `https://app.supermetry.com` (the default, and packaged builds since the owner's",
+          "Added: 2026-12-23 change) or `https://app.voicestudio.sh` (the packaged app intake of",
+          "Added: 0.6.0 to 0.6.3-beta.1, owner-set 2026-11-16). App ID and write-only ingest key come only from",
+          "Removed: `https://app.supermetry.com` (unconfigured host default) or",
+          "Removed: `https://app.voicestudio.sh` (the owner-configured packaged app intake, owner-set"
+        ],
+        "timestamp": "2026-12-23T08:00:21.019343+00:00"
       }
     ]
   },
@@ -313,7 +328,7 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "6d39b2329a3df1ed2cc5bec7316a3f72241eeb96",
+      "AGENTS.md": "4e5ede28a2433c9532f6de566584942c6b6596cd",
       "skills/AGENTS.md": "5869cb51b45c16719a2dcbbb82c18a6e02271729",
       "skills/CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
@@ -450,6 +465,22 @@
           "Updated the testing documentation link from `docs/help/testing/writing-tests.md` to `contributing/help/testing/writing-tests.md`."
         ],
         "timestamp": "2026-12-18T07:29:37.951558+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "6d39b2329a3df1ed2cc5bec7316a3f72241eeb96",
+        "new_sha": "4e5ede28a2433c9532f6de566584942c6b6596cd",
+        "vibe_shift": "Shifted toward stricter upgrade continuity and migration safety, with testing guidance made a prerequisite rather than a delivery checklist.",
+        "summary": "The new version keeps the same overall structure but strengthens upgrade safety by requiring zero-breakage upgrades and forward auto-migration of persisted config and database state. It also changes the proof section from outcome-oriented verification bullets to a testing-first instruction that requires reading the testing skill and authoring guide before adding or editing tests.",
+        "key_changes": [
+          "Added an explicit zero-breakage upgrade and upgrade-continuity requirement for existing installs.",
+          "Added a requirement to auto-migrate existing config and database state forward when defaults, routing, lifecycle behavior, schemas, or persisted options change.",
+          "Added verification requirements for persisted-data upgrades and idempotency.",
+          "Added a testing prerequisite: read the OpenClaw testing skill and authoring guide before adding or editing tests.",
+          "Added guidance to apply cleanup guidance to existing test cases for affected behavior.",
+          "Replaced the previous Proof and delivery bullets covering product-level verification, focused integration and regression tests, targeted checks, docs-only checks, and visual screenshots with a testing-first instruction."
+        ],
+        "timestamp": "2026-12-23T08:00:48.538859+00:00"
       }
     ]
   },
@@ -746,7 +777,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "79704b1e0f53dad165d25e5754debcfc11d2567c"
+      "AGENTS.md": "9cd6e218ff366bf9c01addc11f2ea23d13b3a1ff"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -808,6 +839,22 @@
           "Chord v2 Code Style section unchanged"
         ],
         "timestamp": "2026-12-11T17:21:11.687899+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "79704b1e0f53dad165d25e5754debcfc11d2567c",
+        "new_sha": "9cd6e218ff366bf9c01addc11f2ea23d13b3a1ff",
+        "vibe_shift": "No shift; the prompt is unchanged, retaining its existing stance of strict type boundaries, minimal defensive code, and cost-aware, concise technical prose.",
+        "summary": "The two versions of AGENTS.md are identical: every section (Conversational Style, Code Quality, and Chord v2 Code Style) matches line for line, including the truncated final bullet. No rules were added, removed, or reworded, so this comparison shows no prompt-engineering evolution between the snapshots.",
+        "key_changes": [
+          "Added rule: Tests: one test file per source file, one `describe` per mechanism, the layer spec's test list case by case (except when one file would be i",
+          "Added rule: After code changes (not docs), and before every commit: `npm run check` at the repository root (full output, no tail). It covers `packages/*",
+          "Added rule: Shared test workers (coding-agent, Chord, Durable): their test files share worker processes (`isolate: false`), so a module is loaded once p",
+          "Added rule: Isolated test files: a file runs in a fresh module graph (the package's `*-isolated` project) when it calls `vi.mock`/`vi.doMock` (found aut",
+          "Removed rule: Tests: one test file per source file, one `describe` per mechanism, the layer spec's test list case by case; cost guards through the in-memo",
+          "Removed rule: After code changes (not docs): `npm run check` (full output, no tail). Fix all errors, warnings, and infos before committing. Does not run t"
+        ],
+        "timestamp": "2026-12-23T08:00:12.115162+00:00"
       }
     ]
   },
@@ -2268,7 +2315,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "305943432417d5c2d89b208042d57c6b0312a800",
+      "AGENTS.md": "50e4aff5fb00c68d083c8b9cb2b829af0a78cf0e",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -2277,7 +2324,22 @@
     "discovered_at": "2026-10-10T07:53:45.183761+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/65",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "305943432417d5c2d89b208042d57c6b0312a800",
+        "new_sha": "50e4aff5fb00c68d083c8b9cb2b829af0a78cf0e",
+        "vibe_shift": "Essentially unchanged in tone and strictness, with only a small expansion of localization coverage to include Turkish.",
+        "summary": "The two versions are nearly identical; the only substantive change is in the README section, where the list of localized README files to keep in sync gained a Turkish (`tr-TR`) entry. A stray empty bullet point was also left behind at the end of that list, suggesting an in-progress or slightly sloppy edit rather than a deliberate rule. No other guidance on AI usage, code style, licensing, provider presets, or testing was altered.",
+        "key_changes": [
+          "Added `docs/i18n/README.tr-TR.md` to the list of localized READMEs that must be synced when README.md changes",
+          "Left a dangling empty list item (`- `) at the end of the README sync list, an apparent editing artifact",
+          "All other sections (Development Assistance, Git Commit Notes, License Headers, Code Style, Provider Presets, Testing) are unchanged"
+        ],
+        "timestamp": "2026-12-23T08:00:03.846439+00:00"
+      }
+    ]
   },
   "BerriAI/litellm": {
     "stars": 60808,
@@ -11095,6 +11157,97 @@
     "archetype": "Anti-Slop Minimalist",
     "vibe": "Every route should do one thing, fetch it once, and never invent a feature RSSHub already ships.",
     "discovered_at": "2026-12-22T08:11:00.181572+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "twbs/bootstrap": {
+    "stars": 175494,
+    "language": "JavaScript",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "bb9e15dd7568a5b02e87573396961b0b05a248e0"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Ship the diff, not the diary — and write every line like the next maintainer is reading it.",
+    "discovered_at": "2026-12-23T08:01:03.049151+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "stars": 167730,
+    "language": "Python",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "585a881d2354f23e61cebe6e8ebf7d99cafea69a",
+      "CLAUDE.md": "5f48a2875ab7bfe9d7883d678fc2a69d6e7ff57f",
+      ".github/copilot-instructions.md": "aa7edfa59fd15f65710d31e0cc2cc49f58cd3a7a"
+    },
+    "source": "trending",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Route before you render: query the design database first, then ship token-driven, accessible UI.",
+    "discovered_at": "2026-12-23T08:01:14.553453+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "vitejs/vite": {
+    "stars": 84882,
+    "language": "TypeScript",
+    "description": "Next generation frontend tooling. It's fast!",
+    "files": [
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      ".github/copilot-instructions.md": "ee997e43007f237d699ee26933517aa5d7e6a499"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Ship fast tooling only after proving the problem can't be solved with smarter defaults, existing options, or a plugin.",
+    "discovered_at": "2026-12-23T08:01:20.715711+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "pipeshub-ai/pipeshub-ai": {
+    "stars": 4222,
+    "language": "Python",
+    "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a271a2e076aacb3cbeb008b0663d0c565ae6e4c3",
+      "CLAUDE.md": "ae1634d3fb885ccc0c9d2982fb18a6a15ea4e186"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Every abstraction is a contract, every guide is a test, and every backend gets its day in CI.",
+    "discovered_at": "2026-12-23T08:01:32.388697+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "zheznanohana/nekodrop": {
+    "stars": 4622,
+    "language": "Rust",
+    "description": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "d4cedc9fe5f7079a782311864aefda5ac6ec4cdb"
+    },
+    "source": "popular_stars",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Never touch the maintainer's SSD — push the work to CI and solve it yourself before asking.",
+    "discovered_at": "2026-12-23T08:01:42.039819+00:00",
     "pr_url": null,
     "status": "discovered"
   }

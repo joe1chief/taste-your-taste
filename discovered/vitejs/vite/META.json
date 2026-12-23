@@ -1,0 +1,24 @@
+{
+  "stars": 84882,
+  "language": "TypeScript",
+  "description": "Next generation frontend tooling. It's fast!",
+  "url": "https://github.com/vitejs/vite",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship fast tooling only after proving the problem can't be solved with smarter defaults, existing options, or a plugin.",
+  "highlights": [
+    "Config-surface gate: any new config option must first be justified against smarter defaults, existing options, or a plugin",
+    "PR descriptions must state the problem, the rationale, and for bug fixes the root cause with code links",
+    "Comments explain 'why', not 'what' — intent over narration",
+    "Testing preference: unit tests without mocks where possible, E2E coverage lives in playground/",
+    "Explicit performance non-regression check as a merge consideration"
+  ],
+  "assessment": "This is a disciplined, low-ceremony contributor guide that spends its words on the decisions that actually rot a build tool: API surface growth, unexplained implementation choices, and mock-heavy tests. The config-option gate is the standout rule — it forces contributors to defend new knobs against defaults and plugins, which is exactly how a tool like Vite avoids becoming a configuration maze. Requiring root-cause explanations for bug fixes and 'why' comments keeps the codebase legible without demanding exhaustive documentation.",
+  "files": [
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    ".github/copilot-instructions.md": "ee997e43007f237d699ee26933517aa5d7e6a499"
+  },
+  "discovered_at": "2026-12-23T08:01:20.715226+00:00",
+  "repo": "vitejs/vite"
+}

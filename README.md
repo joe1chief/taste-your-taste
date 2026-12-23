@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e75227ab03159759">
-    <img src="assets/almanac/masthead.svg?v=37eb4f15dd111589" alt="Taste Your Taste: 432 tracked projects, 26 curated, 406 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=f9c7bd73546bc119">
+    <img src="assets/almanac/masthead.svg?v=c46ead402809db29" alt="Taste Your Taste: 437 tracked projects, 26 curated, 411 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-22T08:11:00Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51007440408)
+Last completed scan: [`2026-12-23T08:01:42Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51281544973)
 
-`2026-12-22` UTC
+`2026-12-23` UTC
 
-- `DIYgod/RSSHub` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/diygod/rsshub)
-- `pocket-nexus/pocketjs` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pocket-nexus/pocketjs)
-- `MengTo/Skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mengto/skills)
-- `deepseek-ai/3FS` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/deepseek-ai/3fs)
-- `NVIDIA/garak` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/garak)
+- `zheznanohana/nekodrop` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zheznanohana/nekodrop)
+- `pipeshub-ai/pipeshub-ai` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pipeshub-ai/pipeshub-ai)
+- `vitejs/vite` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vitejs/vite)
+- `nextlevelbuilder/ui-ux-pro-max-skill` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nextlevelbuilder/ui-ux-pro-max-skill)
+- `twbs/bootstrap` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twbs/bootstrap)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

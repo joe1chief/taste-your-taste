@@ -1,0 +1,28 @@
+{
+  "stars": 167730,
+  "language": "Python",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Route before you render: query the design database first, then ship token-driven, accessible UI.",
+  "highlights": [
+    "A skill routing matrix forces domain selection (styling, design-system, brand, slides, banner, design) before any code is generated, preventing generic one-size-fits-all output.",
+    "Design decisions are grounded in bundled search scripts over curated datasets (51 styles, 194 palettes, 74 font pairings, 141 UX guidelines, 22 stacks) rather than model improvisation.",
+    "Accessibility is a hard default, not a checklist item: WCAG AA contrast ratios, full keyboard navigation with visible :focus-visible outlines, ARIA only where semantics fall short, and graceful IME composition handling.",
+    "Explicit anti-magic-value rule: prefer design tokens for color, spacing, and type scale over arbitrary hex codes and pixel guesses.",
+    "Concrete responsive constraints: fluid Grid/Flexbox layouts, no fixed-width overflow, and 44x44px minimum touch targets on mobile."
+  ],
+  "assessment": "This file treats UI generation as a retrieval-and-routing problem rather than a taste problem, which is the right instinct for an agent that would otherwise hallucinate palettes and spacing values. The quality guidelines are unusually specific for a design prompt — IME composition, focus-visible, 44px touch targets, and contrast ratios are the exact failure modes agents actually hit. It stays disciplined by pairing every abstract principle with a concrete threshold, keeping the tone instructional rather than aspirational.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "585a881d2354f23e61cebe6e8ebf7d99cafea69a",
+    "CLAUDE.md": "5f48a2875ab7bfe9d7883d678fc2a69d6e7ff57f",
+    ".github/copilot-instructions.md": "aa7edfa59fd15f65710d31e0cc2cc49f58cd3a7a"
+  },
+  "discovered_at": "2026-12-23T08:01:14.552673+00:00",
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+}

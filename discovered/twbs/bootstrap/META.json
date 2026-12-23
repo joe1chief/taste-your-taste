@@ -1,0 +1,24 @@
+{
+  "stars": 175494,
+  "language": "JavaScript",
+  "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+  "url": "https://github.com/twbs/bootstrap",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship the diff, not the diary — and write every line like the next maintainer is reading it.",
+  "highlights": [
+    "Reply discipline is codified: 75-word target, 150-word hard cap, answer in the first sentence, no process narration, no restating the diff, no unsolicited next steps.",
+    "Prose is governed by ASD-STE100 Simplified Technical English — short sentences, active voice, one term per thing — applied to replies, docs, comments, commits, and PRs alike.",
+    "SCSS rules are opinionated and enforceable: @use/@forward only, component tokens as maps of CSS custom properties, banned raw border-radius/transition, banned lighten()/darken(), banned border: none.",
+    "TypeScript surface is deliberately curated: every _-prefixed member is protected (never private) so internals stay out of the published .d.ts, with type-level API tests checking both source and shipped declarations.",
+    "Generated artifacts are declared off-limits and derived at build time — dependency tables, browser floors, and SRI are computed, never hand-maintained."
+  ],
+  "assessment": "This file treats agent behavior as an engineering surface: it constrains output length and prose style as tightly as it constrains Sass module syntax, which prevents the usual LLM failure mode of verbose, self-narrating diffs. The technical rules are unusually specific and non-obvious — protected-not-private members for .d.ts hygiene, dual type-level tests for source and dist, build-time derivation of browser targets — showing taste earned from real maintenance pain rather than generic best-practice boilerplate. The teaching clause is a smart exception carve-out: brevity by default, depth on request.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "bb9e15dd7568a5b02e87573396961b0b05a248e0"
+  },
+  "discovered_at": "2026-12-23T08:01:03.048285+00:00",
+  "repo": "twbs/bootstrap"
+}

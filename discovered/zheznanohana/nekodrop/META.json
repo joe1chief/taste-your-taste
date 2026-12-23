@@ -1,0 +1,24 @@
+{
+  "stars": 4622,
+  "language": "Rust",
+  "description": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+  "url": "https://github.com/zheznanohana/nekodrop",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Never touch the maintainer's SSD — push the work to CI and solve it yourself before asking.",
+  "highlights": [
+    "Hard ban on local `cargo build` / `cargo test` / `cargo check` because `rust/target` eats 12+ GB and hammers the SSD; all compilation, unit tests, selftests and version checks run through GitHub Actions.",
+    "On-demand cloud verification via `gh workflow run verify.yml --ref <branch>`, with a `-f crates=\"...\"` escape hatch for targeted fast tests instead of full workspace runs.",
+    "A 'find your own way first' rule born from a real incident: when a tag push returned 403, the agent kept asking the maintainer to do it manually instead of routing the tag through a merged PR and GitHub Actions.",
+    "Release is fully automated on merge to main: `release.yml` detects an `AppVersion` in `installer/nekodrop.iss` with no matching tag plus a `CHANGELOG.md` section, runs a 10-second version consistency check, then builds, tags and publishes — nobody pushes tags by hand.",
+    "Version bumps are a single atomic 6-file edit (iss, platform_hooks.rs, cli selftest assertion, tauri.conf.json, nekodrop-mcp Cargo.toml + Cargo.lock), with release channel derived from the CHANGELOG heading text."
+  ],
+  "assessment": "This is an unusually operational instruction file: instead of style rules it encodes hard-won workflow lessons and resource constraints, which is exactly where agents actually fail. The cloud-only build rule is a concrete, measurable guardrail (12+ GB of disk churn) rather than a vague preference, and the release pipeline is designed so the agent's default path is the correct one — no manual tag pushing, no human round-trips. The 'try every path before asking' section is notable for being written as a post-mortem with a dated incident, turning a behavioral correction into a durable rule.",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "d4cedc9fe5f7079a782311864aefda5ac6ec4cdb"
+  },
+  "discovered_at": "2026-12-23T08:01:42.039319+00:00",
+  "repo": "zheznanohana/nekodrop"
+}
