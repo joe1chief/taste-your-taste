@@ -777,7 +777,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9cd6e218ff366bf9c01addc11f2ea23d13b3a1ff"
+      "AGENTS.md": "5cc297e3991731f719d8ac02667bb1fc14218ed2"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -855,6 +855,18 @@
           "Removed rule: After code changes (not docs): `npm run check` (full output, no tail). Fix all errors, warnings, and infos before committing. Does not run t"
         ],
         "timestamp": "2026-12-23T08:00:12.115162+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "9cd6e218ff366bf9c01addc11f2ea23d13b3a1ff",
+        "new_sha": "5cc297e3991731f719d8ac02667bb1fc14218ed2",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +14 est. tokens).",
+        "key_changes": [
+          "Added rule: Pi Roam's test files (`apps/roam`) run only through its runner: `cd apps/roam && npm test -- <files>` (`--name <pattern>` for some cases, `-",
+          "Removed rule: Pi Roam's test files (`apps/roam`, stand-ins included) run only through its runner: `cd apps/roam && npm test -- <files>` (`--name <pattern>"
+        ],
+        "timestamp": "2026-12-24T08:00:34.946135+00:00"
       }
     ]
   },
@@ -3850,7 +3862,8 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "3d8659cf18cc3007dd2e5afa2c5e867e2aeb8764"
+      "AGENTS.md": "c07c535d651822366679d558bd6b57f029f4fd91",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -3875,6 +3888,22 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-15T08:36:54.130560+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "3d8659cf18cc3007dd2e5afa2c5e867e2aeb8764",
+        "new_sha": "c07c535d651822366679d558bd6b57f029f4fd91",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 43 added and 113 removed non-empty lines (net -93 lines, +163 est. tokens).",
+        "key_changes": [
+          "Added section: `Design Principles`",
+          "Added: This is your project and your codebase: you will maintain it for a long time, over which a high volume of changes will be made. When making ",
+          "Added section: `New Features and Functionality`",
+          "Added: Avoid \"bolting on\" new functionality to the existing structure; think deeply about how it can be incorporated in the cleanest and least inva",
+          "Removed: > These instructions apply to **all** AI-assisted contributions to `vllm-project/vllm`.",
+          "Removed: > Breaching these guidelines can result in automatic banning."
+        ],
+        "timestamp": "2026-12-24T08:00:23.035598+00:00"
       }
     ]
   },
@@ -7459,7 +7488,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "76c46102bb82ddc1f70d38ce8523fd2b13f851ae"
+      "AGENTS.md": "112092596fd096ac5e723c85918469dc8128d007"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
@@ -7467,7 +7496,25 @@
     "discovered_at": "2026-11-17T09:53:23.757512+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/347",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "76c46102bb82ddc1f70d38ce8523fd2b13f851ae",
+        "new_sha": "112092596fd096ac5e723c85918469dc8128d007",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 22 added and 2 removed non-empty lines (net +29 lines, +757 est. tokens).",
+        "key_changes": [
+          "Added: This guide is for AI coding agents working in the Svelte monorepo. It includes everything agents need from [`CONTRIBUTING.md`](./CONTRIBUTIN",
+          "Added: Run these from the repo root:",
+          "Added rule: Test: `pnpm test <suite> -t <pattern>`, for example `pnpm test runtime-runes -t async-abort-signal`. Suites are the directories in `packages",
+          "Added rule: Test environment variables: `SVELTE_NO_ASYNC=true` runs the runtime suites without the `async` flag, `NO_COMPILE_CACHE=true` forces test com",
+          "Removed: This guide is for AI coding agents working in the Svelte monorepo.",
+          "Removed rule: Important: Read and follow [`CONTRIBUTING.md`](./CONTRIBUTING.md) as well - it contains essential information about testing, code structure,"
+        ],
+        "timestamp": "2026-12-24T08:00:19.093524+00:00"
+      }
+    ]
   },
   "kajisho5/ffmpeg-skill": {
     "stars": 7382,
@@ -7650,7 +7697,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "dc488106066b5c21fca3fa5348c4068aeb04932e",
+      "AGENTS.md": "3cffc4cf9111c916a57091753f9d9ea4a0553acd",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -7681,6 +7728,22 @@
           "Minor trailing text truncation changed `absorb PR lands` to `absorb PR land`."
         ],
         "timestamp": "2026-12-17T07:54:57.704574+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "dc488106066b5c21fca3fa5348c4068aeb04932e",
+        "new_sha": "3cffc4cf9111c916a57091753f9d9ea4a0553acd",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 33 added and 17 removed non-empty lines (net +21 lines, +695 est. tokens).",
+        "key_changes": [
+          "Added: | `cargo test -p appwrite-<service>` | Rust tests for one API module, on the host: SQLite files and fakes, no containers |",
+          "Added: | `cargo test -p appwrite-<service> --test spec` | Check a module's Rust routes against the PHP actions they port; coverage differs by crate",
+          "Added: | `cargo fmt --all` | Format the Rust workspace |",
+          "Added: | `cargo clippy -p <crate> --all-targets --all-features -- -D warnings` | Lint one crate the way CI does |",
+          "Removed rule: crates/ -- Rust workspace crates (`appwrite`, `extension`, `tools`, `utopia`) powering Rust workers and tasks. See [apps/README.md](apps/REA",
+          "Removed: Action files must be `Get.php`, `Create.php`, `Update.php`, `Delete.php`, or `XList.php` (`List` is reserved). Model non-CRUD work as a prop"
+        ],
+        "timestamp": "2026-12-24T08:00:36.853067+00:00"
       }
     ]
   },
@@ -7693,7 +7756,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "3352c63dccda623567b04f69ba2386714c0a7b34",
+      "AGENTS.md": "1ddc7524cfec82c9d94c28c988e8da2410ebec8d",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -7734,6 +7797,22 @@
           "Kept the Linear branch-name rule and its security-fix exception unchanged"
         ],
         "timestamp": "2026-12-11T17:21:03.375109+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "3352c63dccda623567b04f69ba2386714c0a7b34",
+        "new_sha": "1ddc7524cfec82c9d94c28c988e8da2410ebec8d",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 25 added and 462 removed non-empty lines (net -518 lines, -7219 est. tokens).",
+        "key_changes": [
+          "Added: Minimal repository instructions. Mechanical rules live in `@n8n/code-health`,",
+          "Added: ESLint/Oxlint, Vize, Stylelint, and Vitest — rely on them.",
+          "Added rule: Always use `pnpm`. Pass secrets via environment variables, not CLI args.",
+          "Added rule: Do not pass arguments after `--` to a `turbo` task in CI scripts or workflows",
+          "Removed: This file provides guidance on how to work with the n8n repository.",
+          "Removed section: `Project Overview`"
+        ],
+        "timestamp": "2026-12-24T08:00:26.304508+00:00"
       }
     ]
   },
@@ -7745,7 +7824,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "0273420290d947813eae0902c0cd9bd737ffb7f5"
+      "AGENTS.md": "a8989f862b5d0d2680f5da5d18f5ebf59ea9697c"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -7753,7 +7832,23 @@
     "discovered_at": "2026-11-19T09:39:20.758730+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/372",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "0273420290d947813eae0902c0cd9bd737ffb7f5",
+        "new_sha": "a8989f862b5d0d2680f5da5d18f5ebf59ea9697c",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 8 added and 0 removed non-empty lines (net +11 lines, +631 est. tokens).",
+        "key_changes": [
+          "Added section: `The engine's value model: one value on screen, one pending value per hold`",
+          "Added: This is the model the signals engine is built to. The rules say what the screen shows; this says what a node may store to show it. It is not",
+          "Added rule: A node has the value the screen shows and one pending value per hold. Holds that overlap on a node merge into one (F-2, D-33), so two holds ",
+          "Added rule: A lane is a hold of its own over the hold it reads ahead of, and only the author can open one, with a read ahead they wrote: `latest`, `isPe"
+        ],
+        "timestamp": "2026-12-24T08:00:16.589917+00:00"
+      }
+    ]
   },
   "spotify-web-api-java/spotify-web-api-java": {
     "stars": 1076,
@@ -11248,6 +11343,95 @@
     "archetype": "Pragmatic Systems",
     "vibe": "Never touch the maintainer's SSD — push the work to CI and solve it yourself before asking.",
     "discovered_at": "2026-12-23T08:01:42.039819+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "mlflow/mlflow": {
+    "stars": 29854,
+    "language": "Python",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+      "CLAUDE.md": "30894753884e2bf3a943424a2bb72df3dcf6a6b1"
+    },
+    "source": "trending",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-24T08:00:40.408294+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "pydantic/pydantic": {
+    "stars": 30331,
+    "language": "Python",
+    "description": "Data validation using Python type hints",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "210125cc7db996036876b2a34033c156498a4960"
+    },
+    "source": "trending",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "discovered_at": "2026-12-24T08:00:42.517274+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "apache/kafka": {
+    "stars": 34510,
+    "language": "Java",
+    "description": "Apache Kafka - A distributed event streaming platform",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "12a46fa7dfb67b9c403c76796866ed0868c42dd2"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-24T08:00:44.589765+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "electron/electron": {
+    "stars": 124586,
+    "language": "C++",
+    "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "files": [
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "4660125ea1f4eb902c2b0bd18a930e27f0d38b6e",
+      ".github/copilot-instructions.md": "6c68db0be9d68e637a6fd066f5c50284d923ffe7"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-24T08:00:47.354535+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "eslint/eslint": {
+    "stars": 27801,
+    "language": "JavaScript",
+    "description": "Find and fix problems in your JavaScript code.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "9d305f00d7f06b0ef4b11e4b7a1da324852a2f75"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-24T08:00:50.036035+00:00",
     "pr_url": null,
     "status": "discovered"
   }

@@ -1,0 +1,25 @@
+{
+  "stars": 29854,
+  "language": "Python",
+  "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+  "url": "https://github.com/mlflow/mlflow",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+    "Knowledge Cutoff Note",
+    "Claude's training data may lag behind current releases. When reviewing docs or code, don't flag unfamiliar names as speculative or non-existent. Assume the authors are referencing ",
+    "Code Style Principles"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2205 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+    "CLAUDE.md": "30894753884e2bf3a943424a2bb72df3dcf6a6b1"
+  },
+  "discovered_at": "2026-12-24T08:00:40.407952+00:00",
+  "repo": "mlflow/mlflow"
+}

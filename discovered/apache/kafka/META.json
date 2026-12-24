@@ -1,0 +1,23 @@
+{
+  "stars": 34510,
+  "language": "Java",
+  "description": "Apache Kafka - A distributed event streaming platform",
+  "url": "https://github.com/apache/kafka",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Licensed to the Apache Software Foundation (ASF) under one or more",
+    "contributor license agreements.  See the NOTICE file distributed with",
+    "this work for additional information regarding copyright ownership.",
+    "The ASF licenses this file to You under the Apache License, Version 2.0"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2631 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "12a46fa7dfb67b9c403c76796866ed0868c42dd2"
+  },
+  "discovered_at": "2026-12-24T08:00:44.589470+00:00",
+  "repo": "apache/kafka"
+}

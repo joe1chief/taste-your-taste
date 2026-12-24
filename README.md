@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=f9c7bd73546bc119">
-    <img src="assets/almanac/masthead.svg?v=c46ead402809db29" alt="Taste Your Taste: 437 tracked projects, 26 curated, 411 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d22cc224e5caf9a8">
+    <img src="assets/almanac/masthead.svg?v=9c1bbfcadec49371" alt="Taste Your Taste: 442 tracked projects, 26 curated, 416 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-23T08:01:42Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51281544973)
+Last completed scan: [`2026-12-24T08:00:50Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51541005317)
 
-`2026-12-23` UTC
+`2026-12-24` UTC
 
-- `zheznanohana/nekodrop` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zheznanohana/nekodrop)
-- `pipeshub-ai/pipeshub-ai` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pipeshub-ai/pipeshub-ai)
-- `vitejs/vite` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vitejs/vite)
-- `nextlevelbuilder/ui-ux-pro-max-skill` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nextlevelbuilder/ui-ux-pro-max-skill)
-- `twbs/bootstrap` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/twbs/bootstrap)
+- `eslint/eslint` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/eslint/eslint)
+- `electron/electron` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/electron/electron)
+- `apache/kafka` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/kafka)
+- `pydantic/pydantic` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/pydantic)
+- `mlflow/mlflow` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mlflow/mlflow)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

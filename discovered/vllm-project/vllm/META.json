@@ -16,7 +16,8 @@
     "AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "3d8659cf18cc3007dd2e5afa2c5e867e2aeb8764"
+    "AGENTS.md": "c07c535d651822366679d558bd6b57f029f4fd91",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-21T06:46:03.227123+00:00",
   "repo": "vllm-project/vllm"

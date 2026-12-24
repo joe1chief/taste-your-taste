@@ -1,0 +1,20 @@
+{
+  "stars": 30331,
+  "language": "Python",
+  "description": "Data validation using Python type hints",
+  "url": "https://github.com/pydantic/pydantic",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "highlights": [
+    "Read and follow CONTRIBUTING.md, in particular the \"Pull Requests\", \"Writing tests\" and \"Commit and push your changes\" sections."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~34 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "210125cc7db996036876b2a34033c156498a4960"
+  },
+  "discovered_at": "2026-12-24T08:00:42.516998+00:00",
+  "repo": "pydantic/pydantic"
+}

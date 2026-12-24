@@ -1,0 +1,23 @@
+{
+  "stars": 27801,
+  "language": "JavaScript",
+  "description": "Find and fix problems in your JavaScript code.",
+  "url": "https://github.com/eslint/eslint",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "AI Agent Instructions",
+    "This file provides guidance to AI agents when working with code in this repository.",
+    "AI Disclosure Requirement",
+    "ESLint's [AI Usage Policy](docs/src/contribute/ai-policy.md) requires that AI-assisted contributions be disclosed. Whenever you (an AI) create content on GitHub for this project, y"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2164 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9d305f00d7f06b0ef4b11e4b7a1da324852a2f75"
+  },
+  "discovered_at": "2026-12-24T08:00:50.035732+00:00",
+  "repo": "eslint/eslint"
+}

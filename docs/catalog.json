@@ -1,17 +1,355 @@
 {
   "schema_version": 2,
-  "source_sha256": "20be90c2137eb84d7d843343bca727f1bf6b378d7cae8bbf09e6760ccbdaa589",
+  "source_sha256": "ff4a011e4b221fac032c0814d474b4ed7d74fea9842d2ef69ddc8206cfe2fb17",
   "last_scan": {
-    "completed_at": "2026-12-23T08:01:42Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51281544973"
+    "completed_at": "2026-12-24T08:00:50Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51541005317"
   },
-  "latest_update": "2026-12-23T08:01:42Z",
+  "latest_update": "2026-12-24T08:00:50Z",
   "counts": {
-    "total": 437,
+    "total": 442,
     "curated": 26,
-    "discovered": 411
+    "discovered": 416
   },
   "projects": [
+    {
+      "repo": "eslint/eslint",
+      "status": "discovered",
+      "stars": 27801,
+      "language": "JavaScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "AI Agent Instructions",
+      "highlights": [
+        "AI Agent Instructions",
+        "This file provides guidance to AI agents when working with code in this repository.",
+        "AI Disclosure Requirement"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/eslint/eslint/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/eslint/eslint/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/eslint/eslint",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/eslint/eslint",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-24T08:00:50Z",
+      "updated_at": "2026-12-24T08:00:50Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "electron/electron",
+      "status": "discovered",
+      "stars": 124586,
+      "language": "C++",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "CLAUDE.md, .github/copilot-instructions.md",
+      "highlight": "Electron Development Guide",
+      "highlights": [
+        "Electron Development Guide",
+        "Running node_modules binaries",
+        "Never use `npx`. It is considered dangerous because it can silently fetch and execute arbitrary packages from the registry. Always run binaries through one of these safer mechanism"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/copilot-instructions.md",
+          "path": "discovered/electron/electron/.github/copilot-instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/electron/electron/.github/copilot-instructions.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/electron/electron/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/electron/electron/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/electron/electron",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/electron/electron",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-24T08:00:47Z",
+      "updated_at": "2026-12-24T08:00:47Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "apache/kafka",
+      "status": "discovered",
+      "stars": 34510,
+      "language": "Java",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Licensed to the Apache Software Foundation (ASF) under one or more",
+      "highlights": [
+        "Licensed to the Apache Software Foundation (ASF) under one or more",
+        "contributor license agreements.  See the NOTICE file distributed with",
+        "this work for additional information regarding copyright ownership."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/apache/kafka/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/kafka/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/apache/kafka",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/kafka",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-24T08:00:44Z",
+      "updated_at": "2026-12-24T08:00:44Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "status": "discovered",
+      "stars": 30331,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "file": "AGENTS.md",
+      "highlight": "Read and follow CONTRIBUTING.md, in particular the \"Pull Requests\", \"Writing tests\" and \"Commit and push your changes\" sections.",
+      "highlights": [
+        "Read and follow CONTRIBUTING.md, in particular the \"Pull Requests\", \"Writing tests\" and \"Commit and push your changes\" sections."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pydantic/pydantic/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/pydantic/pydantic",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/pydantic",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-24T08:00:42Z",
+      "updated_at": "2026-12-24T08:00:42Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "status": "discovered",
+      "stars": 29854,
+      "language": "Python",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlights": [
+        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+        "Knowledge Cutoff Note",
+        "Claude's training data may lag behind current releases. When reviewing docs or code, don't flag unfamiliar names as speculative or non-existent. Assume the authors are referencing "
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/mlflow/mlflow/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mlflow/mlflow/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/mlflow/mlflow/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/mlflow/mlflow/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/mlflow/mlflow",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mlflow/mlflow",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-24T08:00:40Z",
+      "updated_at": "2026-12-24T08:00:40Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "appwrite/appwrite",
+      "status": "discovered",
+      "stars": 58361,
+      "language": "TypeScript",
+      "archetype": "Hacker Velocity",
+      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
+      "highlights": [
+        "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
+        "Commands",
+        "| Command | Purpose |"
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/appwrite/appwrite/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/appwrite/appwrite/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/appwrite/appwrite",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/370",
+      "discovered_at": "2026-11-19T09:39:17Z",
+      "updated_at": "2026-12-24T08:00:36Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "status": "discovered",
+      "stars": 111438,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
+      "file": "AGENTS.md",
+      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+      "highlights": [
+        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
+        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
+      ],
+      "evolution_count": 7,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/earendil-works/pi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/earendil-works/pi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
+      "discovered_at": "2026-10-02T07:43:44Z",
+      "updated_at": "2026-12-24T08:00:34Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "status": "discovered",
+      "stars": 211318,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "This file provides guidance on how to work with the n8n repository.",
+        "Project Overview"
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/n8n-io/n8n/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/n8n-io/n8n/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/n8n-io/n8n",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/n8n-io/n8n",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/371",
+      "discovered_at": "2026-11-19T09:39:19Z",
+      "updated_at": "2026-12-24T08:00:26Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "status": "discovered",
+      "stars": 94551,
+      "language": "Python",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md",
+      "highlight": "Agent Instructions for vLLM",
+      "highlights": [
+        "Agent Instructions for vLLM",
+        "> These instructions apply to **all** AI-assisted contributions to `vllm-project/vllm`.",
+        "> Breaching these guidelines can result in automatic banning."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/vllm-project/vllm/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/vllm-project/vllm",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vllm-project/vllm",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/141",
+      "discovered_at": "2026-10-21T06:46:03Z",
+      "updated_at": "2026-12-24T08:00:23Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "status": "discovered",
+      "stars": 89164,
+      "language": "JavaScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md",
+      "highlight": "Svelte Coding Agent Guide",
+      "highlights": [
+        "Svelte Coding Agent Guide",
+        "This guide is for AI coding agents working in the Svelte monorepo.",
+        "Important:** Read and follow [`CONTRIBUTING.md`](./CONTRIBUTING.md) as well - it contains essential information about testing, code structure, and contribution guidelines that applies here."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/sveltejs/svelte/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sveltejs/svelte/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/sveltejs/svelte",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sveltejs/svelte",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/347",
+      "discovered_at": "2026-11-17T09:53:23Z",
+      "updated_at": "2026-12-24T08:00:19Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "solidjs/solid",
+      "status": "discovered",
+      "stars": 36723,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Agent guide \u2014 solidjs/solid",
+      "highlights": [
+        "Agent guide \u2014 solidjs/solid",
+        "This file is the one agent instruction file for the repo (Codex, Cursor, Copilot, Gemini CLI and Claude Code all read a root `AGENTS.md`). Package guides with more detail are in `.cursor/rules/`: read `signals.mdc`, `solid-core.mdc`, `web.mdc` or `testing-patterns.mdc` before changing that package or its tests.",
+        "`main` is Solid 2.0. Solid 1.x lives on the `1.x` branch. The `next` branch no longer exists; older docs that say \"on `next`\" mean what is now `main`."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/solidjs/solid/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/solidjs/solid/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/solidjs/solid",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/solidjs/solid",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/372",
+      "discovered_at": "2026-11-19T09:39:20Z",
+      "updated_at": "2026-12-24T08:00:16Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "zheznanohana/nekodrop",
       "status": "discovered",
@@ -232,36 +570,6 @@
       "issue_url": null,
       "discovered_at": null,
       "updated_at": "2026-12-23T08:00:21Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "earendil-works/pi",
-      "status": "discovered",
-      "stars": 111438,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
-      "file": "AGENTS.md",
-      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-      "highlights": [
-        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
-        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
-      ],
-      "evolution_count": 6,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/earendil-works/pi/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/earendil-works/pi",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
-      "discovered_at": "2026-10-02T07:43:44Z",
-      "updated_at": "2026-12-23T08:00:12Z",
       "latest_change": "Rules updated"
     },
     {
@@ -2230,36 +2538,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "appwrite/appwrite",
-      "status": "discovered",
-      "stars": 58361,
-      "language": "TypeScript",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
-      "highlights": [
-        "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
-        "Commands",
-        "| Command | Purpose |"
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/appwrite/appwrite/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/appwrite/appwrite/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/appwrite/appwrite",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/appwrite/appwrite",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/370",
-      "discovered_at": "2026-11-19T09:39:17Z",
-      "updated_at": "2026-12-17T07:54:57Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "backnotprop/plannotator",
       "status": "discovered",
       "stars": 10590,
@@ -3692,36 +3970,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/312",
       "discovered_at": "2026-11-13T08:53:22Z",
       "updated_at": "2026-12-11T17:21:07Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "n8n-io/n8n",
-      "status": "discovered",
-      "stars": 211318,
-      "language": "TypeScript",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "This file provides guidance on how to work with the n8n repository.",
-        "Project Overview"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/n8n-io/n8n/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/n8n-io/n8n/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/n8n-io/n8n",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/n8n-io/n8n",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/371",
-      "discovered_at": "2026-11-19T09:39:19Z",
-      "updated_at": "2026-12-11T17:21:03Z",
       "latest_change": "Rules updated"
     },
     {
@@ -7328,36 +7576,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "solidjs/solid",
-      "status": "discovered",
-      "stars": 36723,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Agent guide \u2014 solidjs/solid",
-      "highlights": [
-        "Agent guide \u2014 solidjs/solid",
-        "This file is the one agent instruction file for the repo (Codex, Cursor, Copilot, Gemini CLI and Claude Code all read a root `AGENTS.md`). Package guides with more detail are in `.cursor/rules/`: read `signals.mdc`, `solid-core.mdc`, `web.mdc` or `testing-patterns.mdc` before changing that package or its tests.",
-        "`main` is Solid 2.0. Solid 1.x lives on the `1.x` branch. The `next` branch no longer exists; older docs that say \"on `next`\" mean what is now `main`."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/solidjs/solid/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/solidjs/solid/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/solidjs/solid",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/solidjs/solid",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/372",
-      "discovered_at": "2026-11-19T09:39:20Z",
-      "updated_at": "2026-11-19T09:39:20Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "astral-sh/uv",
       "status": "discovered",
       "stars": 92360,
@@ -7713,36 +7931,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "sveltejs/svelte",
-      "status": "discovered",
-      "stars": 89164,
-      "language": "JavaScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md",
-      "highlight": "Svelte Coding Agent Guide",
-      "highlights": [
-        "Svelte Coding Agent Guide",
-        "This guide is for AI coding agents working in the Svelte monorepo.",
-        "Important:** Read and follow [`CONTRIBUTING.md`](./CONTRIBUTING.md) as well - it contains essential information about testing, code structure, and contribution guidelines that applies here."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/sveltejs/svelte/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sveltejs/svelte/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/sveltejs/svelte",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sveltejs/svelte",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/347",
-      "discovered_at": "2026-11-17T09:53:23Z",
-      "updated_at": "2026-11-17T09:53:23Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "pytorch/pytorch",
       "status": "discovered",
       "stars": 104214,
@@ -7906,36 +8094,6 @@
       "discovered_at": "2026-11-15T08:37:19Z",
       "updated_at": "2026-11-15T08:37:19Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "vllm-project/vllm",
-      "status": "discovered",
-      "stars": 94551,
-      "language": "Python",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md",
-      "highlight": "Agent Instructions for vLLM",
-      "highlights": [
-        "Agent Instructions for vLLM",
-        "> These instructions apply to **all** AI-assisted contributions to `vllm-project/vllm`.",
-        "> Breaching these guidelines can result in automatic banning."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/vllm-project/vllm/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/vllm-project/vllm/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/vllm-project/vllm",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/vllm-project/vllm",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/141",
-      "discovered_at": "2026-10-21T06:46:03Z",
-      "updated_at": "2026-11-15T08:36:54Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "we-promise/sure",

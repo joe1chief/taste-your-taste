@@ -1,0 +1,25 @@
+{
+  "stars": 124586,
+  "language": "C++",
+  "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+  "url": "https://github.com/electron/electron",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Electron Development Guide",
+    "Running node_modules binaries",
+    "Never use `npx`. It is considered dangerous because it can silently fetch and execute arbitrary packages from the registry. Always run binaries through one of these safer mechanism",
+    "Preferred — spawn the executable directly from `node_modules/.bin/<tool>` (or the platform equivalent on Windows). This is what `script/lint.js` does for `oxlint`."
+  ],
+  "assessment": "Structured `CLAUDE.md` specification (~4031 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "CLAUDE.md",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "4660125ea1f4eb902c2b0bd18a930e27f0d38b6e",
+    ".github/copilot-instructions.md": "6c68db0be9d68e637a6fd066f5c50284d923ffe7"
+  },
+  "discovered_at": "2026-12-24T08:00:47.354136+00:00",
+  "repo": "electron/electron"
+}
