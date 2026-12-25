@@ -1,0 +1,23 @@
+{
+  "stars": 9969,
+  "language": "Rust",
+  "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+  "url": "https://github.com/pydantic/monty",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "highlights": [
+    "Agent instructions",
+    "Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before making changes.",
+    "Its contribution, documentation and resource-check policies apply to agent-authored changes too.",
+    "This file provides architecture, implementation guidance and agent-specific instructions."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~21294 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "67bdd4f5dc51fa9c4feee42d5c823ea2e109226d"
+  },
+  "discovered_at": "2026-12-25T08:19:28.483819+00:00",
+  "repo": "pydantic/monty"
+}

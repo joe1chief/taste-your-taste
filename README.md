@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d22cc224e5caf9a8">
-    <img src="assets/almanac/masthead.svg?v=9c1bbfcadec49371" alt="Taste Your Taste: 442 tracked projects, 26 curated, 416 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=be4f70af33d3ecb1">
+    <img src="assets/almanac/masthead.svg?v=20f3f166c0528470" alt="Taste Your Taste: 447 tracked projects, 26 curated, 421 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-24T08:00:50Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51541005317)
+Last completed scan: [`2026-12-25T08:19:33Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51754065977)
 
-`2026-12-24` UTC
+`2026-12-25` UTC
 
-- `eslint/eslint` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/eslint/eslint)
-- `electron/electron` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/electron/electron)
-- `apache/kafka` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/kafka)
-- `pydantic/pydantic` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/pydantic)
-- `mlflow/mlflow` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mlflow/mlflow)
+- `anomalyco/blood` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/blood)
+- `storytold/cadcraft` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/storytold/cadcraft)
+- `yetone/alma` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yetone/alma)
+- `pydantic/monty` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/monty)
+- `f/prompts.chat` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/f/prompts.chat)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

@@ -1,17 +1,402 @@
 {
   "schema_version": 2,
-  "source_sha256": "ff4a011e4b221fac032c0814d474b4ed7d74fea9842d2ef69ddc8206cfe2fb17",
+  "source_sha256": "09541e85948dfc9494479da9f5deb668d4f325beeee642492d1a77499f42816e",
   "last_scan": {
-    "completed_at": "2026-12-24T08:00:50Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51541005317"
+    "completed_at": "2026-12-25T08:19:33Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51754065977"
   },
-  "latest_update": "2026-12-24T08:00:50Z",
+  "latest_update": "2026-12-25T08:19:33Z",
   "counts": {
-    "total": 442,
+    "total": 447,
     "curated": 26,
-    "discovered": 416
+    "discovered": 421
   },
   "projects": [
+    {
+      "repo": "anomalyco/blood",
+      "status": "discovered",
+      "stars": 10209,
+      "language": "C",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
+      "highlights": [
+        "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
+        "Write Blood (syntax, idioms, CLI, stdlib & `pkg/`): [skills/blood/SKILL.md](skills/blood/SKILL.md)",
+        "Compiler/stdlib/pkg workflow: [docs/compiler-workflow.md](docs/compiler-workflow.md)"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/blood/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/blood",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/blood",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-25T08:19:33Z",
+      "updated_at": "2026-12-25T08:19:33Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "status": "discovered",
+      "stars": 9287,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Rules for agents in Craft repositories",
+      "highlights": [
+        "Rules for agents in Craft repositories",
+        "Source: `standards/app-agents.md` in storytold/craft-contrib; don't edit this copy. Standards: https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
+        "Key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/storytold/cadcraft/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/storytold/cadcraft/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/storytold/cadcraft",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/storytold/cadcraft",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-25T08:19:32Z",
+      "updated_at": "2026-12-25T08:19:32Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "yetone/alma",
+      "status": "discovered",
+      "stars": 2972,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Read `CLAUDE.md`: it is the rulebook for every agent in this repository,",
+      "highlights": [
+        "Read `CLAUDE.md`: it is the rulebook for every agent in this repository,",
+        "not only Claude Code. The rule agents break most:",
+        "Every UI is MyGo (`desktop-native/`); the React/Electron UI is gone"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/yetone/alma/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yetone/alma/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/yetone/alma/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yetone/alma/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/yetone/alma",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yetone/alma",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-25T08:19:30Z",
+      "updated_at": "2026-12-25T08:19:30Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "pydantic/monty",
+      "status": "discovered",
+      "stars": 9969,
+      "language": "Rust",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Agent instructions",
+      "highlights": [
+        "Agent instructions",
+        "Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before making changes.",
+        "Its contribution, documentation and resource-check policies apply to agent-authored changes too."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pydantic/monty/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/monty/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/pydantic/monty",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/monty",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-25T08:19:28Z",
+      "updated_at": "2026-12-25T08:19:28Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "f/prompts.chat",
+      "status": "discovered",
+      "stars": 181382,
+      "language": "MDX",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "> Guidelines for AI coding agents working on this project.",
+      "highlights": [
+        "> Guidelines for AI coding agents working on this project.",
+        "Project Overview",
+        "prompts.chat is a social platform for AI prompts built with Next.js 16. It allows users to share, discover, and collect prompts from the community. The project is open source and c"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/f/prompts.chat/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/f/prompts.chat/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/f/prompts.chat/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/f/prompts.chat/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/f/prompts.chat",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/f/prompts.chat",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-25T08:19:26Z",
+      "updated_at": "2026-12-25T08:19:26Z",
+      "latest_change": "New discovery"
+    },
+    {
+      "repo": "morluto/rea",
+      "status": "discovered",
+      "stars": 10787,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
+      "file": "AGENTS.md",
+      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+      "highlights": [
+        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
+        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
+        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
+      ],
+      "evolution_count": 17,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/morluto/rea/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/morluto/rea",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
+      "discovered_at": "2026-10-07T07:53:49Z",
+      "updated_at": "2026-12-25T08:19:23Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "openbot-hub/openbot",
+      "status": "discovered",
+      "stars": 17156,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "file": "AGENTS.md",
+      "highlight": "Repository guidance",
+      "highlights": [
+        "Repository guidance",
+        "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,",
+        "explanations, final answers, commit messages, PR descriptions, and review comments. Be as concise as"
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/openbot-hub/openbot/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openbot-hub/openbot/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openbot-hub/openbot",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openbot-hub/openbot",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-15T20:58:53Z",
+      "updated_at": "2026-12-25T08:19:21Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "LodyAI/Lody",
+      "status": "discovered",
+      "stars": 1879,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, .agents/AGENTS.md, .agents/CLAUDE.md",
+      "highlight": "Repository rules",
+      "highlights": [
+        "Repository rules",
+        "`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only.",
+        "Read the ancestor and scoped `AGENTS.md` files for the paths you change, then"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": ".agents/AGENTS.md",
+          "path": "discovered/lodyai/lody/.agents/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/.agents/AGENTS.md"
+        },
+        {
+          "name": ".agents/CLAUDE.md",
+          "path": "discovered/lodyai/lody/.agents/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/.agents/CLAUDE.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/lodyai/lody/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/lodyai/lody/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/LodyAI/Lody",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lodyai/lody",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/448",
+      "discovered_at": "2026-11-29T09:39:20Z",
+      "updated_at": "2026-12-25T08:19:15Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "status": "discovered",
+      "stars": 24826,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+      "highlights": [
+        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
+        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
+        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
+      ],
+      "evolution_count": 16,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pingdotgg/t3code/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
+      "discovered_at": "2026-10-04T07:34:07Z",
+      "updated_at": "2026-12-25T08:19:04Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "status": "discovered",
+      "stars": 60808,
+      "language": "Python",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Write code that reads like prose, test only what you own, and never let AI slop into the repo.",
+      "file": "AGENTS.md",
+      "highlight": "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
+      "highlights": [
+        "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
+        "Tests must fail when the feature breaks, not just when code structure changes; mutation testing should show >90% kill rate.",
+        "Never pin external facts (vendor prices, third-party fields, dates) as literals; assert invariants your code guarantees instead."
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/berriai/litellm/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/berriai/litellm/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/BerriAI/litellm",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/berriai/litellm",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/66",
+      "discovered_at": "2026-10-10T07:53:54Z",
+      "updated_at": "2026-12-25T08:18:59Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "stablyai/orca",
+      "status": "discovered",
+      "stars": 88175,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+      "highlights": [
+        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
+        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
+      ],
+      "evolution_count": 15,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/stablyai/orca/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/stablyai/orca",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
+      "discovered_at": "2026-10-09T08:09:37Z",
+      "updated_at": "2026-12-25T08:18:54Z",
+      "latest_change": "Rules updated"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "status": "discovered",
+      "stars": 111438,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
+      "file": "AGENTS.md",
+      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+      "highlights": [
+        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
+        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
+        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
+      ],
+      "evolution_count": 8,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/earendil-works/pi/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/earendil-works/pi",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
+      "discovered_at": "2026-10-02T07:43:44Z",
+      "updated_at": "2026-12-25T08:18:52Z",
+      "latest_change": "Rules updated"
+    },
     {
       "repo": "eslint/eslint",
       "status": "discovered",
@@ -198,36 +583,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/370",
       "discovered_at": "2026-11-19T09:39:17Z",
       "updated_at": "2026-12-24T08:00:36Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "earendil-works/pi",
-      "status": "discovered",
-      "stars": 111438,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Multi-agent-safe, type-strict, no-fluff engineering with explicit guardrails for every destructive action.",
-      "file": "AGENTS.md",
-      "highlight": "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-      "highlights": [
-        "Multi-session git safety: only stage files you changed, never `git add -A`, never `git reset --hard` or `--no-verify`.",
-        "Erasable TypeScript only (Node strip-only mode): no enums, namespaces, parameter properties, or `import =`.",
-        "No inline/dynamic imports; top-level imports only, and never guess external API types \u2014 check node_modules."
-      ],
-      "evolution_count": 7,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/earendil-works/pi/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/earendil-works/pi/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/earendil-works/pi",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/earendil-works/pi",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
-      "discovered_at": "2026-10-02T07:43:44Z",
-      "updated_at": "2026-12-24T08:00:34Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1293,36 +1648,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "pingdotgg/t3code",
-      "status": "discovered",
-      "stars": 24826,
-      "language": "TypeScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Fight complexity, hit every surface, and never kill a process you didn't spawn.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-      "highlights": [
-        "Explicit 'three ways to hurt yourself' section: no pkill by pattern, no writing to live userdata, no baking origins into dev bundles.",
-        "Mandatory 'hit every surface' checklist covering entry points, clients, providers, agents, contracts, reverse states, connection modes, and docs.",
-        "Performance treated as a first-class constraint with active auditing for websocket payload bloat, GPU spikes, and list rendering."
-      ],
-      "evolution_count": 15,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/pingdotgg/t3code/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pingdotgg/t3code/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/pingdotgg/t3code",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pingdotgg/t3code",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/23",
-      "discovered_at": "2026-10-04T07:34:07Z",
-      "updated_at": "2026-12-21T08:03:40Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "getpaseo/paseo",
       "status": "discovered",
       "stars": 26190,
@@ -1580,36 +1905,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-14T16:35:16Z",
       "updated_at": "2026-12-20T07:21:17Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "stablyai/orca",
-      "status": "discovered",
-      "stars": 88175,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-      "highlights": [
-        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
-        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
-      ],
-      "evolution_count": 14,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/stablyai/orca/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/stablyai/orca",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
-      "discovered_at": "2026-10-09T08:09:37Z",
-      "updated_at": "2026-12-20T07:21:06Z",
       "latest_change": "Rules updated"
     },
     {
@@ -1950,36 +2245,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/389",
       "discovered_at": "2026-11-21T09:00:27Z",
       "updated_at": "2026-12-19T07:11:48Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "morluto/rea",
-      "status": "discovered",
-      "stars": 10787,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Treat every boundary as a contract, every failure as a signal, and every guess as a bug.",
-      "file": "AGENTS.md",
-      "highlight": "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-      "highlights": [
-        "Layered ESM TypeScript with strict inward-only dependency flow; provider protocols are forbidden in domain and application layers.",
-        "Boundary contracts must trace values through parsing, normalization, authorization, serialization, and CLI/MCP result, preserving meaningful failure reasons.",
-        "MCP tools start from the analyst question, not the provider API; prefer reusable inspect/search/trace/compare primitives over custom orchestration languages."
-      ],
-      "evolution_count": 16,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/morluto/rea/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/morluto/rea/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/morluto/rea",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/morluto/rea",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/45",
-      "discovered_at": "2026-10-07T07:53:49Z",
-      "updated_at": "2026-12-19T07:11:41Z",
       "latest_change": "Rules updated"
     },
     {
@@ -2820,36 +3085,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/478",
       "discovered_at": "2026-12-07T10:43:19Z",
       "updated_at": "2026-12-16T12:58:26Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "openbot-hub/openbot",
-      "status": "discovered",
-      "stars": 17156,
-      "language": "TypeScript",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-      "file": "AGENTS.md",
-      "highlight": "Repository guidance",
-      "highlights": [
-        "Repository guidance",
-        "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,",
-        "explanations, final answers, commit messages, PR descriptions, and review comments. Be as concise as"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/openbot-hub/openbot/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/openbot-hub/openbot/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openbot-hub/openbot",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openbot-hub/openbot",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-15T20:58:53Z",
-      "updated_at": "2026-12-16T12:58:23Z",
       "latest_change": "Rules updated"
     },
     {
@@ -5343,36 +5578,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "BerriAI/litellm",
-      "status": "discovered",
-      "stars": 60808,
-      "language": "Python",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Write code that reads like prose, test only what you own, and never let AI slop into the repo.",
-      "file": "AGENTS.md",
-      "highlight": "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
-      "highlights": [
-        "Comments are treated as tech debt and banned unless they explain complex business logic, serve as tool input, or mark a TODO/FIXME with a reason.",
-        "Tests must fail when the feature breaks, not just when code structure changes; mutation testing should show >90% kill rate.",
-        "Never pin external facts (vendor prices, third-party fields, dates) as literals; assert invariants your code guarantees instead."
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/berriai/litellm/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/berriai/litellm/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/BerriAI/litellm",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/berriai/litellm",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/66",
-      "discovered_at": "2026-10-10T07:53:54Z",
-      "updated_at": "2026-12-04T02:40:51Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "openvinotoolkit/openvino",
       "status": "discovered",
       "stars": 12725,
@@ -5920,51 +6125,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/449",
       "discovered_at": "2026-11-29T09:39:27Z",
       "updated_at": "2026-11-29T09:39:27Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "LodyAI/Lody",
-      "status": "discovered",
-      "stars": 1879,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md, .agents/AGENTS.md, .agents/CLAUDE.md",
-      "highlight": "Repository rules",
-      "highlights": [
-        "Repository rules",
-        "`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only.",
-        "Read the ancestor and scoped `AGENTS.md` files for the paths you change, then"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": ".agents/AGENTS.md",
-          "path": "discovered/lodyai/lody/.agents/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/.agents/AGENTS.md"
-        },
-        {
-          "name": ".agents/CLAUDE.md",
-          "path": "discovered/lodyai/lody/.agents/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/.agents/CLAUDE.md"
-        },
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/lodyai/lody/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/lodyai/lody/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/lodyai/lody/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/LodyAI/Lody",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lodyai/lody",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/448",
-      "discovered_at": "2026-11-29T09:39:20Z",
-      "updated_at": "2026-11-29T09:39:20Z",
       "latest_change": "New discovery"
     },
     {

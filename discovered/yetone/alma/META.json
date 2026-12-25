@@ -1,0 +1,25 @@
+{
+  "stars": 2972,
+  "language": "Go",
+  "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "url": "https://github.com/yetone/alma",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Read `CLAUDE.md`: it is the rulebook for every agent in this repository,",
+    "not only Claude Code. The rule agents break most:",
+    "Every UI is MyGo (`desktop-native/`); the React/Electron UI is gone",
+    "The Alma desktop app users run (0.4.491 and later) is the native app in"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~437 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "e25de42867064e019a79e7044bdb39a1d0f7eb9c",
+    "CLAUDE.md": "0308a4b4dbb603234c97645315e4196d9656a170"
+  },
+  "discovered_at": "2026-12-25T08:19:30.330616+00:00",
+  "repo": "yetone/alma"
+}

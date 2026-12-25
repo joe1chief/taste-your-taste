@@ -1,0 +1,23 @@
+{
+  "stars": 10209,
+  "language": "C",
+  "description": "A stupidly fast language for building anything.",
+  "url": "https://github.com/anomalyco/blood",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
+    "Write Blood (syntax, idioms, CLI, stdlib & `pkg/`): [skills/blood/SKILL.md](skills/blood/SKILL.md)",
+    "Compiler/stdlib/pkg workflow: [docs/compiler-workflow.md](docs/compiler-workflow.md)",
+    "Style, naming, UI & build DSLs: [Blood style and naming](docs/style.md) (naming, folders, visibility, APIs, [build DSLs](docs/style.md#build-dsls-from-ordinary-functions), lint), ["
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1903 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "b7699602564796053062c2fc776b692c469c46a0"
+  },
+  "discovered_at": "2026-12-25T08:19:33.857834+00:00",
+  "repo": "anomalyco/blood"
+}

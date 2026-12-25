@@ -1,0 +1,24 @@
+{
+  "stars": 9287,
+  "language": "Rust",
+  "description": "CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust",
+  "url": "https://github.com/storytold/cadcraft",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Rules for agents in Craft repositories",
+    "Source: `standards/app-agents.md` in storytold/craft-contrib; don't edit this copy. Standards: https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
+    "Key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR.",
+    "Every Craft repository carries this same file; its rules override your tool's defaults. `## This repository` adds project details (files, conventions, checks) but does not override"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2990 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "746421d540fd032e80a38b0fb7d698926e0384bc",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-25T08:19:32.290873+00:00",
+  "repo": "storytold/cadcraft"
+}

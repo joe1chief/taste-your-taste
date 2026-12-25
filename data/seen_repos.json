@@ -777,7 +777,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5cc297e3991731f719d8ac02667bb1fc14218ed2"
+      "AGENTS.md": "8313cdbc0a131ec3800fb330846d635b02bb4acb"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -867,6 +867,21 @@
           "Removed rule: Pi Roam's test files (`apps/roam`, stand-ins included) run only through its runner: `cd apps/roam && npm test -- <files>` (`--name <pattern>"
         ],
         "timestamp": "2026-12-24T08:00:34.946135+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5cc297e3991731f719d8ac02667bb1fc14218ed2",
+        "new_sha": "8313cdbc0a131ec3800fb330846d635b02bb4acb",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 3 added and 8 removed non-empty lines (net -9 lines, -107 est. tokens).",
+        "key_changes": [
+          "Added rule: After code changes (not docs), and before every commit: `npm run check` at the repository root (full output, no tail). It covers `packages/*",
+          "Added rule: A source checkout has no pi-env daemon binary: build it with `npm --prefix packages/env run build:daemon` (Cargo) before running Pi Roam fro",
+          "Added rule: Pi Roam's test files (`apps/roam`) run only through its runner: `cd apps/roam && npm test -- <files>` (`--name <pattern>` for some cases, `-",
+          "Removed rule: After code changes (not docs), and before every commit: `npm run check` at the repository root (full output, no tail). It covers `packages/*",
+          "Removed rule: `apps/p2` is outside the root check and the root tests. After p2 changes also run `cd apps/p2 && npm run check`; p2's suite is `cd apps/p2 &"
+        ],
+        "timestamp": "2026-12-25T08:18:52.464393+00:00"
       }
     ]
   },
@@ -1178,7 +1193,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "146dba6194c8fc892f645ac27316e9e14ec3c863",
+      "AGENTS.md": "ee2f7e7711daa104ffa494fc5bd418d77b0aea83",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -1328,6 +1343,22 @@
           "Removed rule: Clients. Web, desktop (Electron shell/IPC), and both mobile clients (`apps/mobile` React Native and `apps/mobile-nitro` Nitro UI). Shared lo"
         ],
         "timestamp": "2026-12-21T08:03:40.248364+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "146dba6194c8fc892f645ac27316e9e14ec3c863",
+        "new_sha": "ee2f7e7711daa104ffa494fc5bd418d77b0aea83",
+        "vibe_shift": "Expanded operational specification (+152 tokens).",
+        "summary": "Updated `AGENTS.md` with 4 added and 3 removed non-empty lines (net +1 lines, +152 est. tokens).",
+        "key_changes": [
+          "Added: T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCo",
+          "Added section: `The four ways to hurt yourself`",
+          "Added rule: Unbounded loop scripts. Cap ad hoc scripts that build, bundle, or replay data in a loop. Filling RAM gets other agents' sessions killed too.",
+          "Added rule: Iterate with `vp test run <files>` (add `-t \"<name>\"` for large files) and `vp run check <paths>` (format, lint, type errors and the Effect ",
+          "Removed: T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCo",
+          "Removed section: `The three ways to hurt yourself`"
+        ],
+        "timestamp": "2026-12-25T08:19:04.153728+00:00"
       }
     ]
   },
@@ -1711,7 +1742,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "5fe56735aadb2ea5f5be930f9931559f06a855ea"
+      "AGENTS.md": "fc8743fe667e0e3d526376f4994560dbc8e62bb2"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -1866,6 +1897,22 @@
           "Removed: Run `npm run lint:comments -- --audit [path]` to locate existing JS/TS prose. `npm run lint:comments` checks local changes against HEAD. Pre"
         ],
         "timestamp": "2026-12-19T07:11:41.861805+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "5fe56735aadb2ea5f5be930f9931559f06a855ea",
+        "new_sha": "fc8743fe667e0e3d526376f4994560dbc8e62bb2",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 5 added and 2 removed non-empty lines (net +6 lines, +356 est. tokens).",
+        "key_changes": [
+          "Added: Run `npm run lint:comments -- --audit [path]` to locate existing prose in JavaScript, TypeScript, YAML, TOML, Python, Ruby, Go, Solidity, C,",
+          "Added: The guard checks C-style comments in preprocessed assembly (`.S`) and linker scripts (`.ld`). For plain assembly (`.s`), check the source di",
+          "Added: The guard checks HTML pages and `.html.tmpl` templates, including inline JavaScript and CSS. Preserve website region markers, formatter dire",
+          "Added: Keep shebangs, version tags on pinned GitHub Actions, Ghidra script category headers, Ruby magic comments, Go build constraints and tool dir",
+          "Removed: Run `npm run lint:comments -- --audit [path]` to locate existing prose in JavaScript, TypeScript, YAML, Python, C, C++, Objective-C, C#, Jav",
+          "Removed: `npm run lint:comments` checks local changes against HEAD. Pre-commit checks the index and PR CI compares the tested merge with its first pa"
+        ],
+        "timestamp": "2026-12-25T08:19:23.387986+00:00"
       }
     ]
   },
@@ -2136,7 +2183,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ec8b33b66639efd989784b65508757414ba89b4c"
+      "AGENTS.md": "234cfe78d4c6910571edfe7cf4b2b6c01bbcae43"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -2275,6 +2322,19 @@
           "No rules were added or deleted; all other sections (focus policy, test philosophy, design system, Electron UI validation, first-class citizens, footguns) are unchanged."
         ],
         "timestamp": "2026-12-20T07:21:06.359286+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "ec8b33b66639efd989784b65508757414ba89b4c",
+        "new_sha": "234cfe78d4c6910571edfe7cf4b2b6c01bbcae43",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 3 added and 0 removed non-empty lines (net +5 lines, +131 est. tokens).",
+        "key_changes": [
+          "Added rule: Never run raw `vitest` (`npx vitest`, `node_modules/.bin/vitest`, `node node_modules/vitest/vitest.mjs`, `pnpm exec vitest`): it silently ru",
+          "Added section: `Architecture`",
+          "Added: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) maps the processes, what each owns, and where new code goes."
+        ],
+        "timestamp": "2026-12-25T08:18:54.815218+00:00"
       }
     ]
   },
@@ -2361,7 +2421,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ffb55b072533940b3b5413960419653117f76298"
+      "AGENTS.md": "1787e71ca81e747725ae0bb95a7f3a98939053a9"
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
@@ -2394,6 +2454,22 @@
         "vibe_shift": "No shift; the prompt's tone and constraints stayed exactly the same, preserving its strict anti-slop, behavior-focused testing posture.",
         "summary": "The two versions are textually identical; no rules were added, removed, or reworded. The author's prompt engineering stance on comments, code quality, testing philosophy, PR hygiene, and QA proxy setup remains unchanged. This appears to be a no-op revision rather than a meaningful evolution of the rule file.",
         "timestamp": "2026-12-04T02:40:51.400726+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "ffb55b072533940b3b5413960419653117f76298",
+        "new_sha": "1787e71ca81e747725ae0bb95a7f3a98939053a9",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 9 added and 7 removed non-empty lines (net +4 lines, +769 est. tokens).",
+        "key_changes": [
+          "Added: For all other PRs proof must be the end user's actual flow before and after (with the relevant commands and output from the point of entry).",
+          "Added: LLM translation PRs (i.e. those which change how requests/responses/streaming events/tool calls/errors get translated between a LiteLLM endp",
+          "Added: Run the after leg through the same entry points at the latest product commit (i.e. the latest commit that changes a file outside of `tests/`",
+          "Added: Finish the proof before you open a ready-for-review PR, mark a draft ready, or ask a bot or maintainer to review. If a required case is bloc",
+          "Removed: For other PRs, proof must show the end user's real flow before and after, with commands and output against a live proxy and real provider ca",
+          "Removed: LLM translation PRs, meaning ones that change how requests, responses, streaming events, tool calls or errors convert between a LiteLLM endp"
+        ],
+        "timestamp": "2026-12-25T08:18:59.484376+00:00"
       }
     ]
   },
@@ -8891,7 +8967,7 @@
       ".agents/CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "8938f9a9db3aacf5c56ea56cc45b9af7b89c518e",
+      "AGENTS.md": "4de6aa9003ac191b573e7604cf6be5502510a161",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
       ".agents/AGENTS.md": "8ac79faff0796841cec72332eb9484a5a7d5cb5a",
       ".agents/CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
@@ -8902,7 +8978,24 @@
     "discovered_at": "2026-11-29T09:39:20.869789+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/448",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "8938f9a9db3aacf5c56ea56cc45b9af7b89c518e",
+        "new_sha": "4de6aa9003ac191b573e7604cf6be5502510a161",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 18 added and 1 removed non-empty lines (net +19 lines, +337 est. tokens).",
+        "key_changes": [
+          "Added rule: Workspace Meta, named local Flocks, or their sync and import/export paths:",
+          "Added: read the [native engine switch rules](packages/shared/src/node/AGENTS.md#native-engine-switch-and-the-legacy-path).",
+          "Added: [`site-docs/content/docs/`](site-docs/content/AGENTS.md) (`en` and `zh`) — never",
+          "Added: documenting Developer mode or Beta features in public docs — and the",
+          "Removed: [`site-docs/content/docs/`](site-docs/content/AGENTS.md) (`en` and `zh`) and the"
+        ],
+        "timestamp": "2026-12-25T08:19:15.095397+00:00"
+      }
+    ]
   },
   "1lck/Lithe-IDEA": {
     "stars": 2756,
@@ -10466,7 +10559,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "68107ad14103bd85163b4afa89f8fa9a4cfb7b83"
+      "AGENTS.md": "c72482a496f8b80bfbe51ed15ab339304b511ec8"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
@@ -10488,6 +10581,22 @@
           "No rules were deleted; all other sections (communication, migrations, support window, trust boundary, license, product constraints) are unchanged."
         ],
         "timestamp": "2026-12-16T12:58:23.384927+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "68107ad14103bd85163b4afa89f8fa9a4cfb7b83",
+        "new_sha": "c72482a496f8b80bfbe51ed15ab339304b511ec8",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 50 added and 10 removed non-empty lines (net +41 lines, +966 est. tokens).",
+        "key_changes": [
+          "Added: policy, IPC sender validation, and their tests. Coding agents already have full access by default.",
+          "Added: On iPhone, the Notification Service Extension can store up to 20 sealed previews of replies",
+          "Added: from the main chat in the App Group folder `push-notification-inbox/`. This lets the app show",
+          "Added: a reply when the user taps its notification, before the server connection is ready.",
+          "Removed: policy, IPC sender validation, and their tests. Coding agents already have `danger-full-access`.",
+          "Removed: The iPhone Notification Service Extension also keeps up to 20 recent sealed main-chat reply"
+        ],
+        "timestamp": "2026-12-25T08:19:21.139264+00:00"
       }
     ]
   },
@@ -11432,6 +11541,96 @@
     "archetype": "Defensive Architect",
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-24T08:00:50.036035+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "f/prompts.chat": {
+    "stars": 181382,
+    "language": "MDX",
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "8a687a54a22ecf7e7634a5e0c08f25d5f956f8c6",
+      "CLAUDE.md": "dd0db19a332cae6298f17d938c81aacaccbb7884"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-25T08:19:26.573993+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "pydantic/monty": {
+    "stars": 9969,
+    "language": "Rust",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "67bdd4f5dc51fa9c4feee42d5c823ea2e109226d"
+    },
+    "source": "trending",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "discovered_at": "2026-12-25T08:19:28.484178+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "yetone/alma": {
+    "stars": 2972,
+    "language": "Go",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "e25de42867064e019a79e7044bdb39a1d0f7eb9c",
+      "CLAUDE.md": "0308a4b4dbb603234c97645315e4196d9656a170"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-25T08:19:30.331004+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "storytold/cadcraft": {
+    "stars": 9287,
+    "language": "Rust",
+    "description": "CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "746421d540fd032e80a38b0fb7d698926e0384bc",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-25T08:19:32.291191+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "anomalyco/blood": {
+    "stars": 10209,
+    "language": "C",
+    "description": "A stupidly fast language for building anything.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "b7699602564796053062c2fc776b692c469c46a0"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "discovered_at": "2026-12-25T08:19:33.858140+00:00",
     "pr_url": null,
     "status": "discovered"
   }
