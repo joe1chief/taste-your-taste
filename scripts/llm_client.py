@@ -16,6 +16,15 @@ from typing import Any, Dict, List, Optional
 
 DEFAULT_BASE_URL = "https://api.openai.com/v1"
 DEFAULT_MODEL = "gpt-4o-mini"
+# A request denied for this configured backend/model is not retriable per scan.
+# Reset the circuit on the next process; do not persist credentials or error bodies.
+BLOCKING_HTTP_STATUSES = {401, 402, 403, 404}
+# An OpenAI-compatible error body is untrusted; report only these exact codes.
+SAFE_BLOCKING_ERROR_CODES = {
+    "unsupported_country_region_territory", "invalid_api_key",
+    "insufficient_quota", "model_not_found", "permission_denied",
+    "organization_deactivated", "account_deactivated",
+}
 
 
 def _post_json_with_retry(url: str, payload: Dict[str, Any], headers: Dict[str, str], retries: int = 3) -> Dict[str, Any]:
@@ -193,10 +202,71 @@ class LLMTasteClient:
         raw_base = base_url or os.environ.get("OPENAI_BASE_URL") or os.environ.get("LLM_BASE_URL") or DEFAULT_BASE_URL
         self.base_url = raw_base.rstrip("/")
         self.model = model or os.environ.get("LLM_MODEL") or DEFAULT_MODEL
+        self._reasons: Dict[str, int] = {}
+        self._provider_requests = 0
+        self._provider_failures = 0
+        self._blocked_http_status: Optional[int] = None
+        self._blocked_error_code: Optional[str] = None
 
     @property
     def is_enabled(self) -> bool:
         return bool(self.api_key)
+
+    def _finish(self, result: Dict[str, Any], reason: str) -> Dict[str, Any]:
+        self._reasons[reason] = self._reasons.get(reason, 0) + 1
+        return {**result, "llm_powered": reason == "model", "analysis_reason": reason}
+
+    def _unavailable_reason(self) -> Optional[str]:
+        if not self.is_enabled:
+            return "not_configured"
+        if self._blocked_http_status is not None:
+            return "provider_blocked"
+        return None
+
+    def _record_failure(self, exc: Exception) -> str:
+        self._provider_failures += 1
+        if isinstance(exc, urllib.error.HTTPError):
+            status = exc.code
+            if status in BLOCKING_HTTP_STATUSES:
+                self._blocked_http_status = status
+                # Never print or persist the response text, endpoint, headers or key.
+                # A proxy may return HTML or arbitrary JSON; those remain unknown.
+                try:
+                    body = json.loads(exc.read(65536))
+                    code = body.get("error", {}).get("code")
+                    if isinstance(code, str) and code in SAFE_BLOCKING_ERROR_CODES:
+                        self._blocked_error_code = code
+                except Exception:
+                    # A missing, interrupted, or malformed diagnostic body must
+                    # never prevent the deterministic fallback.
+                    pass
+            return f"http_{status}" if 100 <= status <= 599 else "request_error"
+        return "request_error"
+
+    def analysis_receipt(self) -> Dict[str, Any]:
+        """Safe per-scan accounting; requests count logical calls, not HTTP retry attempts."""
+        completed = self._reasons.get("model", 0)
+        analyses = sum(self._reasons.values())
+        if self._provider_failures:
+            state = "degraded"
+        elif not self.is_enabled:
+            state = "not_configured"
+        elif completed:
+            state = "healthy"
+        else:
+            state = "not_exercised"
+        return {
+            "state": state,
+            "configured": self.is_enabled,
+            "analyses": analyses,
+            "model_completed": completed,
+            "deterministic": analyses - completed,
+            "provider_requests": self._provider_requests,
+            "provider_failures": self._provider_failures,
+            "blocked_http_status": self._blocked_http_status,
+            "blocked_error_code": self._blocked_error_code,
+            "reasons": dict(sorted(self._reasons.items())),
+        }
 
     def analyze_taste(
         self,
@@ -207,8 +277,9 @@ class LLMTasteClient:
         content: str,
     ) -> Dict[str, Any]:
         """Analyze agent instruction file using LLM to extract archetype and taste highlights."""
-        if not self.is_enabled:
-            return self._fallback_analysis(filename, content)
+        unavailable = self._unavailable_reason()
+        if unavailable:
+            return self._finish(self._fallback_analysis(filename, content), unavailable)
 
         sample_content = content[:12000]
 
@@ -249,22 +320,32 @@ class LLMTasteClient:
 
         url = f"{self.base_url}/chat/completions"
 
+        self._provider_requests += 1
         try:
             data = _post_json_with_retry(url, payload, headers)
             choice = data.get("choices", [{}])[0]
             content_text = choice.get("message", {}).get("content", "")
             parsed = json.loads(_clean_json_markdown(content_text))
-            return {
+            if not isinstance(parsed, dict) or not all(
+                isinstance(parsed.get(key), str) and parsed[key].strip()
+                for key in ("archetype", "one_line_vibe", "engineering_assessment")
+            ) or not all(
+                isinstance(parsed.get(key), list) and parsed[key]
+                and all(isinstance(item, str) and item.strip() for item in parsed[key])
+                for key in ("highlights", "key_directives")
+            ):
+                raise ValueError("Invalid taste analysis shape")
+            return self._finish({
                 "archetype": parsed.get("archetype", "Pragmatic Systems"),
                 "one_line_vibe": parsed.get("one_line_vibe", "Pragmatic developer instructions."),
                 "highlights": parsed.get("highlights", []),
                 "engineering_assessment": parsed.get("engineering_assessment", ""),
                 "key_directives": parsed.get("key_directives", []),
-                "llm_powered": True,
-            }
-        except Exception as e:
-            print(f"[LLM Warning] LLM analysis failed for {repo}: {e}. Using deterministic fallback.")
-            return self._fallback_analysis(filename, content)
+            }, "model")
+        except Exception as exc:
+            reason = self._record_failure(exc)
+            print(f"[LLM Warning] Taste analysis failed for {repo}: {reason}. Using deterministic fallback.")
+            return self._finish(self._fallback_analysis(filename, content), reason)
 
     @staticmethod
     def _fallback_analysis(filename: str, content: str) -> Dict[str, Any]:
@@ -309,8 +390,16 @@ class LLMTasteClient:
     ) -> Dict[str, Any]:
         """Analyze how developer taste and agent instructions evolved between two revisions."""
         deterministic = analyze_evolution_deterministic(filename, old_content, new_content)
-        if deterministic.get("trivial") or not self.is_enabled:
-            return deterministic
+        if deterministic.get("trivial"):
+            return self._finish(deterministic, "trivial")
+        # The full-file diff is authoritative. Equal prompt slices cannot reveal
+        # a change outside the sampling boundary; do not ask the model to guess.
+        old_sample, new_sample = old_content[:6000], new_content[:6000]
+        if old_sample == new_sample:
+            return self._finish(deterministic, "identical_prompt_slices")
+        unavailable = self._unavailable_reason()
+        if unavailable:
+            return self._finish(deterministic, unavailable)
 
         system_prompt = (
             "You are an expert AI prompt engineer and code taste critic. Compare two versions of an agent rule file "
@@ -325,8 +414,8 @@ class LLMTasteClient:
         user_prompt = (
             f"Repository: {repo}\n"
             f"File: {filename}\n\n"
-            f"=== PREVIOUS VERSION ===\n{old_content[:6000]}\n\n"
-            f"=== NEW VERSION ===\n{new_content[:6000]}\n"
+            f"=== PREVIOUS VERSION ===\n{old_sample}\n\n"
+            f"=== NEW VERSION ===\n{new_sample}\n"
         )
 
         payload = {
@@ -347,18 +436,27 @@ class LLMTasteClient:
 
         url = f"{self.base_url}/chat/completions"
 
+        self._provider_requests += 1
         try:
             data = _post_json_with_retry(url, payload, headers)
             choice = data.get("choices", [{}])[0]
             content_text = choice.get("message", {}).get("content", "")
             parsed = json.loads(_clean_json_markdown(content_text))
-            return {
+            if not isinstance(parsed, dict) or not all(
+                isinstance(parsed.get(key), str) and parsed[key].strip()
+                for key in ("evolution_summary", "vibe_shift")
+            ) or not isinstance(parsed.get("key_changes"), list) or not parsed["key_changes"] or not all(
+                isinstance(item, str) and item.strip() for item in parsed["key_changes"]
+            ):
+                raise ValueError("Invalid evolution analysis shape")
+            return self._finish({
                 "evolution_summary": parsed.get("evolution_summary") or deterministic["evolution_summary"],
-                "key_changes": parsed.get("key_changes") or deterministic["key_changes"],
+                # Preserve the actual signed full-file changes as the evidence ledger.
+                "key_changes": deterministic["key_changes"],
                 "vibe_shift": parsed.get("vibe_shift") or deterministic["vibe_shift"],
                 "trivial": False,
-                "llm_powered": True,
-            }
-        except Exception as e:
-            print(f"[LLM Warning] Evolution analysis failed for {repo}: {e}. Falling back to structural diff.")
-            return deterministic
+            }, "model")
+        except Exception as exc:
+            reason = self._record_failure(exc)
+            print(f"[LLM Warning] Evolution analysis failed for {repo}: {reason}. Falling back to structural diff.")
+            return self._finish(deterministic, reason)

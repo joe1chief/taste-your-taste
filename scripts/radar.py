@@ -427,6 +427,8 @@ class TasteRadar:
                 "vibe_shift": vibe_shift,
                 "summary": summary,
                 "key_changes": key_changes,
+                "llm_powered": bool(evo_analysis.get("llm_powered")),
+                "analysis_reason": evo_analysis.get("analysis_reason", "unknown"),
                 "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             })
             self._save_db()
@@ -662,6 +664,8 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
                 "vibe": vibe,
                 "highlights": highlights,
                 "assessment": assessment,
+                "llm_powered": bool(analysis.get("llm_powered")),
+                "analysis_reason": analysis.get("analysis_reason", "unknown"),
                 "files": valid_files,
                 "file_shas": file_shas,
                 "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
@@ -689,6 +693,8 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
                 "source": source,
                 "archetype": archetype,
                 "vibe": vibe,
+                "llm_powered": bool(analysis.get("llm_powered")),
+                "analysis_reason": analysis.get("analysis_reason", "unknown"),
                 "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                 "pr_url": pr_url,
                 "status": "curated" if existing.get("status") == "curated" else "discovered",
@@ -696,13 +702,13 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
             self._save_db()
         return True
 
-    def run(self, max_new: int = 5) -> None:
+    def run(self, max_new: int = 5) -> Dict[str, Any]:
         print("=" * 60)
         print(" Taste Your Taste - LLM Radar Engine v2.0 Launching ")
         print(f" Time: {datetime.datetime.now(datetime.timezone.utc).isoformat()}")
         print(f" Target Repo: {self.target_repo or '(None / Dry Run)'}")
         print(f" Min Stars: {self.min_stars} | Dry Run: {self.dry_run}")
-        print(f" LLM Active: {self.llm.is_enabled} ({self.llm.model})")
+        print(f" LLM configured: {self.llm.is_enabled}")
         print(f" Create PR: {self.create_pr}")
         print("=" * 60)
 
@@ -724,7 +730,10 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
 
         print("\n" + "=" * 60)
         print(f"[Radar] Run completed! Processed {processed_count} new tastes.")
+        receipt = self.llm.analysis_receipt()
+        print(f"[Radar] Model analysis: {json.dumps(receipt, sort_keys=True)}")
         print("=" * 60)
+        return receipt
 
 
 def main():
@@ -741,6 +750,7 @@ def main():
     parser.add_argument("--dry-run", action="store_true", help="Print candidates without modifying state or opening PRs")
     parser.add_argument("--no-save", action="store_true", help="Do not save raw files into discovered/")
     parser.add_argument("--create-pr", action="store_true", help="Automatically create git branch and PR for discovered tastes")
+    parser.add_argument("--analysis-receipt", type=Path, help="Write safe per-scan analysis counts to this path")
 
     args = parser.parse_args()
 
@@ -754,7 +764,22 @@ def main():
         save_tastes=not args.no_save,
         create_pr=args.create_pr,
     )
-    radar.run(max_new=args.limit)
+    receipt = radar.run(max_new=args.limit)
+    if args.analysis_receipt:
+        args.analysis_receipt.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+    if os.environ.get("GITHUB_ACTIONS") == "true" and receipt["state"] in {"degraded", "not_configured"}:
+        print("::warning title=Taste Radar model analysis::Model analysis unavailable or degraded; archive collection used deterministic fallback. See the analysis receipt.")
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as summary:
+            summary.write("### Taste Radar model analysis\n\n")
+            summary.write(f"- State: `{receipt['state']}`\n")
+            summary.write(f"- Model completed: {receipt['model_completed']} / {receipt['analyses']} analyses\n")
+            summary.write(f"- Deterministic: {receipt['deterministic']}\n")
+            summary.write(f"- Provider failures: {receipt['provider_failures']} / {receipt['provider_requests']} logical requests\n")
+            if receipt["blocked_error_code"]:
+                summary.write(f"- Provider error code: `{receipt['blocked_error_code']}`\n")
+            for reason, count in receipt["reasons"].items():
+                summary.write(f"- `{reason}`: {count}\n")
 
 
 if __name__ == "__main__":
