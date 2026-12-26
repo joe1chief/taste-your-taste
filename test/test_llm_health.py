@@ -1,5 +1,6 @@
 """Offline coverage of LLM failures, honest accounting, and safe recovery."""
 import contextlib
+from http.client import IncompleteRead
 import io
 import json
 import os
@@ -111,6 +112,16 @@ class ModelHealthTest(unittest.TestCase):
         self.assertEqual(other.analysis_receipt()["state"], "degraded")
         self.assertEqual(other.analysis_receipt()["provider_failures"], 1)
         self.assertIsNone(other.analysis_receipt()["blocked_http_status"])
+
+    def test_interrupted_denial_body_does_not_interrupt_archive_fallback(self):
+        exc = denied()
+        exc.read = Mock(side_effect=IncompleteRead(b"", 10))
+        with patch("scripts.llm_client._post_json_with_retry", side_effect=exc):
+            self.assertEqual(self.taste()["analysis_reason"], "http_403")
+        receipt = self.client.analysis_receipt()
+        validate_analysis_receipt(receipt)
+        self.assertEqual(receipt["state"], "degraded")
+        self.assertIsNone(receipt["blocked_error_code"])
 
     def test_rate_limit_and_malformed_response_do_not_open_auth_circuit(self):
         with patch("scripts.llm_client._post_json_with_retry", side_effect=[denied(429), response(VALID_TASTE)]) as post:

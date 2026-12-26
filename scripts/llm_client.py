@@ -236,7 +236,9 @@ class LLMTasteClient:
                     code = body.get("error", {}).get("code")
                     if isinstance(code, str) and code in SAFE_BLOCKING_ERROR_CODES:
                         self._blocked_error_code = code
-                except (AttributeError, OSError, ValueError, TypeError):
+                except Exception:
+                    # A missing, interrupted, or malformed diagnostic body must
+                    # never prevent the deterministic fallback.
                     pass
             return f"http_{status}" if 100 <= status <= 599 else "request_error"
         return "request_error"
