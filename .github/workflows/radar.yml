@@ -72,12 +72,14 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --limit "$LIMIT" \
             --min-stars "$MIN_STARS" \
+            --analysis-receipt "$RUNNER_TEMP/radar-analysis.json" \
             $EXTRA_ARGS
 
       - name: Refresh README and Gallery Catalog
         if: ${{ inputs.dry_run != true }}
         run: |
           python3 scripts/build_catalog.py --record-scan \
+            --analysis-receipt "$RUNNER_TEMP/radar-analysis.json" \
             --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           python3 scripts/build_catalog.py --check
 

@@ -11,8 +11,10 @@ from urllib.parse import quote
 
 if __package__:
     from .almanac_assets import refresh_readme_cover, render_assets
+    from .llm_client import BLOCKING_HTTP_STATUSES, SAFE_BLOCKING_ERROR_CODES
 else:
     from almanac_assets import refresh_readme_cover, render_assets
+    from llm_client import BLOCKING_HTTP_STATUSES, SAFE_BLOCKING_ERROR_CODES
 
 
 REPOSITORY = "joe1chief/taste-your-taste"
@@ -164,6 +166,11 @@ def build_catalog(root, scan=None):
             "updated_at": updated_at,
             "latest_change": "Rules updated" if evolved else "New discovery" if discovered_at else "Curated project",
         })
+        provenance = history[-1] if evolved else row
+        if type(provenance.get("llm_powered")) is bool:
+            projects[-1]["llm_powered"] = provenance["llm_powered"]
+            reason = provenance.get("analysis_reason")
+            projects[-1]["analysis_reason"] = reason if safe_analysis_reason(reason) else "unknown"
     projects.sort(key=lambda p: p["repo"].lower())
     projects.sort(key=lambda p: p["updated_at"] or "", reverse=True)
     counts = {"total": len(projects)}
@@ -224,14 +231,68 @@ def update_readme(original, catalog):
     return before + START + "\n" + render_readme(catalog) + "\n" + END + after
 
 
-def generate(root, check=False, record_scan=False, run_url=None):
+def safe_analysis_reason(reason):
+    ordinary = {"model", "not_configured", "provider_blocked", "trivial",
+                "identical_prompt_slices", "request_error"}
+    return isinstance(reason, str) and (reason in ordinary or bool(re.fullmatch(r"http_[1-5][0-9]{2}", reason)))
+
+
+def validate_analysis_receipt(receipt):
+    """Reject malformed counts or non-allowlisted fields before public publication."""
+    fields = {
+        "state", "configured", "analyses", "model_completed", "deterministic",
+        "provider_requests", "provider_failures", "blocked_http_status", "blocked_error_code", "reasons",
+    }
+    if not isinstance(receipt, dict) or receipt.keys() != fields:
+        raise ValueError("Invalid model analysis receipt fields")
+    integer_fields = fields - {"state", "configured", "blocked_http_status", "blocked_error_code", "reasons"}
+    if type(receipt["configured"]) is not bool or any(
+        type(receipt[key]) is not int or receipt[key] < 0 for key in integer_fields
+    ):
+        raise ValueError("Invalid model analysis receipt counts")
+    reasons = receipt["reasons"]
+    if not isinstance(reasons, dict) or any(
+        not safe_analysis_reason(key) or type(value) is not int or value <= 0
+        for key, value in reasons.items()
+    ):
+        raise ValueError("Invalid model analysis receipt reasons")
+    failure_count = sum(value for key, value in reasons.items() if key.startswith("http_") or key == "request_error")
+    model_count = reasons.get("model", 0)
+    blocked = receipt["blocked_http_status"]
+    error_code = receipt["blocked_error_code"]
+    state = ("degraded" if failure_count else "not_configured" if not receipt["configured"]
+             else "healthy" if model_count else "not_exercised")
+    if (
+        receipt["state"] != state
+        or receipt["analyses"] != sum(reasons.values())
+        or receipt["model_completed"] != model_count
+        or receipt["deterministic"] != receipt["analyses"] - model_count
+        or receipt["provider_failures"] != failure_count
+        or receipt["provider_requests"] != model_count + failure_count
+        or (not receipt["configured"] and receipt["provider_requests"])
+        or (blocked is not None and (type(blocked) is not int or blocked not in BLOCKING_HTTP_STATUSES
+                                    or not reasons.get(f"http_{blocked}")))
+        or (reasons.get("provider_blocked") and blocked is None)
+        or (error_code is not None and (blocked is None or not isinstance(error_code, str)
+                                        or error_code not in SAFE_BLOCKING_ERROR_CODES))
+    ):
+        raise ValueError("Inconsistent model analysis receipt")
+
+
+def generate(root, check=False, record_scan=False, run_url=None, analysis_receipt=None):
     state_path = root / "data/radar_status.json"
     scan = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else None
+    if analysis_receipt is not None and not record_scan:
+        raise ValueError("Model analysis receipt requires --record-scan")
     if record_scan:
         if check or not run_url:
             raise ValueError("--record-scan requires --run-url and cannot be combined with --check")
         scan = {"completed_at": timestamp(dt.datetime.now(dt.timezone.utc).isoformat()), "run_url": run_url}
+        if analysis_receipt is not None:
+            scan["analysis"] = analysis_receipt
     if scan:
+        if "analysis" in scan:
+            validate_analysis_receipt(scan["analysis"])
         timestamp(scan["completed_at"])
         if not re.fullmatch(re.escape(GITHUB) + r"/actions/runs/[0-9]+", scan["run_url"]):
             raise ValueError("Scan evidence must link to a workflow run in this repository")
@@ -262,9 +323,11 @@ def main():
     parser.add_argument("--check", action="store_true", help="Fail if generated files are stale; write nothing")
     parser.add_argument("--record-scan", action="store_true", help="Record a just-completed Radar scan")
     parser.add_argument("--run-url", help="GitHub Actions run that completed the scan")
+    parser.add_argument("--analysis-receipt", type=Path, help="Safe analysis receipt from the scan")
     args = parser.parse_args()
     try:
-        catalog = generate(args.root.resolve(), args.check, args.record_scan, args.run_url)
+        receipt = json.loads(args.analysis_receipt.read_text(encoding="utf-8")) if args.analysis_receipt else None
+        catalog = generate(args.root.resolve(), args.check, args.record_scan, args.run_url, receipt)
     except (ValueError, KeyError, OSError) as exc:
         parser.exit(1, f"Catalog build failed: {exc}\n")
     counts = catalog["counts"]
