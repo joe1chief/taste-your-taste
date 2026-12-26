@@ -1,0 +1,26 @@
+{
+  "stars": 1410,
+  "language": "Go",
+  "description": "Native Go client and CLI for HDFS — no JVM or Hadoop install required. Kerberos, delegation tokens, encryption, snapshots. Works with Hadoop 2.2.x–3.x.",
+  "url": "https://github.com/wgzhao/hdfs",
+  "archetype": "Engineering Craft",
+  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "highlights": [
+    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+    "What this repository is",
+    "A native Go client for HDFS. It speaks the Hadoop protobuf RPC protocol directly to the namenode and the data-transfer protocol directly to datanodes — no JVM or Hadoop install is ",
+    "The module path is `github.com/colinmarc/hdfs/v2` (this checkout is now `wgzhao/hdfs`, the former `colinmarc/hdfs` repository transferred to the current maintainer; the old `colinm"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2356 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "aa7a4b1d78aacf1c1686b2af718a6a7eff66f78e",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "discovered_at": "2026-12-26T07:57:19.742113+00:00",
+  "repo": "wgzhao/hdfs"
+}

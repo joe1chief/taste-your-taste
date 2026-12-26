@@ -1,0 +1,25 @@
+{
+  "stars": 8909,
+  "language": "Go",
+  "description": "Develop desktop apps with native UI or web frontend in Go",
+  "url": "https://github.com/egoist/mygo",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "MyGo is a desktop application framework in Go. Windows show web pages in the",
+    "system webview (WKWebView on macOS, WebKitGTK on Linux, WebView2 on Windows),",
+    "with typed Go ↔ TypeScript IPC, or native UI that MyGo draws itself (package",
+    "Read [docs/architecture.md](docs/architecture.md) before changing code. It"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4756 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "cb0df3f317690fa94026a8b7692cc4cedfccbf2d"
+  },
+  "discovered_at": "2026-12-26T07:57:20.307205+00:00",
+  "repo": "egoist/mygo"
+}

@@ -1,0 +1,25 @@
+{
+  "stars": 15256,
+  "language": "Rust",
+  "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+  "url": "https://github.com/HuhDept/WinRust",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "WinRust: notes for coding agents",
+    "`plugin-launcher.exe` installs and removes plugins that replace parts of Windows. User docs: `README.md`, plans: `ROADMAP.md`.",
+    "Read first, by task",
+    "Nested `AGENTS.md` files are loaded by most tools when you work in that folder; if yours does not, open the file yourself."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1359 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "712df81be3b3d3b78798dc572d24cdcf57097165"
+  },
+  "discovered_at": "2026-12-26T07:57:18.928951+00:00",
+  "repo": "HuhDept/WinRust"
+}

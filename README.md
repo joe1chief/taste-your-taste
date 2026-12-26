@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=be4f70af33d3ecb1">
-    <img src="assets/almanac/masthead.svg?v=20f3f166c0528470" alt="Taste Your Taste: 447 tracked projects, 26 curated, 421 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=234437b8b72ad56f">
+    <img src="assets/almanac/masthead.svg?v=c1e93c63a087c37a" alt="Taste Your Taste: 452 tracked projects, 26 curated, 426 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-25T08:19:33Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51754065977)
+Last completed scan: [`2026-12-26T07:57:20Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51918465731)
 
-`2026-12-25` UTC
+`2026-12-26` UTC
 
-- `anomalyco/blood` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/blood)
-- `storytold/cadcraft` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/storytold/cadcraft)
-- `yetone/alma` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yetone/alma)
-- `pydantic/monty` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/monty)
-- `f/prompts.chat` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/f/prompts.chat)
+- `egoist/mygo` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/egoist/mygo)
+- `wgzhao/hdfs` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/wgzhao/hdfs)
+- `ccch1mneyyy/dsh-TUI` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ccch1mneyyy/dsh-tui)
+- `HuhDept/WinRust` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/huhdept/winrust)
+- `Gamer92000/echo-dot-assist` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gamer92000/echo-dot-assist)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

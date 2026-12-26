@@ -1,0 +1,25 @@
+{
+  "stars": 3861,
+  "language": "C",
+  "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+  "url": "https://github.com/Gamer92000/echo-dot-assist",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+    "Turns Amazon Echos into Home Assistant voice satellites. Supported so far: Echo Dot 3 (2018, `donut`, Fire OS 6574.1 /",
+    "`donut_puffin` NS65741 only); the repo is laid out for more models (`devices/`, see \"Models\" below; the Echo Input, `cupcake`: donut's",
+    "platform with the Shows' Android software, one LED, no speaker, running on one, `docs/re-cupcake.md`; the Echo Dot 4,"
+  ],
+  "assessment": "Structured `CLAUDE.md` specification (~62215 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "30287f2862720abe345d67bda62f0b9394f105f2"
+  },
+  "discovered_at": "2026-12-26T07:57:17.652590+00:00",
+  "repo": "Gamer92000/echo-dot-assist"
+}

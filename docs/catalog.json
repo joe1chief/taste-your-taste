@@ -1,17 +1,298 @@
 {
   "schema_version": 2,
-  "source_sha256": "09541e85948dfc9494479da9f5deb668d4f325beeee642492d1a77499f42816e",
+  "source_sha256": "125ab7d3c39d43250a336f961c7f5670d244db009cfa6633d4c15fb1afeae70c",
   "last_scan": {
-    "completed_at": "2026-12-25T08:19:33Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51754065977"
+    "completed_at": "2026-12-26T07:57:20Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51918465731",
+    "analysis": {
+      "state": "degraded",
+      "configured": true,
+      "analyses": 8,
+      "model_completed": 0,
+      "deterministic": 8,
+      "provider_requests": 1,
+      "provider_failures": 1,
+      "blocked_http_status": 403,
+      "blocked_error_code": null,
+      "reasons": {
+        "http_403": 1,
+        "provider_blocked": 7
+      }
+    }
   },
-  "latest_update": "2026-12-25T08:19:33Z",
+  "latest_update": "2026-12-26T07:57:20Z",
   "counts": {
-    "total": 447,
+    "total": 452,
     "curated": 26,
-    "discovered": 421
+    "discovered": 426
   },
   "projects": [
+    {
+      "repo": "egoist/mygo",
+      "status": "discovered",
+      "stars": 8909,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "MyGo is a desktop application framework in Go. Windows show web pages in the",
+      "highlights": [
+        "MyGo is a desktop application framework in Go. Windows show web pages in the",
+        "system webview (WKWebView on macOS, WebKitGTK on Linux, WebView2 on Windows),",
+        "with typed Go \u2194 TypeScript IPC, or native UI that MyGo draws itself (package"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/egoist/mygo/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/egoist/mygo/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/egoist/mygo",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/egoist/mygo",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-26T07:57:20Z",
+      "updated_at": "2026-12-26T07:57:20Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "wgzhao/hdfs",
+      "status": "discovered",
+      "stars": 1410,
+      "language": "Go",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md",
+      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlights": [
+        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+        "What this repository is",
+        "A native Go client for HDFS. It speaks the Hadoop protobuf RPC protocol directly to the namenode and the data-transfer protocol directly to datanodes \u2014 no JVM or Hadoop install is "
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/wgzhao/hdfs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/wgzhao/hdfs/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/wgzhao/hdfs",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/wgzhao/hdfs",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-26T07:57:19Z",
+      "updated_at": "2026-12-26T07:57:19Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "status": "discovered",
+      "stars": 9750,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
+      "highlights": [
+        "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
+        "\u5b8c\u6574\u4ed3\u5e93\u5730\u56fe\u4e0e\u8fd0\u884c\u65f6\u94fe\u8def\u89c1 [docs/contributing.md](docs/contributing.md)\u3002",
+        "\u4ed3\u5e93\u6ca1\u6709\u6839\u7ea7 `test` \u6216 `lint` \u811a\u672c\u2014\u2014\u4e0d\u8981\u58f0\u79f0\u8dd1\u8fc7\u5b83\u4eec\u3002\u9759\u6001\u5173\u53e3\u662f TypeScript \u6784\u5efa\uff1b\u884c\u4e3a\u9a8c\u8bc1\u9760\u805a\u7126\u56de\u5f52\u811a\u672c\u4e0e\u590d\u73b0\u73af\u5883\u3002\u591a\u6570\u7528\u666e\u901a `node` \u8c03\u7528\u7684\u811a\u672c import `lib/types/`\uff0c\u5148 `pnpm build`\uff1bimport TypeScript \u6e90\u7684\u811a\u672c\u5728\u5934\u90e8\u58f0\u660e `node --import tsx/esm <s"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ccch1mneyyy/dsh-tui",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-26T07:57:18Z",
+      "updated_at": "2026-12-26T07:57:18Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "HuhDept/WinRust",
+      "status": "discovered",
+      "stars": 15256,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "WinRust: notes for coding agents",
+      "highlights": [
+        "WinRust: notes for coding agents",
+        "`plugin-launcher.exe` installs and removes plugins that replace parts of Windows. User docs: `README.md`, plans: `ROADMAP.md`.",
+        "Read first, by task"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/huhdept/winrust/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/huhdept/winrust/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/HuhDept/WinRust",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/huhdept/winrust",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-26T07:57:18Z",
+      "updated_at": "2026-12-26T07:57:18Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "status": "discovered",
+      "stars": 3861,
+      "language": "C",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "CLAUDE.md",
+      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlights": [
+        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+        "Turns Amazon Echos into Home Assistant voice satellites. Supported so far: Echo Dot 3 (2018, `donut`, Fire OS 6574.1 /",
+        "`donut_puffin` NS65741 only); the repo is laid out for more models (`devices/`, see \"Models\" below; the Echo Input, `cupcake`: donut's"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/gamer92000/echo-dot-assist/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamer92000/echo-dot-assist/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Gamer92000/echo-dot-assist",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gamer92000/echo-dot-assist",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-26T07:57:17Z",
+      "updated_at": "2026-12-26T07:57:17Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "status": "discovered",
+      "stars": 10590,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Plannotator agent guidance",
+      "highlights": [
+        "Plannotator agent guidance",
+        "Plannotator is a plan review UI for Claude Code that intercepts `ExitPlanMode` via hooks, letting users approve or request changes with annotated feedback. It also provides code review for git diffs and annotation of arbitrary Markdown files.",
+        "This file is a map. The full guidance lives in focused guides under [`docs/agent-guides/`](docs/agent-guides/). Read the hard rules below, then the guide for the code or behavior you are changing. `CLAUDE.md` is a symlink to this file; `packages/ui/AGENTS.md` adds guidance scoped to `packages/ui/`."
+      ],
+      "evolution_count": 4,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/backnotprop/plannotator/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/backnotprop/plannotator/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/backnotprop/plannotator",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/backnotprop/plannotator",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/318",
+      "discovered_at": "2026-11-14T08:17:16Z",
+      "updated_at": "2026-12-26T07:57:16Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "Droid-Deck/DroidDeck",
+      "status": "discovered",
+      "stars": 22242,
+      "language": "Kotlin",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Comments should be rare, factual, and explain only non-obvious external constraints or business invariants.",
+      "highlights": [
+        "Comments should be rare, factual, and explain only non-obvious external constraints or business invariants.",
+        "Building and testing",
+        "For an install-and-look iteration, use `tools/quick_deploy.sh` (build without lint, sign, install, about 30 s). Run `tools/build_local.sh` once to prepare the runtime and again onl"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/droid-deck/droiddeck/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/droid-deck/droiddeck/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Droid-Deck/DroidDeck",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/droid-deck/droiddeck",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/439",
+      "discovered_at": "2026-11-27T10:20:26Z",
+      "updated_at": "2026-12-26T07:57:06Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "stablyai/orca",
+      "status": "discovered",
+      "stars": 88175,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+      "highlights": [
+        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
+        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
+      ],
+      "evolution_count": 16,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/stablyai/orca/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/stablyai/orca",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
+      "discovered_at": "2026-10-09T08:09:37Z",
+      "updated_at": "2026-12-26T07:57:05Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "http_403"
+    },
     {
       "repo": "anomalyco/blood",
       "status": "discovered",
@@ -335,36 +616,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/66",
       "discovered_at": "2026-10-10T07:53:54Z",
       "updated_at": "2026-12-25T08:18:59Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "stablyai/orca",
-      "status": "discovered",
-      "stars": 88175,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-      "highlights": [
-        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
-        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
-      ],
-      "evolution_count": 15,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/stablyai/orca/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/stablyai/orca",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
-      "discovered_at": "2026-10-09T08:09:37Z",
-      "updated_at": "2026-12-25T08:18:54Z",
       "latest_change": "Rules updated"
     },
     {
@@ -2801,41 +3052,6 @@
       "discovered_at": "2026-12-17T07:55:03Z",
       "updated_at": "2026-12-17T07:55:03Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "backnotprop/plannotator",
-      "status": "discovered",
-      "stars": 10590,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Plannotator agent guidance",
-      "highlights": [
-        "Plannotator agent guidance",
-        "Plannotator is a plan review UI for Claude Code that intercepts `ExitPlanMode` via hooks, letting users approve or request changes with annotated feedback. It also provides code review for git diffs and annotation of arbitrary Markdown files.",
-        "This file is a map. The full guidance lives in focused guides under [`docs/agent-guides/`](docs/agent-guides/). Read the hard rules below, then the guide for the code or behavior you are changing. `CLAUDE.md` is a symlink to this file; `packages/ui/AGENTS.md` adds guidance scoped to `packages/ui/`."
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/backnotprop/plannotator/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/backnotprop/plannotator/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/backnotprop/plannotator/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/backnotprop/plannotator",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/backnotprop/plannotator",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/318",
-      "discovered_at": "2026-11-14T08:17:16Z",
-      "updated_at": "2026-12-17T07:54:52Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "ModelCloud/GPTQModel",
@@ -6446,36 +6662,6 @@
       "discovered_at": "2026-11-01T08:22:43Z",
       "updated_at": "2026-11-28T09:35:50Z",
       "latest_change": "Rules updated"
-    },
-    {
-      "repo": "Droid-Deck/DroidDeck",
-      "status": "discovered",
-      "stars": 22242,
-      "language": "Kotlin",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Comments should be rare, factual, and explain only non-obvious external constraints or business invariants.",
-      "highlights": [
-        "Comments should be rare, factual, and explain only non-obvious external constraints or business invariants.",
-        "Building and testing",
-        "For an install-and-look iteration, use `tools/quick_deploy.sh` (build without lint, sign, install, about 30 s). Run `tools/build_local.sh` once to prepare the runtime and again onl"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/droid-deck/droiddeck/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/droid-deck/droiddeck/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/Droid-Deck/DroidDeck",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/droid-deck/droiddeck",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/439",
-      "discovered_at": "2026-11-27T10:20:26Z",
-      "updated_at": "2026-11-27T10:20:26Z",
-      "latest_change": "New discovery"
     },
     {
       "repo": "apify/mcpc",

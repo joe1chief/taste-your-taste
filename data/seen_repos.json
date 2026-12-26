@@ -2183,7 +2183,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "234cfe78d4c6910571edfe7cf4b2b6c01bbcae43"
+      "AGENTS.md": "72741ed6d6186e044c43012d35fe28f026366386"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -2335,6 +2335,23 @@
           "Added: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) maps the processes, what each owns, and where new code goes."
         ],
         "timestamp": "2026-12-25T08:18:54.815218+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "234cfe78d4c6910571edfe7cf4b2b6c01bbcae43",
+        "new_sha": "72741ed6d6186e044c43012d35fe28f026366386",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 5 added and 1 removed non-empty lines (net +4 lines, -16 est. tokens).",
+        "key_changes": [
+          "Added rule: Do not add tests by default, including for bug fixes. Prove the change by running it (app via CDP screenshot, CLI, script).",
+          "Added rule: Write one only if you can name the data loss, security hole, race, wire/parser break or cross-platform path bug it catches. Can't name it? D",
+          "Added rule: Add a case to the existing test that owns the behavior before creating a file. Call real code with minimal mocks, hardcode expectations, and",
+          "Added rule: Never create a `.test.tsx`. Never test UI, wiring/IPC glue, mock calls, copy, constants or timing. Critical user flows go in `tests/e2e/gold",
+          "Removed rule: Tests are the exception. Prove a change by running it (app via CDP screenshot, CLI, script), not by committing a test. Commit one only for l"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "http_403",
+        "timestamp": "2026-12-26T07:57:05.474162+00:00"
       }
     ]
   },
@@ -6981,7 +6998,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "af30369fa45bc621576e97c2c94772b1167d6eca",
+      "AGENTS.md": "844e8f9c30c1fcdcad8467c188e545da4e83bd0d",
       "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
     },
     "source": "trending",
@@ -7023,6 +7040,20 @@
           "Removed rule: [`mobile.md`](docs/agent-guides/mobile.md): the native iPhone app's contract kit (`apps/mobile/contract`, `scripts/mobile`): generators, che"
         ],
         "timestamp": "2026-12-17T07:54:52.968865+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "af30369fa45bc621576e97c2c94772b1167d6eca",
+        "new_sha": "844e8f9c30c1fcdcad8467c188e545da4e83bd0d",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +35 est. tokens).",
+        "key_changes": [
+          "Added rule: CI is never the bottleneck. No test runs on pull requests or merges, but two report-only looks nothing waits for: one after each merge to ma",
+          "Removed rule: CI is never the bottleneck. No test runs on pull requests or merges: merge when there are no conflicts, after running the tests your change "
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-26T07:57:16.240542+00:00"
       }
     ]
   },
@@ -8777,7 +8808,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "97930d65639e76d3b64f79fded3554f124f3d10b"
+      "AGENTS.md": "7f610425c0488aaa57acf51a8dc4267e7874ef98"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -8785,7 +8816,27 @@
     "discovered_at": "2026-11-27T10:20:26.411481+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/439",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "97930d65639e76d3b64f79fded3554f124f3d10b",
+        "new_sha": "7f610425c0488aaa57acf51a8dc4267e7874ef98",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 21 added and 5 removed non-empty lines (net +19 lines, +1044 est. tokens).",
+        "key_changes": [
+          "Added rule: Comments should be rare, short, factual, in English and explain only non-obvious external constraints, compatibility requirements or busines",
+          "Added rule: Do not narrate the code, repeat a function or variable name in prose, state the obvious, or add speculative, conversational, promotional, or",
+          "Added rule: Do not use empty comments, comment-only blank lines, decorative separator bars, and redundant section banners for decoration and formatting.",
+          "Added rule: Preserve legally required copyright and license notices, attribution/provenance notices, required tool directives, test markers, and comment",
+          "Removed rule: Comments should be rare, factual, and explain only non-obvious external constraints or business invariants.",
+          "Removed rule: Every build defaults to the NDK in `tools/ci/toolchains.env`, as CI does. CI runs `testReleaseUnitTest`; when a test fails only in CI, run t"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-26T07:57:06.669032+00:00"
+      }
+    ]
   },
   "misakano7545/workbuddy2api-panel": {
     "stars": 1543,
@@ -11631,6 +11682,104 @@
     "archetype": "Defensive Architect",
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-25T08:19:33.858140+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "stars": 3861,
+    "language": "C",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "30287f2862720abe345d67bda62f0b9394f105f2"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-26T07:57:17.653184+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "stars": 9750,
+    "language": "TypeScript",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "15bb98bceeee9f164bfd3a910c47bf9db62db2d3",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "trending",
+    "archetype": "Engineering Craft",
+    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-26T07:57:18.347422+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "HuhDept/WinRust": {
+    "stars": 15256,
+    "language": "Rust",
+    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "712df81be3b3d3b78798dc572d24cdcf57097165"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-26T07:57:18.929267+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "wgzhao/hdfs": {
+    "stars": 1410,
+    "language": "Go",
+    "description": "Native Go client and CLI for HDFS — no JVM or Hadoop install required. Kerberos, delegation tokens, encryption, snapshots. Works with Hadoop 2.2.x–3.x.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "aa7a4b1d78aacf1c1686b2af718a6a7eff66f78e",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    "source": "popular_stars",
+    "archetype": "Engineering Craft",
+    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-26T07:57:19.742768+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "egoist/mygo": {
+    "stars": 8909,
+    "language": "Go",
+    "description": "Develop desktop apps with native UI or web frontend in Go",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "cb0df3f317690fa94026a8b7692cc4cedfccbf2d"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-26T07:57:20.307522+00:00",
     "pr_url": null,
     "status": "discovered"
   }
