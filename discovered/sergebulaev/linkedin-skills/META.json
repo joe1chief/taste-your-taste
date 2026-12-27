@@ -1,0 +1,29 @@
+{
+  "stars": 7458,
+  "language": "Python",
+  "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Project conventions - linkedin-skills",
+    "This file is for any Codex agent working on this repository. Read it",
+    "before making changes. Conventions here are mandatory unless the user asks",
+    "Single source of truth: `.codex-plugin/plugin.json`,"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2905 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "4b80bc120a0883ce5fc000c5035f11b3763dc1a3",
+    "CLAUDE.md": "caf797a36887b0357543a86e40015ea387ea46e0",
+    "SKILL.md": "7201831ca274b02b4c0f334140f575a07e06024b"
+  },
+  "discovered_at": "2026-12-27T07:57:32.509702+00:00",
+  "repo": "sergebulaev/linkedin-skills"
+}

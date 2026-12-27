@@ -2183,7 +2183,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "72741ed6d6186e044c43012d35fe28f026366386"
+      "AGENTS.md": "042aa740d6efadb3d623bc017ef86ef493f69876"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -2352,6 +2352,24 @@
         "llm_powered": false,
         "analysis_reason": "http_403",
         "timestamp": "2026-12-26T07:57:05.474162+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "72741ed6d6186e044c43012d35fe28f026366386",
+        "new_sha": "042aa740d6efadb3d623bc017ef86ef493f69876",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 6 added and 3 removed non-empty lines (net +4 lines, +172 est. tokens).",
+        "key_changes": [
+          "Added rule: Your own scripts count too. Fuzzers, simulators, benchmarks and before/after comparisons use at most 2 workers and the smallest sample that ",
+          "Added rule: `/tmp` is RAM on many Linux machines. Put checkouts, builds, installs and captures in `~/.cache/<task>`, and delete them when you finish.",
+          "Added rule: Run them under `timeout`, not detached (`nohup`, `setsid`), and stop every app, emulator, container and server you started before you finish",
+          "Added rule: Run `pnpm check:changed` once, right before pushing. Never `--no-verify`. It queues behind other agents' runs, so give it time and don't wra",
+          "Removed rule: Run `pnpm check:changed` once, right before pushing. Never `--no-verify`.",
+          "Removed rule: While iterating, run only what you touched: `pnpm test <file> --maxWorkers=2`, `pnpm tc:node|tc:web|tc:cli`, `oxlint`/`oxfmt` on your files."
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-27T07:57:22.571475+00:00"
       }
     ]
   },
@@ -2404,7 +2422,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "50e4aff5fb00c68d083c8b9cb2b829af0a78cf0e",
+      "AGENTS.md": "1e5552ffaabe8d49522d37d8f1b07a29436951d9",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "trending",
@@ -6218,7 +6236,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "AGENTS.md": "4c6c953fdfb7eaf6f240836be721b1ed4f8f7366",
+      "AGENTS.md": "6be9a7456e8c700a5b3c42786f8b12f7220ba9df",
       "CLAUDE.md": "65bc7681b0eaff166889df7319c75558e77e4961"
     },
     "source": "trending",
@@ -6260,6 +6278,24 @@
         "vibe_shift": "Iterative refinements.",
         "summary": "Updated AGENTS.md instructions.",
         "timestamp": "2026-11-22T09:01:10.300215+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "old_sha": "4c6c953fdfb7eaf6f240836be721b1ed4f8f7366",
+        "new_sha": "6be9a7456e8c700a5b3c42786f8b12f7220ba9df",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 13 added and 6 removed non-empty lines (net +7 lines, +334 est. tokens).",
+        "key_changes": [
+          "Added rule: Reviewing: give each finding its cause against the base (introduced,",
+          "Added: pre-existing, or depends on an open decision); only an introduced finding",
+          "Added: blocks. Ask an open ruling first with its owner group, report growth since",
+          "Added: the first submitted implementation, and escalate, keeping each open item's",
+          "Removed: [StyleX v0.19.1 CSS Support]|Use CSS-native solutions. Don't build JS workarounds for supported features.",
+          "Removed: BOOTSTRAP (run every branch, <500ms):"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "http_403",
+        "timestamp": "2026-12-27T07:57:16.076742+00:00"
       }
     ]
   },
@@ -8526,7 +8562,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "CLAUDE.md": "68756e1854d706ee820a7912b26f558773e4b52b"
+      "CLAUDE.md": "ad0e5e096139fd992f22601a14702f5b2f213b27"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -8534,7 +8570,27 @@
     "discovered_at": "2026-11-24T11:48:05.550805+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/421",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "CLAUDE.md",
+        "old_sha": "68756e1854d706ee820a7912b26f558773e4b52b",
+        "new_sha": "ad0e5e096139fd992f22601a14702f5b2f213b27",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `CLAUDE.md` with 25 added and 11 removed non-empty lines (net +14 lines, +2374 est. tokens).",
+        "key_changes": [
+          "Added: | Working on the **Agent Sandbox workspace** (`/agent-sandbox`: Sandboxes, claims, warm pools) | [docs/agent-sandbox.md](docs/agent-sandbox.",
+          "Added: | Working on the **kagent workspace** (`/kagent`: Overview, Agents, MCP servers, Models) | [docs/kagent.md](docs/kagent.md) — configuration ",
+          "Added: | Working on the **Agent Substrate workspace** (`/substrate`: actors, templates, workers, the API connection) | [docs/substrate.md](docs/sub",
+          "Added: | Working on **GPU telemetry** (`/api/prometheus/gpu/*`, dual-schema DCGM adapter, sharing honesty) | [docs/gpu-telemetry.md](docs/gpu-telem",
+          "Removed rule: SSE streaming: `/api/events/stream`, `/api/traffic/flows/stream`",
+          "Removed rule: Workloads: `/api/workloads/{kind}/{ns}/{name}/...` (logs, restart, scale, pause, resume, revisions, rollback, images, history). `pause`/`res"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-27T07:57:24.994431+00:00"
+      }
+    ]
   },
   "WhiteTowerAI/ohmygame": {
     "stars": 3593,
@@ -11676,14 +11732,35 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "b7699602564796053062c2fc776b692c469c46a0"
+      "AGENTS.md": "a252ba8b9be7264ac5fc43eaead89fb4ef91a67d",
+      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
     "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
     "discovered_at": "2026-12-25T08:19:33.858140+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "b7699602564796053062c2fc776b692c469c46a0",
+        "new_sha": "a252ba8b9be7264ac5fc43eaead89fb4ef91a67d",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 9 added and 6 removed non-empty lines (net +5 lines, +249 est. tokens).",
+        "key_changes": [
+          "Added: Self-hosting programming language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (typ",
+          "Added: Read [skills/blood/SKILL.md](skills/blood/SKILL.md), [docs/style.md](docs/style.md), and [docs/invariants.md](docs/invariants.md) before edi",
+          "Added rule: Architecture, owners & PR review: [docs/invariants.md](docs/invariants.md) (check before adding a helper, parser, walker, or cache).",
+          "Added: Iterate with `blood test` (auto-syncs default branch unless `--read-only-store`; piped output is compact). Run the finish gate once at the e",
+          "Removed: Self-hosting systems language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (types, ",
+          "Removed rule: Architecture, canonical owners & PR review: check [docs/invariants.md](docs/invariants.md) and [docs/style.md](docs/style.md) before writing"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-27T07:57:19.069226+00:00"
+      }
+    ]
   },
   "Gamer92000/echo-dot-assist": {
     "stars": 3861,
@@ -11780,6 +11857,105 @@
     "llm_powered": false,
     "analysis_reason": "provider_blocked",
     "discovered_at": "2026-12-26T07:57:20.307522+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "anthropics/claude-code-action": {
+    "stars": 11106,
+    "language": "TypeScript",
+    "description": "No description provided.",
+    "files": [
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "CLAUDE.md": "94d3d3cde734b60e8ca6e7250dd406539c4290d3"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-27T07:57:31.509142+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "sergebulaev/linkedin-skills": {
+    "stars": 7458,
+    "language": "Python",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "4b80bc120a0883ce5fc000c5035f11b3763dc1a3",
+      "CLAUDE.md": "caf797a36887b0357543a86e40015ea387ea46e0",
+      "SKILL.md": "7201831ca274b02b4c0f334140f575a07e06024b"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-27T07:57:32.510148+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "opendatalab/MinerU": {
+    "stars": 86592,
+    "language": "Python",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "2498ba1dc46aa8a564cc94f9ac23a827bba68efb"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-27T07:57:33.121797+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "agegr/pi-web": {
+    "stars": 9395,
+    "language": "TypeScript",
+    "description": "Web UI for the pi coding agent",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "91ff505c1e3fb3259c95bf4938d4ca47ac99b0eb"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-27T07:57:33.726923+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "thisisgm/flea": {
+    "stars": 1485,
+    "language": "Rust",
+    "description": "The fastest GUI file manager on Linux.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a7a57a16f52ae540fef864e9d21c6ec88d2303a5"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-27T07:57:34.323695+00:00",
     "pr_url": null,
     "status": "discovered"
   }

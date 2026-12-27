@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=234437b8b72ad56f">
-    <img src="assets/almanac/masthead.svg?v=c1e93c63a087c37a" alt="Taste Your Taste: 452 tracked projects, 26 curated, 426 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=c8504b01d4a5e127">
+    <img src="assets/almanac/masthead.svg?v=748cd4638375773e" alt="Taste Your Taste: 457 tracked projects, 26 curated, 431 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-26T07:57:20Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/51918465731)
+Last completed scan: [`2026-12-27T07:57:34Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52078087119)
 
-`2026-12-26` UTC
+`2026-12-27` UTC
 
-- `egoist/mygo` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/egoist/mygo)
-- `wgzhao/hdfs` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/wgzhao/hdfs)
-- `ccch1mneyyy/dsh-TUI` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ccch1mneyyy/dsh-tui)
-- `HuhDept/WinRust` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/huhdept/winrust)
-- `Gamer92000/echo-dot-assist` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gamer92000/echo-dot-assist)
+- `thisisgm/flea` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/thisisgm/flea)
+- `agegr/pi-web` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agegr/pi-web)
+- `opendatalab/MinerU` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/opendatalab/mineru)
+- `sergebulaev/linkedin-skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sergebulaev/linkedin-skills)
+- `anthropics/claude-code-action` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anthropics/claude-code-action)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

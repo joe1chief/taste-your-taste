@@ -1,0 +1,25 @@
+{
+  "stars": 1485,
+  "language": "Rust",
+  "description": "The fastest GUI file manager on Linux.",
+  "url": "https://github.com/thisisgm/flea",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "A GUI file manager for Linux, keyboard first, native to Omarchy.",
+    "It covers local browsing, remotes, search, disk operations, encrypted drive unlock/lock",
+    "(`src/unlock.rs`), and Flea's own terminal interface (`flea --tui`, `src/tui`).",
+    "Reading the architecture reference"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3454 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a7a57a16f52ae540fef864e9d21c6ec88d2303a5"
+  },
+  "discovered_at": "2026-12-27T07:57:34.323381+00:00",
+  "repo": "thisisgm/flea"
+}

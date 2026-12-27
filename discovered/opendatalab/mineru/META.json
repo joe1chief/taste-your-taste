@@ -1,0 +1,25 @@
+{
+  "stars": 86592,
+  "language": "Python",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "url": "https://github.com/opendatalab/MinerU",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "MinerU 将复杂 PDF、扫描件、图片及各类办公与网页文档转化为高保真、AI-ready 的 Markdown 与结构化数据（Middle JSON），",
+    "旨在成为开发者与 AI Agent 处理本地文档的默认基础设施。",
+    "核心产品理念：本地优先与隐私可控、质量分层与诚实契约",
+    "（`flash` / `basic` / `standard` / `advanced` 与底层模型后端解耦）、一次解析多格式复用与精准溯源。"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~1303 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "2498ba1dc46aa8a564cc94f9ac23a827bba68efb"
+  },
+  "discovered_at": "2026-12-27T07:57:33.121479+00:00",
+  "repo": "opendatalab/MinerU"
+}

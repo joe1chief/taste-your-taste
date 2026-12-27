@@ -1,0 +1,25 @@
+{
+  "stars": 11106,
+  "language": "TypeScript",
+  "description": "No description provided.",
+  "url": "https://github.com/anthropics/claude-code-action",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "A GitHub Action that lets Claude respond to `@claude` mentions on issues/PRs (tag mode) or run tasks via `prompt` input (agent mode). Mode is auto-detected: if `prompt` is provided",
+    "Single entrypoint: `src/entrypoints/run.ts` orchestrates everything — prepare (auth, permissions, trigger check, branch/comment creation), install Claude Code CLI, execute Claude v",
+    "`base-action/` is also published standalone as `@anthropic-ai/claude-code-base-action`. Don't break its public API. It reads config from `INPUT_`-prefixed env vars (set by `action.",
+    "Auth priority: `github_token` input (user-provided) > GitHub App OIDC token (default). The `claude_code_oauth_token` and `anthropic_api_key` are for the Claude API, not GitHub. Tok"
+  ],
+  "assessment": "Structured `CLAUDE.md` specification (~1529 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "94d3d3cde734b60e8ca6e7250dd406539c4290d3"
+  },
+  "discovered_at": "2026-12-27T07:57:31.508817+00:00",
+  "repo": "anthropics/claude-code-action"
+}

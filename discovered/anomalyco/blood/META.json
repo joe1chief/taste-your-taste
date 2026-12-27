@@ -16,7 +16,8 @@
     "AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "b7699602564796053062c2fc776b692c469c46a0"
+    "AGENTS.md": "a252ba8b9be7264ac5fc43eaead89fb4ef91a67d",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-12-25T08:19:33.857834+00:00",
   "repo": "anomalyco/blood"

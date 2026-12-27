@@ -1,32 +1,336 @@
 {
   "schema_version": 2,
-  "source_sha256": "125ab7d3c39d43250a336f961c7f5670d244db009cfa6633d4c15fb1afeae70c",
+  "source_sha256": "d2767356b581e000262b8ebaafab98d27a31ab9494bca08cdd2a30398073eff1",
   "last_scan": {
-    "completed_at": "2026-12-26T07:57:20Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/51918465731",
+    "completed_at": "2026-12-27T07:57:34Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52078087119",
     "analysis": {
       "state": "degraded",
       "configured": true,
-      "analyses": 8,
+      "analyses": 10,
       "model_completed": 0,
-      "deterministic": 8,
+      "deterministic": 10,
       "provider_requests": 1,
       "provider_failures": 1,
       "blocked_http_status": 403,
       "blocked_error_code": null,
       "reasons": {
         "http_403": 1,
-        "provider_blocked": 7
+        "provider_blocked": 8,
+        "trivial": 1
       }
     }
   },
-  "latest_update": "2026-12-26T07:57:20Z",
+  "latest_update": "2026-12-27T07:57:34Z",
   "counts": {
-    "total": 452,
+    "total": 457,
     "curated": 26,
-    "discovered": 426
+    "discovered": 431
   },
   "projects": [
+    {
+      "repo": "thisisgm/flea",
+      "status": "discovered",
+      "stars": 1485,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "A GUI file manager for Linux, keyboard first, native to Omarchy.",
+      "highlights": [
+        "A GUI file manager for Linux, keyboard first, native to Omarchy.",
+        "It covers local browsing, remotes, search, disk operations, encrypted drive unlock/lock",
+        "(`src/unlock.rs`), and Flea's own terminal interface (`flea --tui`, `src/tui`)."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/thisisgm/flea/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/thisisgm/flea/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/thisisgm/flea",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/thisisgm/flea",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-27T07:57:34Z",
+      "updated_at": "2026-12-27T07:57:34Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "agegr/pi-web",
+      "status": "discovered",
+      "stars": 9395,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Pi Web - Development Notes",
+      "highlights": [
+        "Pi Web - Development Notes",
+        "Typecheck: `node_modules/.bin/tsc --noEmit` \u00b7 Lint: `npm run lint` \u00b7 Tests: `npm test`",
+        "Never run `next build` during dev: it pollutes `.next/` and breaks `npm run dev`."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/agegr/pi-web/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/agegr/pi-web/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/agegr/pi-web",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agegr/pi-web",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-27T07:57:33Z",
+      "updated_at": "2026-12-27T07:57:33Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "status": "discovered",
+      "stars": 86592,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "MinerU \u5c06\u590d\u6742 PDF\u3001\u626b\u63cf\u4ef6\u3001\u56fe\u7247\u53ca\u5404\u7c7b\u529e\u516c\u4e0e\u7f51\u9875\u6587\u6863\u8f6c\u5316\u4e3a\u9ad8\u4fdd\u771f\u3001AI-ready \u7684 Markdown \u4e0e\u7ed3\u6784\u5316\u6570\u636e\uff08Middle JSON\uff09\uff0c",
+      "highlights": [
+        "MinerU \u5c06\u590d\u6742 PDF\u3001\u626b\u63cf\u4ef6\u3001\u56fe\u7247\u53ca\u5404\u7c7b\u529e\u516c\u4e0e\u7f51\u9875\u6587\u6863\u8f6c\u5316\u4e3a\u9ad8\u4fdd\u771f\u3001AI-ready \u7684 Markdown \u4e0e\u7ed3\u6784\u5316\u6570\u636e\uff08Middle JSON\uff09\uff0c",
+        "\u65e8\u5728\u6210\u4e3a\u5f00\u53d1\u8005\u4e0e AI Agent \u5904\u7406\u672c\u5730\u6587\u6863\u7684\u9ed8\u8ba4\u57fa\u7840\u8bbe\u65bd\u3002",
+        "\u6838\u5fc3\u4ea7\u54c1\u7406\u5ff5\uff1a\u672c\u5730\u4f18\u5148\u4e0e\u9690\u79c1\u53ef\u63a7\u3001\u8d28\u91cf\u5206\u5c42\u4e0e\u8bda\u5b9e\u5951\u7ea6"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/opendatalab/mineru/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/opendatalab/mineru/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/opendatalab/mineru",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-27T07:57:33Z",
+      "updated_at": "2026-12-27T07:57:33Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "status": "discovered",
+      "stars": 7458,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, SKILL.md",
+      "highlight": "Project conventions - linkedin-skills",
+      "highlights": [
+        "Project conventions - linkedin-skills",
+        "This file is for any Codex agent working on this repository. Read it",
+        "before making changes. Conventions here are mandatory unless the user asks"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/sergebulaev/linkedin-skills/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sergebulaev/linkedin-skills/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/sergebulaev/linkedin-skills/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sergebulaev/linkedin-skills/CLAUDE.md"
+        },
+        {
+          "name": "SKILL.md",
+          "path": "discovered/sergebulaev/linkedin-skills/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sergebulaev/linkedin-skills/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/sergebulaev/linkedin-skills",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sergebulaev/linkedin-skills",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-27T07:57:32Z",
+      "updated_at": "2026-12-27T07:57:32Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "anthropics/claude-code-action",
+      "status": "discovered",
+      "stars": 11106,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "CLAUDE.md",
+      "highlight": "A GitHub Action that lets Claude respond to `@claude` mentions on issues/PRs (tag mode) or run tasks via `prompt` input (agent mode). Mode is auto-detected: if `prompt` is provided",
+      "highlights": [
+        "A GitHub Action that lets Claude respond to `@claude` mentions on issues/PRs (tag mode) or run tasks via `prompt` input (agent mode). Mode is auto-detected: if `prompt` is provided",
+        "Single entrypoint: `src/entrypoints/run.ts` orchestrates everything \u2014 prepare (auth, permissions, trigger check, branch/comment creation), install Claude Code CLI, execute Claude v",
+        "`base-action/` is also published standalone as `@anthropic-ai/claude-code-base-action`. Don't break its public API. It reads config from `INPUT_`-prefixed env vars (set by `action."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/anthropics/claude-code-action/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anthropics/claude-code-action/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/anthropics/claude-code-action",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anthropics/claude-code-action",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-27T07:57:31Z",
+      "updated_at": "2026-12-27T07:57:31Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "skyhook-io/radar",
+      "status": "discovered",
+      "stars": 4221,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "CLAUDE.md",
+      "highlight": "CLAUDE.md",
+      "highlights": [
+        "CLAUDE.md",
+        "Project Overview",
+        "Radar is a modern Kubernetes visibility tool \u2014 local-first, no account required, no cloud dependency, fast. It provides topology visualization, event timeline, service traffic maps, resource browsing, Helm management, cluster audit (best-practices scanning), and Kubernetes upgrade impact analysis. Runs as a kubectl plugin (`kubectl-radar`) or standalone binary and opens a web UI in the browser. Open source, free forever. Built by Skyhook."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/skyhook-io/radar/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/skyhook-io/radar/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/skyhook-io/radar",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/skyhook-io/radar",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/421",
+      "discovered_at": "2026-11-24T11:48:05Z",
+      "updated_at": "2026-12-27T07:57:24Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "stablyai/orca",
+      "status": "discovered",
+      "stars": 88175,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+      "highlights": [
+        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
+        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
+      ],
+      "evolution_count": 17,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/stablyai/orca/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/stablyai/orca",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
+      "discovered_at": "2026-10-09T08:09:37Z",
+      "updated_at": "2026-12-27T07:57:22Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "anomalyco/blood",
+      "status": "discovered",
+      "stars": 10209,
+      "language": "C",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
+      "highlights": [
+        "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
+        "Write Blood (syntax, idioms, CLI, stdlib & `pkg/`): [skills/blood/SKILL.md](skills/blood/SKILL.md)",
+        "Compiler/stdlib/pkg workflow: [docs/compiler-workflow.md](docs/compiler-workflow.md)"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/blood/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/blood",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/blood",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-25T08:19:33Z",
+      "updated_at": "2026-12-27T07:57:19Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "meta/astryx",
+      "status": "discovered",
+      "stars": 14825,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Astryx repository guidance",
+      "highlights": [
+        "Astryx repository guidance",
+        "Astryx is a public design-system repository. Never commit internal links,",
+        "identifiers, service names, private operational instructions, or other"
+      ],
+      "evolution_count": 5,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/meta/astryx/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/meta/astryx/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/meta/astryx/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/meta/astryx/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/meta/astryx",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/meta/astryx",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/272",
+      "discovered_at": "2026-11-08T08:16:22Z",
+      "updated_at": "2026-12-27T07:57:16Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "http_403"
+    },
     {
       "repo": "egoist/mygo",
       "status": "discovered",
@@ -260,68 +564,6 @@
       "latest_change": "Rules updated",
       "llm_powered": false,
       "analysis_reason": "provider_blocked"
-    },
-    {
-      "repo": "stablyai/orca",
-      "status": "discovered",
-      "stars": 88175,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-      "highlights": [
-        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
-        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
-      ],
-      "evolution_count": 16,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/stablyai/orca/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/stablyai/orca",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
-      "discovered_at": "2026-10-09T08:09:37Z",
-      "updated_at": "2026-12-26T07:57:05Z",
-      "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "http_403"
-    },
-    {
-      "repo": "anomalyco/blood",
-      "status": "discovered",
-      "stars": 10209,
-      "language": "C",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
-      "highlights": [
-        "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
-        "Write Blood (syntax, idioms, CLI, stdlib & `pkg/`): [skills/blood/SKILL.md](skills/blood/SKILL.md)",
-        "Compiler/stdlib/pkg workflow: [docs/compiler-workflow.md](docs/compiler-workflow.md)"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/blood/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/blood",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/blood",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-25T08:19:33Z",
-      "updated_at": "2026-12-25T08:19:33Z",
-      "latest_change": "New discovery"
     },
     {
       "repo": "storytold/cadcraft",
@@ -7037,36 +7279,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "skyhook-io/radar",
-      "status": "discovered",
-      "stars": 4221,
-      "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "CLAUDE.md",
-      "highlight": "CLAUDE.md",
-      "highlights": [
-        "CLAUDE.md",
-        "Project Overview",
-        "Radar is a modern Kubernetes visibility tool \u2014 local-first, no account required, no cloud dependency, fast. It provides topology visualization, event timeline, service traffic maps, resource browsing, Helm management, cluster audit (best-practices scanning), and Kubernetes upgrade impact analysis. Runs as a kubectl plugin (`kubectl-radar`) or standalone binary and opens a web UI in the browser. Open source, free forever. Built by Skyhook."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/skyhook-io/radar/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/skyhook-io/radar/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/skyhook-io/radar",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/skyhook-io/radar",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/421",
-      "discovered_at": "2026-11-24T11:48:05Z",
-      "updated_at": "2026-11-24T11:48:05Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "longbridge/nsh",
       "status": "discovered",
       "stars": 3357,
@@ -7475,41 +7687,6 @@
       "discovered_at": "2026-11-22T09:02:16Z",
       "updated_at": "2026-11-22T09:02:16Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "meta/astryx",
-      "status": "discovered",
-      "stars": 14825,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Astryx repository guidance",
-      "highlights": [
-        "Astryx repository guidance",
-        "Astryx is a public design-system repository. Never commit internal links,",
-        "identifiers, service names, private operational instructions, or other"
-      ],
-      "evolution_count": 4,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/meta/astryx/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/meta/astryx/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/meta/astryx/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/meta/astryx/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/meta/astryx",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/meta/astryx",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/272",
-      "discovered_at": "2026-11-08T08:16:22Z",
-      "updated_at": "2026-11-22T09:01:10Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "anomalyco/hex",

@@ -1,0 +1,25 @@
+{
+  "stars": 9395,
+  "language": "TypeScript",
+  "description": "Web UI for the pi coding agent",
+  "url": "https://github.com/agegr/pi-web",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Pi Web - Development Notes",
+    "Typecheck: `node_modules/.bin/tsc --noEmit` · Lint: `npm run lint` · Tests: `npm test`",
+    "Never run `next build` during dev: it pollutes `.next/` and breaks `npm run dev`.",
+    "Dev server troubleshooting"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4593 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "91ff505c1e3fb3259c95bf4938d4ca47ac99b0eb"
+  },
+  "discovered_at": "2026-12-27T07:57:33.726564+00:00",
+  "repo": "agegr/pi-web"
+}
