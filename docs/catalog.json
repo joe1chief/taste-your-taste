@@ -1,33 +1,244 @@
 {
   "schema_version": 2,
-  "source_sha256": "d2767356b581e000262b8ebaafab98d27a31ab9494bca08cdd2a30398073eff1",
+  "source_sha256": "dbc6711e9bc46e9a12b96a8d4c97818a700b0eede79e69058d36bec4359920fb",
   "last_scan": {
-    "completed_at": "2026-12-27T07:57:34Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52078087119",
+    "completed_at": "2026-12-28T09:00:06Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52261554738",
     "analysis": {
       "state": "degraded",
       "configured": true,
-      "analyses": 10,
+      "analyses": 6,
       "model_completed": 0,
-      "deterministic": 10,
+      "deterministic": 6,
       "provider_requests": 1,
       "provider_failures": 1,
       "blocked_http_status": 403,
       "blocked_error_code": null,
       "reasons": {
         "http_403": 1,
-        "provider_blocked": 8,
-        "trivial": 1
+        "provider_blocked": 5
       }
     }
   },
-  "latest_update": "2026-12-27T07:57:34Z",
+  "latest_update": "2026-12-28T09:00:06Z",
   "counts": {
-    "total": 457,
+    "total": 462,
     "curated": 26,
-    "discovered": 431
+    "discovered": 436
   },
   "projects": [
+    {
+      "repo": "apache/camel",
+      "status": "discovered",
+      "stars": 6459,
+      "language": "Java",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Apache Camel - AI Agent Guidelines",
+      "highlights": [
+        "Apache Camel - AI Agent Guidelines",
+        "Guidelines for AI agents working on this codebase. Apache Camel is an integration framework supporting routing rules in",
+        "Java, XML and YAML DSLs. Java 21+, Maven 3.9.12+."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/apache/camel/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/camel/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/apache/camel/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/camel/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/apache/camel",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/camel",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-28T09:00:06Z",
+      "updated_at": "2026-12-28T09:00:06Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "deusyu/translate-book",
+      "status": "discovered",
+      "stars": 2640,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, SKILL.md",
+      "highlight": "translate-book is an Agent Skill for Claude Code, Codex, Cursor, OpenClaw, and other Agent Skills\u2013compatible agents that translates [books and documents](docs/guide.md#input-format",
+      "highlights": [
+        "translate-book is an Agent Skill for Claude Code, Codex, Cursor, OpenClaw, and other Agent Skills\u2013compatible agents that translates [books and documents](docs/guide.md#input-format",
+        "Frontend changes",
+        "Before creating or changing any frontend page, reader template, generated HTML,"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/deusyu/translate-book/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/deusyu/translate-book/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/deusyu/translate-book/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/deusyu/translate-book/CLAUDE.md"
+        },
+        {
+          "name": "SKILL.md",
+          "path": "discovered/deusyu/translate-book/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/deusyu/translate-book/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/deusyu/translate-book",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/deusyu/translate-book",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-28T09:00:05Z",
+      "updated_at": "2026-12-28T09:00:05Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "NVIDIA/warp",
+      "status": "discovered",
+      "stars": 8372,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Warp Development Guidelines",
+      "highlights": [
+        "Warp Development Guidelines",
+        "Prefer `uv run` to run Python (`uv run script.py`, `uv run -m module_name`, `uv run python -c \"...\"`), or activate `.venv` first. Do not use the system Python directly.",
+        "With extras: `uv run --extra dev -m warp.tests`"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nvidia/warp/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/warp/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/NVIDIA/warp",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/warp",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-28T09:00:04Z",
+      "updated_at": "2026-12-28T09:00:04Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "seedds/nxnative",
+      "status": "discovered",
+      "stars": 18285,
+      "language": "Objective-C",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Notes for agents",
+      "highlights": [
+        "Notes for agents",
+        "This repository runs Nintendo Switch games natively on Apple platforms: the game's own code runs, rewritten only where Apple's kernel requires it (`dm/tools/patch_nso.py`), on a ho",
+        "| Task | Read first |"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/seedds/nxnative/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/seedds/nxnative/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/seedds/nxnative",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/seedds/nxnative",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-28T09:00:04Z",
+      "updated_at": "2026-12-28T09:00:04Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "yushui2022/Moltskin-Browser",
+      "status": "discovered",
+      "stars": 1487,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Moltskin \u9879\u76ee\u67b6\u6784\u4e0e AI Agent \u8def\u7531\u6307\u5357",
+      "highlights": [
+        "Moltskin \u9879\u76ee\u67b6\u6784\u4e0e AI Agent \u8def\u7531\u6307\u5357",
+        "0. AI Agent \u5feb\u901f\u8def\u7531\uff08\u5fc5\u8bfb\uff1a\u5148\u533a\u5206\u300c\u5e2e\u7528\u6237\u4f7f\u7528\u6d4f\u89c8\u5668\u300d\u4e0e\u300c\u5f00\u53d1\u672c\u4ed3\u5e93\u6e90\u7801\u300d\uff09",
+        "\u573a\u666f A \u2014\u2014 \u4f60\u7684\u4efb\u52a1\u662f\u5e2e\u7528\u6237\u5b89\u88c5\u90e8\u7f72 Moltskin\u3001\u96f6\u9762\u677f\u521b\u5efa\u6307\u7eb9\u7a97\u53e3/\u914d\u7f6e\u4ee3\u7406\u3001\u91c7\u96c6\u6570\u636e\u6216\u81ea\u52a8\u53d1\u5e16/\u5b58\u8349\u7a3f\uff1a"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/yushui2022/moltskin-browser/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yushui2022/moltskin-browser/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/yushui2022/moltskin-browser/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/yushui2022/moltskin-browser/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yushui2022/moltskin-browser",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-28T09:00:03Z",
+      "updated_at": "2026-12-28T09:00:03Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "provider_blocked"
+    },
+    {
+      "repo": "agegr/pi-web",
+      "status": "discovered",
+      "stars": 9395,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md",
+      "highlight": "Pi Web - Development Notes",
+      "highlights": [
+        "Pi Web - Development Notes",
+        "Typecheck: `node_modules/.bin/tsc --noEmit` \u00b7 Lint: `npm run lint` \u00b7 Tests: `npm test`",
+        "Never run `next build` during dev: it pollutes `.next/` and breaks `npm run dev`."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/agegr/pi-web/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/agegr/pi-web/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/agegr/pi-web",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agegr/pi-web",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-27T07:57:33Z",
+      "updated_at": "2026-12-28T08:59:48Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "http_403"
+    },
     {
       "repo": "thisisgm/flea",
       "status": "discovered",
@@ -56,38 +267,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-27T07:57:34Z",
       "updated_at": "2026-12-27T07:57:34Z",
-      "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
-    },
-    {
-      "repo": "agegr/pi-web",
-      "status": "discovered",
-      "stars": 9395,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "Pi Web - Development Notes",
-      "highlights": [
-        "Pi Web - Development Notes",
-        "Typecheck: `node_modules/.bin/tsc --noEmit` \u00b7 Lint: `npm run lint` \u00b7 Tests: `npm test`",
-        "Never run `next build` during dev: it pollutes `.next/` and breaks `npm run dev`."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/agegr/pi-web/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/agegr/pi-web/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/agegr/pi-web",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agegr/pi-web",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-27T07:57:33Z",
-      "updated_at": "2026-12-27T07:57:33Z",
       "latest_change": "New discovery",
       "llm_powered": false,
       "analysis_reason": "provider_blocked"

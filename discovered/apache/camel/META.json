@@ -1,0 +1,27 @@
+{
+  "stars": 6459,
+  "language": "Java",
+  "description": "Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.",
+  "url": "https://github.com/apache/camel",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Apache Camel - AI Agent Guidelines",
+    "Guidelines for AI agents working on this codebase. Apache Camel is an integration framework supporting routing rules in",
+    "Java, XML and YAML DSLs. Java 21+, Maven 3.9.12+.",
+    "AI Agent Rules of Engagement"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~6377 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "c4608acc777d2ed1ab723d20814f165a2af9b20c",
+    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+  },
+  "discovered_at": "2026-12-28T09:00:06.677542+00:00",
+  "repo": "apache/camel"
+}

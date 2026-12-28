@@ -1,0 +1,25 @@
+{
+  "stars": 18285,
+  "language": "Objective-C",
+  "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
+  "url": "https://github.com/seedds/nxnative",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Notes for agents",
+    "This repository runs Nintendo Switch games natively on Apple platforms: the game's own code runs, rewritten only where Apple's kernel requires it (`dm/tools/patch_nso.py`), on a ho",
+    "| Task | Read first |",
+    "| A crash, abort, hang, `[RED]` line or wrong picture | [docs/agents/symptoms.md](docs/agents/symptoms.md): search it for the text in the log or what you see; it leads to the entry"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2861 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "1c81d86c5c311458bb805b716235fac34d226af6"
+  },
+  "discovered_at": "2026-12-28T09:00:04.711790+00:00",
+  "repo": "seedds/nxnative"
+}

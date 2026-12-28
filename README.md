@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=c8504b01d4a5e127">
-    <img src="assets/almanac/masthead.svg?v=748cd4638375773e" alt="Taste Your Taste: 457 tracked projects, 26 curated, 431 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e13132699d7dbcaa">
+    <img src="assets/almanac/masthead.svg?v=56795248a11dc3e3" alt="Taste Your Taste: 462 tracked projects, 26 curated, 436 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-27T07:57:34Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52078087119)
+Last completed scan: [`2026-12-28T09:00:06Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52261554738)
 
-`2026-12-27` UTC
+`2026-12-28` UTC
 
-- `thisisgm/flea` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/thisisgm/flea)
-- `agegr/pi-web` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/agegr/pi-web)
-- `opendatalab/MinerU` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/opendatalab/mineru)
-- `sergebulaev/linkedin-skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sergebulaev/linkedin-skills)
-- `anthropics/claude-code-action` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anthropics/claude-code-action)
+- `apache/camel` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/camel)
+- `deusyu/translate-book` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/deusyu/translate-book)
+- `NVIDIA/warp` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/warp)
+- `seedds/nxnative` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/seedds/nxnative)
+- `yushui2022/Moltskin-Browser` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yushui2022/moltskin-browser)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

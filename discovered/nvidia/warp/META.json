@@ -1,0 +1,25 @@
+{
+  "stars": 8372,
+  "language": "Python",
+  "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+  "url": "https://github.com/NVIDIA/warp",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Warp Development Guidelines",
+    "Prefer `uv run` to run Python (`uv run script.py`, `uv run -m module_name`, `uv run python -c \"...\"`), or activate `.venv` first. Do not use the system Python directly.",
+    "With extras: `uv run --extra dev -m warp.tests`",
+    "With additional packages: `uv run --with rich script.py`"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~2767 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "3feb95c8a49fe2b68aa83239e0bf5cf5865c67e5"
+  },
+  "discovered_at": "2026-12-28T09:00:04.110467+00:00",
+  "repo": "NVIDIA/warp"
+}

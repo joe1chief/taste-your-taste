@@ -1,0 +1,29 @@
+{
+  "stars": 2640,
+  "language": "Python",
+  "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
+  "url": "https://github.com/deusyu/translate-book",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "translate-book is an Agent Skill for Claude Code, Codex, Cursor, OpenClaw, and other Agent Skills–compatible agents that translates [books and documents](docs/guide.md#input-format",
+    "Frontend changes",
+    "Before creating or changing any frontend page, reader template, generated HTML,",
+    "navigation, or export styling, read [DESIGN.md](DESIGN.md) and follow the"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3212 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "813e116580329fcb92da2154338cbfc66e4f1f6c",
+    "CLAUDE.md": "24107b6f95a1a5227a4b245a5f346e9ecee4077c",
+    "SKILL.md": "54440c39cb124dfa87dae776e8b3754b2cc432b4"
+  },
+  "discovered_at": "2026-12-28T09:00:05.700741+00:00",
+  "repo": "deusyu/translate-book"
+}

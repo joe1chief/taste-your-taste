@@ -11929,7 +11929,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "91ff505c1e3fb3259c95bf4938d4ca47ac99b0eb"
+      "AGENTS.md": "0e43367e4a04768d288deefb1a2faa5db956704d"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -11938,7 +11938,26 @@
     "analysis_reason": "provider_blocked",
     "discovered_at": "2026-12-27T07:57:33.726923+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "old_sha": "91ff505c1e3fb3259c95bf4938d4ca47ac99b0eb",
+        "new_sha": "0e43367e4a04768d288deefb1a2faa5db956704d",
+        "vibe_shift": "Surgical rule refinement (+3 / -3 lines).",
+        "summary": "Updated `AGENTS.md` with 3 added and 3 removed non-empty lines (net +0 lines, +42 est. tokens).",
+        "key_changes": [
+          "Added rule: [sessions.md](docs/agents/sessions.md): AgentSession lifecycle, `!` commands, fork and branching, session file reads and rewrites, SSE recon",
+          "Added rule: [files-and-access.md](docs/agents/files-and-access.md): the `/api/files` allow-list (the security boundary), worktrees and project grouping,",
+          "Added rule: [client-platform.md](docs/agents/client-platform.md): global shortcuts, how the top bar's panels close, hover and opening motion, the mobile",
+          "Removed rule: [sessions.md](docs/agents/sessions.md): AgentSession lifecycle, `!` commands, fork and branching, session file reads and rewrites, SSE recon",
+          "Removed rule: [files-and-access.md](docs/agents/files-and-access.md): the `/api/files` allow-list (the security boundary), worktrees and project grouping,"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "http_403",
+        "timestamp": "2026-12-28T08:59:48.080667+00:00"
+      }
+    ]
   },
   "thisisgm/flea": {
     "stars": 1485,
@@ -11956,6 +11975,109 @@
     "llm_powered": false,
     "analysis_reason": "provider_blocked",
     "discovered_at": "2026-12-27T07:57:34.323695+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "stars": 1487,
+    "language": "Python",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "112a327590dd3c822fc33f6d191c24c53501ae8b",
+      "CLAUDE.md": "7fe0187d1723078bf57fa4ed845213d462218e1a"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-28T09:00:03.529019+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "NVIDIA/warp": {
+    "stars": 8372,
+    "language": "Python",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "3feb95c8a49fe2b68aa83239e0bf5cf5865c67e5"
+    },
+    "source": "trending",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-28T09:00:04.110864+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "seedds/nxnative": {
+    "stars": 18285,
+    "language": "Objective-C",
+    "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "1c81d86c5c311458bb805b716235fac34d226af6"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-28T09:00:04.712270+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "deusyu/translate-book": {
+    "stars": 2640,
+    "language": "Python",
+    "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "813e116580329fcb92da2154338cbfc66e4f1f6c",
+      "CLAUDE.md": "24107b6f95a1a5227a4b245a5f346e9ecee4077c",
+      "SKILL.md": "54440c39cb124dfa87dae776e8b3754b2cc432b4"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-28T09:00:05.701494+00:00",
+    "pr_url": null,
+    "status": "discovered"
+  },
+  "apache/camel": {
+    "stars": 6459,
+    "language": "Java",
+    "description": "Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "c4608acc777d2ed1ab723d20814f165a2af9b20c",
+      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    },
+    "source": "popular_stars",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-28T09:00:06.678124+00:00",
     "pr_url": null,
     "status": "discovered"
   }

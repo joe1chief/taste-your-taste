@@ -1,0 +1,27 @@
+{
+  "stars": 1487,
+  "language": "Python",
+  "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+  "url": "https://github.com/yushui2022/Moltskin-Browser",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "highlights": [
+    "Moltskin 项目架构与 AI Agent 路由指南",
+    "0. AI Agent 快速路由（必读：先区分「帮用户使用浏览器」与「开发本仓库源码」）",
+    "场景 A —— 你的任务是帮用户安装部署 Moltskin、零面板创建指纹窗口/配置代理、采集数据或自动发帖/存草稿：",
+    "请立即跳转阅读 [`docs/i18n/AI_QUICKSTART.zh-CN.md`](docs/i18n/AI_QUICKSTART.zh-CN.md)（英文版：[`docs/AI_QUICKSTART.md`](docs/AI_QUICKSTART.md)）与 [`skills/moltskin-browser/SKILL.md`](skills/mo"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4453 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "112a327590dd3c822fc33f6d191c24c53501ae8b",
+    "CLAUDE.md": "7fe0187d1723078bf57fa4ed845213d462218e1a"
+  },
+  "discovered_at": "2026-12-28T09:00:03.528026+00:00",
+  "repo": "yushui2022/Moltskin-Browser"
+}
