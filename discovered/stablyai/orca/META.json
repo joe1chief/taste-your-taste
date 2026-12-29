@@ -15,11 +15,47 @@
   "assessment": "This file encodes hard-won operational scars rather than aspirational style: Windows EDR scoring, MSYS path rewriting, glibc floors, and mixed-version wire compatibility are all treated as first-class constraints. The result is an unusually honest architecture doc where every rule traces back to a real failure mode, and enforcement is pushed into lint gates instead of reviewer memory. It is the rare AGENTS.md that would actually prevent a production incident.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "tests/AGENTS.md",
+    "skills/jira-tickets/SKILL.md",
+    "skills/linear-tickets/SKILL.md",
+    "skills/orca-cli/SKILL.md",
+    "skills/orca-computer-use/SKILL.md",
+    "skills/orca-emulator-android/SKILL.md",
+    "skills/orca-emulator/SKILL.md",
+    "skills/orca-jira/SKILL.md",
+    "skills/orca-linear/SKILL.md",
+    "skills/orca-per-workspace-env/SKILL.md",
+    "skills/orca-plugin-authoring/SKILL.md",
+    "skills/orchestration/SKILL.md",
+    "tests/e2e/AGENTS.md",
+    "src/main/daemon/AGENTS.md",
+    "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md",
+    "src/renderer/src/store/AGENTS.md",
+    "src/renderer/src/components/native-chat/composer/AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "042aa740d6efadb3d623bc017ef86ef493f69876"
+    "AGENTS.md": "2d509b6599421db6f993ba86d232052ff792775b",
+    "tests/AGENTS.md": "60b8d7f85d08d4fac6d8dfac9a057ee2cfec7dc8",
+    "skills/jira-tickets/SKILL.md": "d658e33370366479531bdcdf0c7c259e80ad3c7a",
+    "skills/linear-tickets/SKILL.md": "6b03bc61d8a1daade79d90a57718606075f18332",
+    "skills/orca-cli/SKILL.md": "cdd70a7215db367958b47cdaa0e549017b7f4914",
+    "skills/orca-computer-use/SKILL.md": "50d159054e84a207009a406feb092c358c103141",
+    "skills/orca-emulator-android/SKILL.md": "f7e334da61719210eda59b167c9a6e04d235784b",
+    "skills/orca-emulator/SKILL.md": "7c002a99263ff69fd4c2c57780951692f001fe12",
+    "skills/orca-jira/SKILL.md": "7a3ab5f7822a27242d46404b36715311492a86cc",
+    "skills/orca-linear/SKILL.md": "c3fca161bfb20401afd407f191d6e85cdf99f3b0",
+    "skills/orca-per-workspace-env/SKILL.md": "fffd1f33f9d608580e9477f82b0f20fb72ab1cdd",
+    "skills/orca-plugin-authoring/SKILL.md": "cf9c2afa191cda376a2a5ae021cdf2840faad633",
+    "skills/orchestration/SKILL.md": "6058161dce66f69ba2995f4a4c8a8dff5311512e",
+    "tests/e2e/AGENTS.md": "0e951b1deb318e74a264b4e11767b081d756182a",
+    "src/main/daemon/AGENTS.md": "89a2c206d06b6e71e010ea09c3f8baf193f73cce",
+    "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md": "e98ec983159a5925b3ea2df042916213ee2ceb21",
+    "src/renderer/src/store/AGENTS.md": "f8fad46bed40a60a8351808678da4e5cf5ca32a1",
+    "src/renderer/src/components/native-chat/composer/AGENTS.md": "734cf6a59fe0e0d203212d44a24c6b56dcea4ec2"
   },
   "discovered_at": "2026-10-09T08:09:36.911558+00:00",
-  "repo": "stablyai/orca"
+  "repo": "stablyai/orca",
+  "source_commit": "b98236eb406d798a088aad808592bca1bcd729b3",
+  "references": {},
+  "context_paths": []
 }

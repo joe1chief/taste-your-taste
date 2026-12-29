@@ -1,0 +1,28 @@
+{
+  "stars": 22847,
+  "language": "Python",
+  "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-29T03:40:08.798884+00:00",
+  "files": [
+    "skills/horizon/SKILL.md"
+  ],
+  "file_shas": {
+    "skills/horizon/SKILL.md": "e6398fa0bbc83f437f09430af7298be0bb73c020"
+  },
+  "source_commit": "746636a825e737408178eb0a34d0ce55a13e160c",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/Thysrael/Horizon",
+  "highlights": [
+    "Turn reading preferences into a working news radar and help contributors extend",
+    "it. Horizon's configured AI clients perform scoring and content generation. The",
+    "agent clarifies intent, edits configuration, orchestrates execution, verifies",
+    "results, and responds in the user's language."
+  ],
+  "assessment": "Structured `skills/horizon/SKILL.md` specification (~3879 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "repo": "Thysrael/Horizon"
+}

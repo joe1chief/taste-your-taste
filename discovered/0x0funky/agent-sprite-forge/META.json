@@ -1,0 +1,36 @@
+{
+  "stars": 11150,
+  "language": "Python",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-29T03:40:08.241529+00:00",
+  "files": [
+    "skills/codeart2d/SKILL.md",
+    "skills/generate2dmap/SKILL.md",
+    "skills/generate2dmedia/SKILL.md",
+    "skills/generate2dsprite/SKILL.md",
+    "skills/video2dsprite/SKILL.md"
+  ],
+  "file_shas": {
+    "skills/codeart2d/SKILL.md": "233c4725b7cfabab5cb4b5e573e4a566ab18fc2b",
+    "skills/generate2dmap/SKILL.md": "f805b36240e6fb94daa628978c0709a24e283fb8",
+    "skills/generate2dmedia/SKILL.md": "8ee39c5f07ac506263ab14c75e0dc64a70192fb3",
+    "skills/generate2dsprite/SKILL.md": "e31651dd2e987730625d7654ba0fe4b817c0143f",
+    "skills/video2dsprite/SKILL.md": "a4d4d61cb7ada85b2a45ed78c3e5b9ad9b859c18"
+  },
+  "source_commit": "76e432ef1901038731ef4404508fe63ab9468342",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "highlights": [
+    "You write the art as text (PixelSpec JSON, portable SVG, rig, FX, material, layout or parallax",
+    "specs); the scripts render, check and package it. No image model is involved. It is a declared art",
+    "source (`art_source: \"code\"`), not a placeholder.",
+    "The user explicitly asks for code-drawn art: a PixelSpec or SVG sprite, palette variants drawn in code, a code rig, code FX, a seam-proven autotile set, a code-made layout, stylize"
+  ],
+  "assessment": "Structured `skills/codeart2d/SKILL.md` specification (~2619 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "repo": "0x0funky/agent-sprite-forge"
+}

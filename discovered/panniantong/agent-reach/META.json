@@ -14,11 +14,14 @@
   ],
   "assessment": "This file demonstrates mature systems thinking by drawing a sharp architectural boundary: Agent Reach routes and diagnoses but never reimplements upstream tools, which keeps the surface area small and the maintenance burden low. The enforced channel contract and three-place version sync show a bias toward mechanical consistency over cleverness, while the explicit auth workarounds encode hard-won operational knowledge. The result is a codebase that stays honest about its role as infrastructure glue rather than pretending to be a platform.",
   "files": [
-    "CLAUDE.md"
+    "agent_reach/skill/SKILL.md"
   ],
   "file_shas": {
-    "CLAUDE.md": "ce2492f488ef745551f88e12a32e87babeb34b9b"
+    "agent_reach/skill/SKILL.md": "64842e1838b3814bc340664857d3a02e43fc13e9"
   },
   "discovered_at": "2026-10-03T07:17:01.874693+00:00",
-  "repo": "Panniantong/Agent-Reach"
+  "repo": "Panniantong/Agent-Reach",
+  "source_commit": "6b0b283ef90c6078ba1e49d84bfd8b1b24b05722",
+  "references": {},
+  "context_paths": []
 }

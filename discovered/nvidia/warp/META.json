@@ -15,11 +15,36 @@
   "llm_powered": false,
   "analysis_reason": "provider_blocked",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "skills/warp-compile-time-optimizer/SKILL.md",
+    "skills/warp-debug-gradients/SKILL.md",
+    "skills/warp-eval/SKILL.md",
+    ".claude/skills/warp-changelog-audit/SKILL.md",
+    ".claude/skills/warp-closing-issue/SKILL.md",
+    ".claude/skills/warp-release-audit/SKILL.md",
+    ".claude/skills/warp-release-notes/SKILL.md",
+    ".codex/skills/warp-changelog-audit/SKILL.md",
+    ".codex/skills/warp-closing-issue/SKILL.md",
+    ".codex/skills/warp-release-audit/SKILL.md",
+    ".codex/skills/warp-release-notes/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "3feb95c8a49fe2b68aa83239e0bf5cf5865c67e5"
+    "AGENTS.md": "3feb95c8a49fe2b68aa83239e0bf5cf5865c67e5",
+    "skills/warp-compile-time-optimizer/SKILL.md": "d5204fce0cdceaf1b9d359061acbbee8514f9c7d",
+    "skills/warp-debug-gradients/SKILL.md": "d8849f9d4ecb6a0ffcec78b080dd6dfea3f720d4",
+    "skills/warp-eval/SKILL.md": "6dfa56eebf21b72e09996193803ea51062b3f66d",
+    ".claude/skills/warp-changelog-audit/SKILL.md": "7d40002455f6298996a91484bde3a524920a8bbb",
+    ".claude/skills/warp-closing-issue/SKILL.md": "b5246333cf67bcb695712ea59ec9620113f7fc61",
+    ".claude/skills/warp-release-audit/SKILL.md": "1534a9f05f7634c29d07ada819d10f747f2e1e1d",
+    ".claude/skills/warp-release-notes/SKILL.md": "78093d5c74b00b1a4221b5d96333a5c93a892c53",
+    ".codex/skills/warp-changelog-audit/SKILL.md": "7d40002455f6298996a91484bde3a524920a8bbb",
+    ".codex/skills/warp-closing-issue/SKILL.md": "b5246333cf67bcb695712ea59ec9620113f7fc61",
+    ".codex/skills/warp-release-audit/SKILL.md": "1534a9f05f7634c29d07ada819d10f747f2e1e1d",
+    ".codex/skills/warp-release-notes/SKILL.md": "78093d5c74b00b1a4221b5d96333a5c93a892c53"
   },
   "discovered_at": "2026-12-28T09:00:04.110467+00:00",
-  "repo": "NVIDIA/warp"
+  "repo": "NVIDIA/warp",
+  "source_commit": "39433fae3470d30b0de570652ebedbf2595583b2",
+  "references": {},
+  "context_paths": []
 }

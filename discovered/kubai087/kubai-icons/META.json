@@ -13,11 +13,20 @@
   ],
   "assessment": "Structured `SKILL.md` specification (~1228 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
   "files": [
-    "SKILL.md"
+    "SKILL.md",
+    "site/AGENTS.md",
+    "styles/duotone/SKILL.md",
+    "styles/line/SKILL.md"
   ],
   "file_shas": {
-    "SKILL.md": "a908febb04c7be9fcaec1732bf49176d08986642"
+    "SKILL.md": "5f441d7eb3472f90c03c195b998cba90e4496078",
+    "site/AGENTS.md": "419975016cc3db40614cb149e6b64bc518736a4f",
+    "styles/duotone/SKILL.md": "72eeecd89895389bf1a9b6daa0102950f8371d5a",
+    "styles/line/SKILL.md": "2ef39d17cdd43d5a49c2f63dd5b9ed9b9241a3a2"
   },
   "discovered_at": "2026-12-16T12:59:10.597890+00:00",
-  "repo": "kubai087/kubai-icons"
+  "repo": "kubai087/kubai-icons",
+  "source_commit": "a6df85dc6496d05bf876ba148beeac7c1f1d4c10",
+  "references": {},
+  "context_paths": []
 }

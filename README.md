@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=e13132699d7dbcaa">
-    <img src="assets/almanac/masthead.svg?v=56795248a11dc3e3" alt="Taste Your Taste: 462 tracked projects, 26 curated, 436 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=21a09e5ad264ac2a">
+    <img src="assets/almanac/masthead.svg?v=9a54dad9c038008c" alt="Taste Your Taste: 467 tracked projects, 26 curated, 441 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-28T09:00:06Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52261554738)
+Last completed scan: [`2026-12-29T03:40:44Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52442103002)
 
-`2026-12-28` UTC
+`2026-12-29` UTC
 
-- `apache/camel` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/camel)
-- `deusyu/translate-book` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/deusyu/translate-book)
-- `NVIDIA/warp` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/warp)
-- `seedds/nxnative` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/seedds/nxnative)
-- `yushui2022/Moltskin-Browser` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/yushui2022/moltskin-browser)
+- `expo/exact` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/expo/exact)
+- `lusor-ai/lusor` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lusor-ai/lusor)
+- `thisnick/agent-wechat` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/thisnick/agent-wechat)
+- `0x0funky/agent-sprite-forge` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/0x0funky/agent-sprite-forge)
+- `Thysrael/Horizon` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/thysrael/horizon)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

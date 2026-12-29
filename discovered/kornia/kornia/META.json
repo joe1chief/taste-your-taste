@@ -14,12 +14,19 @@
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    ".github/copilot-instructions.md",
+    ".claude/skills/kornia-developer/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "7edf2d906800d12089261e566091c0e4cc3d8b81",
-    "CLAUDE.md": "ee0aa9cefb11ee1cf4afc17196431cae89b6f039"
+    "AGENTS.md": "2a9d395887bec875b7cd8adb2e777d23e9732236",
+    "CLAUDE.md": "ee0aa9cefb11ee1cf4afc17196431cae89b6f039",
+    ".github/copilot-instructions.md": "1042e35cb325b8d244dd628f8374dac7992e013a",
+    ".claude/skills/kornia-developer/SKILL.md": "065087be8c5cdad27266111f66763fc69ca03921"
   },
   "discovered_at": "2026-11-02T08:36:16.281742+00:00",
-  "repo": "kornia/kornia"
+  "repo": "kornia/kornia",
+  "source_commit": "bea86b4cdf0b540503ed456b0fddb4f22f7df965",
+  "references": {},
+  "context_paths": []
 }

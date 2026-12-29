@@ -14,12 +14,37 @@
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "default/agents/skills/omarchy-browser/SKILL.md",
+    "default/agents/skills/omarchy-computer/SKILL.md",
+    "default/agents/skills/omarchy-contribute/SKILL.md",
+    "default/agents/skills/omarchy-diagnose-crash/SKILL.md",
+    "default/agents/skills/omarchy-make-app/SKILL.md",
+    "default/agents/skills/omarchy-make-game/SKILL.md",
+    "default/agents/skills/omarchy-make-plugin/SKILL.md",
+    "default/agents/skills/omarchy-make-screensaver/SKILL.md",
+    "default/agents/skills/omarchy-make-theme/SKILL.md",
+    "default/agents/skills/omarchy/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "b7333fc47fc406d822dbdd84f81e1a2e8bcbeb52",
-    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    "AGENTS.md": "d7706e1d5a9ec9a5ed18b07feb04238207d59bd6",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "default/agents/skills/omarchy-browser/SKILL.md": "bf6ee1c9e356457540bf2ec0bd1ef247c20089bd",
+    "default/agents/skills/omarchy-computer/SKILL.md": "99625f2a24df0a791763e9f23d538d945f857fc9",
+    "default/agents/skills/omarchy-contribute/SKILL.md": "0338fa14e62e9732bdd1544555fb7ebbd2a4b33d",
+    "default/agents/skills/omarchy-diagnose-crash/SKILL.md": "75e1f1f55f62a7ee4d7b3b0e367d8840754d2915",
+    "default/agents/skills/omarchy-make-app/SKILL.md": "111c991bac63cffb51dce398bf4a723c92c235ee",
+    "default/agents/skills/omarchy-make-game/SKILL.md": "91b3ec39227ffb4ff97dd8418ff888a9dd9875d8",
+    "default/agents/skills/omarchy-make-plugin/SKILL.md": "73297a2efe6486899928f38c51d659cca2ed67f7",
+    "default/agents/skills/omarchy-make-screensaver/SKILL.md": "f5ca04890cb1bc561197e129b821bc4ac2d25330",
+    "default/agents/skills/omarchy-make-theme/SKILL.md": "92aa18c6d796903b5a74cbafde273bb8e6cbfa17",
+    "default/agents/skills/omarchy/SKILL.md": "5f6ecc9d42f6b9bcfb0ef00392d62638e3368984"
   },
   "discovered_at": "2026-11-12T08:57:21.868627+00:00",
-  "repo": "omacom/omarchy"
+  "repo": "omacom/omarchy",
+  "source_commit": "6b2241afa68bce493d975cf625c5f0361e485a42",
+  "references": {
+    "CLAUDE.md": "AGENTS.md"
+  },
+  "context_paths": []
 }

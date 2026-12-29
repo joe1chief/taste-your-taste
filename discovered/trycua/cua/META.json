@@ -15,12 +15,43 @@
   "assessment": "This file reflects unusually mature engineering taste: it separates durable state (GitHub issues/RFCs/PRs) from private tooling, enforces single-owner tests at the strongest boundary, and bans test-only hooks in shipped code. The cross-platform contract rule and the monorepo release-resolution rule show a team that has been burned by silent platform drift and misleading 'latest' badges, and has codified the lessons into enforceable constraints.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "skills/gui-automation/SKILL.md",
+    "skills/jev-use/SKILL.md",
+    ".agents/skills/poll-github-work/SKILL.md",
+    ".cursor/skills/formally-verify-cua-driver/SKILL.md",
+    ".cursor/skills/verify-cua-driver/SKILL.md",
+    ".cursor/skills/verify-cua-spaces/SKILL.md",
+    "libs/cua/skills/cua-sandboxes/SKILL.md",
+    "libs/cua/skills/cua-spaces/SKILL.md",
+    "libs/cua/skills/cua-volume/SKILL.md",
+    "libs/cua/skills/gui-automation/SKILL.md",
+    "libs/cua/skills/supercomputer/SKILL.md",
+    "libs/cua-bench/cua_bench/templates/starter_env/CLAUDE.md",
+    "libs/cua-driver/rust/Skills/cua-driver/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "a449e0651b013facf61038500b2712f81460edd4",
-    "CLAUDE.md": "894bdde5391a6e3369bb0d5403ff9a51f6675397"
+    "AGENTS.md": "43c67c2208bade22b63876070ffe93f375f0f1f5",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "skills/gui-automation/SKILL.md": "3cc53bc716afb14bdae674f6fc039eef1a06712b",
+    "skills/jev-use/SKILL.md": "653e2bb85e619c31b5691a5c84f4397b83bdf6f8",
+    ".agents/skills/poll-github-work/SKILL.md": "42e7b1451887eef8170f60258c22a631568c39f3",
+    ".cursor/skills/formally-verify-cua-driver/SKILL.md": "d9c014dd3ce1ee3da3ed76bb3015c130df66f923",
+    ".cursor/skills/verify-cua-driver/SKILL.md": "7bb0002caaaa6ec05d3a6dac4a59385cbbc02f1f",
+    ".cursor/skills/verify-cua-spaces/SKILL.md": "16dd11aa1ff2cbb6a52bdfd0e8d6670005eaf5f8",
+    "libs/cua/skills/cua-sandboxes/SKILL.md": "9da16eb735c7bf0f6eb0d0572abe89dbdbba4bb3",
+    "libs/cua/skills/cua-spaces/SKILL.md": "aaf14eeba5d39ba8975b717489fd6222b0b47002",
+    "libs/cua/skills/cua-volume/SKILL.md": "cfed10a45ccd679c9be4e26e6821b783e9441599",
+    "libs/cua/skills/gui-automation/SKILL.md": "3cc53bc716afb14bdae674f6fc039eef1a06712b",
+    "libs/cua/skills/supercomputer/SKILL.md": "9c72e12880f7dc5ddb293327cb9babba8814a152",
+    "libs/cua-bench/cua_bench/templates/starter_env/CLAUDE.md": "1d13162d4ed00e564951f3159cedb3555afd46d4",
+    "libs/cua-driver/rust/Skills/cua-driver/SKILL.md": "20df6162bdde3990b80c38ff6272adb793f181e0"
   },
   "discovered_at": "2026-10-08T08:09:36.266006+00:00",
-  "repo": "trycua/cua"
+  "repo": "trycua/cua",
+  "source_commit": "b0e8c829f0fdb2b0535cbbe7db516024cbf8a620",
+  "references": {
+    "CLAUDE.md": "AGENTS.md"
+  },
+  "context_paths": []
 }

@@ -15,12 +15,21 @@
   "assessment": "This is a rare instruction file that converts taste into checkable gates rather than exhortations — the evidence table maps each class of change to the exact artifact a reviewer can accept without re-running the world, which kills 'trust me, it works' PRs. The layering rules (glue-only `src-tauri`, mutually isolated features, one-domain-per-crate) are stated as invariants with named enforcement points, so the architecture survives contributor churn. It also respects scope discipline: unclear product decisions get `needs-decision` and a stop, and layout/navigation changes require a maintainer before code is written.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    ".agents/skills/pr/SKILL.md",
+    ".agents/skills/verify/SKILL.md",
+    "crates/ide-plugin/tests/fixtures/agent-skills/skills/release-notes/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "9f68262444aae8d3a74e1b6ac553834f5fba09dd",
-    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    "AGENTS.md": "0d67bca26b7ac7d09da86c478f6a9549798c10b9",
+    ".agents/skills/pr/SKILL.md": "19ea1bfa57855ba81f1db78dd5d00b8ce39e9f3b",
+    ".agents/skills/verify/SKILL.md": "94e7c37a8e7a285907bf0bf939876eeabc68cf34",
+    "crates/ide-plugin/tests/fixtures/agent-skills/skills/release-notes/SKILL.md": "59d9f6452628ddadca2b5016fc40a1cf130c398d"
   },
   "discovered_at": "2026-12-07T10:43:31.311115+00:00",
-  "repo": "l0ng-ai/openidea"
+  "repo": "l0ng-ai/openidea",
+  "source_commit": "4a2d2164fb300cf03887681357ce5b5ee038f727",
+  "references": {},
+  "context_paths": [
+    "crates/ide-plugin/tests/fixtures/agent-skills/skills/release-notes/SKILL.md"
+  ]
 }

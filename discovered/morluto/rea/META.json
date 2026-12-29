@@ -14,11 +14,32 @@
   ],
   "assessment": "This file reflects unusually mature systems taste: it treats boundaries as semantic contracts rather than type signatures, insists on distinguishing observation from inference from unknown, and refuses to let mocks masquerade as real verification. The anti-slop posture is structural rather than stylistic, banning ignored options, single-value confirmations, generic catches, and plan-only tools that cannot execute. It is the rare instruction file that would actually prevent architectural decay rather than merely describe it.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "website/AGENTS.md",
+    ".agents/skills/rea-analysis-optimization/SKILL.md",
+    ".agents/skills/rea-artifact-format/SKILL.md",
+    ".agents/skills/rea-bug-fix/SKILL.md",
+    ".agents/skills/rea-changelog-update/SKILL.md",
+    ".agents/skills/rea-ci-tests-audit/SKILL.md",
+    ".agents/skills/rea-tool-design/SKILL.md",
+    ".agents/skills/reverse-engineer-anything/SKILL.md",
+    ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "fc8743fe667e0e3d526376f4994560dbc8e62bb2"
+    "AGENTS.md": "fc8743fe667e0e3d526376f4994560dbc8e62bb2",
+    "website/AGENTS.md": "424c9c5814d447d0d56d75b749d451ebcacae14d",
+    ".agents/skills/rea-analysis-optimization/SKILL.md": "e61f0faf733d0b93c4a944b294b359ce1620506c",
+    ".agents/skills/rea-artifact-format/SKILL.md": "711d75d51ad4d8157a51da71ddb461f64cc88d40",
+    ".agents/skills/rea-bug-fix/SKILL.md": "d5436267d2c9552727c71594d423a66fd9916312",
+    ".agents/skills/rea-changelog-update/SKILL.md": "4a621237a801a7c19a1381bf2406f9dbe9f5725d",
+    ".agents/skills/rea-ci-tests-audit/SKILL.md": "b820caeee877571d9298cf1c4e2894e2517d2755",
+    ".agents/skills/rea-tool-design/SKILL.md": "b381776a80c578185807c09e961b0aa4d1ef7303",
+    ".agents/skills/reverse-engineer-anything/SKILL.md": "0ffada6a37ad8fc63b9a069172d2e57604e5abc1",
+    ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md": "321ec9b20638d8c20e082841c82b15f468b21888"
   },
   "discovered_at": "2026-10-07T07:53:49.086097+00:00",
-  "repo": "morluto/rea"
+  "repo": "morluto/rea",
+  "source_commit": "6ccc4027e3a969c37a8f3c70ef171ac04c108ec3",
+  "references": {},
+  "context_paths": []
 }
