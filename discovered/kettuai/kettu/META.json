@@ -1,0 +1,32 @@
+{
+  "stars": 3296,
+  "language": "TypeScript",
+  "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-29T08:58:55.784438+00:00",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "packages/plugin-api/template/AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "a30755a7af2866e582138b1a4d32f46463c27320",
+    "CLAUDE.md": "f9321c748a4daccfde877ddf10baad6896ecdb22",
+    "packages/plugin-api/template/AGENTS.md": "603862948351fa598128386ff4f9844544f430ab"
+  },
+  "source_commit": "3dcbb083bb747ccd4ef57eda92e5eb0f00c2a66b",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/KettuAI/Kettu",
+  "highlights": [
+    "Guidance for coding agents working in this repository. `CLAUDE.md` imports this file, so edit this one and keep a single source of truth.",
+    "Kettu is an Electron desktop GUI for terminal coding agents: Claude Code, Codex CLI, opencode and Pi. It is in early development; [README.md](./README.md) has the product vision an",
+    "Kettu is only a GUI: it implements no agent. It drives Claude Code through the Claude Agent SDK, Codex through `codex app-server`, DeepSeek Harness through its SDK interface, Pi th",
+    "Engineering rules"
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~6406 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "repo": "KettuAI/Kettu"
+}

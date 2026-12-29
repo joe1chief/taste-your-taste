@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=21a09e5ad264ac2a">
-    <img src="assets/almanac/masthead.svg?v=9a54dad9c038008c" alt="Taste Your Taste: 467 tracked projects, 26 curated, 441 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=3d2d72b0334786ad">
+    <img src="assets/almanac/masthead.svg?v=e3dfbc4b66c0a4ac" alt="Taste Your Taste: 472 tracked projects, 26 curated, 446 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-29T03:40:44Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52442103002)
+Last completed scan: [`2026-12-29T08:58:59Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52485997018)
 
 `2026-12-29` UTC
 
-- `expo/exact` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/expo/exact)
-- `lusor-ai/lusor` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/lusor-ai/lusor)
-- `thisnick/agent-wechat` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/thisnick/agent-wechat)
-- `0x0funky/agent-sprite-forge` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/0x0funky/agent-sprite-forge)
-- `Thysrael/Horizon` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/thysrael/horizon)
+- `anomalyco/bloodshot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/bloodshot)
+- `future-agi/future-agi` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/future-agi/future-agi)
+- `KettuAI/Kettu` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kettuai/kettu)
+- `inclusionAI/AntOmniEvo` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/inclusionai/antomnievo)
+- `rrweb-io/rrweb` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rrweb-io/rrweb)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

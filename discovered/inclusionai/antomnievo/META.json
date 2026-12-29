@@ -1,0 +1,28 @@
+{
+  "stars": 1233,
+  "language": "Python",
+  "description": "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
+  "archetype": "Hacker Velocity",
+  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-29T08:58:54.598608+00:00",
+  "files": [
+    "skills/eddy-antomnievo-experiment/SKILL.md"
+  ],
+  "file_shas": {
+    "skills/eddy-antomnievo-experiment/SKILL.md": "32b1e9e9585f6c214d78ccca1d5a49d68b9b479a"
+  },
+  "source_commit": "07bee03043a0efc49cb1f7f273386d35ca89c925",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/inclusionAI/AntOmniEvo",
+  "highlights": [
+    "eddy-AntOmniEvo-experiment",
+    "主动沟通型的 AntOmniEvo 优化实验搭建助手。本技能是一个会主动提问、边做边验证的编程助手,帮用户把某个 eddy 业务 agent 接入 AntOmniEvo。流程分两段:步骤 1–6 是 bootstrap(对齐实验根目录 + candidate store 目录 / 数据 / agent module / 可调产物 / generate-eva",
+    "用户需要提供什么 vs 执行者自己drive 什么",
+    "执行者主动drive 的 — 不需要用户操心:"
+  ],
+  "assessment": "Structured `skills/eddy-antomnievo-experiment/SKILL.md` specification (~13135 est. tokens) codifying hacker velocity guardrails and repository conventions.",
+  "repo": "inclusionAI/AntOmniEvo"
+}

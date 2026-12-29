@@ -1,7 +1,22 @@
 {
   "file_shas": {
-    "AGENTS.md": "d7c0422c17934cd61d206a6ccd42e97bc94814ea",
-    "CLAUDE.md": "c4a9cd87e11951f02ae1b52ad6bbd3d39ed436b8"
+    "AGENTS.md": "d82ec89e18667146f83b5701b14bb22f8727614f",
+    "CLAUDE.md": "438847d31315b2baab2e876120be586ade26cfe7",
+    "skills/voicestudio-maintainer/SKILL.md": "4aca89ace79754f065729aeed98e8b9a63f750ef",
+    "skills/voicestudio/SKILL.md": "a612d3fd67d1f917e48425f47cde556c7c43dc7c",
+    ".agents/skills/fastapi-python/SKILL.md": "86983a29850c233360afd60d40c728736202ff08",
+    ".agents/skills/vite/SKILL.md": "012618b5a744f86796ebb5cad405723be54cf493"
   },
-  "repo": "debpalash/VoiceStudio"
+  "repo": "debpalash/VoiceStudio",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "skills/voicestudio-maintainer/SKILL.md",
+    "skills/voicestudio/SKILL.md",
+    ".agents/skills/fastapi-python/SKILL.md",
+    ".agents/skills/vite/SKILL.md"
+  ],
+  "source_commit": "3ee9d3f31597fbd16327dece5621689edbdb6681",
+  "references": {},
+  "context_paths": []
 }

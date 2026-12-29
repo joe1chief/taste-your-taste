@@ -29,6 +29,7 @@
     "skills/orchestration/SKILL.md",
     "tests/e2e/AGENTS.md",
     "src/main/daemon/AGENTS.md",
+    "tests/tools/native-chat-lab/AGENTS.md",
     "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md",
     "src/renderer/src/store/AGENTS.md",
     "src/renderer/src/components/native-chat/composer/AGENTS.md"
@@ -49,13 +50,14 @@
     "skills/orchestration/SKILL.md": "6058161dce66f69ba2995f4a4c8a8dff5311512e",
     "tests/e2e/AGENTS.md": "0e951b1deb318e74a264b4e11767b081d756182a",
     "src/main/daemon/AGENTS.md": "89a2c206d06b6e71e010ea09c3f8baf193f73cce",
-    "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md": "e98ec983159a5925b3ea2df042916213ee2ceb21",
+    "tests/tools/native-chat-lab/AGENTS.md": "6917db3d0361af55ccfb24b079f66f0285b0d15f",
+    "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md": "e3b48a7dfffd7ca013422338384c14cdbb560e4c",
     "src/renderer/src/store/AGENTS.md": "f8fad46bed40a60a8351808678da4e5cf5ca32a1",
     "src/renderer/src/components/native-chat/composer/AGENTS.md": "734cf6a59fe0e0d203212d44a24c6b56dcea4ec2"
   },
   "discovered_at": "2026-10-09T08:09:36.911558+00:00",
   "repo": "stablyai/orca",
-  "source_commit": "b98236eb406d798a088aad808592bca1bcd729b3",
+  "source_commit": "056eb1870b97a90530789720b380fb3398a02f19",
   "references": {},
   "context_paths": []
 }

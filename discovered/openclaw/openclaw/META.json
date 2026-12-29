@@ -75,7 +75,7 @@
     "skills/xurl/SKILL.md": "8c291fb1088143c8ae6a534ee413a8675d65d2bc",
     "src/agents/AGENTS.md": "ff5701f29351799f5bf8df852e2b58cdf2e3cca9",
     "src/channels/AGENTS.md": "b9ca67f8f93b64fcdaabff46aada369c94fb0cad",
-    "src/gateway/AGENTS.md": "294247a578a25ced32142776fdcdb25a8d857777",
+    "src/gateway/AGENTS.md": "7d6e5363c2ba086207ece460de368eef8ca05f89",
     "src/plugin-sdk/AGENTS.md": "40e380173a47edfd4a8766413a8c058faaa487c7",
     "src/plugins/AGENTS.md": "d0e34ee9ed193dce9359279cce7fab19294af36c",
     "src/tui/AGENTS.md": "4c802173bf024a1872a1aa1d77adc11e0273fed4",
@@ -130,7 +130,7 @@
     "extensions/feishu/skills/feishu-wiki/SKILL.md": "680d8d37f29ed6c93d2ea15b9513f211b18b7044",
     "extensions/imessage/skills/imsg/SKILL.md": "976665e7870c9af2fe1144889b972b9daddd7ed0",
     "extensions/knowledge/skills/knowledge-automation/SKILL.md": "ae8b1003a9ddf3826b6d7107091c84d67a71fea0",
-    "extensions/knowledge/skills/knowledge-capture/SKILL.md": "3b590a0b1c37f6af2a578f19571f7ac5f990e0b7",
+    "extensions/knowledge/skills/knowledge-capture/SKILL.md": "191d19b4477428bce0ffe85ff50350b17942c5d3",
     "extensions/knowledge/skills/knowledge-claim-consolidation/SKILL.md": "2eb843817e110399180959a5f414b32119f129f7",
     "extensions/knowledge/skills/knowledge-correct/SKILL.md": "52ac4e9d328f9fe0f2fc6c8b834ce53974ceb57b",
     "extensions/knowledge/skills/knowledge-entities/SKILL.md": "b9f257ac89163577b10a5f163fb54be1d9ae928f",
@@ -306,7 +306,7 @@
     "docs/reference/templates/roles/reviewer/workspace/AGENTS.md",
     "docs/reference/templates/roles/writer/workspace/AGENTS.md"
   ],
-  "source_commit": "27b0c33d66c03406299829014ef70f2d5fcddf41",
+  "source_commit": "0011160758b75a83f3b0a1678b472e2b3a1964e7",
   "references": {},
   "context_paths": []
 }

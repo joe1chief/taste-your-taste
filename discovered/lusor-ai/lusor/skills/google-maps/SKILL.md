@@ -33,6 +33,7 @@ bundle_id: com.google.Maps
 - Tap Directions to choose a travel mode and read the routes, times and distances.
 - Never tap Start to begin turn by turn navigation unless the task asks for it.
 - Report the travel time, distance and route name for the mode the task asks for.
+- On Android, read [references/android-directions.md](references/android-directions.md) first. Saved route options such as Avoid tolls can change a driving time or be ignored after a cold start.
 
 ## Location and privacy
 - A location services warning on the map means the phone's location is off. Don't turn it on unless the task needs the phone's own location. If it does, ask the person first.
@@ -47,6 +48,7 @@ bundle_id: com.google.Maps
 - [Wheelchair access on Android](references/wheelchair-access.md) explains how to check entrances, parking and toilets when comparing venues.
 - [references/filters-and-layers.md](references/filters-and-layers.md): the layers sheet, Explore chips, category filter chips and the full Filters sheet.
 - [references/directions-and-routes.md](references/directions-and-routes.md): the place sheet, directions controls, travel modes and the computed route screen.
+- [references/android-directions.md](references/android-directions.md): directions on Android, with route links, saved route options, transit times and stops.
 
 ## Before reporting
 Report the place name with each value you read: rating, review count, category, status and hours as the screen shows them.

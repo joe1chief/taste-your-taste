@@ -101,11 +101,6 @@ When `lusor_agent` returns a question (status `awaiting_human`), ask the user an
 
 Get the user's explicit approval in the chat before any step that taps Buy, Pay, Subscribe, Delete, Remove, Send, Post or Sign out, or that changes an account or a payment setting. This holds for `direct`, `code`, `prompt` and `agent` alike, and for `lusor_account` `confirm: true`. When you hand such a job to `lusor_agent`, say in the prompt that it must stop before that step.
 
-## Live phone panes in Rex
-
-In Superlogical Rex on macOS, run `/lusor-rex on` (or set `LUSOR_REX_AUTO=1`) to open or reuse a side phone pane for local Android, local iPhone and Lusor Cloud runs automatically.
-When using remote Lusor MCP or any tool that returns a `liveViewUrl` inside Rex, run `rexphone open --url <liveViewUrl> --focus=false` to watch the phone beside the terminal.
-
 ## Cost
 
 Tasks spend credits from the user's workspace, and each result shows the credits used. Pass `max_credits` to `lusor_agent` to cap a task. Keep crawls small with `limit` and `max_depth` unless the user asks for more.

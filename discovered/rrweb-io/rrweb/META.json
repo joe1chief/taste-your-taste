@@ -1,0 +1,30 @@
+{
+  "stars": 20586,
+  "language": "TypeScript",
+  "description": "record and replay the web",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-29T08:58:53.868732+00:00",
+  "files": [
+    "packages/rrweb-player/AGENTS.md",
+    "skills/rrweb-proof/SKILL.md"
+  ],
+  "file_shas": {
+    "packages/rrweb-player/AGENTS.md": "0fab393a495ce26a294af1c6971633688de60270",
+    "skills/rrweb-proof/SKILL.md": "f538c19aff67efa9773e63b70f7ff94ad10f9dcf"
+  },
+  "source_commit": "437e348c29ce1ec68351a6c5fcb027ca6c14135b",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/rrweb-io/rrweb",
+  "highlights": [
+    "If a change affects what people see or do in the player, use the",
+    "[rrweb-proof skill](../../skills/rrweb-proof/SKILL.md). Attach the",
+    "verified replay under Proof in the PR description or report the blocker",
+    "there. Internal edits with no effect on player appearance or interactions"
+  ],
+  "assessment": "Structured `packages/rrweb-player/AGENTS.md` specification (~86 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "repo": "rrweb-io/rrweb"
+}

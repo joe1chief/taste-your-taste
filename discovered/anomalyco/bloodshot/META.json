@@ -1,0 +1,30 @@
+{
+  "stars": 6314,
+  "language": "C",
+  "description": "A code-first film studio written in Blood",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-29T08:58:59.901848+00:00",
+  "files": [
+    "AGENTS.md",
+    "skills/bloodshot/SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "3f9a108dc5a129a9717f8d81e0fbe1b2c6eba102",
+    "skills/bloodshot/SKILL.md": "4b55e2c1975725fe5c075743bff50fd34a78b558"
+  },
+  "source_commit": "42adf2e5c4960aa8da13e8fb3227081956ce3fec",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/anomalyco/bloodshot",
+  "highlights": [
+    "Bloodshot: rules for agents",
+    "A deterministic, code-first, agent-native film studio in Blood — 2D/2.5D compositing, pre-comp layers,",
+    "tracking, kinetic typography, MetalRT path tracing, OpenPBR materials, procedural geometry and",
+    "simulation, non-linear timelines, linear EXR plates, AgX film grading, and BS.1770-4 audio mastering."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~3453 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "repo": "anomalyco/bloodshot"
+}

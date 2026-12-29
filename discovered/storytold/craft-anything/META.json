@@ -14,12 +14,19 @@
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "crates/setup/src/skill.md"
   ],
   "file_shas": {
-    "AGENTS.md": "206441fd04a70fc48ce03bffe2edbcd74daf79e2",
-    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    "AGENTS.md": "f3c9e1445b59e9a591a8facf5af72a914fe79819",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "crates/setup/src/skill.md": "be87021fb185893fc86fc7fd8615f8ef1c6a50b9"
   },
   "discovered_at": "2026-11-24T11:47:44.294099+00:00",
-  "repo": "storytold/craft-anything"
+  "repo": "storytold/craft-anything",
+  "source_commit": "fdc5a5addbf0a52078c25ab26f5b8c379e6d165a",
+  "references": {
+    "CLAUDE.md": "AGENTS.md"
+  },
+  "context_paths": []
 }

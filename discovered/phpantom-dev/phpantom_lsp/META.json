@@ -14,13 +14,14 @@
   ],
   "assessment": "This file reflects a maintainer who has been burned by duplicated resolution logic and silent performance regressions, so it encodes architectural invariants as hard rules rather than suggestions. The insistence on a single type engine, root-cause debugging, and no tombstone comments shows a bias toward long-term maintainability over short-term convenience. The unusually detailed demo-file protocol — including the PHP class-hoisting pitfall and runtime assertion requirements — demonstrates that the author treats documentation and examples as executable contracts, not marketing copy.",
   "files": [
-    "AGENTS.md",
-    "CLAUDE.md"
+    "AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "da0bdd2cbc8c1e9c471b90f8471c91e3e845df99",
-    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    "AGENTS.md": "ddc182ddbf8771fe359dde2052fd370e407b2457"
   },
   "discovered_at": "2026-10-18T06:47:34.265649+00:00",
-  "repo": "PHPantom-dev/phpantom_lsp"
+  "repo": "PHPantom-dev/phpantom_lsp",
+  "source_commit": "33058a6b93431a3ebae4b588c471d3a75e2fefc2",
+  "references": {},
+  "context_paths": []
 }

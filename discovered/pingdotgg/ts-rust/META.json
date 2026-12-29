@@ -19,5 +19,8 @@
     "AGENTS.md": "41fe5a8cc39bbb2165ee0502368de48d6b53f81c"
   },
   "discovered_at": "2026-10-25T07:05:47.607776+00:00",
-  "repo": "pingdotgg/ts-rust"
+  "repo": "pingdotgg/ts-rust",
+  "source_commit": "8ff1f8db21d4bd6d0aea28e3b28da1c7883b3fe5",
+  "references": {},
+  "context_paths": []
 }

@@ -1,0 +1,50 @@
+{
+  "stars": 7508,
+  "language": "Python",
+  "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-29T08:58:59.028113+00:00",
+  "files": [
+    ".agents/skills/building-ui/SKILL.md",
+    ".agents/skills/reviewing-prs/SKILL.md",
+    ".agents/skills/writing-e2e-flows/SKILL.md",
+    "futureagi/model_hub/services/skills_hub/templates/blank/SKILL.md",
+    "futureagi/model_hub/services/skills_hub/templates/code-review/SKILL.md",
+    "futureagi/model_hub/services/skills_hub/templates/eval-writer/SKILL.md",
+    "futureagi/model_hub/services/skills_hub/templates/incident-triage/SKILL.md",
+    "futureagi/model_hub/services/skills_hub/templates/research-brief/SKILL.md",
+    "futureagi/model_hub/services/skills_hub/templates/support-policy/SKILL.md",
+    "futureagi/model_hub/services/skills_hub/templates/trace-debugging/SKILL.md",
+    "services/omega-hub-checker/vendor/omega-hub/template/skill/skills/example-skill/SKILL.md"
+  ],
+  "file_shas": {
+    ".agents/skills/building-ui/SKILL.md": "8ce2bf0d40b1b57f1a1decf34ac4c3e86ac281e2",
+    ".agents/skills/reviewing-prs/SKILL.md": "7008eb8848ab23cc125871d3e4bb74661ee9cf69",
+    ".agents/skills/writing-e2e-flows/SKILL.md": "e96e75b1eb3595b5e4ff541982db75a9eecd1d91",
+    "futureagi/model_hub/services/skills_hub/templates/blank/SKILL.md": "c263302878a65cb7200872c46bca1031f8557d55",
+    "futureagi/model_hub/services/skills_hub/templates/code-review/SKILL.md": "c596f395a7b28f81c94e20a9b428c6db4c65008c",
+    "futureagi/model_hub/services/skills_hub/templates/eval-writer/SKILL.md": "eae3d69d522721519d49fab81c53c9d6af85090a",
+    "futureagi/model_hub/services/skills_hub/templates/incident-triage/SKILL.md": "e1480d7d86945b2e8265d81b61284214c03d37c9",
+    "futureagi/model_hub/services/skills_hub/templates/research-brief/SKILL.md": "e4cafe16ac03f82558ade5a099678d8e9770c6ff",
+    "futureagi/model_hub/services/skills_hub/templates/support-policy/SKILL.md": "0e6723d6b00834275d7044f6b21e3d78e816f4f7",
+    "futureagi/model_hub/services/skills_hub/templates/trace-debugging/SKILL.md": "ce6cb5bbbd87bc6e8a01b3215c40b0770d417f92",
+    "services/omega-hub-checker/vendor/omega-hub/template/skill/skills/example-skill/SKILL.md": "88e53a327ea09faacaca80f21a879c8e22775181"
+  },
+  "source_commit": "633abc4a8b67c2726ce24058ddf471e690d056af",
+  "references": {},
+  "context_paths": [
+    "services/omega-hub-checker/vendor/omega-hub/template/skill/skills/example-skill/SKILL.md"
+  ],
+  "url": "https://github.com/future-agi/future-agi",
+  "highlights": [
+    "Building UI with the Future AGI Design System",
+    "The design system is the standard for every screen. Docs, with every component shown in light and dark, a Part · Spec table and Do / Don't, live in `frontend/design-system/` (open ",
+    "Before writing code",
+    "Find the component you need in the docs (table, dialog, drawer, tabs, filter, badge, empty state, page header, metric strip…) and build to its spec."
+  ],
+  "assessment": "Structured `.agents/skills/building-ui/SKILL.md` specification (~2081 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "repo": "future-agi/future-agi"
+}

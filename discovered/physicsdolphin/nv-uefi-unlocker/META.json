@@ -19,5 +19,8 @@
     "AGENTS.md": "58f74c1003ba60960a45083a5944373c599f53a3"
   },
   "discovered_at": "2026-12-17T07:55:28.360451+00:00",
-  "repo": "physicsdolphin/nv-uefi-unlocker"
+  "repo": "physicsdolphin/nv-uefi-unlocker",
+  "source_commit": "a1dbb0ef817007892efbb014d5f2009fedfbe3f9",
+  "references": {},
+  "context_paths": []
 }
