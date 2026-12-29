@@ -71,7 +71,7 @@ def raw_file_entries(directory, root):
             "path": rel_repo,
             "raw_url": f"{RAW_GITHUB}/{quote(rel_repo, safe='/')}",
         })
-    return entries[:6]
+    return entries
 
 
 def load_skills_catalog(root):

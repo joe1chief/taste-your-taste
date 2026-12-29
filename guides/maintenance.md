@@ -6,6 +6,19 @@
 
 The [Radar workflow](../.github/workflows/radar.yml) uses [the scanner](../scripts/radar.py) to find repositories and check source rule files. Discovered snapshots live under `discovered/<owner>/<repo>/`; identity and revisions are tracked in `data/seen_repos.json`. The scanner does not overwrite maintainer-curated rules or playbooks.
 
+Radar resolves the default branch once per repository, walks the pinned Git tree and downloads rule blobs by SHA. It searches nested agent files, skill playbooks, Copilot instructions and Cursor rules. Symlinks, submodules, dependency trees and Git metadata are skipped. The archive retains short references alongside substantive rules and records their targets in `META.json`. Example, fixture and vendor paths appear under `context_paths`.
+
+The daily job revisits five known repositories before looking for new ones. To retry a named repository without scanning other sources, or to preview a rotation without adding discoveries, run:
+
+```sh
+python3 scripts/radar.py --refresh vllm-project/vllm-ascend --dry-run
+python3 scripts/radar.py --recheck 5 --limit 0 --dry-run
+```
+
+Repeat `--refresh` for more repositories. New targets still need to meet the star threshold. Remove `--dry-run` to update local snapshots. Dry runs can use the configured model. Unset provider credentials to use deterministic analysis. `--no-save` updates the index only.
+
+Each scan compares the full path set and checks local bytes against Git blob IDs. Missing or stale copies are repaired without inventing upstream changes. Only a complete tree can remove tracked rules. Truncated responses are retried by subtree. A failed read, invalid blob or budget overrun defers the entire repository and logs a retry command. Each repository has a limit of 64 tree requests, 256 distinct blob downloads and 1 MiB per file. Targeted runs exit nonzero for deferred snapshots. Batch scans continue with the other repositories and report deferrals.
+
 After a completed scan, the catalog generator refreshes the README masthead, activity ledger, and `docs/catalog.json`. The scan receipt advances even when no rule content changes. To rebuild locally without recording a scan:
 
 ```sh

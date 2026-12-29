@@ -9,17 +9,22 @@ Part of: taste-your-taste (https://github.com/joe1chief/taste-your-taste)
 
 import argparse
 import datetime
+import hashlib
+import http.client
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Set
+from typing import Any, Dict, Iterator, List, Optional, Set
 
 # Try importing LLMTasteClient from local directory
 try:
@@ -49,6 +54,36 @@ INTERESTING_DIRS = {
     ".skills",
     "skills",
 }
+
+MAX_TREE_REQUESTS = 64
+MAX_BLOBS = 256
+MAX_BLOB_BYTES = 1024 * 1024
+IGNORE_DIRS = {".git", "node_modules", ".venv", "__pycache__"}
+CONTEXT_DIRS = {"example", "examples", "fixtures", "__fixtures__", "vendor", "third_party", "mirror", "mirrors"}
+
+
+def is_rule(path: str) -> bool:
+    *dirs, name = path.lower().split("/")
+    if IGNORE_DIRS.intersection(dirs):
+        return False
+    if name in INTERESTING_ROOT_FILES or path.lower() == ".github/copilot-instructions.md":
+        return True
+    return bool(INTERESTING_DIRS.intersection(dirs)) and (
+        name in {"skills.md", "rules.md"} or name.endswith(".mdc")
+        or (len(dirs) == 1 and ("cursor" in name or name.startswith(("claude.", "agents.", "skill."))))
+        or (".github" in dirs and name.endswith(".instructions.md"))
+    )
+
+
+def blob_sha(data: bytes) -> str:
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def git_id(value: str) -> str:
+    if not isinstance(value, str) or not re.fullmatch(r"[a-f0-9]{40}", value):
+        raise ValueError("Missing or invalid Git object ID")
+    return value
+
 
 # GitHub Code Search Queries to poll
 SEARCH_QUERIES = [
@@ -127,7 +162,10 @@ class GitHubAPI:
         try:
             with urllib.request.urlopen(req, timeout=25) as resp:
                 if raw_response:
-                    return resp.read().decode("utf-8", errors="replace")
+                    payload = resp.read(MAX_BLOB_BYTES + 1)
+                    if len(payload) > MAX_BLOB_BYTES:
+                        raise ValueError("Rule exceeds the download limit")
+                    return payload.decode("utf-8")
                 content = resp.read().decode("utf-8")
                 return json.loads(content) if content else {}
         except urllib.error.HTTPError as e:
@@ -143,22 +181,42 @@ class GitHubAPI:
         except Exception:
             return None
 
-    def get_contents(self, full_name: str, path: str = "") -> Optional[List[Dict[str, Any]]]:
-        """Fetch directory listing for a given path."""
-        try:
-            endpoint = f"/repos/{full_name}/contents/{urllib.parse.quote(path)}".rstrip("/")
-            res = self.request(endpoint, allow_404=True)
-            if isinstance(res, list):
-                return res
-            return None
-        except Exception:
-            return None
+    def get_file_content(self, full_name: str, path: str, sha: str) -> str:
+        content = self.request(f"/repos/{full_name}/git/blobs/{git_id(sha)}", raw_response=True)
+        if not isinstance(content, str) or "\0" in content or blob_sha(content.encode("utf-8")) != sha:
+            raise ValueError(f"Invalid blob for {path}")
+        return content
 
-    def get_file_content(self, full_name: str, path: str) -> Optional[str]:
-        try:
-            return self.request(f"/repos/{full_name}/contents/{urllib.parse.quote(path)}", raw_response=True, allow_404=True)
-        except Exception:
-            return None
+    def rule_tree(self, full_name: str, root_sha: str) -> Dict[str, str]:
+        files: Dict[str, str] = {}
+        pending = [("", root_sha, True)]
+        for _ in range(MAX_TREE_REQUESTS):
+            prefix, sha, recursive = pending.pop()
+            result = self.request(f"/repos/{full_name}/git/trees/{sha}", params={"recursive": 1} if recursive else None)
+            if result["sha"] != sha or not isinstance(result["tree"], list):
+                raise ValueError(f"Invalid tree at {prefix or '/'}")
+            if result["truncated"] is True and recursive:
+                pending.append((prefix, sha, False))
+                continue
+            if result["truncated"] is not False:
+                raise ValueError(f"Incomplete listing at {prefix or '/'}")
+            for item in result["tree"]:
+                path = prefix + item["path"]
+                kind = item["type"]
+                if kind == "tree":
+                    if not recursive and item["path"].lower() not in IGNORE_DIRS:
+                        pending.append((path + "/", git_id(item["sha"]), True))
+                elif kind == "blob" and item["mode"] not in {"100644", "100755", "120000"}:
+                    raise ValueError(f"Unexpected blob mode at {path}")
+                elif kind == "blob" and item["mode"] != "120000" and is_rule(path):
+                    if item.get("size", 0) > MAX_BLOB_BYTES:
+                        raise ValueError(f"Rule exceeds the download limit: {path}")
+                    files[path] = git_id(item["sha"])
+                elif kind not in {"commit", "blob"}:
+                    raise ValueError(f"Unexpected Git entry at {path}")
+            if not pending:
+                return dict(sorted(files.items(), key=lambda pair: (pair[0].count("/"), pair[0])))
+        raise ValueError("Tree traversal budget exhausted")
 
     def search_code(self, query: str, per_page: int = 10) -> List[Dict[str, Any]]:
         try:
@@ -234,7 +292,7 @@ def read_archive_metadata(directory: Path, full_name: str) -> Dict[str, Any]:
 def archive_file(directory: Path, fpath: str) -> Path:
     """Preserve upstream relative paths without allowing archive escapes."""
     parts = fpath.split("/")
-    if not fpath or any(part in {"", ".", ".."} for part in parts) or "\\" in fpath:
+    if not fpath or any(part.lower() in {"", ".", "..", ".git"} for part in parts) or "\\" in fpath:
         raise ValueError(f"Unsafe archive file: {fpath!r}")
     if parts[0].lower() == "meta.json":
         raise ValueError("META.json is reserved for archive identity")
@@ -247,18 +305,48 @@ def archive_file(directory: Path, fpath: str) -> Path:
     return dest
 
 
-def write_archive(full_name: str, files: Dict[str, str], meta: Dict[str, Any]) -> Path:
+@contextmanager
+def archive_update(
+    full_name: str, files: Dict[str, str], meta: Dict[str, Any], removed: Optional[Set[str]] = None
+) -> Iterator[Path]:
     """Shared write boundary for intake, evolution, and PR staging."""
     directory = resolve_archive_dir(full_name)
-    destinations = [(archive_file(directory, path), content) for path, content in files.items()]
-    directory.mkdir(parents=True, exist_ok=True)
-    (directory / "META.json").write_text(
-        json.dumps({**meta, "repo": full_name}, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
-    for dest, content in destinations:
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(content, encoding="utf-8")
-    return directory
+    removed = removed or set()
+    for path in set(files) | removed:
+        archive_file(directory, path)
+    directory.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=directory.parent) as temp:
+        staged = Path(temp) / "new"
+        backup = Path(temp) / "old"
+        if directory.exists():
+            shutil.copytree(directory, staged, symlinks=True)
+        else:
+            staged.mkdir()
+        for path in removed:
+            archive_file(staged, path).unlink(missing_ok=True)
+        for path, content in files.items():
+            dest = archive_file(staged, path)
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(content.encode("utf-8"))
+        (staged / "META.json").write_text(
+            json.dumps({**meta, "repo": full_name}, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
+        if directory.exists():
+            directory.rename(backup)
+        try:
+            staged.rename(directory)
+            yield directory
+        except BaseException:
+            if directory.exists() and not staged.exists():
+                directory.rename(staged)
+            if backup.exists():
+                backup.rename(directory)
+            raise
+
+
+def write_archive(full_name: str, files: Dict[str, str], meta: Dict[str, Any]) -> Path:
+    with archive_update(full_name, files, meta) as directory:
+        return directory
 
 
 class TasteRadar:
@@ -281,100 +369,104 @@ class TasteRadar:
         self.create_pr = create_pr
         self.db: Dict[str, Any] = self._load_db()
         self.llm = LLMTasteClient()
+        self.source_commits: Dict[str, str] = {}
+        self.visited: Optional[Set[str]] = None
+        self.failed: Set[str] = set()
 
     def _load_db(self) -> Dict[str, Any]:
-        if self.db_path.exists():
-            try:
-                with open(self.db_path, "r", encoding="utf-8") as f:
-                    return json.load(f)
-            except Exception:
-                return {}
-        return {}
+        if not self.db_path.exists():
+            return {}
+        data = json.loads(self.db_path.read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError("Invalid repository database")
+        return data
 
-    def _save_db(self) -> None:
+    def _save_db(self, data: Optional[Dict[str, Any]] = None) -> None:
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
-        with open(self.db_path, "w", encoding="utf-8") as f:
-            json.dump(self.db, f, indent=2, ensure_ascii=False)
+        with tempfile.TemporaryDirectory(dir=self.db_path.parent) as temp:
+            staged = Path(temp) / "seen.json"
+            staged.write_text(json.dumps(self.db if data is None else data, indent=2, ensure_ascii=False), encoding="utf-8")
+            staged.replace(self.db_path)
 
-    def inspect_repo_taste_files(self, full_name: str) -> Dict[str, str]:
+    def _store_snapshot(
+        self, full_name: str, row: Dict[str, Any], files: Dict[str, str],
+        meta: Dict[str, Any], removed: Optional[Set[str]] = None,
+    ) -> None:
+        if row.get("status") != "curated" or not row.get("dir"):
+            row["files"] = meta["files"]
+        row["file_shas"] = meta["file_shas"]
+        if "source_commit" in meta:
+            row["source_commit"] = meta["source_commit"]
+        with archive_update(full_name, files, meta, removed) if self.save_tastes else nullcontext():
+            self._save_db({**self.db, full_name: row})
+            self.db[full_name] = row
+
+    def _defer(self, full_name: str, reason: str) -> None:
+        self.failed.add(full_name)
+        print(f"[Radar] Deferred {full_name}: {reason}. Retry with --refresh {full_name}", file=sys.stderr)
+
+    def inspect_repo_taste_files(self, full_name: str) -> Optional[Dict[str, str]]:
         """Efficiently check if a repository has taste files with minimal API roundtrips.
         Returns mapping of {file_path: git_blob_sha}.
         """
-        root_items = self.api.get_contents(full_name, "")
-        if not root_items:
-            return {}
+        directory = resolve_archive_dir(full_name)
+        try:
+            head = self.api.request(f"/repos/{full_name}/commits/HEAD")
+            commit = git_id(head["sha"])
+            files = self.api.rule_tree(full_name, git_id(head["commit"]["tree"]["sha"]))
+            if len({path.casefold() for path in files}) != len(files):
+                raise ValueError("Case-colliding file paths")
+            for path in files:
+                archive_file(directory, path)
+        except (OSError, KeyError, ValueError, TypeError, http.client.HTTPException) as exc:
+            self._defer(full_name, f"tree unavailable ({exc})")
+            return None
+        self.source_commits[full_name] = commit
+        return files
 
-        found_files: Dict[str, str] = {}
-        dirs_to_check: Set[str] = set()
+    def _download(self, full_name: str, shas: Dict[str, str]) -> Optional[Dict[str, str]]:
+        contents: Dict[str, str] = {}
+        blobs: Dict[str, str] = {}
+        if len(set(shas.values())) > MAX_BLOBS:
+            self._defer(full_name, "blob budget exceeded")
+            return None
+        for path, sha in shas.items():
+            if sha not in blobs:
+                try:
+                    content = self.api.get_file_content(full_name, path, sha)
+                    if content is None:
+                        raise ValueError("missing blob")
+                except (OSError, ValueError, http.client.HTTPException) as exc:
+                    self._defer(full_name, f"{path} at {sha} ({exc})")
+                    return None
+                blobs[sha] = content
+            contents[path] = blobs[sha]
+        return contents
 
-        for item in root_items:
-            name = item.get("name", "")
-            item_type = item.get("type", "")
-            sha = item.get("sha", "")
-            lower_name = name.lower()
-
-            if item_type == "file":
-                if lower_name in INTERESTING_ROOT_FILES:
-                    found_files[name] = sha
-            elif item_type == "dir":
-                if name in INTERESTING_DIRS:
-                    dirs_to_check.add(name)
-
-        # Inspect subdirectories only if found
-        for d in dirs_to_check:
-            sub_items = self.api.get_contents(full_name, d)
-            if not sub_items:
-                continue
-            for sub in sub_items:
-                if sub.get("type") != "file":
-                    continue
-                sub_name = sub.get("name", "")
-                sub_path = f"{d}/{sub_name}"
-                sub_sha = sub.get("sha", "")
-                sub_lower = sub_name.lower()
-
-                if d == ".github":
-                    if sub_lower == "copilot-instructions.md":
-                        found_files[sub_path] = sub_sha
-                    continue
-
-                if (
-                    sub_lower in {"claude.md", "agents.md", "rules.md", "skill.md", "gemini.md"}
-                    or "cursor" in sub_lower
-                    or sub_lower.endswith(".mdc")
-                    or sub_name.startswith(("CLAUDE", "AGENTS", "SKILL"))
-                ):
-                    found_files[sub_path] = sub_sha
-
-        return found_files
+    def _snapshot(self, full_name: str, shas: Dict[str, str], contents: Dict[str, str]) -> Dict[str, Any]:
+        snapshot: Dict[str, Any] = {"files": list(shas), "file_shas": shas}
+        if full_name in self.source_commits:
+            snapshot["source_commit"] = self.source_commits[full_name]
+        references = {}
+        for path, content in contents.items():
+            ref = re.fullmatch(r"@?((?:\./)?(?:AGENTS|CLAUDE|GEMINI|SKILL)\.md)", content.strip(), re.I)
+            if ref:
+                target = (Path(path).parent / ref.group(1)).as_posix()
+                if target != path and target in shas:
+                    references[path] = target
+        snapshot["references"] = references
+        snapshot["context_paths"] = [p for p in shas if CONTEXT_DIRS.intersection(p.lower().split("/")[:-1])]
+        return snapshot
 
     def check_and_handle_evolution(self, full_name: str, current_files: Dict[str, str]) -> bool:
         """Check if known repository has updated its taste instructions (Git Blob SHA mismatch)."""
         existing = self.db.get(full_name)
         if not existing:
             return False
-
         old_shas = existing.get("file_shas", {})
-        if not old_shas:
-            existing["file_shas"] = current_files
-            self._save_db()
-            return False
-
-        changed_files = []
-        for fpath, new_sha in current_files.items():
-            old_sha = old_shas.get(fpath)
-            if old_sha and new_sha and old_sha != new_sha:
-                changed_files.append((fpath, old_sha, new_sha))
-
-        if not changed_files:
-            return False
-
-        print(f"[Radar] ⚡ Taste Evolution detected in {full_name}! Changed: {[f[0] for f in changed_files]}")
-
-        fpath, old_sha, new_sha = changed_files[0]
         archive_dir = resolve_archive_dir(full_name)
-        old_file = archive_file(archive_dir, fpath)
         archive_meta: Dict[str, Any] = {}
+        previous_dir = archive_dir
         if (archive_dir / "META.json").exists():
             archive_meta = read_archive_metadata(archive_dir, full_name)
         elif not archive_dir.exists():
@@ -383,56 +475,91 @@ class TasteRadar:
             if legacy_dir.is_dir() and not legacy_dir.is_symlink() and (legacy_dir / "META.json").exists():
                 try:
                     archive_meta = read_archive_metadata(legacy_dir, full_name)
-                    old_file = archive_file(legacy_dir, os.path.basename(fpath))
+                    previous_dir = legacy_dir
                 except ValueError:
                     pass
             elif existing.get("dir"):
-                curated_dir = Path(str(existing["dir"]))
-                candidate = curated_dir / os.path.basename(fpath)
-                if curated_dir.is_dir() and not curated_dir.is_symlink() and candidate.is_file():
-                    old_file = candidate
+                curated = Path(existing["dir"])
+                if not curated.is_absolute() and ".." not in curated.parts and curated.is_dir() and not curated.is_symlink():
+                    previous_dir = curated
 
-        old_content = old_file.read_text(encoding="utf-8") if old_file.exists() else ""
-        new_content = self.api.get_file_content(full_name, fpath) or ""
+        pending: Dict[str, str] = {}
+        contents: Dict[str, str] = {}
+        for path, sha in current_files.items():
+            local = archive_file(archive_dir, path)
+            if self.save_tastes and local.is_file():
+                data = local.read_bytes()
+                if blob_sha(data) == sha and old_shas.get(path) == sha:
+                    contents[path] = data.decode("utf-8")
+                    continue
+            elif not self.save_tastes and old_shas.get(path) == sha:
+                continue
+            pending[path] = sha
 
-        if not new_content:
+        tracked = set(archive_meta.get("files", [])) | set(archive_meta.get("file_shas", {})) | set(old_shas)
+        removed = {path for path in tracked - current_files.keys() if is_rule(path)}
+        curated = existing.get("status") == "curated" and bool(existing.get("dir"))
+        indexed = old_shas == current_files and (curated or existing.get("files") == list(current_files))
+        if full_name in self.source_commits and not existing.get("source_commit"):
+            indexed = False
+        archived = (
+            not removed and archive_meta.get("file_shas") == current_files
+            and archive_meta.get("files") == list(current_files)
+        )
+        if not pending and indexed and (not self.save_tastes or archived):
             return False
+        downloaded = self._download(full_name, pending)
+        if downloaded is None:
+            return False
+        contents.update(downloaded)
+        snapshot = self._snapshot(full_name, current_files, contents)
+        events = []
+        if "file_shas" in existing and (old_shas or existing.get("source_commit")):
+            for path in sorted(old_shas.keys() | current_files.keys()):
+                old_sha, new_sha = old_shas.get(path), current_files.get(path)
+                if old_sha == new_sha:
+                    continue
+                change = "added" if not old_sha else "deleted" if not new_sha else "modified"
+                analysis: Dict[str, Any] = {}
+                if change == "modified":
+                    old_file = archive_file(previous_dir, path if previous_dir == archive_dir else Path(path).name)
+                    old_content = old_file.read_text(encoding="utf-8") if old_file.is_file() else ""
+                    analysis = self.llm.analyze_evolution(full_name, path, old_content, contents[path])
+                    if analysis.get("trivial"):
+                        continue
+                events.append({
+                    "file": path, "change": change, "old_sha": old_sha, "new_sha": new_sha,
+                    "vibe_shift": analysis.get("vibe_shift", "Rule file " + change),
+                    "summary": analysis.get("evolution_summary", f"{path} {change}."),
+                    "key_changes": analysis.get("key_changes", []),
+                    "llm_powered": bool(analysis.get("llm_powered")),
+                    "analysis_reason": analysis.get("analysis_reason", "file_" + change),
+                    "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                })
 
-        print(f"[Radar] 🧠 Analyzing prompt evolution for {full_name} ({fpath})...")
-        evo_analysis = self.llm.analyze_evolution(full_name, fpath, old_content, new_content)
-
-        # Save new content locally regardless so archive stays fresh
-        if self.save_tastes and not self.dry_run:
-            archive_meta["file_shas"] = current_files
-            write_archive(full_name, {fpath: new_content}, archive_meta)
-
-        if evo_analysis.get("trivial"):
-            print(f"[Radar] ⏩ Skipping evolution entry for {full_name}: whitespace/formatting-only change.")
-            if not self.dry_run:
-                existing["file_shas"] = current_files
-                self._save_db()
+        print(f"[Radar] {full_name}: {len(pending)} refreshed, {len(removed)} removed, {len(events)} events")
+        if self.dry_run:
             return True
-
-        summary = evo_analysis.get("evolution_summary", "Updated instructions.")
-        vibe_shift = evo_analysis.get("vibe_shift", "Surgical rule refinement.")
-        key_changes = evo_analysis.get("key_changes", [])
-        if not self.dry_run:
-            existing["file_shas"] = current_files
-            if "evolution_history" not in existing:
-                existing["evolution_history"] = []
-            existing["evolution_history"].append({
-                "file": fpath,
-                "old_sha": old_sha,
-                "new_sha": new_sha,
-                "vibe_shift": vibe_shift,
-                "summary": summary,
-                "key_changes": key_changes,
-                "llm_powered": bool(evo_analysis.get("llm_powered")),
-                "analysis_reason": evo_analysis.get("analysis_reason", "unknown"),
-                "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            })
-            self._save_db()
+        updated = dict(existing)
+        if events:
+            updated["evolution_history"] = existing.get("evolution_history", []) + events
+        self._store_snapshot(full_name, updated, downloaded, {**archive_meta, **snapshot}, removed)
         return True
+
+    def _inspect(self, full_name: str, source: str, candidates: List[Dict[str, Any]]) -> None:
+        identity = full_name.lower()
+        if self.visited is not None:
+            if identity in self.visited:
+                return
+            self.visited.add(identity)
+        name = next((k for k in self.db if k.lower() == identity), full_name)
+        files = self.inspect_repo_taste_files(name)
+        if files is None:
+            return
+        if name in self.db:
+            self.check_and_handle_evolution(name, files)
+        elif files:
+            candidates.append({"repo": name, "files": list(files), "file_shas": files, "source": source})
 
     def scan_trending(self) -> List[Dict[str, Any]]:
         """Scan daily GitHub trending repositories for taste configs."""
@@ -442,20 +569,7 @@ class TasteRadar:
         candidates: List[Dict[str, Any]] = []
 
         for full_name in trending_repos:
-            found_files = self.inspect_repo_taste_files(full_name)
-            if found_files:
-                if full_name in self.db:
-                    self.check_and_handle_evolution(full_name, found_files)
-                    continue
-
-                print(f"[Radar] 🎯 Match found in trending repo {full_name}: {list(found_files.keys())}")
-                candidates.append({
-                    "repo": full_name,
-                    "files": list(found_files.keys()),
-                    "file_shas": found_files,
-                    "source": "trending",
-                })
-
+            self._inspect(full_name, "trending", candidates)
         return candidates
 
     def scan_popular_repos(self, max_check: int = 20) -> List[Dict[str, Any]]:
@@ -472,65 +586,34 @@ class TasteRadar:
                 params={"q": query, "sort": "updated", "order": "desc", "per_page": max_check},
             )
             items = data.get("items", [])
-            print(f"[Radar] Checking {len(items)} popular active repos for taste files...")
-            for r in items:
-                full_name = r.get("full_name")
-                if not full_name:
-                    continue
-                found_files = self.inspect_repo_taste_files(full_name)
-                if found_files:
-                    if full_name in self.db:
-                        self.check_and_handle_evolution(full_name, found_files)
-                        continue
-
-                    stars = r.get("stargazers_count", 0)
-                    print(f"[Radar] 🎯 Match found in high-star repo {full_name} (⭐️ {stars:,}): {list(found_files.keys())}")
-                    candidates.append({
-                        "repo": full_name,
-                        "files": list(found_files.keys()),
-                        "file_shas": found_files,
-                        "source": "popular_stars",
-                    })
-        except Exception as e:
+        except (OSError, ValueError) as e:
             print(f"[Radar] Failed scanning popular repos: {e}", file=sys.stderr)
-
+            return []
+        for repo in items:
+            if repo.get("full_name"):
+                self._inspect(repo["full_name"], "popular_stars", candidates)
         return candidates
 
     def scan_code_search(self, max_results: int = 15) -> List[Dict[str, Any]]:
         """Search GitHub Code Search for taste files, strictly filtering for high-star repositories."""
         print(f"[Radar] 🔍 Scanning GitHub Code Search for taste files (min stars >= {self.min_stars})...")
-        candidates: Dict[str, Dict[str, Any]] = {}
-
+        candidates: List[Dict[str, Any]] = []
+        checked: Set[str] = set()
         for query in SEARCH_QUERIES:
-            items = self.api.search_code(query, per_page=10)
-            for item in items:
-                repo_info = item.get("repository", {})
-                full_name = repo_info.get("full_name")
-                if not full_name or full_name in self.db or full_name in candidates:
+            for item in self.api.search_code(query, per_page=10):
+                full_name = item.get("repository", {}).get("full_name")
+                if not full_name or full_name.lower() in checked:
                     continue
-
-                repo_meta = self.api.get_repo(full_name)
-                if not repo_meta:
-                    continue
-                stars = repo_meta.get("stargazers_count", 0)
-                if stars < self.min_stars:
-                    continue
-
-                path = item.get("path")
-                candidates[full_name] = {
-                    "repo": full_name,
-                    "files": [path] if path else [],
-                    "source": "code_search",
-                }
-
+                checked.add(full_name.lower())
+                if full_name not in self.db:
+                    repo = self.api.get_repo(full_name)
+                    if not repo or repo.get("stargazers_count", 0) < self.min_stars:
+                        continue
+                self._inspect(full_name, "code_search", candidates)
                 if len(candidates) >= max_results:
-                    break
-
-            if len(candidates) >= max_results:
-                break
+                    return candidates
             time.sleep(1.0)
-
-        return list(candidates.values())
+        return candidates
 
     def create_pull_request(
         self,
@@ -612,7 +695,7 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
 
         repo_meta = self.api.get_repo(full_name)
         if not repo_meta:
-            print(f"[Radar] ⚠️ Could not get repo metadata for {full_name}, skipping.")
+            self._defer(full_name, "repo metadata unavailable")
             return False
 
         stars = repo_meta.get("stargazers_count", 0)
@@ -624,18 +707,18 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
             print(f"[Radar] ⏩ Skipping {full_name}: {stars} stars < minimum {self.min_stars} (only trending or stars >= {self.min_stars} allowed)")
             return False
 
-        file_contents: Dict[str, str] = {}
-        for fpath in files:
-            content = self.api.get_file_content(full_name, fpath)
-            if content and len(content.strip()) >= 50:
-                file_contents[fpath] = content
-
-        if not file_contents:
-            print(f"[Radar] ⚠️ No valid Agent rule file contents (>= 50 chars) found for {full_name}, strictly skipping.")
+        if set(files) != set(file_shas):
+            self._defer(full_name, "incomplete candidate manifest")
             return False
-
-        valid_files = list(file_contents.keys())
-        primary_file = valid_files[0]
+        file_contents = self._download(full_name, file_shas)
+        if file_contents is None:
+            return False
+        snapshot = self._snapshot(full_name, file_shas, file_contents)
+        substantive = [p for p in files if len(file_contents[p].strip()) >= 50]
+        if not substantive:
+            print(f"[Radar] No substantive rule found for {full_name}, skipping.")
+            return False
+        primary_file = next((p for p in substantive if p not in snapshot["context_paths"]), substantive[0])
         primary_content = file_contents[primary_file]
         snippet = extract_highlights(primary_content)
 
@@ -653,56 +736,38 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
         highlights = analysis.get("highlights", [])
         assessment = analysis.get("engineering_assessment", "")
 
-        archive_dir = resolve_archive_dir(full_name)
-        if self.save_tastes and not self.dry_run:
-            write_archive(full_name, file_contents, {
-                "stars": stars,
-                "language": lang,
-                "description": desc,
-                "url": repo_url,
-                "archetype": archetype,
-                "vibe": vibe,
-                "highlights": highlights,
-                "assessment": assessment,
-                "llm_powered": bool(analysis.get("llm_powered")),
-                "analysis_reason": analysis.get("analysis_reason", "unknown"),
-                "files": valid_files,
-                "file_shas": file_shas,
-                "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            })
-
-        pr_url = None
-        if self.create_pr and self.target_repo and self.save_tastes and not self.dry_run:
-            pr_url = self.create_pull_request(full_name, lang, file_contents, analysis, stars)
-
         if self.dry_run:
             print(f"[Radar] [Dry-Run] Would index {full_name} (⭐️ {stars:,})")
             print(f"      Archetype: {archetype}")
             print(f"      Vibe: {vibe}")
             print(f"      Preview:\n{snippet[:200]}...\n")
+            return True
 
-        if not self.dry_run:
-            existing = self.db.get(full_name, {})
-            self.db[full_name] = {
-                **existing,
-                "stars": stars,
-                "language": lang,
-                "description": desc,
-                "files": valid_files,
-                "file_shas": file_shas,
-                "source": source,
-                "archetype": archetype,
-                "vibe": vibe,
-                "llm_powered": bool(analysis.get("llm_powered")),
-                "analysis_reason": analysis.get("analysis_reason", "unknown"),
-                "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                "pr_url": pr_url,
-                "status": "curated" if existing.get("status") == "curated" else "discovered",
-            }
+        common = {
+            "stars": stars,
+            "language": lang,
+            "description": desc,
+            "archetype": archetype,
+            "vibe": vibe,
+            "llm_powered": bool(analysis.get("llm_powered")),
+            "analysis_reason": analysis.get("analysis_reason", "unknown"),
+            "discovered_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        }
+        existing = self.db.get(full_name, {})
+        row = {
+            **existing, **common, "source": source, "pr_url": None,
+            "status": "curated" if existing.get("status") == "curated" else "discovered",
+        }
+        meta = {**common, **snapshot, "url": repo_url, "highlights": highlights, "assessment": assessment}
+        self._store_snapshot(full_name, row, file_contents, meta)
+        if self.create_pr and self.target_repo and self.save_tastes:
+            row["pr_url"] = self.create_pull_request(full_name, lang, file_contents, analysis, stars)
             self._save_db()
         return True
 
-    def run(self, max_new: int = 5) -> Dict[str, Any]:
+    def run(
+        self, max_new: int = 5, refresh: Optional[List[str]] = None, recheck: int = 0
+    ) -> Dict[str, Any]:
         print("=" * 60)
         print(" Taste Your Taste - LLM Radar Engine v2.0 Launching ")
         print(f" Time: {datetime.datetime.now(datetime.timezone.utc).isoformat()}")
@@ -712,13 +777,28 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
         print(f" Create PR: {self.create_pr}")
         print("=" * 60)
 
-        candidates = self.scan_trending()
-        if len(candidates) < max_new:
-            popular_candidates = self.scan_popular_repos(max_check=20)
-            candidates.extend(popular_candidates)
-        if len(candidates) < max_new:
-            search_candidates = self.scan_code_search()
-            candidates.extend(search_candidates)
+        self.visited = set()
+        self.failed.clear()
+        self.source_commits.clear()
+        candidates: List[Dict[str, Any]] = []
+        if refresh:
+            for name in refresh:
+                self._inspect(name, "refresh", candidates)
+            max_new = len(candidates)
+        else:
+            if recheck and self.db:
+                known = sorted(self.db, key=str.lower)
+                day = datetime.datetime.now(datetime.timezone.utc).date().toordinal()
+                start = (day * recheck) % len(known)
+                for offset in range(min(recheck, len(known))):
+                    self._inspect(known[(start + offset) % len(known)], "recheck", candidates)
+            if max_new > 0:
+                candidates = self.scan_trending()
+                if len(candidates) < max_new:
+                    candidates.extend(self.scan_popular_repos(max_check=20))
+                if len(candidates) < max_new:
+                    candidates.extend(self.scan_code_search())
+        self.visited = None
 
         processed_count = 0
         for candidate in candidates:
@@ -747,12 +827,16 @@ def main():
     parser.add_argument("--db", default="data/seen_repos.json", help="Path to database tracking seen repos")
     parser.add_argument("--min-stars", type=int, default=1000, help="Minimum stars for non-trending candidate repositories")
     parser.add_argument("--limit", type=int, default=5, help="Maximum number of items to process in one run")
+    parser.add_argument("--refresh", action="append", metavar="OWNER/REPO", help="Inspect only these repositories (repeatable)")
+    parser.add_argument("--recheck", type=int, default=0, help="Rotate through this many known repositories before discovery")
     parser.add_argument("--dry-run", action="store_true", help="Print candidates without modifying state or opening PRs")
     parser.add_argument("--no-save", action="store_true", help="Do not save raw files into discovered/")
     parser.add_argument("--create-pr", action="store_true", help="Automatically create git branch and PR for discovered tastes")
     parser.add_argument("--analysis-receipt", type=Path, help="Write safe per-scan analysis counts to this path")
 
     args = parser.parse_args()
+    if args.recheck < 0 or args.limit < 0 or (args.refresh and args.recheck):
+        parser.error("Use non-negative limits and choose either --refresh or --recheck")
 
     api = GitHubAPI(token=args.token)
     radar = TasteRadar(
@@ -764,7 +848,11 @@ def main():
         save_tastes=not args.no_save,
         create_pr=args.create_pr,
     )
-    receipt = radar.run(max_new=args.limit)
+    receipt = radar.run(max_new=args.limit, refresh=args.refresh, recheck=args.recheck)
+    if radar.failed:
+        print(f"[Radar] Incomplete repositories: {', '.join(sorted(radar.failed))}", file=sys.stderr)
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::warning title=Incomplete Radar snapshots::{len(radar.failed)} repositories deferred. See scan log.")
     if args.analysis_receipt:
         args.analysis_receipt.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
     if os.environ.get("GITHUB_ACTIONS") == "true" and receipt["state"] in {"degraded", "not_configured"}:
@@ -780,6 +868,8 @@ def main():
                 summary.write(f"- Provider error code: `{receipt['blocked_error_code']}`\n")
             for reason, count in receipt["reasons"].items():
                 summary.write(f"- `{reason}`: {count}\n")
+    if args.refresh and radar.failed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

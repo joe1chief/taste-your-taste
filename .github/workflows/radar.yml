@@ -71,6 +71,7 @@ jobs:
             --token "$GITHUB_TOKEN" \
             --repo "$GITHUB_REPOSITORY" \
             --limit "$LIMIT" \
+            --recheck 5 \
             --min-stars "$MIN_STARS" \
             --analysis-receipt "$RUNNER_TEMP/radar-analysis.json" \
             $EXTRA_ARGS
