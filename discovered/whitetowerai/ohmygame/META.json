@@ -13,11 +13,42 @@
   ],
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "CLAUDE.md",
+    "skills/ohmygame/SKILL.md",
+    "plugins/aseprite/skills/aseprite-assets/SKILL.md",
+    "plugins/bilibili-toy/skills/bilibili-toy/SKILL.md",
+    "plugins/blender/skills/blender-assets/SKILL.md",
+    "plugins/blender/templates/three/AGENTS.md",
+    "plugins/galgame/skills/galgame/SKILL.md",
+    "plugins/galgame/templates/galgame/AGENTS.md",
+    "plugins/godot/templates/2d/AGENTS.md",
+    "plugins/taptap-maker/skills/taptap-maker/SKILL.md",
+    "plugins/taptap/skills/taptap-release/SKILL.md",
+    "plugins/tiled/skills/tiled-maps/SKILL.md",
+    "plugins/tiled/templates/phaser/AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "4d69863031e26c935557613dbf8257896bdcf1a6"
+    "AGENTS.md": "bf7cbd84cd31b3f526fc7a5c0ef10bf26b02edb6",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "skills/ohmygame/SKILL.md": "e1f849ee04e32900de54bfa2b20c0bdd7cb9a9d9",
+    "plugins/aseprite/skills/aseprite-assets/SKILL.md": "2792ca0e1b59730d9a5a75fc562076302c4597c8",
+    "plugins/bilibili-toy/skills/bilibili-toy/SKILL.md": "941a5e401334216f3ed40e67875203a0b707df0a",
+    "plugins/blender/skills/blender-assets/SKILL.md": "a83b2813c01198308aee6be896131cbb2277a595",
+    "plugins/blender/templates/three/AGENTS.md": "f68f6fa7dcc1aa987d5b18484045e6c177faa646",
+    "plugins/galgame/skills/galgame/SKILL.md": "84e9d83ef1f338b3e18aefa501127c7b45d50a9f",
+    "plugins/galgame/templates/galgame/AGENTS.md": "3a3194eed1c9cc3a88d6c3488bf9ee92cae8f2da",
+    "plugins/godot/templates/2d/AGENTS.md": "f636859a0459028312ab4f201ea0338b4e58bb84",
+    "plugins/taptap-maker/skills/taptap-maker/SKILL.md": "7df872a1c713f5daf83b64a2b9286303dde7433b",
+    "plugins/taptap/skills/taptap-release/SKILL.md": "96642054a3b4d502f8e30f85a46100a4d2851bdc",
+    "plugins/tiled/skills/tiled-maps/SKILL.md": "fcdc6b0b5d489014def17181a2fb05f4471f03d6",
+    "plugins/tiled/templates/phaser/AGENTS.md": "443befde028520e1fd723a90bcc701fef08f1e18"
   },
   "discovered_at": "2026-11-25T10:41:19.722745+00:00",
-  "repo": "WhiteTowerAI/ohmygame"
+  "repo": "WhiteTowerAI/ohmygame",
+  "source_commit": "e6bd1c868993a06929d43b92de46a78709d619fc",
+  "references": {
+    "CLAUDE.md": "AGENTS.md"
+  },
+  "context_paths": []
 }

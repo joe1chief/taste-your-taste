@@ -1,0 +1,29 @@
+{
+  "stars": 23700,
+  "language": "C++",
+  "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+  "archetype": "Defensive Architect",
+  "vibe": "Clean-room discipline, XNU fidelity, and zero firmware contamination — ship the impossible without shipping Apple's bits.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:38:12.550233+00:00",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "4f27ce81c2f0715c250b1b61da45a2a6cf4d80c6"
+  },
+  "source_commit": "3187ca77e1863cc7614dc4ad5516b71016a18a56",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/tiann/iDroid",
+  "highlights": [
+    "Hard legal firewall: no firmware binaries, keys, or APSL-derived code; read Apple sources only to understand behavior, then write clean-room code.",
+    "Per-directory SPDX license matrix (GPL-3.0-or-later default, LGPL/MIT/GPL-2.0 carve-outs) enforced on line 1 of every new source file.",
+    "Behavioral fidelity as the acceptance test: judge changes by what the firmware actually does, and require a stated reason for any divergence from XNU.",
+    "Single source of truth for firmware prep (`tools/fwprep`) and a patch-series workflow for GPU forks with `--fixup`/autosquash discipline.",
+    "Progressive disclosure: read AGENTS.md first, then load only the doc matching the task; a gotchas section captures expensive, non-obvious traps."
+  ],
+  "assessment": "This is unusually mature agent guidance for a project of extreme technical risk: it pairs a strict legal/clean-room boundary with concrete, verifiable engineering rules rather than vague exhortations. The emphasis on matching XNU behavior, ABI tests against recorded XNU answers, and a single-source-of-truth firmware pipeline turns 'don't slop' into measurable constraints. The gotchas section — toybox grep quirks, shared arena collisions, launchd job cache — is the kind of hard-won operational knowledge that prevents agents from burning hours on false leads.",
+  "repo": "tiann/iDroid"
+}

@@ -1,0 +1,31 @@
+{
+  "stars": 85806,
+  "language": "Python",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "A prompt-writing skill that treats brevity as a feature and never invents what the user didn't ask for.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:37:58.727301+00:00",
+  "files": [
+    "studio/backend/core/inference/bundled_skills/image-prompting/SKILL.md",
+    "studio/backend/core/inference/bundled_skills/skill-creator/SKILL.md"
+  ],
+  "file_shas": {
+    "studio/backend/core/inference/bundled_skills/image-prompting/SKILL.md": "84966d97ee0dc7938f62275beede4314040c10d3",
+    "studio/backend/core/inference/bundled_skills/skill-creator/SKILL.md": "bad36520ce4a393945c5f14f261e1e680d5d7945"
+  },
+  "source_commit": "acbca09de62927288c243e29c71bd39252720a69",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/unslothai/unsloth",
+  "highlights": [
+    "Tool description overrides the skill: if the loaded model's tip disagrees with a step, the tip wins.",
+    "Strict anti-hallucination rule: add no people, brands, or text the user did not request.",
+    "Consistency by repetition: repeat a character's details word for word across shots.",
+    "Explicitly suppresses over-specification: leave steps and guidance out so the model's own defaults apply.",
+    "Preserves user intent and wording rather than rewriting it into a template."
+  ],
+  "assessment": "This is a rare example of a prompt-engineering instruction file that optimizes for restraint rather than verbosity. By making the runtime tool description authoritative and forbidding invented subjects, brands, or text, it prevents the classic failure mode of agents padding prompts with hallucinated detail. The word-for-word repetition rule for character consistency is a small but genuinely practical craft detail.",
+  "repo": "unslothai/unsloth"
+}

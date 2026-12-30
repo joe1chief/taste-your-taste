@@ -1,0 +1,16 @@
+{
+  "files": [
+    ".cursorrules",
+    ".windsurfrules",
+    ".github/copilot-instructions.md"
+  ],
+  "file_shas": {
+    ".cursorrules": "7d7f2478d1ab83339493c79b10bb60cbeb60e60e",
+    ".windsurfrules": "0c744d85cdae3acfa89bb939b259e1c926215fa3",
+    ".github/copilot-instructions.md": "8f03d896cf69ad99f88c9b98c2df3b3c23f7080f"
+  },
+  "source_commit": "284b743cca749a290bfe726e2e40466d207d7c9b",
+  "references": {},
+  "context_paths": [],
+  "repo": "grapeot/devin.cursorrules"
+}

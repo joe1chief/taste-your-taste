@@ -1,0 +1,48 @@
+{
+  "stars": 1719,
+  "language": "TypeScript",
+  "description": "Multi-Agent Collaboration for Team and Friends",
+  "archetype": "Defensive Architect",
+  "vibe": "Comments rot, code does not — and every invariant is enforced by a CI contract, not a promise.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:38:19.500584+00:00",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "src/daemon/AGENTS.md",
+    "src/web/AGENTS.md",
+    "src/web/CLAUDE.md",
+    "src/daemon/agent-driver/AGENTS.md",
+    "src/daemon/computer-driver/AGENTS.md",
+    "src/web/blog/AGENTS.md",
+    "src/web/blog/CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "fac7499d82244befd36e4e290361b89e66b4a887",
+    "CLAUDE.md": "7a8d7695f854d83bef188b89c0db2cc3b7eb07f2",
+    "src/daemon/AGENTS.md": "cc25879c615a6332a4df51e9e7b9a02e0ff19db6",
+    "src/web/AGENTS.md": "7abcc99d40c4a5248d508e7940a275cca1bc86da",
+    "src/web/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "src/daemon/agent-driver/AGENTS.md": "00b319a15b89883a262894a7943e5574d2462871",
+    "src/daemon/computer-driver/AGENTS.md": "20ec8f8c7702c7faa7c9cb92e547b4ef1892d048",
+    "src/web/blog/AGENTS.md": "aeda05228d6b60255730d44ba855f6799ab7a9eb",
+    "src/web/blog/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "source_commit": "f3a9b1030fae811b9df71b5c6b99e98c9ee2d27f",
+  "references": {
+    "src/web/CLAUDE.md": "src/web/AGENTS.md",
+    "src/web/blog/CLAUDE.md": "src/web/blog/AGENTS.md"
+  },
+  "context_paths": [],
+  "url": "https://github.com/alookai/alook",
+  "highlights": [
+    "Stateless services with durable state pushed to D1/R2 or local disk; Worker memory is never a store.",
+    "Full-site D1 scans are forbidden — queries must be scoped by owner/index and verified by `pnpm check:db-queries`.",
+    "Core invariants (canonical refs, file size limits, D1 bind safety, PII egress, subprocess env hygiene) are statically enforced by AST contract tests rather than prose.",
+    "A blocking >=95% changed-line patch-coverage gate plus a rule against adding a new E2E spec per bugfix.",
+    "Honest reporting: record the checks actually selected and executed instead of claiming 'all tests ran'."
+  ],
+  "assessment": "This is unusually mature agent guidance: it converts architectural taste into executable contracts, so drift fails CI instead of relying on reviewer memory. The anti-slop rules are concrete and falsifiable (no comments unless documenting invariants, no regex-on-source tests, no unscoped reads), and the doc even ratchets its own size to prevent rot. The result is a codebase where an autonomous agent can be trusted with production changes because the guardrails are mechanical.",
+  "repo": "alookai/alook"
+}

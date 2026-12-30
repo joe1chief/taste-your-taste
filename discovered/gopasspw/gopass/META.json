@@ -14,11 +14,16 @@
   ],
   "assessment": "This file reads like a maintainer's field guide: it encodes hard-won operational knowledge (CGo breaks cross-compilation, PR titles become changelogs, context keys are a last resort) rather than generic style advice. The result is a contribution surface that is unusually predictable for a 7k-star project, reducing review churn and release mistakes. It is effective because it treats conventions as load-bearing infrastructure, not bureaucracy.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    ".github/copilot-instructions.md"
   ],
   "file_shas": {
-    "AGENTS.md": "4a1cf97aa58a1d87eca5395513c81afde8ad1209"
+    "AGENTS.md": "1a0658cf4585abbf1ad22baf51d87ae9e93ef40d",
+    ".github/copilot-instructions.md": "8540d86fc623d21b5181b6574187cb0674fb1fc8"
   },
   "discovered_at": "2026-10-10T07:54:14.755156+00:00",
-  "repo": "gopasspw/gopass"
+  "repo": "gopasspw/gopass",
+  "source_commit": "73ff1f796b41f52865f663731c1aaacde0d4dba4",
+  "references": {},
+  "context_paths": []
 }

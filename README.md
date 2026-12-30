@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=b0c4aea4dbe27ae9">
-    <img src="assets/almanac/masthead.svg?v=7a11554f08a0eb9f" alt="Taste Your Taste: 487 tracked projects, 26 curated, 461 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=05f9413cc5912101">
+    <img src="assets/almanac/masthead.svg?v=ecefda3deab2a227" alt="Taste Your Taste: 492 tracked projects, 26 curated, 466 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-30T09:31:04Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52721222561)
+Last completed scan: [`2026-12-30T09:38:19Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52722489218)
 
 `2026-12-30` UTC
 
-- `ShayanAbbas1/dbdelve` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shayanabbas1/dbdelve)
-- `apache/opendal` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/opendal)
-- `Water-Run/deepseek-harness-uncensored` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/water-run/deepseek-harness-uncensored)
-- `marmottajr/habblaud` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/marmottajr/habblaud)
-- `Monica-Pass/Monica` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/monica-pass/monica)
+- `alookai/alook` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alookai/alook)
+- `tiann/iDroid` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tiann/idroid)
+- `binarywang/WxJava` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/binarywang/wxjava)
+- `unslothai/unsloth` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/unslothai/unsloth)
+- `TabularisDB/tabularis` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tabularisdb/tabularis)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

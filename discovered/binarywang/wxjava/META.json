@@ -1,0 +1,47 @@
+{
+  "stars": 33259,
+  "language": "Java",
+  "description": "微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship the smallest compatible diff, prove it with tests, and never leak a secret or break a downstream user.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:38:06.433483+00:00",
+  "files": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    "skills/wxjava-api-contributor/SKILL.md",
+    "skills/wxjava-init/SKILL.md",
+    "skills/wxjava-integration-guide/SKILL.md",
+    "skills/wxjava-integration-review/SKILL.md",
+    "skills/wxjava-module-selector/SKILL.md",
+    "skills/wxjava-troubleshooter/SKILL.md",
+    "skills/wxjava-upgrade-guide/SKILL.md",
+    "skills/wxjava/SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "3fc5aac495bf2d542c0c42c9cfb5388f0ac3329d",
+    ".github/copilot-instructions.md": "cad29d96d966ea14c528bb0d34a047d185723a5a",
+    "skills/wxjava-api-contributor/SKILL.md": "b6896f105da5a48f6b2de7628eae577aa53a30f4",
+    "skills/wxjava-init/SKILL.md": "27d164e8fc2b21aa4bdb2a09a52096600561adaf",
+    "skills/wxjava-integration-guide/SKILL.md": "477364b840b86b86c086ea6fb9beb18aad288a29",
+    "skills/wxjava-integration-review/SKILL.md": "23f70e347a638b5f73935c9920480857abff2745",
+    "skills/wxjava-module-selector/SKILL.md": "3d78c0ebf65395eb7ac1a663e42a3f70cd0ac66a",
+    "skills/wxjava-troubleshooter/SKILL.md": "798f5747fc9c6fdd5f8daca8bb03873a990e4000",
+    "skills/wxjava-upgrade-guide/SKILL.md": "624a75233801947fc0694c61ed5c94898f91b699",
+    "skills/wxjava/SKILL.md": "bacde937779f0c13a7a86cffd2828d28885e23fc"
+  },
+  "source_commit": "9b757d2eb2d3ac578b1318dd199faff37caac287",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/binarywang/WxJava",
+  "highlights": [
+    "Hard Java 8 compatibility gate: no Java 9+ language features or newer-JDK-only APIs in new code, dependencies, or public API.",
+    "Compatibility-first mindset: public APIs, serialization fields, enum values, constants, default implementations, and dependency scopes are treated as downstream contracts.",
+    "Cross-implementation parity rule: fixes must be applied consistently across Apache HttpClient, HttpComponents, OkHttp, and Jodd, plus single- and multi-account Starter/plugin variants.",
+    "Verification honesty: skipped tests may never be reported as passing; unrun verification must be explicitly disclosed with reasons.",
+    "Security hygiene baked into review: no secrets in commits or logs, and explicit scrutiny of signing, encryption, certificates, callbacks, and payment amounts."
+  ],
+  "assessment": "This is a mature, high-blast-radius SDK guide that optimizes for compatibility and verifiability rather than speed. Its strongest move is treating every public surface — serialization fields, HTTP client variants, Starter multi-account paths — as a contract that must be updated in lockstep, which is exactly the failure mode of large multi-module Java SDKs. The explicit anti-slop rules (no unrelated refactors, no template Javadoc, no speculative review findings, no silent deviation from user instructions) keep agents from generating plausible-looking but unverified changes.",
+  "repo": "binarywang/WxJava"
+}

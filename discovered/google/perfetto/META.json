@@ -13,11 +13,14 @@
   ],
   "assessment": "Structured `AGENTS.md` specification (~3591 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
   "files": [
-    "AGENTS.md"
+    "docs/AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "dd20853b659ee48b804c93bb9b1661e0f9779cf9"
+    "docs/AGENTS.md": "379c30bcaf5e13c25e41796db1ee742d4c0a999c"
   },
   "discovered_at": "2026-12-18T07:30:10.056047+00:00",
-  "repo": "google/perfetto"
+  "repo": "google/perfetto",
+  "source_commit": "f065c2469f190361e4262fac27482c73dabe6035",
+  "references": {},
+  "context_paths": []
 }
