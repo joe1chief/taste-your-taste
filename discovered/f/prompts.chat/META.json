@@ -3,15 +3,16 @@
   "language": "MDX",
   "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
   "url": "https://github.com/f/prompts.chat",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship fast with strict types, server-first React, and zero hardcoded strings.",
   "highlights": [
-    "> Guidelines for AI coding agents working on this project.",
-    "Project Overview",
-    "prompts.chat is a social platform for AI prompts built with Next.js 16. It allows users to share, discover, and collect prompts from the community. The project is open source and c",
-    "Framework: Next.js 16.0.7 (App Router) with React 19.2"
+    "Server Components by default; 'use client' only when interactivity demands it",
+    "Server actions preferred over API routes for mutations",
+    "i18n is non-negotiable: every user-facing string goes through next-intl",
+    "Explicit 'Always / Ask First / Never' boundary tiers for agent behavior",
+    "Plugin architecture for auth and storage keeps self-hosting configurable"
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2352 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a disciplined, production-oriented instruction file that treats AI agents as junior contributors with clear guardrails rather than free-form coders. The tiered boundary system (Always/Ask First/Never) is particularly effective because it encodes risk tolerance explicitly—schema changes and auth flows require human sign-off, while linting and i18n are enforced automatically. The emphasis on server-first patterns and typed Prisma queries reflects genuine Next.js 16 fluency rather than cargo-culted boilerplate.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "dd0db19a332cae6298f17d938c81aacaccbb7884"
   },
   "discovered_at": "2026-12-25T08:19:26.573584+00:00",
-  "repo": "f/prompts.chat"
+  "repo": "f/prompts.chat",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

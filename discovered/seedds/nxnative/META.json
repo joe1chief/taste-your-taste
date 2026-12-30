@@ -3,17 +3,18 @@
   "language": "Objective-C",
   "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
   "url": "https://github.com/seedds/nxnative",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the general fix, gate the game-specific hack, and write down why — or don't merge it.",
   "highlights": [
-    "Notes for agents",
-    "This repository runs Nintendo Switch games natively on Apple platforms: the game's own code runs, rewritten only where Apple's kernel requires it (`dm/tools/patch_nso.py`), on a ho",
-    "| Task | Read first |",
-    "| A crash, abort, hang, `[RED]` line or wrong picture | [docs/agents/symptoms.md](docs/agents/symptoms.md): search it for the text in the log or what you see; it leads to the entry"
+    "Root-cause discipline: a stub, clamp, retry, sleep, or feature-off profile key is explicitly labeled a workaround and must be documented as such with the known cause or marked open.",
+    "Anti-special-casing pressure: general Horizon/NVN/Vulkan/Metal semantics beat per-game branches; per-game rules are allowed only when no general rule can do it, and per-game values live in the profile, never in code.",
+    "No hidden opt-in switches: optimizations ship on by default with `=0` as a diagnostic kill switch; genuine player trade-offs go to the launcher, game-specific behavior to `game.tsv`.",
+    "Build-ID gating as a hard invariant: fixed addresses never run on a build they were not found in; function-matched cuts require verified fingerprints before opting in.",
+    "Documentation as a checked artifact: findings go to exactly one place, the symptom index is generated, and tests enforce link/anchor integrity plus word-count budgets on the agent guides."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2861 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is unusually mature agent guidance for a deeply technical emulation/translation codebase: it converts hard-won debugging lessons into enforceable rules rather than vague advice. The insistence on root-cause fixes, explicit workaround labeling, and build-ID gating directly attacks the two failure modes that kill long-lived reverse-engineering projects — silent symptom-hiding and stale hardcoded addresses. The documentation routing rules and automated doc tests keep a large knowledge base from rotting, and the 'no default game' plus 'no hidden switches' rules show real respect for the humans who will run this.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md"
   ],

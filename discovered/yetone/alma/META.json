@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
   "url": "https://github.com/yetone/alma",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "One UI stack, one rulebook, and every reporter gets their name on the wall.",
   "highlights": [
-    "Read `CLAUDE.md`: it is the rulebook for every agent in this repository,",
-    "not only Claude Code. The rule agents break most:",
-    "Every UI is MyGo (`desktop-native/`); the React/Electron UI is gone",
-    "The Alma desktop app users run (0.4.491 and later) is the native app in"
+    "CLAUDE.md is declared the single rulebook for all agents, not just Claude Code — AGENTS.md is a pointer plus the rules agents break most.",
+    "Hard architectural consolidation: the React/Electron renderer is deleted, and every UI surface (desktop, browser WASM, future) must be MyGo in desktop-native/.",
+    "Explicitly forbids resurrecting retired code paths — 'don't add a web/React UI back' and 'don't fix or extend' the Electron shell.",
+    "Shared contracts between backend and clients are pinned to a single directory (shared/), preventing drift across platforms.",
+    "Human credit is treated as a first-class engineering artifact, with a machine-parsed commit convention feeding a contributors wall."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~437 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This file is unusually disciplined about deletion: it names the dead code, states why it is dead, and pre-empts the most common agent failure mode of reviving it. The credit convention is a rare piece of taste — it encodes community recognition into commit syntax so it can be regenerated automatically, with a privacy guard against leaking reporter emails. The tone is terse and directive rather than explanatory, which is exactly right for a file agents read on every task.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "0308a4b4dbb603234c97645315e4196d9656a170"
   },
   "discovered_at": "2026-12-25T08:19:30.330616+00:00",
-  "repo": "yetone/alma"
+  "repo": "yetone/alma",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

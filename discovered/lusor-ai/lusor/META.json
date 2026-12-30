@@ -2,10 +2,10 @@
   "stars": 2712,
   "language": "TypeScript",
   "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship small, verified, real-device changes with honest disclosure and zero clever shortcuts.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T03:40:40.182224+00:00",
   "files": [
     "AGENTS.md",
@@ -252,11 +252,12 @@
   "context_paths": [],
   "url": "https://github.com/lusor-ai/lusor",
   "highlights": [
-    "Contributor guide for coding agents",
-    "Follow these rules when contributing to `github.com/lusor-ai/lusor`. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for full details.",
-    "Repository layout",
-    "`packages/local/`: Local Android and iPhone drivers, screen targeting, and local crawl/scrape engine (`@lusor/local`)."
+    "Small, focused PRs: one clear change per pull request, no mixed refactors or formatting churn.",
+    "Run package typecheck, lint, build, and test commands matching CI before pushing.",
+    "Strict safety and privacy boundary: no secrets, credentials, personal data, CAPTCHA solving, 2FA/SMS interception, or rate-limit evasion.",
+    "App skills require a full App Evaluation + Skill + Proof package with realistic multi-step tasks and redacted before-versus-after evidence.",
+    "Plain punctuation rule: no em dashes or en dashes in docs, PR descriptions, changelogs, or user-facing copy."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~957 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This guide is effective because it treats contribution quality as a verifiable process rather than a style preference. It pairs narrow PR scope with concrete CI parity checks and real-device proof requirements, which is exactly right for a mobile agent platform where emulator-only validation hides real failures. The explicit AI disclosure and safety prohibitions also set a mature, accountable tone without being preachy.",
   "repo": "lusor-ai/lusor"
 }

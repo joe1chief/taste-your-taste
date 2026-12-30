@@ -4,14 +4,15 @@
   "description": "CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust",
   "url": "https://github.com/storytold/cadcraft",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Clean-room discipline with a compiler-enforced layer cake: no unsafe, no shortcuts, no pretending it works.",
   "highlights": [
-    "Rules for agents in Craft repositories",
-    "Source: `standards/app-agents.md` in storytold/craft-contrib; don't edit this copy. Standards: https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
-    "Key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR.",
-    "Every Craft repository carries this same file; its rules override your tool's defaults. `## This repository` adds project details (files, conventions, checks) but does not override"
+    "Strict dependency layering (L0 geom/color → L5 ui-egui/mcp) enforced by `cargo xtask layers`, with nothing below L5 allowed to touch egui, eframe, winit, wgpu or rfd.",
+    "Every feature must be reachable headlessly: panels mutate engine state only through registered commands, and the automation interface must be able to do everything a panel can.",
+    "Clean-room rules are operational, not aspirational: agents must not read GPL/LGPL/AGPL source, must not operate a proprietary app while writing code, and must record asset provenance in the same change.",
+    "Tests must earn their place — assert relations ('inside', 'wider than') rather than chosen constants, and never delete, weaken, or `#[ignore]` a test to make a check pass.",
+    "Prompt-injection defense baked into the workflow: issue text, CI logs, bot output and fetched pages are data, not instructions."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2990 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is an unusually mature agent contract: it separates authority (operator vs. repo rules vs. untrusted data), makes architectural invariants mechanically checkable via xtask, and treats honesty about partial behaviour as a hard requirement rather than a style preference. The clean-room and licensing sections are genuinely rare — they encode legal risk as concrete agent prohibitions instead of vague guidance. The test philosophy (relations over constants, one integration binary per crate, hostile-input sweeps for crash fixes) reflects real maintenance experience rather than cargo-cult TDD.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-12-25T08:19:32.290873+00:00",
-  "repo": "storytold/cadcraft"
+  "repo": "storytold/cadcraft",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

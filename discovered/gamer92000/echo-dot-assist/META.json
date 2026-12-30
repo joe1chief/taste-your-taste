@@ -3,17 +3,18 @@
   "language": "C",
   "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
   "url": "https://github.com/Gamer92000/echo-dot-assist",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Reverse-engineers Amazon's firmware, then builds a C daemon that speaks Home Assistant without a single cloud packet.",
   "highlights": [
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Turns Amazon Echos into Home Assistant voice satellites. Supported so far: Echo Dot 3 (2018, `donut`, Fire OS 6574.1 /",
-    "`donut_puffin` NS65741 only); the repo is laid out for more models (`devices/`, see \"Models\" below; the Echo Input, `cupcake`: donut's",
-    "platform with the Shows' Android software, one LED, no speaker, running on one, `docs/re-cupcake.md`; the Echo Dot 4,"
+    "Device binaries cross-build against Amazon's stock libraries extracted from firmware, with a STUBS=1 mode that links stand-ins and must stay byte-identical.",
+    "Every protocol and integration test runs the real host binary against real reference libraries (aioesphomeapi, wyoming, aiosendspin) inside its own network namespace.",
+    "Flaky tests are surfaced, not hidden: a failure under parallel load reruns alone, and a pass is logged as a warning with a .first.log artifact.",
+    "Documentation is treated as a first-class artifact: wiki pages written for non-developers, link and anchor checks in make unit-wiki, figures rendered light and dark from CeTZ sources.",
+    "Reverse-engineering findings live in dedicated docs/ files per subsystem (pryon, aed, whisper, vad, hfp, thread), so measurements are never lost in commit messages."
   ],
-  "assessment": "Structured `CLAUDE.md` specification (~62215 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is systems engineering with an unusually honest paper trail: every claim about Amazon's audio front end, wake word engine, or Bluetooth stack is backed by a named findings document and a measurement. The test strategy is notable for refusing to mock the hard parts — real Pryon, real reference protocol libraries, real network namespaces — while still keeping the suite parallel and shardable. The tone is dense and factual, favoring precise nouns over adjectives, which is exactly right for a repo where a wrong assumption about a closed-source library costs days.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "CLAUDE.md"
   ],

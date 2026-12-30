@@ -4,14 +4,15 @@
   "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
   "url": "https://github.com/electron/electron",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Never trust the registry, never trust the GC, never trust a patch to survive a roll.",
   "highlights": [
-    "Electron Development Guide",
-    "Running node_modules binaries",
-    "Never use `npx`. It is considered dangerous because it can silently fetch and execute arbitrary packages from the registry. Always run binaries through one of these safer mechanism",
-    "Preferred — spawn the executable directly from `node_modules/.bin/<tool>` (or the platform equivalent on Windows). This is what `script/lint.js` does for `oxlint`."
+    "Bans `npx` outright as a supply-chain hazard, mandating direct `node_modules/.bin` or `yarn` invocation for every tool and script.",
+    "Treats patch shear as a first-class engineering concern: prefer new files, pure insertions, fewer hunks, and low-churn anchors over editing upstream code.",
+    "Explicitly rejects forked copies in `chromium_src/` because they fail silently on roll instead of failing loudly.",
+    "Deep, opinionated cppgc/Oilpan rules: prefinalizers as last resort, no bare pointers to GC objects, mandatory `Trace()` of every edge.",
+    "Encodes release-process policy (semver labels, backport defaults, `Notes:` as the final PR line) directly into agent instructions."
   ],
-  "assessment": "Structured `CLAUDE.md` specification (~4031 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually high-signal guidance for a repo where a single bad patch can break a Chromium roll for weeks. The patch-shear section is genuinely expert-level, distinguishing failure modes (silent fork drift vs. loud conflict) rather than just listing style rules. The cppgc section reads like a memory-safety postmortem distilled into rules, which is exactly the kind of constraint an agent needs because GC bugs are invisible until they are catastrophic.",
   "files": [
     "CLAUDE.md",
     ".github/copilot-instructions.md"
@@ -21,5 +22,7 @@
     ".github/copilot-instructions.md": "6c68db0be9d68e637a6fd066f5c50284d923ffe7"
   },
   "discovered_at": "2026-12-24T08:00:47.354136+00:00",
-  "repo": "electron/electron"
+  "repo": "electron/electron",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
   "url": "https://github.com/mlflow/mlflow",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship one clean concern at a time, keep the workspace plumbing intact, and never let a stale training cutoff override the authors' reality.",
   "highlights": [
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Knowledge Cutoff Note",
-    "Claude's training data may lag behind current releases. When reviewing docs or code, don't flag unfamiliar names as speculative or non-existent. Assume the authors are referencing ",
-    "Code Style Principles"
+    "Explicit knowledge-cutoff guardrail: unfamiliar model names, runner types, or library versions are assumed valid rather than flagged as speculative.",
+    "Workspace-awareness is treated as load-bearing infrastructure in the SQLAlchemy tracking store, with mirrored workspace tests required for new tracking functionality.",
+    "Supply-chain hygiene via a 7-day package cooldown enforced consistently across Python (exclude-newer), npm (min-release-age), and Yarn (npmMinimalAgeGate).",
+    "Strict PR discipline: one PR = one concern, justified by squash-merge irreversibility and review-cost multiplication.",
+    "Concrete tooling ergonomics: --only-group lint to avoid syncing the full dev environment, and plain backticks inside quoted heredocs to avoid literal backslash artifacts."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2205 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is a mature, high-traffic OSS repo's instruction file written by people who have been burned by specific failure modes: bundled PRs that can't be reverted, dropped multi-tenant plumbing, and yanked dependencies. The rules are unusually concrete and falsifiable — exact env var ordering, exact cooldown values, exact heredoc quoting — rather than vague exhortations to 'write clean code.' The knowledge-cutoff note is a notably self-aware piece of prompt engineering that prevents an agent from hallucinating doubt about legitimate new technology.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "30894753884e2bf3a943424a2bb72df3dcf6a6b1"
   },
   "discovered_at": "2026-12-24T08:00:40.407952+00:00",
-  "repo": "mlflow/mlflow"
+  "repo": "mlflow/mlflow",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

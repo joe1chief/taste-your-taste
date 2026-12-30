@@ -3,9 +3,9 @@
   "language": "General",
   "description": "OpenGithub 社区：让每一个开源项目被发现、被看见。欢迎投稿，成为社区贡献者 🎉  OpenGithub Community: Let every open-source project be discovered and seen. Submit your PR project and become a community contributor  ",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "vibe": "A surgical content-sync pipeline: touch only the three tables you were told to touch, verify the counts, and never commit on the user's behalf.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-30T08:49:50.331131+00:00",
   "files": [
     ".trae/skills/weekly-recommend-sync/SKILL.md"
@@ -18,11 +18,12 @@
   "context_paths": [],
   "url": "https://github.com/OpenGithubs/weekly",
   "highlights": [
-    "Weekly Recommend Sync",
-    "每天（或用户触发时）执行三件事：",
-    "首页最新推荐 `Readme.md` → 「最新推荐-展示近10条」表格，始终只保留最新 10 条",
-    "用户推荐总列表 `recommedlist-Readme.md` → 完整表格，维护总行数计数（`(N个)`）"
+    "Explicit blast-radius fencing: three named tables are in scope, while journal summaries, contributor lists, and the recommend/ source files are declared off-limits.",
+    "Idempotent incremental detection via git diff plus a grep-based slug existence check, so re-runs never duplicate rows.",
+    "Hard invariants enforced by shell verification: count text must equal table row count, homepage must be exactly 10 rows, hot-authors table must be non-empty.",
+    "Controlled vocabulary for categories and tags with an explicit 'don't invent new categories every time' rule and a default tag rather than tagging everything.",
+    "Human-in-the-loop boundaries: no auto-generated commit messages, no overwriting existing entries, and manual tag edits are never clobbered by the skill."
   ],
-  "assessment": "Structured `.trae/skills/weekly-recommend-sync/SKILL.md` specification (~1302 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is a well-scoped automation spec that treats a Markdown repo like a database with invariants rather than a document to freely rewrite. The combination of a fixed category taxonomy, a default-not-mandatory tagging policy, and post-write shell assertions that cross-check prose counts against actual row counts is unusually disciplined for a content-sync skill. The explicit 'do not touch' list and the refusal to auto-commit show mature judgment about where automation should stop and a human should decide.",
   "repo": "OpenGithubs/weekly"
 }

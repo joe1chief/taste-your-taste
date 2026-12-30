@@ -2,10 +2,10 @@
   "stars": 7508,
   "language": "Python",
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Engineering Craft",
+  "vibe": "One design system, zero hand-rolled pixels — every screen looks like it was written by the same person.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T08:58:59.028113+00:00",
   "files": [
     ".agents/skills/building-ui/SKILL.md",
@@ -40,11 +40,12 @@
   ],
   "url": "https://github.com/future-agi/future-agi",
   "highlights": [
-    "Building UI with the Future AGI Design System",
-    "The design system is the standard for every screen. Docs, with every component shown in light and dark, a Part · Spec table and Do / Don't, live in `frontend/design-system/` (open ",
-    "Before writing code",
-    "Find the component you need in the docs (table, dialog, drawer, tabs, filter, badge, empty state, page header, metric strip…) and build to its spec."
+    "Component-first mandate: find the spec in the design system docs and use the shared component; never rebuild or copy an older screen's styling.",
+    "Token-only styling: theme roles for colour, theme type variants, theme spacing and radii — no hex, no rgba, no isDark ternaries, no hard-coded fontSize.",
+    "Escape hatches are audited: any unavoidable hex needs an inline eslint-disable with a reason from a controlled opt-out list, never a file-wide disable.",
+    "Deprecation by lint, not by migration: new imports of bare MUI Dialog are errors and legacy components warn with the replacement named, while existing screens are left alone.",
+    "Reviewability built in: every state reachable via ?state=loading|error|empty, and a finish checklist of ds lint, targeted eslint, and a light/dark visual diff against the docs."
   ],
-  "assessment": "Structured `.agents/skills/building-ui/SKILL.md` specification (~2081 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature frontend governance: it encodes taste as machine-checkable rules (restricted syntax, opt-out registry, changed-file CI lint) rather than as prose nobody reads. The restraint is notable — it explicitly forbids scope creep like migrating legacy screens in unrelated changes, and it treats dark mode, empty/loading/error states, and drawer stacking as first-class requirements instead of afterthoughts. The result is a design system that actually converges instead of drifting screen by screen.",
   "repo": "future-agi/future-agi"
 }

@@ -2,10 +2,10 @@
   "stars": 3296,
   "language": "TypeScript",
   "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Engineering Craft",
+  "vibe": "Beauty is productivity — every pixel, frame, and process boundary is a deliberate design decision.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T08:58:55.784438+00:00",
   "files": [
     "AGENTS.md",
@@ -22,11 +22,12 @@
   "context_paths": [],
   "url": "https://github.com/KettuAI/Kettu",
   "highlights": [
-    "Guidance for coding agents working in this repository. `CLAUDE.md` imports this file, so edit this one and keep a single source of truth.",
-    "Kettu is an Electron desktop GUI for terminal coding agents: Claude Code, Codex CLI, opencode and Pi. It is in early development; [README.md](./README.md) has the product vision an",
-    "Kettu is only a GUI: it implements no agent. It drives Claude Code through the Claude Agent SDK, Codex through `codex app-server`, DeepSeek Harness through its SDK interface, Pi th",
-    "Engineering rules"
+    "Performance rules are concrete and measurable: no sync I/O on the main process, lazy dynamic imports for heavy modules, and 'an optimization without a measurement is a guess.'",
+    "Design-system discipline enforced by tooling: theme tokens only, no raw colors or magic numbers, with `pnpm lint` rejecting color literals outside the tokens.",
+    "One library per concern, with an explicit table and a hard rule: 'Never add a library that overlaps one of these.'",
+    "License-aware code reuse: MIT/BSD/ISC/Apache-2.0 may be adapted with attribution; GPL/AGPL is off-limits due to Kettu's AGPL-3.0 + affectUI exception.",
+    "Process isolation as architecture: agent-host, terminal-host, plugin-host (QuickJS per plugin, JSON-only boundary), and remote-host as separate utility processes."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~6406 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that reads like a senior engineer's design review rather than a checklist. It pairs hard, lint-enforced constraints (tokens, no overlapping libraries, no value imports of non-redistributable SDKs) with judgment calls that require taste (hover glides, card sizing, motion restraint), and it explicitly tells agents to verify in the running app rather than trust screenshots. The license and dependency sections show real legal and supply-chain awareness, which is unusual and valuable for an Electron app shipping third-party binaries.",
   "repo": "KettuAI/Kettu"
 }

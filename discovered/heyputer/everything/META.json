@@ -2,10 +2,10 @@
   "stars": 18280,
   "language": "JavaScript",
   "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Defensive Architect",
+  "vibe": "Ships original document engines with license hygiene, spec citations, and a hard refusal to silently corrupt user files.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-30T08:49:49.655459+00:00",
   "files": [
     "src/documents/AGENTS.md"
@@ -18,11 +18,12 @@
   "context_paths": [],
   "url": "https://github.com/HeyPuter/everything",
   "highlights": [
-    "Dependencies and licensing",
-    "Run tests, browser checks, conformance checks, license checks and builds locally.",
-    "Do not introduce AGPL-licensed code or dependencies (direct, transitive, vendored, or remotely loaded).",
-    "Do not introduce proprietary third-party document engines, including in tests or tools."
+    "Strict licensing firewall: no AGPL (direct, transitive, vendored, or remotely loaded) and no proprietary document engines, even in tests or tooling.",
+    "Never expand the license allowlist to make a check pass — review the actual license first.",
+    "Data-safety-first editing model: preserve untouched DOCX package parts, degrade to read-only approximation, and never attach a save handler that could discard unsupported content.",
+    "Clean architectural separation between document mutations, DOCX serialization, layout, and painting.",
+    "Conformance is evidence-based: cite ECMA-376/OOXML clauses in docs/conformance.md, add independently generated fixtures, and explicitly document remaining gaps."
   ],
-  "assessment": "Structured `src/documents/AGENTS.md` specification (~546 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This file reads like a compliance and correctness charter rather than a style guide, which is exactly right for a from-scratch office document engine where silent data loss and license contamination are the two catastrophic failure modes. The insistence on original implementation, provenance recording, and spec-clause traceability turns vague 'quality' into auditable, testable obligations. The explicit warning that a schema pass is not full OOXML conformance or layout fidelity shows unusually mature skepticism about its own verification tooling.",
   "repo": "HeyPuter/everything"
 }

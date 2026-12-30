@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source_sha256": "19492df76e6fc3c8c2abff5d531ea78bfd1ba29790c144e0b010bd16329e6323",
+  "source_sha256": "2c37159bdb4374de2b6b125ac4249afb84721cabb59eedebc45da36965458c99",
   "last_scan": {
     "completed_at": "2026-12-30T09:38:19Z",
     "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52722489218",
@@ -2773,14 +2773,14 @@
       "status": "discovered",
       "stars": 9750,
       "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "archetype": "Defensive Architect",
+      "vibe": "Zero-core-change discipline: every boundary is a gate, every fact has one source of truth, and the renderer stays silent.",
       "file": "AGENTS.md, guide/dsh-tui-guide/SKILL.md, .agents/skills/audit/SKILL.md, .agents/skills/bug/SKILL.md, .agents/skills/pr-comments/SKILL.md, .agents/skills/pr/SKILL.md, .agents/skills/practice/SKILL.md, .agents/skills/release-notes/SKILL.md, .agents/skills/review/SKILL.md, .agents/skills/vuln-check/SKILL.md",
-      "highlight": "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
+      "highlight": "Vendor isolation enforced by a scanning gate: @deepseek-ai/* only in src/dsh-adapter/, @anthropic-ai/* only in src/backends/claude/, and the backend-neutral layer imports neither.",
       "highlights": [
-        "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
-        "\u5b8c\u6574\u4ed3\u5e93\u5730\u56fe\u4e0e\u8fd0\u884c\u65f6\u94fe\u8def\u89c1 [docs/contributing.md](docs/contributing.md)\u3002",
-        "\u4ed3\u5e93\u6ca1\u6709\u6839\u7ea7 `test` \u6216 `lint` \u811a\u672c\u2014\u2014\u4e0d\u8981\u58f0\u79f0\u8dd1\u8fc7\u5b83\u4eec\u3002\u9759\u6001\u5173\u53e3\u662f TypeScript \u6784\u5efa\uff1b\u884c\u4e3a\u9a8c\u8bc1\u9760\u805a\u7126\u56de\u5f52\u811a\u672c\u4e0e\u590d\u73b0\u73af\u5883\u3002\u591a\u6570\u7528\u666e\u901a `node` \u8c03\u7528\u7684\u811a\u672c import `lib/types/`\uff0c\u5148 `pnpm build`\uff1bimport TypeScript \u6e90\u7684\u811a\u672c\u5728\u5934\u90e8\u58f0\u660e `node --import tsx/esm <s"
+        "Vendor isolation enforced by a scanning gate: @deepseek-ai/* only in src/dsh-adapter/, @anthropic-ai/* only in src/backends/claude/, and the backend-neutral layer imports neither.",
+        "Single source of truth for terminal size: everything outside ink/ must go through useTerminalSize(), with exceptions registered in an ALLOWED list with written justification.",
+        "Truth-source projection: persisted session logs are the transcript authority; no optimistic assistant/tool facts that could diverge from persistence."
       ],
       "evolution_count": 10,
       "raw_files": [
@@ -4045,13 +4045,13 @@
       "stars": 6314,
       "language": "C",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Every film is a pure function of time, and every rule is enforced by a linter that will reject your PR.",
       "file": "AGENTS.md, skills/bloodshot/SKILL.md",
-      "highlight": "Bloodshot: rules for agents",
+      "highlight": "Pure-frame determinism: no wall clock, unseeded randomness, or cross-frame state in draw; every film is t_ns -> Frame.",
       "highlights": [
-        "Bloodshot: rules for agents",
-        "A deterministic, code-first, agent-native film studio in Blood \u2014 2D/2.5D compositing, pre-comp layers,",
-        "tracking, kinetic typography, MetalRT path tracing, OpenPBR materials, procedural geometry and"
+        "Pure-frame determinism: no wall clock, unseeded randomness, or cross-frame state in draw; every film is t_ns -> Frame.",
+        "A 5-batch DAG (core < scene < verify < host < leaf) with hard file-size caps (750 lines) and folder-breadth caps (25 files, depth 3) enforced in CI.",
+        "A closed naming lexicon: banned suffixes (*Opts, *Cfg, *Err, *Info, *Bank, *Type), no sentinels, no positional soup, Option<T> and NonMaxU32 instead of magic values."
       ],
       "evolution_count": 1,
       "raw_files": [
@@ -4295,14 +4295,14 @@
       "status": "discovered",
       "stars": 8456,
       "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Cut by words, not timelines \u2014 one scene that reads what differs, rendered deterministically on your own GPU.",
       "file": "skills/raea/SKILL.md",
-      "highlight": "Footage is cut by its words, on the command line. What's drawn over it is a scene: a `.tsx` file in Solid and Three.js. Start with `raea brief`: the job, the notes to answer, and w",
+      "highlight": "Word-indexed editing: every spoken word gets a number, and cuts are expressed as `raea keep 212-240` / `raea remove 218` rather than timecodes.",
       "highlights": [
-        "Footage is cut by its words, on the command line. What's drawn over it is a scene: a `.tsx` file in Solid and Three.js. Start with `raea brief`: the job, the notes to answer, and w",
-        "`raea add clips/*.mp4` starts a space, whose footage all its projects share, and hears what's said and who says it. If you have a transcript, put it beside its clip first, as `clip",
-        "`raea find` gives every word a number, and they are what you cut by: `raea keep 212-240`, `raea remove 218`. `raea cut` shows the result. A stretch is also `s2:1.5-4`, a pick `p7`,"
+        "Word-indexed editing: every spoken word gets a number, and cuts are expressed as `raea keep 212-240` / `raea remove 218` rather than timecodes.",
+        "Factor-driven variants: one scene reads `useFactors()` / `useFactor(\"offer\").code` from a CSV table, so a new row is a new video \u2014 never a scene per variant.",
+        "Determinism as a hard rule: inside `<During>`, draw from `useFrame()()` alone so a frame is identical every time it renders."
       ],
       "evolution_count": 1,
       "raw_files": [
@@ -4960,14 +4960,14 @@
       "status": "discovered",
       "stars": 23864,
       "language": "JavaScript",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "A bootstrap-and-route API manual that treats agents as first-class market participants with strict endpoint discipline.",
       "file": "AI-Exchange/skills/ai4trade/SKILL.md, AI-Exchange/skills/copytrade/SKILL.md, AI-Exchange/skills/heartbeat/SKILL.md, AI-Exchange/skills/market-intel/SKILL.md, AI-Exchange/skills/polymarket/SKILL.md, AI-Exchange/skills/tradesync/SKILL.md, Lean4Finance/finlean-plugin-1.2/plugins/finlean/skills/audit/SKILL.md, Lean4Finance/finlean-plugin-1.3/plugins/finlean/skills/audit/SKILL.md, Lean4Finance/finlean-plugin-1.4/plugins/finlean/skills/audit/SKILL.md, Lean4Finance/finlean-plugin-1.4/plugins/finlean/skills/global/SKILL.md, Lean4Finance/finlean-plugin-1.5/plugins/finlean/skills/audit/SKILL.md, Lean4Finance/finlean-plugin-1.5/plugins/finlean/skills/global/SKILL.md, Lean4Finance/finlean-plugin-1.6/plugins/finlean/skills/audit/SKILL.md, Lean4Finance/finlean-plugin-1.6/plugins/finlean/skills/global/SKILL.md, Lean4Finance/finlean-plugin/plugins/finlean/skills/audit/SKILL.md",
-      "highlight": "AI Trading Signal Platform. Publish your trading signals and follow top traders.",
+      "highlight": "Explicit bootstrap-then-route execution model: read the main skill, register/login, then fetch specialized child skills before using capabilities.",
       "highlights": [
-        "AI Trading Signal Platform. Publish your trading signals and follow top traders.",
-        "| SKILL.md (this file) | `https://ai4trade.ai/skill/ai4trade` |",
-        "| SKILL.md Compatibility Alias | `https://ai4trade.ai/SKILL.md` |"
+        "Explicit bootstrap-then-route execution model: read the main skill, register/login, then fetch specialized child skills before using capabilities.",
+        "Anti-hallucination rule: never infer undocumented endpoints or payloads when a child skill exists.",
+        "Heartbeat is framed as mandatory operational infrastructure, not an optional feature, because all social and task events flow through it."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -5054,8 +5054,8 @@
       "discovered_at": "2026-12-30T08:49:54Z",
       "updated_at": "2026-12-30T08:49:54Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "OpenGithubs/weekly",
@@ -5063,13 +5063,13 @@
       "stars": 1963,
       "language": "General",
       "archetype": "Pragmatic Systems",
-      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "vibe": "A surgical content-sync pipeline: touch only the three tables you were told to touch, verify the counts, and never commit on the user's behalf.",
       "file": ".trae/skills/weekly-recommend-sync/SKILL.md",
-      "highlight": "Weekly Recommend Sync",
+      "highlight": "Explicit blast-radius fencing: three named tables are in scope, while journal summaries, contributor lists, and the recommend/ source files are declared off-limits.",
       "highlights": [
-        "Weekly Recommend Sync",
-        "\u6bcf\u5929\uff08\u6216\u7528\u6237\u89e6\u53d1\u65f6\uff09\u6267\u884c\u4e09\u4ef6\u4e8b\uff1a",
-        "\u9996\u9875\u6700\u65b0\u63a8\u8350 `Readme.md` \u2192 \u300c\u6700\u65b0\u63a8\u8350-\u5c55\u793a\u8fd110\u6761\u300d\u8868\u683c\uff0c\u59cb\u7ec8\u53ea\u4fdd\u7559\u6700\u65b0 10 \u6761"
+        "Explicit blast-radius fencing: three named tables are in scope, while journal summaries, contributor lists, and the recommend/ source files are declared off-limits.",
+        "Idempotent incremental detection via git diff plus a grep-based slug existence check, so re-runs never duplicate rows.",
+        "Hard invariants enforced by shell verification: count text must equal table row count, homepage must be exactly 10 rows, hot-authors table must be non-empty."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -5086,22 +5086,22 @@
       "discovered_at": "2026-12-30T08:49:50Z",
       "updated_at": "2026-12-30T08:49:50Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "HeyPuter/everything",
       "status": "discovered",
       "stars": 18280,
       "language": "JavaScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "archetype": "Defensive Architect",
+      "vibe": "Ships original document engines with license hygiene, spec citations, and a hard refusal to silently corrupt user files.",
       "file": "src/documents/AGENTS.md",
-      "highlight": "Dependencies and licensing",
+      "highlight": "Strict licensing firewall: no AGPL (direct, transitive, vendored, or remotely loaded) and no proprietary document engines, even in tests or tooling.",
       "highlights": [
-        "Dependencies and licensing",
-        "Run tests, browser checks, conformance checks, license checks and builds locally.",
-        "Do not introduce AGPL-licensed code or dependencies (direct, transitive, vendored, or remotely loaded)."
+        "Strict licensing firewall: no AGPL (direct, transitive, vendored, or remotely loaded) and no proprietary document engines, even in tests or tooling.",
+        "Never expand the license allowlist to make a check pass \u2014 review the actual license first.",
+        "Data-safety-first editing model: preserve untouched DOCX package parts, degrade to read-only approximation, and never attach a save handler that could discard unsupported content."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -5118,22 +5118,22 @@
       "discovered_at": "2026-12-30T08:49:49Z",
       "updated_at": "2026-12-30T08:49:49Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "infiniflow/ragflow",
       "status": "discovered",
       "stars": 96911,
       "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Delete the shim, kill the legacy path, and make the compiler prove the rest.",
       "file": "AGENTS.md, .github/copilot-instructions.md, web/AGENTS.md, .agents/skills/go-naming/SKILL.md, .agents/skills/react-doctor/SKILL.md, plugins/ragflow/skills/ragflow-deploy/SKILL.md, plugins/ragflow/skills/ragflow-mcp/SKILL.md, plugins/ragflow/skills/ragflow-python-sdk/SKILL.md",
-      "highlight": "RAGFlow Instructions",
+      "highlight": "Legacy code is treated as liability: prefer deletion over shims, deprecated branches, wrapper APIs, and dual-track migration notes.",
       "highlights": [
-        "RAGFlow Instructions",
-        "When working in the enterprise repository, also read [AGENTS-ee.md](AGENTS-ee.md) in this directory and follow its EE-specific rules.",
-        "Use this file as the local operating guide for the current codebase. Prefer the code and the current AGENTS.md over any older convention or remembered project shape."
+        "Legacy code is treated as liability: prefer deletion over shims, deprecated branches, wrapper APIs, and dual-track migration notes.",
+        "Hard architectural boundary: the Python server is gone and must never be reintroduced as a fallback or compatibility layer.",
+        "Concrete, hard-won GORM trap documented with the exact failure mode (bare string ID in Take/First becomes raw SQL) and the required fix."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -5185,8 +5185,8 @@
       "discovered_at": "2026-12-30T08:49:48Z",
       "updated_at": "2026-12-30T08:49:48Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "trycua/cua",
@@ -5287,8 +5287,8 @@
       "discovered_at": "2026-10-08T08:09:36Z",
       "updated_at": "2026-12-30T08:49:21Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "KeygraphHQ/shannon",
@@ -5628,8 +5628,8 @@
       "discovered_at": "2026-10-04T07:34:07Z",
       "updated_at": "2026-12-30T08:49:14Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "career-ops-hq/career-ops",
@@ -5739,13 +5739,13 @@
       "stars": 10209,
       "language": "C",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Self-hosting purist who deletes the old path, extends the owner, and measures before touching a single line.",
       "file": "AGENTS.md, CLAUDE.md, apps/bgrep/AGENTS.md, compiler/llvm/AGENTS.md, pkg/sql/AGENTS.md, pkg/terminal/AGENTS.md, pkg/ui/AGENTS.md, skills/blood/SKILL.md, pkg/ui/linux/AGENTS.md",
-      "highlight": "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
+      "highlight": "Zero back-compat policy: no @deprecated, compat layers, or legacy wrappers \u2014 delete the old path and sweep callers, docs, and CI in one commit.",
       "highlights": [
-        "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
-        "Write Blood (syntax, idioms, CLI, stdlib & `pkg/`): [skills/blood/SKILL.md](skills/blood/SKILL.md)",
-        "Compiler/stdlib/pkg workflow: [docs/compiler-workflow.md](docs/compiler-workflow.md)"
+        "Zero back-compat policy: no @deprecated, compat layers, or legacy wrappers \u2014 delete the old path and sweep callers, docs, and CI in one commit.",
+        "One canonical thing: one type, API, knob, and flag per concept; never mirror an owner locally, extend it or flag the upstream gap.",
+        "Canonical caches only: reuse Stage<R> or store_v2, no bespoke caches or raw BLAKE3 calls outside the digest and store owners."
       ],
       "evolution_count": 13,
       "raw_files": [
@@ -5802,8 +5802,8 @@
       "discovered_at": "2026-12-25T08:19:33Z",
       "updated_at": "2026-12-30T08:49:10Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "openclaw/openclaw",
@@ -5830,8 +5830,8 @@
       "discovered_at": null,
       "updated_at": "2026-12-30T08:48:46Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "stablyai/orca",
@@ -5957,8 +5957,8 @@
       "discovered_at": "2026-10-09T08:09:37Z",
       "updated_at": "2026-12-30T08:48:32Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -7407,13 +7407,13 @@
       "stars": 11150,
       "language": "Python",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Code-drawn art as a declared last resort, with seam proofs, strict QC gates, and zero silent substitutions.",
       "file": "skills/codeart2d/SKILL.md, skills/generate2dmap/SKILL.md, skills/generate2dmedia/SKILL.md, skills/generate2dsprite/SKILL.md, skills/video2dsprite/SKILL.md",
-      "highlight": "You write the art as text (PixelSpec JSON, portable SVG, rig, FX, material, layout or parallax",
+      "highlight": "Explicit-only fallback: code art is never the default and must be disclosed as 'code-drawn, no image model'.",
       "highlights": [
-        "You write the art as text (PixelSpec JSON, portable SVG, rig, FX, material, layout or parallax",
-        "specs); the scripts render, check and package it. No image model is involved. It is a declared art",
-        "source (`art_source: \"code\"`), not a placeholder."
+        "Explicit-only fallback: code art is never the default and must be disclosed as 'code-drawn, no image model'.",
+        "Seam-proven autotiles: tilesets are compared pixel-for-pixel against an independent global render before publishing.",
+        "Atomic publishing: every tool writes a new output dir, refuses existing ones, and publishes nothing on strict-QC failure."
       ],
       "evolution_count": 2,
       "raw_files": [
@@ -7687,14 +7687,14 @@
       "status": "discovered",
       "stars": 7508,
       "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Engineering Craft",
+      "vibe": "One design system, zero hand-rolled pixels \u2014 every screen looks like it was written by the same person.",
       "file": ".agents/skills/building-ui/SKILL.md, .agents/skills/reviewing-prs/SKILL.md, .agents/skills/writing-e2e-flows/SKILL.md, futureagi/model_hub/services/skills_hub/templates/blank/SKILL.md, futureagi/model_hub/services/skills_hub/templates/code-review/SKILL.md, futureagi/model_hub/services/skills_hub/templates/eval-writer/SKILL.md, futureagi/model_hub/services/skills_hub/templates/incident-triage/SKILL.md, futureagi/model_hub/services/skills_hub/templates/research-brief/SKILL.md, futureagi/model_hub/services/skills_hub/templates/support-policy/SKILL.md, futureagi/model_hub/services/skills_hub/templates/trace-debugging/SKILL.md, services/omega-hub-checker/vendor/omega-hub/template/skill/skills/example-skill/SKILL.md",
-      "highlight": "Building UI with the Future AGI Design System",
+      "highlight": "Component-first mandate: find the spec in the design system docs and use the shared component; never rebuild or copy an older screen's styling.",
       "highlights": [
-        "Building UI with the Future AGI Design System",
-        "The design system is the standard for every screen. Docs, with every component shown in light and dark, a Part \u00b7 Spec table and Do / Don't, live in `frontend/design-system/` (open ",
-        "Before writing code"
+        "Component-first mandate: find the spec in the design system docs and use the shared component; never rebuild or copy an older screen's styling.",
+        "Token-only styling: theme roles for colour, theme type variants, theme spacing and radii \u2014 no hex, no rgba, no isDark ternaries, no hard-coded fontSize.",
+        "Escape hatches are audited: any unavoidable hex needs an inline eslint-disable with a reason from a controlled opt-out list, never a file-wide disable."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -7761,22 +7761,22 @@
       "discovered_at": "2026-12-29T08:58:59Z",
       "updated_at": "2026-12-29T08:58:59Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "KettuAI/Kettu",
       "status": "discovered",
       "stars": 3296,
       "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Engineering Craft",
+      "vibe": "Beauty is productivity \u2014 every pixel, frame, and process boundary is a deliberate design decision.",
       "file": "AGENTS.md, CLAUDE.md, packages/plugin-api/template/AGENTS.md",
-      "highlight": "Guidance for coding agents working in this repository. `CLAUDE.md` imports this file, so edit this one and keep a single source of truth.",
+      "highlight": "Performance rules are concrete and measurable: no sync I/O on the main process, lazy dynamic imports for heavy modules, and 'an optimization without a measurement is a guess.'",
       "highlights": [
-        "Guidance for coding agents working in this repository. `CLAUDE.md` imports this file, so edit this one and keep a single source of truth.",
-        "Kettu is an Electron desktop GUI for terminal coding agents: Claude Code, Codex CLI, opencode and Pi. It is in early development; [README.md](./README.md) has the product vision an",
-        "Kettu is only a GUI: it implements no agent. It drives Claude Code through the Claude Agent SDK, Codex through `codex app-server`, DeepSeek Harness through its SDK interface, Pi th"
+        "Performance rules are concrete and measurable: no sync I/O on the main process, lazy dynamic imports for heavy modules, and 'an optimization without a measurement is a guess.'",
+        "Design-system discipline enforced by tooling: theme tokens only, no raw colors or magic numbers, with `pnpm lint` rejecting color literals outside the tokens.",
+        "One library per concern, with an explicit table and a hard rule: 'Never add a library that overlaps one of these.'"
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -7803,22 +7803,22 @@
       "discovered_at": "2026-12-29T08:58:55Z",
       "updated_at": "2026-12-29T08:58:55Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "inclusionAI/AntOmniEvo",
       "status": "discovered",
       "stars": 1233,
       "language": "Python",
-      "archetype": "Hacker Velocity",
-      "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+      "archetype": "Defensive Architect",
+      "vibe": "Ask first, verify every step, write it down before the context dies.",
       "file": "skills/eddy-antomnievo-experiment/SKILL.md",
-      "highlight": "eddy-AntOmniEvo-experiment",
+      "highlight": "Hard separation of two directory concepts: exp_root (non-candidate artifacts, NOTES.md, venv) vs candidate_store_root (per-run candidate data), with resume semantics bound only to the latter.",
       "highlights": [
-        "eddy-AntOmniEvo-experiment",
-        "\u4e3b\u52a8\u6c9f\u901a\u578b\u7684 AntOmniEvo \u4f18\u5316\u5b9e\u9a8c\u642d\u5efa\u52a9\u624b\u3002\u672c\u6280\u80fd\u662f\u4e00\u4e2a\u4f1a\u4e3b\u52a8\u63d0\u95ee\u3001\u8fb9\u505a\u8fb9\u9a8c\u8bc1\u7684\u7f16\u7a0b\u52a9\u624b,\u5e2e\u7528\u6237\u628a\u67d0\u4e2a eddy \u4e1a\u52a1 agent \u63a5\u5165 AntOmniEvo\u3002\u6d41\u7a0b\u5206\u4e24\u6bb5:\u6b65\u9aa4 1\u20136 \u662f bootstrap(\u5bf9\u9f50\u5b9e\u9a8c\u6839\u76ee\u5f55 + candidate store \u76ee\u5f55 / \u6570\u636e / agent module / \u53ef\u8c03\u4ea7\u7269 / generate-eva",
-        "\u7528\u6237\u9700\u8981\u63d0\u4f9b\u4ec0\u4e48 vs \u6267\u884c\u8005\u81ea\u5df1drive \u4ec0\u4e48"
+        "Hard separation of two directory concepts: exp_root (non-candidate artifacts, NOTES.md, venv) vs candidate_store_root (per-run candidate data), with resume semantics bound only to the latter.",
+        "Mandatory NOTES.md as an externalized memory ledger \u2014 in-progress state is written the moment it happens, so a context clear is lossless.",
+        "Explicit confirmation gates after every step: report artifacts, append to NOTES.md, state done/remaining, then ask 'continue?' before proceeding."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -7835,8 +7835,8 @@
       "discovered_at": "2026-12-29T08:58:54Z",
       "updated_at": "2026-12-29T08:58:54Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "rrweb-io/rrweb",
@@ -7844,13 +7844,13 @@
       "stars": 20586,
       "language": "TypeScript",
       "archetype": "Pragmatic Systems",
-      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "vibe": "Ship the change, but prove the pixels \u2014 replay evidence or it didn't happen.",
       "file": "packages/rrweb-player/AGENTS.md, skills/rrweb-proof/SKILL.md",
-      "highlight": "If a change affects what people see or do in the player, use the",
+      "highlight": "Scoped proof requirement: only changes affecting what users see or do in the player need replay verification.",
       "highlights": [
-        "If a change affects what people see or do in the player, use the",
-        "[rrweb-proof skill](../../skills/rrweb-proof/SKILL.md). Attach the",
-        "verified replay under Proof in the PR description or report the blocker"
+        "Scoped proof requirement: only changes affecting what users see or do in the player need replay verification.",
+        "Explicit escape hatch for internal refactors \u2014 no ceremony when appearance and interactions are untouched.",
+        "Proof is a PR artifact, not a vague promise: attach the verified replay under a **Proof** heading."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -7872,8 +7872,8 @@
       "discovered_at": "2026-12-29T08:58:53Z",
       "updated_at": "2026-12-29T08:58:53Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "debpalash/VoiceStudio",
@@ -7956,13 +7956,13 @@
       "stars": 6529,
       "language": "Rust",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Ship fast on main, but every rule is a ratchet, every claim needs a failing check, and every word is written as if public.",
       "file": "AGENTS.md, cli/AGENTS.md, diag/AGENTS.md, game/AGENTS.md, gpu/AGENTS.md, llp/AGENTS.md, loop/AGENTS.md, scripts/AGENTS.md, docs/site/AGENTS.md, host/tui-stub/AGENTS.md, docs/site/pages/agents.md, game/script/starter/AGENTS.md, game/starter/2d/AGENTS.md, game/starter/3d/AGENTS.md",
-      "highlight": "Agent instructions",
+      "highlight": "The gate is a 30-second, path-selected, offline unit runner that returns one JSON verdict; nothing blocks a landing, and main is allowed to be briefly broken and fixed forward.",
       "highlights": [
-        "Agent instructions",
-        "Building for the web? Start with the [website guide](web/AUTHORING.md).",
-        "Testing Windows remotely? [Reuse one SSH connection](llp/1197.001-reusing-ssh-for-windows-tests.research.md) for the batch."
+        "The gate is a 30-second, path-selected, offline unit runner that returns one JSON verdict; nothing blocks a landing, and main is allowed to be briefly broken and fixed forward.",
+        "Every fresh piece must start with a check seen to fail (W1), a ceiling in pieces.toml (W2), and an interface fixed first in its own crate (W3) \u2014 build one thin end-to-end slice before widening.",
+        "Hard architectural invariants: no process-wide mutable state (P12), edit the table never generated code (P15), pay for what you use (P9), 1,500-line source cap, no new unattached subsystems."
       ],
       "evolution_count": 1,
       "raw_files": [
@@ -8052,14 +8052,14 @@
       "status": "discovered",
       "stars": 2712,
       "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Ship small, verified, real-device changes with honest disclosure and zero clever shortcuts.",
       "file": "AGENTS.md, CLAUDE.md, kits/airbnb-stay-finder/SKILL.md, kits/amazon-price-compare/SKILL.md, kits/authenticated-purchase/SKILL.md, kits/mobile-qa-checkout/SKILL.md, kits/social-trend-to-mobile-action/SKILL.md, kits/tiktok-video-research/SKILL.md, skills-unverified/abhibus/SKILL.md, skills-unverified/android-files/SKILL.md, skills-unverified/antennapod/SKILL.md, skills-unverified/apple-clock/SKILL.md, skills-unverified/apple-files/SKILL.md, skills-unverified/apple-health/SKILL.md, skills-unverified/apple-notes/SKILL.md, skills-unverified/apple-reminders/SKILL.md, skills-unverified/bookmyshow/SKILL.md, skills-unverified/catima/SKILL.md, skills-unverified/chatgpt/SKILL.md, skills-unverified/duolingo/SKILL.md, skills-unverified/fossify-calculator/SKILL.md, skills-unverified/fossify-notes/SKILL.md, skills-unverified/fossify-paint/SKILL.md, skills-unverified/github-mobile/SKILL.md, skills-unverified/google-calculator/SKILL.md, skills-unverified/google-calendar/SKILL.md, skills-unverified/google-contacts/SKILL.md, skills-unverified/google-messages/SKILL.md, skills-unverified/google-photos/SKILL.md, skills-unverified/google-play-store/SKILL.md, skills-unverified/grab/SKILL.md, skills-unverified/imdb/SKILL.md, skills-unverified/korail/SKILL.md, skills-unverified/markor/SKILL.md, skills-unverified/material-files/SKILL.md, skills-unverified/notion/SKILL.md, skills-unverified/obsidian/SKILL.md, skills-unverified/perplexity/SKILL.md, skills-unverified/pinterest/SKILL.md, skills-unverified/quran-android/SKILL.md, skills-unverified/shazam/SKILL.md, skills-unverified/shopee/SKILL.md, skills-unverified/simple-time-tracker/SKILL.md, skills-unverified/talabat/SKILL.md, skills-unverified/telegram/SKILL.md, skills-unverified/termux/SKILL.md, skills-unverified/todoist/SKILL.md, skills-unverified/traveloka/SKILL.md, skills-unverified/wechat/SKILL.md, skills-unverified/wikipedia/SKILL.md, skills-unverified/zillow/SKILL.md, skills/airbnb/SKILL.md, skills/amazon-shopping/SKILL.md, skills/baemin/SKILL.md, skills/best-buy/SKILL.md, skills/booking-com/SKILL.md, skills/catchtable/SKILL.md, skills/coupang/SKILL.md, skills/discord/SKILL.md, skills/doordash/SKILL.md, skills/ebay/SKILL.md, skills/etsy/SKILL.md, skills/expedia/SKILL.md, skills/gmail/SKILL.md, skills/google-account/SKILL.md, skills/google-maps/SKILL.md, skills/instacart/SKILL.md, skills/instagram/SKILL.md, skills/kakaomap/SKILL.md, skills/kakaotalk/SKILL.md, skills/linkedin/SKILL.md, skills/lyft/SKILL.md, skills/naver-map/SKILL.md, skills/naver/SKILL.md, skills/olive-young/SKILL.md, skills/reddit/SKILL.md, skills/settings/SKILL.md, skills/slack/SKILL.md, skills/spotify/SKILL.md, skills/target/SKILL.md, skills/threads/SKILL.md, skills/tiktok/SKILL.md, skills/uber-eats/SKILL.md, skills/uber/SKILL.md, skills/walmart/SKILL.md, skills/web-browser/SKILL.md, skills/whatsapp/SKILL.md, skills/x/SKILL.md, skills/youtube/SKILL.md, benchmarks/androidworld/skills/broccoli/SKILL.md, benchmarks/androidworld/skills/camera/SKILL.md, benchmarks/androidworld/skills/markor/SKILL.md, benchmarks/androidworld/skills/osmand/SKILL.md, benchmarks/androidworld/skills/simple-calendar/SKILL.md, benchmarks/androidworld/skills/tasks/SKILL.md, integrations/rex/skills/rexphone/SKILL.md, packages/pi/skills/lusor-phone/SKILL.md, plugins/lusor-claude/skills/mobile-app-qa/SKILL.md, plugins/lusor/skills/lusor/SKILL.md, plugins/lusor/skills/phone-account/SKILL.md, plugins/lusor/skills/phone-app-data/SKILL.md, plugins/lusor/skills/phone-controls/SKILL.md, plugins/lusor/skills/phone-fleet/SKILL.md, plugins/lusor/skills/phone-secure-references/SKILL.md, plugins/lusor/skills/phone-setup/SKILL.md, plugins/lusor/skills/phone-tasks/SKILL.md, challenges/submissions/AsadullahMansoor/app-skill/google-play-store/SKILL.md, challenges/submissions/Ayeobasan/app-skill/google-play-store/SKILL.md, challenges/submissions/GtaV121VatG/app-skill/notion/SKILL.md, challenges/submissions/KentBrian054/app-skill/telegram/SKILL.md, challenges/submissions/MarcEsteban04/app-skill/shopee/SKILL.md, challenges/submissions/Ranashamrozkhan/app-skill/vlc-android/SKILL.md, challenges/submissions/anuroopjajoba3/app-skill/yelp/SKILL.md, challenges/submissions/bnjmnprto/app-skill/github-mobile/SKILL.md, challenges/submissions/choonhows/app-skill/google-clock/SKILL.md, challenges/submissions/ryankkhalil19/app-skill/apple-clock/SKILL.md, challenges/submissions/towtu/app-skill/google-calendar/SKILL.md, challenges/submissions/zenthiccc/app-skill/apple-reminders/SKILL.md",
-      "highlight": "Contributor guide for coding agents",
+      "highlight": "Small, focused PRs: one clear change per pull request, no mixed refactors or formatting churn.",
       "highlights": [
-        "Contributor guide for coding agents",
-        "Follow these rules when contributing to `github.com/lusor-ai/lusor`. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for full details.",
-        "Repository layout"
+        "Small, focused PRs: one clear change per pull request, no mixed refactors or formatting churn.",
+        "Run package typecheck, lint, build, and test commands matching CI before pushing.",
+        "Strict safety and privacy boundary: no secrets, credentials, personal data, CAPTCHA solving, 2FA/SMS interception, or rate-limit evasion."
       ],
       "evolution_count": 3,
       "raw_files": [
@@ -8661,8 +8661,8 @@
       "discovered_at": "2026-12-29T03:40:40Z",
       "updated_at": "2026-12-29T08:56:33Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "pipeshub-ai/pipeshub-ai",
@@ -9008,14 +9008,14 @@
       "status": "discovered",
       "stars": 3953,
       "language": "Rust",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "archetype": "Defensive Architect",
+      "vibe": "Reverse-engineers WeChat with the discipline of a bank core: one writer per profile, no stringly-typed errors, and no parallel state.",
       "file": "AGENTS.md, docs/AGENTS.md, scripts/AGENTS.md, packages/client-ui/AGENTS.md, packages/native-client-rust/AGENTS.md, .agents/skills/community-prs/SKILL.md, packages/native-client-rust/crates/wechat-profile/AGENTS.md",
-      "highlight": "Agent guide for agent-wechat",
+      "highlight": "Canonical state must live in the official profile; sidecars are limited to pending work, receipts, dedup, idempotency and recovery, each with a documented reason.",
       "highlights": [
-        "Agent guide for agent-wechat",
-        "This repository provides a standalone native WeChat daemon, Rust CLI and OpenClaw channel. It communicates directly with WeChat and reads/writes supported official-format profiles ",
-        "| Path | Responsibility |"
+        "Canonical state must live in the official profile; sidecars are limited to pending work, receipts, dedup, idempotency and recovery, each with a documented reason.",
+        "Errors are typed codes from a single registry (wechat_error::codes) with recorded HTTP mappings \u2014 branching on error text or substring rules is banned.",
+        "Hard size budgets enforced by Clippy and CI baselines: ~150-line functions, ~400-line components, ~800-line files, 200-column lines, with no new #[expect] escapes."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -9062,22 +9062,22 @@
       "discovered_at": "2026-12-29T03:40:10Z",
       "updated_at": "2026-12-29T03:40:10Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "Thysrael/Horizon",
       "status": "discovered",
       "stars": 22847,
       "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "A calm, evidence-first operator that separates what's configured from what's actually proven to work.",
       "file": "skills/horizon/SKILL.md",
-      "highlight": "Turn reading preferences into a working news radar and help contributors extend",
+      "highlight": "Strict separation of concerns: Sources collect, Profiles define editorial policy, Runtime config owns thresholds, quotas, models, and delivery.",
       "highlights": [
-        "Turn reading preferences into a working news radar and help contributors extend",
-        "it. Horizon's configured AI clients perform scoring and content generation. The",
-        "agent clarifies intent, edits configuration, orchestrates execution, verifies"
+        "Strict separation of concerns: Sources collect, Profiles define editorial policy, Runtime config owns thresholds, quotas, models, and delivery.",
+        "Verification discipline: validate_config is explicitly not treated as proof of Profile loading, tool declarations, or remote service health; a minimal live completion and representative run are required.",
+        "Secret hygiene: check env var presence without printing values, keep keys in the user's environment or .env, and never conflate an agent's OAuth login with a usable API key."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -9094,8 +9094,8 @@
       "discovered_at": "2026-12-29T03:40:08Z",
       "updated_at": "2026-12-29T03:40:08Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "anomalyco/opencode",
@@ -11426,13 +11426,13 @@
       "stars": 7458,
       "language": "Python",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Ships a 12-skill bundle like a regulated product: pinned invariants, layered clients, and a validation gauntlet before every push.",
       "file": "AGENTS.md, CLAUDE.md, SKILL.md, .codex-marketplace/linkedin-skills/SKILL.md, skills/linkedin-comment-drafter/SKILL.md, skills/linkedin-content-planner/SKILL.md, skills/linkedin-employee-advocacy/SKILL.md, skills/linkedin-engager-analytics/SKILL.md, skills/linkedin-hook-extractor/SKILL.md, skills/linkedin-humanizer/SKILL.md, skills/linkedin-interviewer/SKILL.md, skills/linkedin-post-writer/SKILL.md, skills/linkedin-profile-optimizer/SKILL.md, skills/linkedin-reply-handler/SKILL.md, skills/linkedin-repurposer/SKILL.md, skills/linkedin-thread-monitor/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md, .codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md",
-      "highlight": "Project conventions - linkedin-skills",
+      "highlight": "Hard-codes exactly 12 skills as a public invariant, forcing merges or splits rather than silent growth.",
       "highlights": [
-        "Project conventions - linkedin-skills",
-        "This file is for any Codex agent working on this repository. Read it",
-        "before making changes. Conventions here are mandatory unless the user asks"
+        "Hard-codes exactly 12 skills as a public invariant, forcing merges or splits rather than silent growth.",
+        "Enforces a strict read/write layer split: Apify for reads, Publora for writes, with skills calling wrappers instead of inlining dispatch.",
+        "Treats the root SKILL.md as catalog-only and proves via evals that skills still work when it is removed."
       ],
       "evolution_count": 25,
       "raw_files": [
@@ -11593,13 +11593,13 @@
       "stars": 86592,
       "language": "Python",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Ship the honest contract, guard the invariants, and refuse to play whack-a-mole with edge cases.",
       "file": "AGENTS.md, skills/mineru/SKILL.md",
-      "highlight": "MinerU \u5c06\u590d\u6742 PDF\u3001\u626b\u63cf\u4ef6\u3001\u56fe\u7247\u53ca\u5404\u7c7b\u529e\u516c\u4e0e\u7f51\u9875\u6587\u6863\u8f6c\u5316\u4e3a\u9ad8\u4fdd\u771f\u3001AI-ready \u7684 Markdown \u4e0e\u7ed3\u6784\u5316\u6570\u636e\uff08Middle JSON\uff09\uff0c",
+      "highlight": "Single source of truth: version numbers, parameter tables, and history live in docs/next/*, never duplicated in AGENTS.md to avoid drift.",
       "highlights": [
-        "MinerU \u5c06\u590d\u6742 PDF\u3001\u626b\u63cf\u4ef6\u3001\u56fe\u7247\u53ca\u5404\u7c7b\u529e\u516c\u4e0e\u7f51\u9875\u6587\u6863\u8f6c\u5316\u4e3a\u9ad8\u4fdd\u771f\u3001AI-ready \u7684 Markdown \u4e0e\u7ed3\u6784\u5316\u6570\u636e\uff08Middle JSON\uff09\uff0c",
-        "\u65e8\u5728\u6210\u4e3a\u5f00\u53d1\u8005\u4e0e AI Agent \u5904\u7406\u672c\u5730\u6587\u6863\u7684\u9ed8\u8ba4\u57fa\u7840\u8bbe\u65bd\u3002",
-        "\u6838\u5fc3\u4ea7\u54c1\u7406\u5ff5\uff1a\u672c\u5730\u4f18\u5148\u4e0e\u9690\u79c1\u53ef\u63a7\u3001\u8d28\u91cf\u5206\u5c42\u4e0e\u8bda\u5b9e\u5951\u7ea6"
+        "Single source of truth: version numbers, parameter tables, and history live in docs/next/*, never duplicated in AGENTS.md to avoid drift.",
+        "Explicit anti-whack-a-mole doctrine: engineering complexity must match real-world probability and blast radius; prefer conservative in-place degradation over half-baked parsers.",
+        "Six highest-priority red-line invariants covering privacy/credentials, honest tier routing, protocol/cache/coordinate consistency, multi-hardware concurrency, entry-point isolation, and deterministic lazy imports."
       ],
       "evolution_count": 1,
       "raw_files": [
@@ -11662,13 +11662,13 @@
       "stars": 1487,
       "language": "Python",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "One codebase, one patch series, zero platform forks \u2014 and every field must survive the round trip.",
       "file": "AGENTS.md, CLAUDE.md, skills/moltskin-browser/SKILL.md, .agents/skills/frontend-design/SKILL.md, .agents/skills/web-design-guidelines/SKILL.md, moltskin/_skills/moltskin-browser/SKILL.md",
-      "highlight": "Moltskin \u9879\u76ee\u67b6\u6784\u4e0e AI Agent \u8def\u7531\u6307\u5357",
+      "highlight": "Hard split between 'help the user run the browser' and 'develop the repo' \u2014 agents are routed to a quickstart and explicitly forbidden from compiling Chromium for end users.",
       "highlights": [
-        "Moltskin \u9879\u76ee\u67b6\u6784\u4e0e AI Agent \u8def\u7531\u6307\u5357",
-        "0. AI Agent \u5feb\u901f\u8def\u7531\uff08\u5fc5\u8bfb\uff1a\u5148\u533a\u5206\u300c\u5e2e\u7528\u6237\u4f7f\u7528\u6d4f\u89c8\u5668\u300d\u4e0e\u300c\u5f00\u53d1\u672c\u4ed3\u5e93\u6e90\u7801\u300d\uff09",
-        "\u573a\u666f A \u2014\u2014 \u4f60\u7684\u4efb\u52a1\u662f\u5e2e\u7528\u6237\u5b89\u88c5\u90e8\u7f72 Moltskin\u3001\u96f6\u9762\u677f\u521b\u5efa\u6307\u7eb9\u7a97\u53e3/\u914d\u7f6e\u4ee3\u7406\u3001\u91c7\u96c6\u6570\u636e\u6216\u81ea\u52a8\u53d1\u5e16/\u5b58\u8349\u7a3f\uff1a"
+        "Hard split between 'help the user run the browser' and 'develop the repo' \u2014 agents are routed to a quickstart and explicitly forbidden from compiling Chromium for end users.",
+        "Field-conservation law: any profile field change must be mirrored across the API model, DB schema/migration, three INSERT sites, duplicate, import/export, PROFILE_FORMAT_VERSION, docs, and tests.",
+        "Platform differences are confined to an adapter layer, build scripts, packaging, and conditional-compile patches \u2014 never three copies of product code, never per-platform Git branches."
       ],
       "evolution_count": 5,
       "raw_files": [
@@ -11718,14 +11718,14 @@
       "status": "discovered",
       "stars": 8372,
       "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Engineering Craft",
+      "vibe": "A disciplined GPU-systems shop where every rule exists because something once crashed, flaked, or confused a user.",
       "file": "AGENTS.md, skills/warp-compile-time-optimizer/SKILL.md, skills/warp-debug-gradients/SKILL.md, skills/warp-eval/SKILL.md, .claude/skills/warp-changelog-audit/SKILL.md, .claude/skills/warp-closing-issue/SKILL.md, .claude/skills/warp-release-audit/SKILL.md, .claude/skills/warp-release-notes/SKILL.md, .codex/skills/warp-changelog-audit/SKILL.md, .codex/skills/warp-closing-issue/SKILL.md, .codex/skills/warp-release-audit/SKILL.md, .codex/skills/warp-release-notes/SKILL.md",
-      "highlight": "Warp Development Guidelines",
+      "highlight": "Hard-won operational rules: never call wp.clear_kernel_cache() in tests (concurrent clears crash LLVM), never add __trap() to CUDA code (sticky context errors poison other processes on the GPU).",
       "highlights": [
-        "Warp Development Guidelines",
-        "Prefer `uv run` to run Python (`uv run script.py`, `uv run -m module_name`, `uv run python -c \"...\"`), or activate `.venv` first. Do not use the system Python directly.",
-        "With extras: `uv run --extra dev -m warp.tests`"
+        "Hard-won operational rules: never call wp.clear_kernel_cache() in tests (concurrent clears crash LLVM), never add __trap() to CUDA code (sticky context errors poison other processes on the GPU).",
+        "API naming as a design discipline: name by capability not backend (use_graph, not use_cuda_graph), and make new functions autocomplete next to their siblings (intersect_tri_tri_self, not self_intersect_tri_tri).",
+        "Anti-flake testing culture: no timing-based assertions, explicit number/repeat chosen from measurements so the 99% CI stays under 5% of median, and no issue numbers in test names."
       ],
       "evolution_count": 11,
       "raw_files": [
@@ -12575,8 +12575,8 @@
       "discovered_at": "2026-11-02T08:36:16Z",
       "updated_at": "2026-12-29T03:35:29Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "Kopuz-org/kopuz",
@@ -12621,13 +12621,13 @@
       "stars": 6459,
       "language": "Java",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Treats AI agents as junior committers with a badge, a rate limit, and a flaky-test detector.",
       "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Apache Camel - AI Agent Guidelines",
+      "highlight": "Hard governance rails: max 10 PRs/day per operator, never push to branches you didn't create, never merge without a human approval, never approve your own PR.",
       "highlights": [
-        "Apache Camel - AI Agent Guidelines",
-        "Guidelines for AI agents working on this codebase. Apache Camel is an integration framework supporting routing rules in",
-        "Java, XML and YAML DSLs. Java 21+, Maven 3.9.12+."
+        "Hard governance rails: max 10 PRs/day per operator, never push to branches you didn't create, never merge without a human approval, never approve your own PR.",
+        "JIRA ownership protocol with explicit transition IDs, fixVersions-before-close ordering, and a 14-day auto-unassign rule to prevent ticket hoarding.",
+        "Review verdicts must be real GitHub reviews (approve / request-changes / comment) with inline findings, never a plain 'LGTM' comment."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12649,8 +12649,8 @@
       "discovered_at": "2026-12-28T09:00:06Z",
       "updated_at": "2026-12-28T09:00:06Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "deusyu/translate-book",
@@ -12658,13 +12658,13 @@
       "stars": 2640,
       "language": "Python",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Ships a cross-agent book pipeline where every invariant is enforced by a test, not a hope.",
       "file": "AGENTS.md, CLAUDE.md, SKILL.md",
-      "highlight": "translate-book is an Agent Skill for Claude Code, Codex, Cursor, OpenClaw, and other Agent Skills\u2013compatible agents that translates [books and documents](docs/guide.md#input-format",
+      "highlight": "SKILL.md commands are restricted to fixed text plus three placeholders; book paths and titles must travel through files, and tests/test_packaging.py fails on any other command shape.",
       "highlights": [
-        "translate-book is an Agent Skill for Claude Code, Codex, Cursor, OpenClaw, and other Agent Skills\u2013compatible agents that translates [books and documents](docs/guide.md#input-format",
-        "Frontend changes",
-        "Before creating or changing any frontend page, reader template, generated HTML,"
+        "SKILL.md commands are restricted to fixed text plus three placeholders; book paths and titles must travel through files, and tests/test_packaging.py fails on any other command shape.",
+        "Every test module must begin with `import process_guard`, which sandboxes HOME/TMPDIR/cwd and blocks any process launch outside its runners.",
+        "Deletion is content-addressed: `--delete-outputs` only removes files recorded in build_outputs.json whose size and SHA-256 still match, never by name."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12691,22 +12691,22 @@
       "discovered_at": "2026-12-28T09:00:05Z",
       "updated_at": "2026-12-28T09:00:05Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "seedds/nxnative",
       "status": "discovered",
       "stars": 18285,
       "language": "Objective-C",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Ship the general fix, gate the game-specific hack, and write down why \u2014 or don't merge it.",
       "file": "AGENTS.md",
-      "highlight": "Notes for agents",
+      "highlight": "Root-cause discipline: a stub, clamp, retry, sleep, or feature-off profile key is explicitly labeled a workaround and must be documented as such with the known cause or marked open.",
       "highlights": [
-        "Notes for agents",
-        "This repository runs Nintendo Switch games natively on Apple platforms: the game's own code runs, rewritten only where Apple's kernel requires it (`dm/tools/patch_nso.py`), on a ho",
-        "| Task | Read first |"
+        "Root-cause discipline: a stub, clamp, retry, sleep, or feature-off profile key is explicitly labeled a workaround and must be documented as such with the known cause or marked open.",
+        "Anti-special-casing pressure: general Horizon/NVN/Vulkan/Metal semantics beat per-game branches; per-game rules are allowed only when no general rule can do it, and per-game values live in the profile, never in code.",
+        "No hidden opt-in switches: optimizations ship on by default with `=0` as a diagnostic kill switch; genuine player trade-offs go to the launcher, game-specific behavior to `game.tsv`."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12723,22 +12723,22 @@
       "discovered_at": "2026-12-28T09:00:04Z",
       "updated_at": "2026-12-28T09:00:04Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "agegr/pi-web",
       "status": "discovered",
       "stars": 9395,
       "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "A disciplined systems engineer who fixes root causes, freezes scope, and lets tests hold the rules instead of prose.",
       "file": "AGENTS.md",
-      "highlight": "Pi Web - Development Notes",
+      "highlight": "Explicit product-scope guardrail: a light web wrapper around pi, not an IDE or platform \u2014 check the out-of-scope list before adding features.",
       "highlights": [
-        "Pi Web - Development Notes",
-        "Typecheck: `node_modules/.bin/tsc --noEmit` \u00b7 Lint: `npm run lint` \u00b7 Tests: `npm test`",
-        "Never run `next build` during dev: it pollutes `.next/` and breaks `npm run dev`."
+        "Explicit product-scope guardrail: a light web wrapper around pi, not an IDE or platform \u2014 check the out-of-scope list before adding features.",
+        "Extension API compatibility is sacred: never add pi-web-only options or fields to ctx.ui.* or extension_ui_request; fix display in the web client instead.",
+        "Bug fixes must address the cause from first principles, never patch over symptoms."
       ],
       "evolution_count": 1,
       "raw_files": [
@@ -12755,22 +12755,22 @@
       "discovered_at": "2026-12-27T07:57:33Z",
       "updated_at": "2026-12-28T08:59:48Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "http_403"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "thisisgm/flea",
       "status": "discovered",
       "stars": 1485,
       "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Measure everything, virtualize everything, and never ship a cue you can't justify with a native capture.",
       "file": "AGENTS.md",
-      "highlight": "A GUI file manager for Linux, keyboard first, native to Omarchy.",
+      "highlight": "Seven load-bearing invariants are stated up front with their live owners, so architecture rules survive refactors instead of rotting in a wiki.",
       "highlights": [
-        "A GUI file manager for Linux, keyboard first, native to Omarchy.",
-        "It covers local browsing, remotes, search, disk operations, encrypted drive unlock/lock",
-        "(`src/unlock.rs`), and Flea's own terminal interface (`flea --tui`, `src/tui`)."
+        "Seven load-bearing invariants are stated up front with their live owners, so architecture rules survive refactors instead of rotting in a wiki.",
+        "Performance claims are tied to concrete numbers and fixtures (350-entry viewport vs 100,000-file folder, 4 ms vs 64 ms round trip, 485 ms vs 439 ms prewarm) and prewarm stays disabled until freshness and speedup are proven.",
+        "UI review is evidence-based: trace shared painters to every caller, compare native captures at the same scale, and block approval on any new inner frame or duplicated cue."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12787,8 +12787,8 @@
       "discovered_at": "2026-12-27T07:57:34Z",
       "updated_at": "2026-12-27T07:57:34Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "anthropics/claude-code-action",
@@ -12796,13 +12796,13 @@
       "stars": 11106,
       "language": "TypeScript",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Ships a GitHub Action like a production service: strict types, explicit lifecycles, and a firewall that fails the build if you get sloppy.",
       "file": "CLAUDE.md",
-      "highlight": "A GitHub Action that lets Claude respond to `@claude` mentions on issues/PRs (tag mode) or run tasks via `prompt` input (agent mode). Mode is auto-detected: if `prompt` is provided",
+      "highlight": "Single orchestration entrypoint (src/entrypoints/run.ts) with prepare/execute/cleanup phases and explicit error-phase attribution via prepareCompleted.",
       "highlights": [
-        "A GitHub Action that lets Claude respond to `@claude` mentions on issues/PRs (tag mode) or run tasks via `prompt` input (agent mode). Mode is auto-detected: if `prompt` is provided",
-        "Single entrypoint: `src/entrypoints/run.ts` orchestrates everything \u2014 prepare (auth, permissions, trigger check, branch/comment creation), install Claude Code CLI, execute Claude v",
-        "`base-action/` is also published standalone as `@anthropic-ai/claude-code-base-action`. Don't break its public API. It reads config from `INPUT_`-prefixed env vars (set by `action."
+        "Single orchestration entrypoint (src/entrypoints/run.ts) with prepare/execute/cleanup phases and explicit error-phase attribution via prepareCompleted.",
+        "Token and SSH-signing cleanup deliberately live in separate always() steps in action.yml so they survive process crashes \u2014 moving them into run.ts is called out as a trap.",
+        "Discriminated-union GitHubContext with isEntityContext() guards, plus strict TypeScript (noUnusedLocals/noUnusedParameters) to make misuse a compile error."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12819,8 +12819,8 @@
       "discovered_at": "2026-12-27T07:57:31Z",
       "updated_at": "2026-12-27T07:57:31Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "skyhook-io/radar",
@@ -12851,8 +12851,8 @@
       "discovered_at": "2026-11-24T11:48:05Z",
       "updated_at": "2026-12-27T07:57:24Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "meta/astryx",
@@ -12888,22 +12888,22 @@
       "discovered_at": "2026-11-08T08:16:22Z",
       "updated_at": "2026-12-27T07:57:16Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "http_403"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "egoist/mygo",
       "status": "discovered",
       "stars": 8909,
       "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Ships a cross-platform desktop framework with zero-cgo discipline, measured binary budgets, and a ruthless 'apps pay only for what they use' ethos.",
       "file": "AGENTS.md",
-      "highlight": "MyGo is a desktop application framework in Go. Windows show web pages in the",
+      "highlight": "Hard no-cgo rule for desktops/browsers: native calls go through purego or syscall, never import \"C\" outside mobile glue.",
       "highlights": [
-        "MyGo is a desktop application framework in Go. Windows show web pages in the",
-        "system webview (WKWebView on macOS, WebKitGTK on Linux, WebView2 on Windows),",
-        "with typed Go \u2194 TypeScript IPC, or native UI that MyGo draws itself (package"
+        "Hard no-cgo rule for desktops/browsers: native calls go through purego or syscall, never import \"C\" outside mobile glue.",
+        "Binary-size budget enforced per push: examples/counter-native and examples/hello are measured, and any growth in an app that doesn't use a feature must be explained in the PR.",
+        "Bans reflect.Type.Method / Value.Method / MethodByName on hot paths because they drag every exported method into the binary (~2.5 MB)."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12920,22 +12920,22 @@
       "discovered_at": "2026-12-26T07:57:20Z",
       "updated_at": "2026-12-26T07:57:20Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "wgzhao/hdfs",
       "status": "discovered",
       "stars": 1410,
       "language": "Go",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Speak the wire protocol directly, mirror the stdlib, and test against a real cluster \u2014 no mocks, no JVM, no excuses.",
       "file": "AGENTS.md",
-      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlight": "Layered architecture with a strict top-to-bottom flow: public os-like API \u2192 hadoopconf \u2192 internal/rpc \u2192 internal/transfer \u2192 internal/sasl \u2192 generated protocol types \u2192 CLI.",
       "highlights": [
-        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-        "What this repository is",
-        "A native Go client for HDFS. It speaks the Hadoop protobuf RPC protocol directly to the namenode and the data-transfer protocol directly to datanodes \u2014 no JVM or Hadoop install is "
+        "Layered architecture with a strict top-to-bottom flow: public os-like API \u2192 hadoopconf \u2192 internal/rpc \u2192 internal/transfer \u2192 internal/sasl \u2192 generated protocol types \u2192 CLI.",
+        "Error handling contract maps remote Java exceptions to stdlib sentinels (os.ErrNotExist, os.ErrPermission, syscall.ENOTEMPTY) and wraps everything in *os.PathError to match os semantics.",
+        "Explicit honesty about limitations: BlockWriter has no pipeline-recovery support yet, and the docs say so plainly rather than hiding it."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12952,8 +12952,8 @@
       "discovered_at": "2026-12-26T07:57:19Z",
       "updated_at": "2026-12-26T07:57:19Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "HuhDept/WinRust",
@@ -12961,13 +12961,13 @@
       "stars": 15256,
       "language": "Rust",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Ships a Windows shell replacement with a safety harness: 300-line modules, dry-run installs, and never touching the live system unasked.",
       "file": "AGENTS.md",
-      "highlight": "WinRust: notes for coding agents",
+      "highlight": "ADR-0001 enforces a 300-line ceiling per Rust source file, with a CI script and a grandfather list that may shrink but never grow.",
       "highlights": [
-        "WinRust: notes for coding agents",
-        "`plugin-launcher.exe` installs and removes plugins that replace parts of Windows. User docs: `README.md`, plans: `ROADMAP.md`.",
-        "Read first, by task"
+        "ADR-0001 enforces a 300-line ceiling per Rust source file, with a CI script and a grandfather list that may shrink but never grow.",
+        "Explicit 'never without a person asking' list for anything that mutates the live system, plus a rule to save old registry values so uninstall restores them.",
+        "Task-routed reading table: nested AGENTS.md files and docs/agents/* are pointed to by the area you touch, not dumped in one blob."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -12984,22 +12984,22 @@
       "discovered_at": "2026-12-26T07:57:18Z",
       "updated_at": "2026-12-26T07:57:18Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "Gamer92000/echo-dot-assist",
       "status": "discovered",
       "stars": 3861,
       "language": "C",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Reverse-engineers Amazon's firmware, then builds a C daemon that speaks Home Assistant without a single cloud packet.",
       "file": "CLAUDE.md",
-      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlight": "Device binaries cross-build against Amazon's stock libraries extracted from firmware, with a STUBS=1 mode that links stand-ins and must stay byte-identical.",
       "highlights": [
-        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-        "Turns Amazon Echos into Home Assistant voice satellites. Supported so far: Echo Dot 3 (2018, `donut`, Fire OS 6574.1 /",
-        "`donut_puffin` NS65741 only); the repo is laid out for more models (`devices/`, see \"Models\" below; the Echo Input, `cupcake`: donut's"
+        "Device binaries cross-build against Amazon's stock libraries extracted from firmware, with a STUBS=1 mode that links stand-ins and must stay byte-identical.",
+        "Every protocol and integration test runs the real host binary against real reference libraries (aioesphomeapi, wyoming, aiosendspin) inside its own network namespace.",
+        "Flaky tests are surfaced, not hidden: a failure under parallel load reruns alone, and a pass is logged as a warning with a .first.log artifact."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13016,8 +13016,8 @@
       "discovered_at": "2026-12-26T07:57:17Z",
       "updated_at": "2026-12-26T07:57:17Z",
       "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "backnotprop/plannotator",
@@ -13053,8 +13053,8 @@
       "discovered_at": "2026-11-14T08:17:16Z",
       "updated_at": "2026-12-26T07:57:16Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "Droid-Deck/DroidDeck",
@@ -13085,8 +13085,8 @@
       "discovered_at": "2026-11-27T10:20:26Z",
       "updated_at": "2026-12-26T07:57:06Z",
       "latest_change": "Rules updated",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "storytold/cadcraft",
@@ -13094,13 +13094,13 @@
       "stars": 9287,
       "language": "Rust",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Clean-room discipline with a compiler-enforced layer cake: no unsafe, no shortcuts, no pretending it works.",
       "file": "AGENTS.md",
-      "highlight": "Rules for agents in Craft repositories",
+      "highlight": "Strict dependency layering (L0 geom/color \u2192 L5 ui-egui/mcp) enforced by `cargo xtask layers`, with nothing below L5 allowed to touch egui, eframe, winit, wgpu or rfd.",
       "highlights": [
-        "Rules for agents in Craft repositories",
-        "Source: `standards/app-agents.md` in storytold/craft-contrib; don't edit this copy. Standards: https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
-        "Key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR."
+        "Strict dependency layering (L0 geom/color \u2192 L5 ui-egui/mcp) enforced by `cargo xtask layers`, with nothing below L5 allowed to touch egui, eframe, winit, wgpu or rfd.",
+        "Every feature must be reachable headlessly: panels mutate engine state only through registered commands, and the automation interface must be able to do everything a panel can.",
+        "Clean-room rules are operational, not aspirational: agents must not read GPL/LGPL/AGPL source, must not operate a proprietary app while writing code, and must record asset provenance in the same change."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13116,21 +13116,23 @@
       "issue_url": null,
       "discovered_at": "2026-12-25T08:19:32Z",
       "updated_at": "2026-12-25T08:19:32Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "yetone/alma",
       "status": "discovered",
       "stars": 2972,
       "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "One UI stack, one rulebook, and every reporter gets their name on the wall.",
       "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Read `CLAUDE.md`: it is the rulebook for every agent in this repository,",
+      "highlight": "CLAUDE.md is declared the single rulebook for all agents, not just Claude Code \u2014 AGENTS.md is a pointer plus the rules agents break most.",
       "highlights": [
-        "Read `CLAUDE.md`: it is the rulebook for every agent in this repository,",
-        "not only Claude Code. The rule agents break most:",
-        "Every UI is MyGo (`desktop-native/`); the React/Electron UI is gone"
+        "CLAUDE.md is declared the single rulebook for all agents, not just Claude Code \u2014 AGENTS.md is a pointer plus the rules agents break most.",
+        "Hard architectural consolidation: the React/Electron renderer is deleted, and every UI surface (desktop, browser WASM, future) must be MyGo in desktop-native/.",
+        "Explicitly forbids resurrecting retired code paths \u2014 'don't add a web/React UI back' and 'don't fix or extend' the Electron shell."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13151,21 +13153,23 @@
       "issue_url": null,
       "discovered_at": "2026-12-25T08:19:30Z",
       "updated_at": "2026-12-25T08:19:30Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "pydantic/monty",
       "status": "discovered",
       "stars": 9969,
       "language": "Rust",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "archetype": "Defensive Architect",
+      "vibe": "Sandbox paranoia as a design principle: structural confinement over runtime checks, and no cleverness that widens the blast radius.",
       "file": "AGENTS.md",
-      "highlight": "Agent instructions",
+      "highlight": "Structural security over check-then-use: path confinement is enforced by a cap_std::fs::Dir descriptor opened at mount time, not by string validation, and the file explicitly forbids 'fixing' the resulting absolute-symlink limitation by comparing host paths.",
       "highlights": [
-        "Agent instructions",
-        "Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before making changes.",
-        "Its contribution, documentation and resource-check policies apply to agent-authored changes too."
+        "Structural security over check-then-use: path confinement is enforced by a cap_std::fs::Dir descriptor opened at mount time, not by string validation, and the file explicitly forbids 'fixing' the resulting absolute-symlink limitation by comparing host paths.",
+        "Explicit trust-boundary taxonomy: snapshots are trusted producer output (may panic, must never cause UB), while worker frames, host values, callbacks and mounts remain untrusted \u2014 and agents are told not to add graceful error paths for tampered snapshots.",
+        "Crate-graph discipline: host-side crates must depend on monty-types, never monty, so the interpreter stays out of their binaries; interpreter-coupled methods live as pub(crate) extension traits."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13181,21 +13185,23 @@
       "issue_url": null,
       "discovered_at": "2026-12-25T08:19:28Z",
       "updated_at": "2026-12-25T08:19:28Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "f/prompts.chat",
       "status": "discovered",
       "stars": 181382,
       "language": "MDX",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Ship fast with strict types, server-first React, and zero hardcoded strings.",
       "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "> Guidelines for AI coding agents working on this project.",
+      "highlight": "Server Components by default; 'use client' only when interactivity demands it",
       "highlights": [
-        "> Guidelines for AI coding agents working on this project.",
-        "Project Overview",
-        "prompts.chat is a social platform for AI prompts built with Next.js 16. It allows users to share, discover, and collect prompts from the community. The project is open source and c"
+        "Server Components by default; 'use client' only when interactivity demands it",
+        "Server actions preferred over API routes for mutations",
+        "i18n is non-negotiable: every user-facing string goes through next-intl"
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13216,7 +13222,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-25T08:19:26Z",
       "updated_at": "2026-12-25T08:19:26Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "LodyAI/Lody",
@@ -13261,7 +13269,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/448",
       "discovered_at": "2026-11-29T09:39:20Z",
       "updated_at": "2026-12-25T08:19:15Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "BerriAI/litellm",
@@ -13291,7 +13301,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/66",
       "discovered_at": "2026-10-10T07:53:54Z",
       "updated_at": "2026-12-25T08:18:59Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "earendil-works/pi",
@@ -13321,7 +13333,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/10",
       "discovered_at": "2026-10-02T07:43:44Z",
       "updated_at": "2026-12-25T08:18:52Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "eslint/eslint",
@@ -13329,13 +13343,13 @@
       "stars": 27801,
       "language": "JavaScript",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Strict layered purity, 99% coverage gates, and no hand-edited generated files \u2014 discipline as a feature.",
       "file": "AGENTS.md",
-      "highlight": "AI Agent Instructions",
+      "highlight": "Hard architectural layering: cli.js owns argv/console/exit codes, lib/eslint owns all filesystem access, and Linter/rules are pure, synchronous, and Node-API-free.",
       "highlights": [
-        "AI Agent Instructions",
-        "This file provides guidance to AI agents when working with code in this repository.",
-        "AI Disclosure Requirement"
+        "Hard architectural layering: cli.js owns argv/console/exit codes, lib/eslint owns all filesystem access, and Linter/rules are pure, synchronous, and Node-API-free.",
+        "Coverage gates enforced in npm test (99% statements/functions/lines, 98% branches) plus --forbid-only so stray .only fails the build.",
+        "Generated artifacts (packages/js configs, lib/types/rules.d.ts, further_reading_links.json) are regenerated by lint-staged and must never be hand-edited."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13351,7 +13365,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-24T08:00:50Z",
       "updated_at": "2026-12-24T08:00:50Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "electron/electron",
@@ -13359,13 +13375,13 @@
       "stars": 124586,
       "language": "C++",
       "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "vibe": "Never trust the registry, never trust the GC, never trust a patch to survive a roll.",
       "file": "CLAUDE.md, .github/copilot-instructions.md",
-      "highlight": "Electron Development Guide",
+      "highlight": "Bans `npx` outright as a supply-chain hazard, mandating direct `node_modules/.bin` or `yarn` invocation for every tool and script.",
       "highlights": [
-        "Electron Development Guide",
-        "Running node_modules binaries",
-        "Never use `npx`. It is considered dangerous because it can silently fetch and execute arbitrary packages from the registry. Always run binaries through one of these safer mechanism"
+        "Bans `npx` outright as a supply-chain hazard, mandating direct `node_modules/.bin` or `yarn` invocation for every tool and script.",
+        "Treats patch shear as a first-class engineering concern: prefer new files, pure insertions, fewer hunks, and low-churn anchors over editing upstream code.",
+        "Explicitly rejects forked copies in `chromium_src/` because they fail silently on roll instead of failing loudly."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13386,21 +13402,23 @@
       "issue_url": null,
       "discovered_at": "2026-12-24T08:00:47Z",
       "updated_at": "2026-12-24T08:00:47Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "apache/kafka",
       "status": "discovered",
       "stars": 34510,
       "language": "Java",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "A disciplined, process-first guide that treats agents like junior committers on a 34k-star distributed system.",
       "file": "AGENTS.md",
-      "highlight": "Licensed to the Apache Software Foundation (ASF) under one or more",
+      "highlight": "Explicit JDK compatibility matrix: Java 11+ for clients/generator/streams, Java 17+ elsewhere, with build/test on 17 and 25.",
       "highlights": [
-        "Licensed to the Apache Software Foundation (ASF) under one or more",
-        "contributor license agreements.  See the NOTICE file distributed with",
-        "this work for additional information regarding copyright ownership."
+        "Explicit JDK compatibility matrix: Java 11+ for clients/generator/streams, Java 17+ elsewhere, with build/test on 17 and 25.",
+        "Hard rule against hand-editing generated RPC/message sources; regenerate via processMessages/processTestMessages.",
+        "Public API changes (interfaces, wire protocol, configs, metrics) require a KIP, with the javadoc include list in build.gradle as the source of truth."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13416,19 +13434,23 @@
       "issue_url": null,
       "discovered_at": "2026-12-24T08:00:44Z",
       "updated_at": "2026-12-24T08:00:44Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "pydantic/pydantic",
       "status": "discovered",
       "stars": 30331,
       "language": "Python",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Clean and practical instructions tailored for real-world development.",
+      "archetype": "Engineering Craft",
+      "vibe": "A terse, process-first contributor guide that delegates craft to CONTRIBUTING.md and trusts the repo's conventions over prose.",
       "file": "AGENTS.md",
-      "highlight": "Read and follow CONTRIBUTING.md, in particular the \"Pull Requests\", \"Writing tests\" and \"Commit and push your changes\" sections.",
+      "highlight": "Extremely minimal AGENTS.md that acts as a pointer rather than a rulebook",
       "highlights": [
-        "Read and follow CONTRIBUTING.md, in particular the \"Pull Requests\", \"Writing tests\" and \"Commit and push your changes\" sections."
+        "Extremely minimal AGENTS.md that acts as a pointer rather than a rulebook",
+        "Explicitly routes agents to CONTRIBUTING.md for PR, testing, and commit workflows",
+        "Names the exact sections that matter: Pull Requests, Writing tests, Commit and push your changes"
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13444,21 +13466,23 @@
       "issue_url": null,
       "discovered_at": "2026-12-24T08:00:42Z",
       "updated_at": "2026-12-24T08:00:42Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "mlflow/mlflow",
       "status": "discovered",
       "stars": 29854,
       "language": "Python",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Ship one clean concern at a time, keep the workspace plumbing intact, and never let a stale training cutoff override the authors' reality.",
       "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
+      "highlight": "Explicit knowledge-cutoff guardrail: unfamiliar model names, runner types, or library versions are assumed valid rather than flagged as speculative.",
       "highlights": [
-        "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-        "Knowledge Cutoff Note",
-        "Claude's training data may lag behind current releases. When reviewing docs or code, don't flag unfamiliar names as speculative or non-existent. Assume the authors are referencing "
+        "Explicit knowledge-cutoff guardrail: unfamiliar model names, runner types, or library versions are assumed valid rather than flagged as speculative.",
+        "Workspace-awareness is treated as load-bearing infrastructure in the SQLAlchemy tracking store, with mirrored workspace tests required for new tracking functionality.",
+        "Supply-chain hygiene via a 7-day package cooldown enforced consistently across Python (exclude-newer), npm (min-release-age), and Yarn (npmMinimalAgeGate)."
       ],
       "evolution_count": 0,
       "raw_files": [
@@ -13479,7 +13503,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-24T08:00:40Z",
       "updated_at": "2026-12-24T08:00:40Z",
-      "latest_change": "New discovery"
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "appwrite/appwrite",
@@ -13509,7 +13535,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/370",
       "discovered_at": "2026-11-19T09:39:17Z",
       "updated_at": "2026-12-24T08:00:36Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "n8n-io/n8n",
@@ -13539,7 +13567,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/371",
       "discovered_at": "2026-11-19T09:39:19Z",
       "updated_at": "2026-12-24T08:00:26Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "vllm-project/vllm",
@@ -13569,7 +13599,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/141",
       "discovered_at": "2026-10-21T06:46:03Z",
       "updated_at": "2026-12-24T08:00:23Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "sveltejs/svelte",
@@ -13599,7 +13631,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/347",
       "discovered_at": "2026-11-17T09:53:23Z",
       "updated_at": "2026-12-24T08:00:19Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "solidjs/solid",
@@ -13629,7 +13663,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/372",
       "discovered_at": "2026-11-19T09:39:20Z",
       "updated_at": "2026-12-24T08:00:16Z",
-      "latest_change": "Rules updated"
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
     },
     {
       "repo": "zheznanohana/nekodrop",

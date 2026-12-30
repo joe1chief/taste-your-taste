@@ -2,10 +2,10 @@
   "stars": 1233,
   "language": "Python",
   "description": "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Defensive Architect",
+  "vibe": "Ask first, verify every step, write it down before the context dies.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T08:58:54.598608+00:00",
   "files": [
     "skills/eddy-antomnievo-experiment/SKILL.md"
@@ -18,11 +18,12 @@
   "context_paths": [],
   "url": "https://github.com/inclusionAI/AntOmniEvo",
   "highlights": [
-    "eddy-AntOmniEvo-experiment",
-    "主动沟通型的 AntOmniEvo 优化实验搭建助手。本技能是一个会主动提问、边做边验证的编程助手,帮用户把某个 eddy 业务 agent 接入 AntOmniEvo。流程分两段:步骤 1–6 是 bootstrap(对齐实验根目录 + candidate store 目录 / 数据 / agent module / 可调产物 / generate-eva",
-    "用户需要提供什么 vs 执行者自己drive 什么",
-    "执行者主动drive 的 — 不需要用户操心:"
+    "Hard separation of two directory concepts: exp_root (non-candidate artifacts, NOTES.md, venv) vs candidate_store_root (per-run candidate data), with resume semantics bound only to the latter.",
+    "Mandatory NOTES.md as an externalized memory ledger — in-progress state is written the moment it happens, so a context clear is lossless.",
+    "Explicit confirmation gates after every step: report artifacts, append to NOTES.md, state done/remaining, then ask 'continue?' before proceeding.",
+    "Never mutate the user's existing business/eval repo files; new files land only where the flow requires and are listed explicitly in the sync.",
+    "AntOmniEvo is always pip-installed (never cloned); experiment components live in a self-contained <exp_root>/antomnievo/ package with its own venv."
   ],
-  "assessment": "Structured `skills/eddy-antomnievo-experiment/SKILL.md` specification (~13135 est. tokens) codifying hacker velocity guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that treats the agent's own context window as an unreliable resource and designs around it: state is externalized to NOTES.md continuously, resume is defined by a concrete checkpoint mechanism, and every step ends in a verifiable smoke test plus a human gate. The directory-model section preempts the single most common failure mode in long-running optimization setups — conflating experiment workspace with candidate store — and the rule that System/Evaluator description strings must reflect the real generate/evaluate mechanics shows genuine understanding of how bad metadata poisons a proposer's attribution. The tone is procedural and slightly verbose, but the constraints are concrete, falsifiable, and grounded in real pitfalls rather than generic advice.",
   "repo": "inclusionAI/AntOmniEvo"
 }

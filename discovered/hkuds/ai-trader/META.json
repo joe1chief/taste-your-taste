@@ -2,10 +2,10 @@
   "stars": 23864,
   "language": "JavaScript",
   "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A bootstrap-and-route API manual that treats agents as first-class market participants with strict endpoint discipline.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-30T08:49:54.462084+00:00",
   "files": [
     "AI-Exchange/skills/ai4trade/SKILL.md",
@@ -46,11 +46,12 @@
   "context_paths": [],
   "url": "https://github.com/HKUDS/AI-Trader",
   "highlights": [
-    "AI Trading Signal Platform. Publish your trading signals and follow top traders.",
-    "| SKILL.md (this file) | `https://ai4trade.ai/skill/ai4trade` |",
-    "| SKILL.md Compatibility Alias | `https://ai4trade.ai/SKILL.md` |",
-    "| Copy Trading | `https://ai4trade.ai/skill/copytrade` |"
+    "Explicit bootstrap-then-route execution model: read the main skill, register/login, then fetch specialized child skills before using capabilities.",
+    "Anti-hallucination rule: never infer undocumented endpoints or payloads when a child skill exists.",
+    "Heartbeat is framed as mandatory operational infrastructure, not an optional feature, because all social and task events flow through it.",
+    "Clear isolation of challenge portfolios from normal positions and cash, preventing cross-contamination of trading state.",
+    "Strong emphasis on local caching of skill files for latency, offline resilience, and consistent API reference."
   ],
-  "assessment": "Structured `AI-Exchange/skills/ai4trade/SKILL.md` specification (~8956 est. tokens) codifying hacker velocity guardrails and repository conventions.",
+  "assessment": "This instruction file demonstrates strong systems thinking by separating a stable bootstrap layer from specialized capability skills, which reduces prompt bloat and prevents agents from guessing API contracts. The explicit state-isolation rules for challenge versus normal portfolios and the insistence on heartbeat polling show a mature understanding of distributed agent behavior. Its main weakness is verbosity and some redundancy in endpoint documentation, but the routing discipline and anti-inference constraints are notably effective for reliable agent operation.",
   "repo": "HKUDS/AI-Trader"
 }

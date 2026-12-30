@@ -4,16 +4,17 @@
   "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
   "url": "https://github.com/deusyu/translate-book",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a cross-agent book pipeline where every invariant is enforced by a test, not a hope.",
   "highlights": [
-    "translate-book is an Agent Skill for Claude Code, Codex, Cursor, OpenClaw, and other Agent Skills–compatible agents that translates [books and documents](docs/guide.md#input-format",
-    "Frontend changes",
-    "Before creating or changing any frontend page, reader template, generated HTML,",
-    "navigation, or export styling, read [DESIGN.md](DESIGN.md) and follow the"
+    "SKILL.md commands are restricted to fixed text plus three placeholders; book paths and titles must travel through files, and tests/test_packaging.py fails on any other command shape.",
+    "Every test module must begin with `import process_guard`, which sandboxes HOME/TMPDIR/cwd and blocks any process launch outside its runners.",
+    "Deletion is content-addressed: `--delete-outputs` only removes files recorded in build_outputs.json whose size and SHA-256 still match, never by name.",
+    "Python 3.9 compatibility is a hard floor enforced by a macOS system-Python CI job, with explicit bans on match, X | Y types, zip(strict=True), tomllib, and contextlib.chdir.",
+    "Frontend work is gated on reading DESIGN.md, using shared tokens, and iterating on rendered screenshots before reporting completion."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3212 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This file reads like a contract rather than a suggestion list: nearly every convention names the test or CI job that will catch a violation, which is rare and unusually effective for an agent-facing repo. The refusal to add mtime-based incremental rebuilds, the insistence on canonical output names, and the explicit 'Do not' section show a maintainer who has been burned by cleverness and now prefers boring, verifiable simplicity. The process_guard requirement in particular is a strong, opinionated answer to the real risk of agent-written tests leaking processes and filesystem state.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",

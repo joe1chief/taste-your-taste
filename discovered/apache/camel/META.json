@@ -4,16 +4,17 @@
   "description": "Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.",
   "url": "https://github.com/apache/camel",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Treats AI agents as junior committers with a badge, a rate limit, and a flaky-test detector.",
   "highlights": [
-    "Apache Camel - AI Agent Guidelines",
-    "Guidelines for AI agents working on this codebase. Apache Camel is an integration framework supporting routing rules in",
-    "Java, XML and YAML DSLs. Java 21+, Maven 3.9.12+.",
-    "AI Agent Rules of Engagement"
+    "Hard governance rails: max 10 PRs/day per operator, never push to branches you didn't create, never merge without a human approval, never approve your own PR.",
+    "JIRA ownership protocol with explicit transition IDs, fixVersions-before-close ordering, and a 14-day auto-unassign rule to prevent ticket hoarding.",
+    "Review verdicts must be real GitHub reviews (approve / request-changes / comment) with inline findings, never a plain 'LGTM' comment.",
+    "Flakiness doctrine: no Thread.sleep, no hardcoded ports, no shared files — Awaitility with explicit atMost and port 0 everywhere.",
+    "Upgrade-guide entries are treated as a structured artifact: impact label first, sorted placement, no 'above/below' references."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~6377 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is one of the most operationally mature agent instruction files in open source: it governs not just code style but the social contract of a 6,000-star Apache project — attribution, review etiquette, ticket hygiene, and CI economics. The test-parallelism section is genuinely expert, explaining *why* AvailablePortFinder is racy rather than just banning it, which is the mark of rules written by people who have debugged the failures. The tone is firm and imperative without being hostile, and every constraint is paired with a concrete command or mechanism.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"

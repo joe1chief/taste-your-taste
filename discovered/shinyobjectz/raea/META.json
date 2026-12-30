@@ -2,10 +2,10 @@
   "stars": 8456,
   "language": "TypeScript",
   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Cut by words, not timelines — one scene that reads what differs, rendered deterministically on your own GPU.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-30T08:49:46.359217+00:00",
   "files": [
     "skills/raea/SKILL.md"
@@ -18,11 +18,12 @@
   "context_paths": [],
   "url": "https://github.com/shinyobjectz/raea",
   "highlights": [
-    "Footage is cut by its words, on the command line. What's drawn over it is a scene: a `.tsx` file in Solid and Three.js. Start with `raea brief`: the job, the notes to answer, and w",
-    "`raea add clips/*.mp4` starts a space, whose footage all its projects share, and hears what's said and who says it. If you have a transcript, put it beside its clip first, as `clip",
-    "`raea find` gives every word a number, and they are what you cut by: `raea keep 212-240`, `raea remove 218`. `raea cut` shows the result. A stretch is also `s2:1.5-4`, a pick `p7`,",
-    "Several videos from one cut: `raea keep 12-40 --in opening=price` is only in those, and what has no `--in` is in all of them. A factor is any name with any value (`size=1080x1080`,"
+    "Word-indexed editing: every spoken word gets a number, and cuts are expressed as `raea keep 212-240` / `raea remove 218` rather than timecodes.",
+    "Factor-driven variants: one scene reads `useFactors()` / `useFactor(\"offer\").code` from a CSV table, so a new row is a new video — never a scene per variant.",
+    "Determinism as a hard rule: inside `<During>`, draw from `useFrame()()` alone so a frame is identical every time it renders.",
+    "Edit provenance: `raea why 0:14` explains a cut, and a human's decision stays unless their note asks otherwise.",
+    "Self-contained deliverables: games ship as one page that fetches nothing, built with `bun build index.html --compile --target=browser`."
   ],
-  "assessment": "Structured `skills/raea/SKILL.md` specification (~1262 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined agent guidance: it replaces vague creative instructions with a small, verifiable vocabulary (words, factors, identities, notes) that maps cleanly onto CLI verbs and scene APIs. The insistence on word-anchored timing and frame-pure rendering eliminates the two classic failure modes of AI-generated video — drift after an edit and non-reproducible frames. The 'one scene that reads what differs' rule is genuine architectural taste, pushing variation into data instead of code duplication.",
   "repo": "shinyobjectz/raea"
 }

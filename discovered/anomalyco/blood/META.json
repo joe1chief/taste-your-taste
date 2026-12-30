@@ -4,14 +4,15 @@
   "description": "A stupidly fast language for building anything.",
   "url": "https://github.com/anomalyco/blood",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Self-hosting purist who deletes the old path, extends the owner, and measures before touching a single line.",
   "highlights": [
-    "Self-hosting systems language written in Blood (native host bindings where needed). Goal: seconds from edit to complete verdict (types, ownership, reaching tests), through Blood on",
-    "Write Blood (syntax, idioms, CLI, stdlib & `pkg/`): [skills/blood/SKILL.md](skills/blood/SKILL.md)",
-    "Compiler/stdlib/pkg workflow: [docs/compiler-workflow.md](docs/compiler-workflow.md)",
-    "Style, naming, UI & build DSLs: [Blood style and naming](docs/style.md) (naming, folders, visibility, APIs, [build DSLs](docs/style.md#build-dsls-from-ordinary-functions), lint), ["
+    "Zero back-compat policy: no @deprecated, compat layers, or legacy wrappers — delete the old path and sweep callers, docs, and CI in one commit.",
+    "One canonical thing: one type, API, knob, and flag per concept; never mirror an owner locally, extend it or flag the upstream gap.",
+    "Canonical caches only: reuse Stage<R> or store_v2, no bespoke caches or raw BLAKE3 calls outside the digest and store owners.",
+    "Three-round review stop: past review round 3, stop patching and simplify, replace, or delegate to the real owner.",
+    "Measure first: profile with `blood profile` before optimizing, climb @budget only at measured hotspots, no speculative heuristics."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1903 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined taste for a pre-alpha compiler repo: it treats architectural duplication and compatibility debt as the primary enemies, and enforces that with mechanical gates (kaizen-check, drift tests, expiry-tagged exceptions) rather than prose. The rules are falsifiable and cheap to verify — 'extend the owner, never mirror locally', 'no unimplemented flag in --help', 'zero unsafe' — which makes them enforceable in review. The explicit honesty about boundaries (unaudited TLS, experimental Windows, runtime-only contracts) is a rare and valuable form of engineering integrity.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -40,5 +41,7 @@
   "references": {
     "CLAUDE.md": "AGENTS.md"
   },
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

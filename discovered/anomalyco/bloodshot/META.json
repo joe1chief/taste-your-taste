@@ -3,9 +3,9 @@
   "language": "C",
   "description": "A code-first film studio written in Blood",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "vibe": "Every film is a pure function of time, and every rule is enforced by a linter that will reject your PR.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T08:58:59.901848+00:00",
   "files": [
     "AGENTS.md",
@@ -20,11 +20,12 @@
   "context_paths": [],
   "url": "https://github.com/anomalyco/bloodshot",
   "highlights": [
-    "Bloodshot: rules for agents",
-    "A deterministic, code-first, agent-native film studio in Blood — 2D/2.5D compositing, pre-comp layers,",
-    "tracking, kinetic typography, MetalRT path tracing, OpenPBR materials, procedural geometry and",
-    "simulation, non-linear timelines, linear EXR plates, AgX film grading, and BS.1770-4 audio mastering."
+    "Pure-frame determinism: no wall clock, unseeded randomness, or cross-frame state in draw; every film is t_ns -> Frame.",
+    "A 5-batch DAG (core < scene < verify < host < leaf) with hard file-size caps (750 lines) and folder-breadth caps (25 files, depth 3) enforced in CI.",
+    "A closed naming lexicon: banned suffixes (*Opts, *Cfg, *Err, *Info, *Bank, *Type), no sentinels, no positional soup, Option<T> and NonMaxU32 instead of magic values.",
+    "Zero-Python policy: every engine module, CLI tool, generator, QA check, and test is written in Blood, with a dedicated linter rejecting .py files and inline Python.",
+    "Craft-level cinema rules: no Smoothstep on camera glides, silence stays silent by default, BS.1770-4 mastering with headroom, and picture-diff approval gates."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3453 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is an unusually rigorous instruction file that converts taste into machine-checkable constraints: naming bans, arity limits, file-size ceilings, DAG direction, and a pure-function frame contract are all backed by named linters and CI gates. The discipline is notable because it targets the exact failure modes of agent-written code — sentinel values, positional argument soup, cross-frame state, and sprawling files — while still leaving films exempt so creative work isn't strangled. The explicit 'fix the scene, not the thresholds' and 're-run with --approve only when the change is intentional' rules show a healthy distrust of silent regressions.",
   "repo": "anomalyco/bloodshot"
 }

@@ -4,16 +4,17 @@
   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
   "url": "https://github.com/sergebulaev/linkedin-skills",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a 12-skill bundle like a regulated product: pinned invariants, layered clients, and a validation gauntlet before every push.",
   "highlights": [
-    "Project conventions - linkedin-skills",
-    "This file is for any Codex agent working on this repository. Read it",
-    "before making changes. Conventions here are mandatory unless the user asks",
-    "Single source of truth: `.codex-plugin/plugin.json`,"
+    "Hard-codes exactly 12 skills as a public invariant, forcing merges or splits rather than silent growth.",
+    "Enforces a strict read/write layer split: Apify for reads, Publora for writes, with skills calling wrappers instead of inlining dispatch.",
+    "Treats the root SKILL.md as catalog-only and proves via evals that skills still work when it is removed.",
+    "Makes rubric.md writable only through memory.approve(...) with explicit author consent, closing a subtle data-integrity hole.",
+    "Replaces hand-edited generated packages with a sync script and a pre-push checklist that fails loudly on drift."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2905 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is unusually disciplined agent-instruction writing: it encodes invariants as executable checks (frontmatter parser, secret scanner, actor-input validator, unittest contracts) rather than prose hopes. The versioning policy is refreshingly pragmatic, defaulting to PATCH and refusing to let an agent self-promote semver, while the em-dash and description-length rules show real attention to how skill metadata is consumed by models. The one risk is checklist sprawl, but each command maps to a concrete failure mode, so the rigor earns its keep.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",

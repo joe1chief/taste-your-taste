@@ -3,15 +3,16 @@
   "language": "Java",
   "description": "Apache Kafka - A distributed event streaming platform",
   "url": "https://github.com/apache/kafka",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A disciplined, process-first guide that treats agents like junior committers on a 34k-star distributed system.",
   "highlights": [
-    "Licensed to the Apache Software Foundation (ASF) under one or more",
-    "contributor license agreements.  See the NOTICE file distributed with",
-    "this work for additional information regarding copyright ownership.",
-    "The ASF licenses this file to You under the Apache License, Version 2.0"
+    "Explicit JDK compatibility matrix: Java 11+ for clients/generator/streams, Java 17+ elsewhere, with build/test on 17 and 25.",
+    "Hard rule against hand-editing generated RPC/message sources; regenerate via processMessages/processTestMessages.",
+    "Public API changes (interfaces, wire protocol, configs, metrics) require a KIP, with the javadoc include list in build.gradle as the source of truth.",
+    "Security scanners are told to consult SECURITY.md and the known non-findings list before reporting issues.",
+    "Commit/PR title conventions (KAFKA-XXXXX, MINOR, HOTFIX) and AI contribution trailers (Co-Authored-By / Generated-by)."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2631 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a mature, low-drama instruction file that prioritizes correctness and process over cleverness. It gives agents exact commands, module boundaries, and compatibility constraints rather than vague advice, which is exactly what a large distributed codebase needs. The explicit anti-slop rules (no hand-edited generated code, KIP for public API, known non-findings for scanners) prevent the most common agent failure modes: hallucinated APIs, spurious security reports, and protocol drift.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "12a46fa7dfb67b9c403c76796866ed0868c42dd2"
   },
   "discovered_at": "2026-12-24T08:00:44.589470+00:00",
-  "repo": "apache/kafka"
+  "repo": "apache/kafka",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

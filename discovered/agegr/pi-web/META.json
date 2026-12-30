@@ -3,17 +3,18 @@
   "language": "TypeScript",
   "description": "Web UI for the pi coding agent",
   "url": "https://github.com/agegr/pi-web",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A disciplined systems engineer who fixes root causes, freezes scope, and lets tests hold the rules instead of prose.",
   "highlights": [
-    "Pi Web - Development Notes",
-    "Typecheck: `node_modules/.bin/tsc --noEmit` · Lint: `npm run lint` · Tests: `npm test`",
-    "Never run `next build` during dev: it pollutes `.next/` and breaks `npm run dev`.",
-    "Dev server troubleshooting"
+    "Explicit product-scope guardrail: a light web wrapper around pi, not an IDE or platform — check the out-of-scope list before adding features.",
+    "Extension API compatibility is sacred: never add pi-web-only options or fields to ctx.ui.* or extension_ui_request; fix display in the web client instead.",
+    "Bug fixes must address the cause from first principles, never patch over symptoms.",
+    "Rules are enforced by executable checks (build-target tests, ESLint lookbehind rule, contrast tests, agent-docs path tests) rather than documentation alone.",
+    "Topic notes live in docs/agents/ with explicit file ownership lists, and must be read before touching those files."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~4593 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This file demonstrates unusually mature engineering taste: it encodes architectural boundaries as testable invariants, explicitly freezes legacy surfaces (demo/) to prevent accidental churn, and treats extension API compatibility as a hard contract with a documented single exception. The dev-server troubleshooting section is refreshingly concrete and anti-superstition, insisting on evidence (server logs, direct HTTP checks) before restarting or switching bundlers. It reads like a maintainer who has been burned by scope creep and symptom-patching and has converted those lessons into durable, checkable rules.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md"
   ],

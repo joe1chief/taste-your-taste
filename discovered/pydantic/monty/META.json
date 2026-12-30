@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "A secure Python sandbox, written in Rust, for code written by AI.",
   "url": "https://github.com/pydantic/monty",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Sandbox paranoia as a design principle: structural confinement over runtime checks, and no cleverness that widens the blast radius.",
   "highlights": [
-    "Agent instructions",
-    "Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before making changes.",
-    "Its contribution, documentation and resource-check policies apply to agent-authored changes too.",
-    "This file provides architecture, implementation guidance and agent-specific instructions."
+    "Structural security over check-then-use: path confinement is enforced by a cap_std::fs::Dir descriptor opened at mount time, not by string validation, and the file explicitly forbids 'fixing' the resulting absolute-symlink limitation by comparing host paths.",
+    "Explicit trust-boundary taxonomy: snapshots are trusted producer output (may panic, must never cause UB), while worker frames, host values, callbacks and mounts remain untrusted — and agents are told not to add graceful error paths for tampered snapshots.",
+    "Crate-graph discipline: host-side crates must depend on monty-types, never monty, so the interpreter stays out of their binaries; interpreter-coupled methods live as pub(crate) extension traits.",
+    "Vendored CPython stdlib is machine-generated and CI-verified (make check-stdlib / check-stdlib-patches); prefer fixing Monty over patching CPython, and every patch must be exercised by a test case or carry a Permanent: exemption.",
+    "Cross-platform by default: POSIX virtual paths everywhere, no #[cfg(unix)]-only code except the Linux CPU clock, and shared test helpers for OS-specific APIs."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~21294 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance because it encodes architectural invariants rather than style preferences — the crate dependency graph, the structural confinement model, and the snapshot trust contract are all stated as rules with their rationale and their known costs. The refusal to add defensive validation for tampered snapshots, paired with a hard 'MUST NOT cause undefined behaviour' floor, shows a rare willingness to trade robustness for simplicity at a precisely chosen boundary. It also anticipates the classic agent failure mode of 'helpfully' reverting a deliberate security tradeoff, naming the exact fix that must not be made.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "67bdd4f5dc51fa9c4feee42d5c823ea2e109226d"
   },
   "discovered_at": "2026-12-25T08:19:28.483819+00:00",
-  "repo": "pydantic/monty"
+  "repo": "pydantic/monty",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

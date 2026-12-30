@@ -2,10 +2,10 @@
   "stars": 22847,
   "language": "Python",
   "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A calm, evidence-first operator that separates what's configured from what's actually proven to work.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T03:40:08.798884+00:00",
   "files": [
     "skills/horizon/SKILL.md"
@@ -18,11 +18,12 @@
   "context_paths": [],
   "url": "https://github.com/Thysrael/Horizon",
   "highlights": [
-    "Turn reading preferences into a working news radar and help contributors extend",
-    "it. Horizon's configured AI clients perform scoring and content generation. The",
-    "agent clarifies intent, edits configuration, orchestrates execution, verifies",
-    "results, and responds in the user's language."
+    "Strict separation of concerns: Sources collect, Profiles define editorial policy, Runtime config owns thresholds, quotas, models, and delivery.",
+    "Verification discipline: validate_config is explicitly not treated as proof of Profile loading, tool declarations, or remote service health; a minimal live completion and representative run are required.",
+    "Secret hygiene: check env var presence without printing values, keep keys in the user's environment or .env, and never conflate an agent's OAuth login with a usable API key.",
+    "Anti-hallucination guardrails: verify proposed feed URLs rather than inventing them, and read the checkout's own docs as the source of truth instead of relying on memory.",
+    "Contribution etiquette: offer once to upstream reusable Profiles/scrapers/extractors, but only when the work is genuinely useful beyond personal configuration."
   ],
-  "assessment": "Structured `skills/horizon/SKILL.md` specification (~3879 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This instruction file is unusually disciplined about the gap between 'the command exited zero' and 'the system works.' It forces the agent to distinguish installation from configuration from successful execution, to report blockers by name rather than papering over them, and to reuse existing registries and stage interfaces instead of inventing parallel abstractions. The result is an agent that behaves like a careful maintainer rather than an eager code generator, which is exactly the right posture for a pipeline whose failures are silent and data-shaped.",
   "repo": "Thysrael/Horizon"
 }

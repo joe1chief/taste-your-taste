@@ -3,17 +3,18 @@
   "language": "Go",
   "description": "Native Go client and CLI for HDFS — no JVM or Hadoop install required. Kerberos, delegation tokens, encryption, snapshots. Works with Hadoop 2.2.x–3.x.",
   "url": "https://github.com/wgzhao/hdfs",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Speak the wire protocol directly, mirror the stdlib, and test against a real cluster — no mocks, no JVM, no excuses.",
   "highlights": [
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "What this repository is",
-    "A native Go client for HDFS. It speaks the Hadoop protobuf RPC protocol directly to the namenode and the data-transfer protocol directly to datanodes — no JVM or Hadoop install is ",
-    "The module path is `github.com/colinmarc/hdfs/v2` (this checkout is now `wgzhao/hdfs`, the former `colinmarc/hdfs` repository transferred to the current maintainer; the old `colinm"
+    "Layered architecture with a strict top-to-bottom flow: public os-like API → hadoopconf → internal/rpc → internal/transfer → internal/sasl → generated protocol types → CLI.",
+    "Error handling contract maps remote Java exceptions to stdlib sentinels (os.ErrNotExist, os.ErrPermission, syscall.ENOTEMPTY) and wraps everything in *os.PathError to match os semantics.",
+    "Explicit honesty about limitations: BlockWriter has no pipeline-recovery support yet, and the docs say so plainly rather than hiding it.",
+    "Integration-first testing: root-package tests run against a live HDFS cluster with fixtures and multiple users, deliberately avoiding mocks for filesystem behavior.",
+    "Generated protobuf files are never hand-edited; regeneration is a documented make target, and CI touches .pb.go to avoid accidental regeneration."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2356 est. tokens) codifying engineering craft guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This instruction file demonstrates strong systems-engineering taste: it treats the wire protocol as the source of truth, enforces stdlib-compatible error semantics so callers can use os.IsNotExist and friends, and is candid about unimplemented features like pipeline recovery. The testing philosophy — real cluster, real Kerberos, real bats CLI comparisons against hadoop fs — trades convenience for fidelity in a domain where mocks would lie. Documenting the exact failover, retry, and lease-renewal behavior of the RPC layer gives contributors the mental model needed to change it safely.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md"
   ],

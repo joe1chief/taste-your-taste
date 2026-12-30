@@ -3,17 +3,18 @@
   "language": "Go",
   "description": "Develop desktop apps with native UI or web frontend in Go",
   "url": "https://github.com/egoist/mygo",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ships a cross-platform desktop framework with zero-cgo discipline, measured binary budgets, and a ruthless 'apps pay only for what they use' ethos.",
   "highlights": [
-    "MyGo is a desktop application framework in Go. Windows show web pages in the",
-    "system webview (WKWebView on macOS, WebKitGTK on Linux, WebView2 on Windows),",
-    "with typed Go ↔ TypeScript IPC, or native UI that MyGo draws itself (package",
-    "Read [docs/architecture.md](docs/architecture.md) before changing code. It"
+    "Hard no-cgo rule for desktops/browsers: native calls go through purego or syscall, never import \"C\" outside mobile glue.",
+    "Binary-size budget enforced per push: examples/counter-native and examples/hello are measured, and any growth in an app that doesn't use a feature must be explained in the PR.",
+    "Bans reflect.Type.Method / Value.Method / MethodByName on hot paths because they drag every exported method into the binary (~2.5 MB).",
+    "Threading contract is explicit: backend methods and callbacks run on the main thread, public methods must be goroutine-safe via onMain/postMain/await, and the main thread must never block on work that needs it.",
+    "purego callbacks treated as a scarce, never-freed resource: created once per signature at startup and routed by user data, never per window or call."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~4756 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is unusually disciplined systems engineering taste: it pairs a clear architectural layering rule (new behavior in package mygo, backends only translate platform calls) with measurable, non-negotiable constraints like binary size and cross-GOOS vet/build matrices. The anti-slop posture is concrete rather than aspirational — specific APIs are banned, specific examples are benchmarked, and regressions require a causal explanation via -dumpdep. The tone is terse and imperative, which suits a framework where every abstraction leaks into app size and startup cost.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md"
   ],

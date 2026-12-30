@@ -3,12 +3,16 @@
   "language": "Python",
   "description": "Data validation using Python type hints",
   "url": "https://github.com/pydantic/pydantic",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Engineering Craft",
+  "vibe": "A terse, process-first contributor guide that delegates craft to CONTRIBUTING.md and trusts the repo's conventions over prose.",
   "highlights": [
-    "Read and follow CONTRIBUTING.md, in particular the \"Pull Requests\", \"Writing tests\" and \"Commit and push your changes\" sections."
+    "Extremely minimal AGENTS.md that acts as a pointer rather than a rulebook",
+    "Explicitly routes agents to CONTRIBUTING.md for PR, testing, and commit workflows",
+    "Names the exact sections that matter: Pull Requests, Writing tests, Commit and push your changes",
+    "Avoids duplicating rules, keeping a single source of truth for contributor expectations",
+    "Assumes the agent will read and follow linked documentation rather than improvise"
   ],
-  "assessment": "Structured `AGENTS.md` specification (~34 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is a deliberately thin instruction file that resists the common anti-pattern of sprawling agent docs that drift from real contributor guidelines. By pointing to CONTRIBUTING.md and naming the relevant sections, it keeps a single source of truth and forces agents to engage with the project's actual process. The taste is disciplined and low-maintenance, though it relies heavily on the linked document being well-written and current.",
   "files": [
     "AGENTS.md"
   ],
@@ -16,5 +20,7 @@
     "AGENTS.md": "210125cc7db996036876b2a34033c156498a4960"
   },
   "discovered_at": "2026-12-24T08:00:42.516998+00:00",
-  "repo": "pydantic/pydantic"
+  "repo": "pydantic/pydantic",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

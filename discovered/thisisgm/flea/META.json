@@ -3,17 +3,18 @@
   "language": "Rust",
   "description": "The fastest GUI file manager on Linux.",
   "url": "https://github.com/thisisgm/flea",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Measure everything, virtualize everything, and never ship a cue you can't justify with a native capture.",
   "highlights": [
-    "A GUI file manager for Linux, keyboard first, native to Omarchy.",
-    "It covers local browsing, remotes, search, disk operations, encrypted drive unlock/lock",
-    "(`src/unlock.rs`), and Flea's own terminal interface (`flea --tui`, `src/tui`).",
-    "Reading the architecture reference"
+    "Seven load-bearing invariants are stated up front with their live owners, so architecture rules survive refactors instead of rotting in a wiki.",
+    "Performance claims are tied to concrete numbers and fixtures (350-entry viewport vs 100,000-file folder, 4 ms vs 64 ms round trip, 485 ms vs 439 ms prewarm) and prewarm stays disabled until freshness and speedup are proven.",
+    "UI review is evidence-based: trace shared painters to every caller, compare native captures at the same scale, and block approval on any new inner frame or duplicated cue.",
+    "Explicit anti-decoration rules — show each state once, fix legibility in existing foreground/fill/weight, no extra dots, badges, stripes, or underlines.",
+    "Honest reporting is mandated, including the unflattering media PSS numbers that remain open for optimization."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3454 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is unusually disciplined systems documentation: it encodes invariants as falsifiable rules with named owners and measured baselines, which prevents the classic regression where a 'small' convenience reintroduces full-list materialization or hidden live view trees. The GPUI design review section is equally strong, treating visual restraint as an engineering constraint with explicit blocking criteria rather than taste. The tone is calm and evidentiary — it argues from measurements and prior decisions (with dates) instead of exhortation, which makes the constraints credible and enforceable in review.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md"
   ],

@@ -3,9 +3,9 @@
   "language": "Python",
   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "vibe": "Code-drawn art as a declared last resort, with seam proofs, strict QC gates, and zero silent substitutions.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T03:40:08.241529+00:00",
   "files": [
     "skills/codeart2d/SKILL.md",
@@ -26,11 +26,12 @@
   "context_paths": [],
   "url": "https://github.com/0x0funky/agent-sprite-forge",
   "highlights": [
-    "You write the art as text (PixelSpec JSON, portable SVG, rig, FX, material, layout or parallax",
-    "specs); the scripts render, check and package it. No image model is involved. It is a declared art",
-    "source (`art_source: \"code\"`), not a placeholder.",
-    "The user explicitly asks for code-drawn art: a PixelSpec or SVG sprite, palette variants drawn in code, a code rig, code FX, a seam-proven autotile set, a code-made layout, stylize"
+    "Explicit-only fallback: code art is never the default and must be disclosed as 'code-drawn, no image model'.",
+    "Seam-proven autotiles: tilesets are compared pixel-for-pixel against an independent global render before publishing.",
+    "Atomic publishing: every tool writes a new output dir, refuses existing ones, and publishes nothing on strict-QC failure.",
+    "Portable SVG profile enforced by lint: integer viewBox, palette classes, no text/image/filters/blend modes.",
+    "Honest QA reporting: every WARN or FAIL must be quoted verbatim; 'all checks passed' is forbidden when any warn exists."
   ],
-  "assessment": "Structured `skills/codeart2d/SKILL.md` specification (~2619 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This instruction file treats code-drawn art as a contract, not a convenience: it defines a strict route order, machine-checkable invariants (seam proofs, half-cycle duplicate detection, lint profiles), and explicit failure semantics with exit codes. The refusal to silently substitute code art for image models, combined with mandatory visual review and verbatim QA reporting, shows unusually disciplined taste for an agent skill. It is defensive without being bureaucratic because every constraint maps to a concrete tool check.",
   "repo": "0x0funky/agent-sprite-forge"
 }

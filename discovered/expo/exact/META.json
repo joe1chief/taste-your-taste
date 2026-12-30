@@ -3,9 +3,9 @@
   "language": "Rust",
   "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. ",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "vibe": "Ship fast on main, but every rule is a ratchet, every claim needs a failing check, and every word is written as if public.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T03:40:44.180866+00:00",
   "files": [
     "AGENTS.md",
@@ -44,11 +44,12 @@
   "context_paths": [],
   "url": "https://github.com/expo/exact",
   "highlights": [
-    "Agent instructions",
-    "Building for the web? Start with the [website guide](web/AUTHORING.md).",
-    "Testing Windows remotely? [Reuse one SSH connection](llp/1197.001-reusing-ssh-for-windows-tests.research.md) for the batch.",
-    "Cutting a major Exact version? Follow the [docs cutover playbook](docs/site/CUTOVER.md)."
+    "The gate is a 30-second, path-selected, offline unit runner that returns one JSON verdict; nothing blocks a landing, and main is allowed to be briefly broken and fixed forward.",
+    "Every fresh piece must start with a check seen to fail (W1), a ceiling in pieces.toml (W2), and an interface fixed first in its own crate (W3) — build one thin end-to-end slice before widening.",
+    "Hard architectural invariants: no process-wide mutable state (P12), edit the table never generated code (P15), pay for what you use (P9), 1,500-line source cap, no new unattached subsystems.",
+    "App logic follows a strict Contract → .ts → Rust ladder, dropping to custom Rust only for games, zero-GC sims, SIMD codecs, or native bindings.",
+    "Prose is treated as a first-class artifact: no people named, no framework comparisons, no private links, no diary-style history, and an explicit editing pass before landing."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2426 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is an unusually disciplined agent contract: it separates binding rules from advisory guidance, makes the fast feedback loop (the gate) cheap enough that agents actually run it, and encodes architectural taste as mechanical ratchets rather than exhortations. The W1–W10 piece-writing rules and the 'after three failed passes, make the piece smaller' heuristic are genuinely strong anti-slop mechanisms, and the explicit permission for main to be transiently broken trades ceremony for velocity without losing safety. The main risk is cognitive load — the rule surface is large and cross-referenced across many LLPs — but the scoping by path and the 'do not read the LLPs front to back' instruction mitigate it well.",
   "repo": "expo/exact"
 }

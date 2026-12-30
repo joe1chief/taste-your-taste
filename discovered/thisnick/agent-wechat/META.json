@@ -2,10 +2,10 @@
   "stars": 3953,
   "language": "Rust",
   "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Defensive Architect",
+  "vibe": "Reverse-engineers WeChat with the discipline of a bank core: one writer per profile, no stringly-typed errors, and no parallel state.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T03:40:10.859173+00:00",
   "files": [
     "AGENTS.md",
@@ -30,11 +30,12 @@
   "context_paths": [],
   "url": "https://github.com/thisnick/agent-wechat",
   "highlights": [
-    "Agent guide for agent-wechat",
-    "This repository provides a standalone native WeChat daemon, Rust CLI and OpenClaw channel. It communicates directly with WeChat and reads/writes supported official-format profiles ",
-    "| Path | Responsibility |",
-    "| `packages/native-client-rust/` | Protocol, profile, sidecar store, account actors, HTTP daemon and Rust `wx` CLI. See `packages/native-client-rust/AGENTS.md` |"
+    "Canonical state must live in the official profile; sidecars are limited to pending work, receipts, dedup, idempotency and recovery, each with a documented reason.",
+    "Errors are typed codes from a single registry (wechat_error::codes) with recorded HTTP mappings — branching on error text or substring rules is banned.",
+    "Hard size budgets enforced by Clippy and CI baselines: ~150-line functions, ~400-line components, ~800-line files, 200-column lines, with no new #[expect] escapes.",
+    "Payloads must be read through generated contract types, never by indexing serde_json::Value or casting to any; test fakes are typed against the same contracts.",
+    "Published crates get an explicit external-consumer check (wechaty/puppet-neo, wasm32) before any public item is renamed or removed."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~8711 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance: it encodes architectural invariants (single writer, canonical vs. operational state, pure-async protocol crate) rather than style preferences, and backs each with a mechanical enforcement path — Clippy thresholds, lint baselines, code-size baselines, and generated contracts. The anti-slop rules are specific and falsifiable (no error-string branching, no bare message type numbers, no untyped JSON access), which is exactly what keeps an LLM contributor from quietly eroding a protocol-heavy codebase. The tone is calm and evidence-driven, demanding verification before claiming capability and explicit user agreement before exceeding official-client behavior.",
   "repo": "thisnick/agent-wechat"
 }

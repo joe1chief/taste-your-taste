@@ -4,16 +4,17 @@
   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
   "url": "https://github.com/HuhDept/WinRust",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a Windows shell replacement with a safety harness: 300-line modules, dry-run installs, and never touching the live system unasked.",
   "highlights": [
-    "WinRust: notes for coding agents",
-    "`plugin-launcher.exe` installs and removes plugins that replace parts of Windows. User docs: `README.md`, plans: `ROADMAP.md`.",
-    "Read first, by task",
-    "Nested `AGENTS.md` files are loaded by most tools when you work in that folder; if yours does not, open the file yourself."
+    "ADR-0001 enforces a 300-line ceiling per Rust source file, with a CI script and a grandfather list that may shrink but never grow.",
+    "Explicit 'never without a person asking' list for anything that mutates the live system, plus a rule to save old registry values so uninstall restores them.",
+    "Task-routed reading table: nested AGENTS.md files and docs/agents/* are pointed to by the area you touch, not dumped in one blob.",
+    "Pure logic is extracted into small testable modules (pinmatch.rs, fit.rs) while Win32 glue stays separate.",
+    "Hand-formatted code is a deliberate choice: rustfmt is disabled and agents are told to match surrounding lines instead of reformatting."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1359 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is a rare instruction file that treats an agent as a potentially destructive operator of a real Windows machine and constrains it accordingly, with dry-run flags, restore-on-uninstall discipline, and an explicit consent boundary. The 300-line ADR with a shrink-only grandfather list is a pragmatic way to enforce modularity without a big-bang refactor, and the task-indexed reading table keeps context loading proportional to the change. The tone is terse and operational, which suits a repo where a wrong command hides the user's taskbar.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md"
   ],

@@ -3,17 +3,18 @@
   "language": "Python",
   "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
   "url": "https://github.com/NVIDIA/warp",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "A disciplined GPU-systems shop where every rule exists because something once crashed, flaked, or confused a user.",
   "highlights": [
-    "Warp Development Guidelines",
-    "Prefer `uv run` to run Python (`uv run script.py`, `uv run -m module_name`, `uv run python -c \"...\"`), or activate `.venv` first. Do not use the system Python directly.",
-    "With extras: `uv run --extra dev -m warp.tests`",
-    "With additional packages: `uv run --with rich script.py`"
+    "Hard-won operational rules: never call wp.clear_kernel_cache() in tests (concurrent clears crash LLVM), never add __trap() to CUDA code (sticky context errors poison other processes on the GPU).",
+    "API naming as a design discipline: name by capability not backend (use_graph, not use_cuda_graph), and make new functions autocomplete next to their siblings (intersect_tri_tri_self, not self_intersect_tri_tri).",
+    "Anti-flake testing culture: no timing-based assertions, explicit number/repeat chosen from measurements so the 99% CI stays under 5% of median, and no issue numbers in test names.",
+    "Comments explain behavior and non-obvious reasons only; measurements, rejected alternatives, and main-branch comparisons belong in the PR description, not the source.",
+    "Supply-chain and process hygiene: GitHub Actions pinned to commit hashes with tag comments, DCO signoff, feature branches, changelog fragments instead of editing CHANGELOG.md."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2767 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is a rare instruction file that encodes institutional memory rather than generic style preferences—each constraint traces to a concrete failure mode (LLVM crashes, sticky CUDA errors, flaky parallel CI, circular imports). The taste is notably consistent: it separates contract from implementation (public docstrings state the contract, design/ holds rationale), enforces single-source-of-truth for duplicated validation paths, and treats naming as an API surface concern. It also respects human workflow boundaries—never resolving someone else's review thread, never touching assignees—which signals a mature, low-friction collaboration culture.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md",
     "skills/warp-compile-time-optimizer/SKILL.md",

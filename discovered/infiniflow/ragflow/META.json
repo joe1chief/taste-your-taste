@@ -2,10 +2,10 @@
   "stars": 96911,
   "language": "Go",
   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Delete the shim, kill the legacy path, and make the compiler prove the rest.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-30T08:49:48.918350+00:00",
   "files": [
     "AGENTS.md",
@@ -32,11 +32,12 @@
   "context_paths": [],
   "url": "https://github.com/infiniflow/ragflow",
   "highlights": [
-    "RAGFlow Instructions",
-    "When working in the enterprise repository, also read [AGENTS-ee.md](AGENTS-ee.md) in this directory and follow its EE-specific rules.",
-    "Use this file as the local operating guide for the current codebase. Prefer the code and the current AGENTS.md over any older convention or remembered project shape.",
-    "Treat legacy code as liability, not as a compatibility target."
+    "Legacy code is treated as liability: prefer deletion over shims, deprecated branches, wrapper APIs, and dual-track migration notes.",
+    "Hard architectural boundary: the Python server is gone and must never be reintroduced as a fallback or compatibility layer.",
+    "Concrete, hard-won GORM trap documented with the exact failure mode (bare string ID in Take/First becomes raw SQL) and the required fix.",
+    "Explicit test tier taxonomy via build tags (unit/integration/e2e/manual/cgo) with a rule against soft-isolating tests with t.Skip.",
+    "Protected enterprise extension points (stub.go, *_ee_stub.go, web/src/ee-stub/) that must not be refactored or deleted during OSS cleanup."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~4394 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined guidance: it pairs a strong anti-compatibility stance with precise, verifiable mechanics rather than vague style preferences. The GORM and unique-index sections are exemplary because they explain the exact runtime failure (MySQL 1091, Error 1054) and the invariant behind the workaround, which prevents well-meaning 'cleanup' from reintroducing bugs. The test-tier table and the ban on t.Skip-based isolation show a team that has been burned by flaky CI and has encoded the lesson as policy.",
   "repo": "infiniflow/ragflow"
 }

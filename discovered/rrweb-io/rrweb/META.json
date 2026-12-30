@@ -3,9 +3,9 @@
   "language": "TypeScript",
   "description": "record and replay the web",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "vibe": "Ship the change, but prove the pixels — replay evidence or it didn't happen.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-29T08:58:53.868732+00:00",
   "files": [
     "packages/rrweb-player/AGENTS.md",
@@ -20,11 +20,12 @@
   "context_paths": [],
   "url": "https://github.com/rrweb-io/rrweb",
   "highlights": [
-    "If a change affects what people see or do in the player, use the",
-    "[rrweb-proof skill](../../skills/rrweb-proof/SKILL.md). Attach the",
-    "verified replay under Proof in the PR description or report the blocker",
-    "there. Internal edits with no effect on player appearance or interactions"
+    "Scoped proof requirement: only changes affecting what users see or do in the player need replay verification.",
+    "Explicit escape hatch for internal refactors — no ceremony when appearance and interactions are untouched.",
+    "Proof is a PR artifact, not a vague promise: attach the verified replay under a **Proof** heading.",
+    "Blocker reporting is a first-class outcome — if you can't prove it, say so in the same place.",
+    "Delegates methodology to a shared skill file rather than duplicating instructions per package."
   ],
-  "assessment": "Structured `packages/rrweb-player/AGENTS.md` specification (~86 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is a tight, well-calibrated rule that avoids the common failure mode of blanket process requirements. By tying verification strictly to user-visible behavior and providing a named PR section for evidence or blockers, it makes review cheap and accountability concrete. For a record-and-replay library, where correctness is inherently visual and temporal, demanding replay proof is exactly the right kind of constraint.",
   "repo": "rrweb-io/rrweb"
 }

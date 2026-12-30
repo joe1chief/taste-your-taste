@@ -4,16 +4,17 @@
   "description": "No description provided.",
   "url": "https://github.com/anthropics/claude-code-action",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a GitHub Action like a production service: strict types, explicit lifecycles, and a firewall that fails the build if you get sloppy.",
   "highlights": [
-    "A GitHub Action that lets Claude respond to `@claude` mentions on issues/PRs (tag mode) or run tasks via `prompt` input (agent mode). Mode is auto-detected: if `prompt` is provided",
-    "Single entrypoint: `src/entrypoints/run.ts` orchestrates everything — prepare (auth, permissions, trigger check, branch/comment creation), install Claude Code CLI, execute Claude v",
-    "`base-action/` is also published standalone as `@anthropic-ai/claude-code-base-action`. Don't break its public API. It reads config from `INPUT_`-prefixed env vars (set by `action.",
-    "Auth priority: `github_token` input (user-provided) > GitHub App OIDC token (default). The `claude_code_oauth_token` and `anthropic_api_key` are for the Claude API, not GitHub. Tok"
+    "Single orchestration entrypoint (src/entrypoints/run.ts) with prepare/execute/cleanup phases and explicit error-phase attribution via prepareCompleted.",
+    "Token and SSH-signing cleanup deliberately live in separate always() steps in action.yml so they survive process crashes — moving them into run.ts is called out as a trap.",
+    "Discriminated-union GitHubContext with isEntityContext() guards, plus strict TypeScript (noUnusedLocals/noUnusedParameters) to make misuse a compile error.",
+    "Three-layer workflow hardening: egress-firewall runner, enforce-mode network allow list, and mandatory --permission-mode auto, all enforced by a CI check that must not be weakened.",
+    "Clear ownership boundaries: base-action/ is a published package whose INPUT_-prefixed env-var API must not break; integration tests live in a separate repo."
   ],
-  "assessment": "Structured `CLAUDE.md` specification (~1529 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is unusually mature agent-facing documentation: it doesn't just list commands, it encodes the failure modes that actually cost time — crash-safe cleanup, step-ID coupling in action.yml, and the prompt-construction path as the product's real core. The security section is the standout, treating workflow hardening as a verifiable invariant with a linter, explicit exemption tables, and a prohibition on weakening the check, which is exactly the right posture for an action that hands an LLM shell access inside CI. The tone is terse and consequence-oriented ('Things That Will Bite You'), which makes it high-signal for both humans and coding agents.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "CLAUDE.md"
   ],

@@ -182,14 +182,14 @@
         "change": "modified",
         "old_sha": "d7c0422c17934cd61d206a6ccd42e97bc94814ea",
         "new_sha": "d82ec89e18667146f83b5701b14bb22f8727614f",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +32 est. tokens).",
+        "vibe_shift": "Slightly more permissive on network fallbacks while keeping the local-first guardrails and verification requirements intact.",
+        "summary": "The only substantive change is a clarification that sanctioned HF model downloads may fall back to SHA-256-listed files from modelscope.cn when both Hugging Face addresses fail automatically. This tightens the local-first network policy by naming an approved mirror fallback rather than leaving it implicit.",
         "key_changes": [
           "Added rule: Local-first: no new required network calls; any HF download gated on installed-ness or explicit user action; all synthetic audio through the",
           "Removed rule: Local-first: no new required network calls; any HF download gated on installed-ness or explicit user action; all synthetic audio through the"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:57:08.440237+00:00"
       },
       {
@@ -197,16 +197,14 @@
         "change": "modified",
         "old_sha": "c4a9cd87e11951f02ae1b52ad6bbd3d39ed436b8",
         "new_sha": "438847d31315b2baab2e876120be586ade26cfe7",
-        "vibe_shift": "Established initial `CLAUDE.md` agent contract (~7544 tokens).",
-        "summary": "Updated `CLAUDE.md` with 114 added and 0 removed non-empty lines (net +165 lines, +7544 est. tokens).",
+        "vibe_shift": "The policy moves toward more redundant, hash-verified download paths to survive blocked or slow networks without weakening consent or offline guarantees.",
+        "summary": "The sanctioned-network-calls policy now permits additional fallback mirrors and proxies for setup downloads, model weights, and engine installs. This broadens resilience on restricted networks while keeping every new source hash-pinned and user-initiated.",
         "key_changes": [
-          "Added section: `Active desktop: Electron only`",
-          "Added: Electron (`electron/`) is the only desktop and web UI. The Tauri shell and legacy",
-          "Added: UI entrypoints are removed; do not restore build, runtime, release, or CI paths for",
-          "Added: them. Triage reports from final Tauri installations toward the migration guide and"
+          "Added rule: Local-first guarantee preserved: nothing leaves the machine without the user's explicit yes, and the app must remain fully functional with e",
+          "Removed rule: Local-first guarantee preserved: nothing leaves the machine without the user's explicit yes, and the app must remain fully functional with e"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:57:08.440702+00:00"
       },
       {
@@ -2546,13 +2544,13 @@
         "change": "modified",
         "old_sha": "294247a578a25ced32142776fdcdb25a8d857777",
         "new_sha": "7d6e5363c2ba086207ece460de368eef8ca05f89",
-        "vibe_shift": "Surgical rule refinement (+1 / -0 lines).",
-        "summary": "Updated `src/gateway/AGENTS.md` with 1 added and 0 removed non-empty lines (net +1 lines, +51 est. tokens).",
+        "vibe_shift": "The guidance becomes more precise about separating identity-level authorization from device-level delivery constraints.",
+        "summary": "The only substantive change adds a rule for OpenClaw ID v2 distinguishing person-level access from device-level delivery. It clarifies that device removal, expiry or re-keying does not revoke a person's accepted work, while new requests and delivery still check the listed device.",
         "key_changes": [
           "Added rule: On OpenClaw ID v2, removing, expiring or re-keying a device isn't access loss for its person. Accepted work checks the person's grant; devic"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:56:59.755227+00:00"
       },
       {
@@ -2560,8 +2558,8 @@
         "change": "modified",
         "old_sha": "213c0952c5756719a60eab9a38110c0d1b164fce",
         "new_sha": "ef89816eedcf6aadffed6faffb144404349a34d3",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `.agents/skills/AGENTS.md` with 7 added and 4 removed non-empty lines (net +4 lines, +70 est. tokens).",
+        "vibe_shift": "The guidance becomes more operationally precise about tooling and release pinning without changing governance policy.",
+        "summary": "Maintainer skill installation now uses the Node-based install-skills.cjs script from a current reviewed checkout, with guidance for missing scripts and pinned releases. Ownership, admission, and archive rules remain unchanged.",
         "key_changes": [
           "Added: For maintainer operations, install and read the required skills. Use a current,",
           "Added: reviewed `openclaw/agent-skills` checkout. If `scripts/install-skills.cjs` is",
@@ -2570,8 +2568,8 @@
           "Removed: For maintainer operations, install and read the required skills. From a reviewed",
           "Removed: `openclaw/agent-skills` checkout:"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:46.081395+00:00"
       },
       {
@@ -2579,8 +2577,8 @@
         "change": "modified",
         "old_sha": "34d42864078946e0ba0f7b3d9f9dee56a805937b",
         "new_sha": "a66eaebe1600a21b5a5a185dd9dae81e4e73568d",
-        "vibe_shift": "Expanded operational specification (+207 tokens).",
-        "summary": "Updated `.agents/skills/autoreview/SKILL.md` with 21 added and 10 removed non-empty lines (net +13 lines, +207 est. tokens).",
+        "vibe_shift": "The guidance becomes more environment-aware and operationally explicit, with clearer routing and maintenance boundaries.",
+        "summary": "The autoreview skill now separates sandbox, native development, and released Python review routes instead of assuming one shared installation. It also moves Python skill installation to a Node-based installer and clarifies where fixes belong.",
         "key_changes": [
           "Added: description: Structured code review through the selected Auto Review skill.",
           "Added: In an **OpenClaw sandbox**, use the session's `autoreview` tool when available.",
@@ -2589,8 +2587,8 @@
           "Removed: description: Structured code review through the shared OpenClaw agent-skills installation.",
           "Removed: Use the canonical [autoreview skill](https://github.com/openclaw/agent-skills/tree/main/skills/autoreview)."
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:46.081665+00:00"
       },
       {
@@ -2598,15 +2596,15 @@
         "change": "modified",
         "old_sha": "4e5ede28a2433c9532f6de566584942c6b6596cd",
         "new_sha": "b38e992a2085e14ce553b1282f5309246efb4b02",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 2 added and 1 removed non-empty lines (net +1 lines, +158 est. tokens).",
+        "vibe_shift": "Slightly stricter on configurability and code hygiene, with more explicit verification gates before delivery.",
+        "summary": "The guide adds a rule that production timeouts must be user-configurable, with numeric values only as fallbacks. It also tightens TypeScript and source-comment hygiene, requiring a check before handoff on JS/TS changes.",
         "key_changes": [
           "Added rule: [Timeouts](CONTRIBUTING.md#configurable-timeouts): make production deadlines user-configurable. A number is a fallback, not a fixed cutoff. ",
           "Added rule: Use strict ESM, real types or `unknown`. Fix unsafe operations instead of masking them with casts, `@ts-ignore` or `@ts-nocheck` (use `@ts-e",
           "Removed rule: Use strict ESM, real types or `unknown`. Fix unsafe operations instead of masking them with casts or `@ts-nocheck`. Explain exceptions. Omit"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:46.082051+00:00"
       },
       {
@@ -2614,14 +2612,14 @@
         "change": "modified",
         "old_sha": "7d6e5363c2ba086207ece460de368eef8ca05f89",
         "new_sha": "09edd714b8ef2b5e80746dd2f1f22e784c4d4d87",
-        "vibe_shift": "Surgical rule refinement (+1 / -1 lines).",
-        "summary": "Updated `src/gateway/AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +28 est. tokens).",
+        "vibe_shift": "Tightens authorization semantics for scheduled work toward current, owner-based permission checks.",
+        "summary": "The only substantive change clarifies operator admission for scheduled runs: they are authorized at start under the job owner's current permissions rather than a recorded sign-in. This prevents stale sign-in authority from governing scheduled work.",
         "key_changes": [
           "Added rule: Admit queued, replayed and recovered turns at start under the original authenticated source. Require the recorded durable policy grant if pr",
           "Removed rule: Admit queued, replayed and recovered turns at start under the original authenticated source. Require the recorded durable policy grant if pr"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:46.082436+00:00"
       }
     ],
@@ -4082,20 +4080,22 @@
         "file": "AGENTS.md",
         "old_sha": "9cd6e218ff366bf9c01addc11f2ea23d13b3a1ff",
         "new_sha": "5cc297e3991731f719d8ac02667bb1fc14218ed2",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +14 est. tokens).",
+        "vibe_shift": "Testing guidance became more prescriptive and environment-aware, emphasizing correct test types and fast, reliable runs.",
+        "summary": "The Pi Roam testing guidance was tightened: tests must use the dedicated runner, with new browser-test requirements and a slow-page flag. Contributors are now directed to read the testing docs before writing tests, improving test reliability and speed.",
         "key_changes": [
           "Added rule: Pi Roam's test files (`apps/roam`) run only through its runner: `cd apps/roam && npm test -- <files>` (`--name <pattern>` for some cases, `-",
           "Removed rule: Pi Roam's test files (`apps/roam`, stand-ins included) run only through its runner: `cd apps/roam && npm test -- <files>` (`--name <pattern>"
         ],
-        "timestamp": "2026-12-24T08:00:34.946135+00:00"
+        "timestamp": "2026-12-24T08:00:34.946135+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       },
       {
         "file": "AGENTS.md",
         "old_sha": "5cc297e3991731f719d8ac02667bb1fc14218ed2",
         "new_sha": "8313cdbc0a131ec3800fb330846d635b02bb4acb",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 3 added and 8 removed non-empty lines (net -9 lines, -107 est. tokens).",
+        "vibe_shift": "Slightly narrower and more prescriptive, shifting verification focus toward Pi Roam's browser test setup.",
+        "summary": "The guidance drops the separate apps/p2 check and test instructions, folding p2 into the general root check scope. It also adds Pi Roam browser-test prerequisites and a pointer to its testing docs before writing tests.",
         "key_changes": [
           "Added rule: After code changes (not docs), and before every commit: `npm run check` at the repository root (full output, no tail). It covers `packages/*",
           "Added rule: A source checkout has no pi-env daemon binary: build it with `npm --prefix packages/env run build:daemon` (Cargo) before running Pi Roam fro",
@@ -4103,7 +4103,9 @@
           "Removed rule: After code changes (not docs), and before every commit: `npm run check` at the repository root (full output, no tail). It covers `packages/*",
           "Removed rule: `apps/p2` is outside the root check and the root tests. After p2 changes also run `cd apps/p2 && npm run check`; p2's suite is `cd apps/p2 &"
         ],
-        "timestamp": "2026-12-25T08:18:52.464393+00:00"
+        "timestamp": "2026-12-25T08:18:52.464393+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -4444,8 +4446,8 @@
         "change": "modified",
         "old_sha": "9b8566101b14952f66008b61cca09bce3667eb97",
         "new_sha": "d30fde21491fbdceda22833e4f7049cbf4755a97",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 10 added and 2 removed non-empty lines (net +12 lines, +603 est. tokens).",
+        "vibe_shift": "The rules move from simple feature flags toward version-aware, server-controlled rollout with explicit agent-facing refusal signals.",
+        "summary": "The guidelines now document server-driven minimum version gating for features, with World Builder as the first gated feature. Agents must detect update-required signals from engine output and prompt users to upgrade rather than proceeding.",
         "key_changes": [
           "Added rule: Unreleased features sit behind a flag, not on a branch. Anything that would reveal accounts, sign-in or Pro before launch is off unless the ",
           "Added rule: Features can require a minimum version. The server sets the oldest version each gated feature still runs on (`minVersions` on `/api/version`",
@@ -4454,8 +4456,8 @@
           "Removed rule: Unreleased features sit behind a flag, not on a branch. Anything that would reveal accounts, sign-in or Pro before launch is off unless the ",
           "Removed: The root harness folders (`.agents/skills/`, `.claude/skills/`, `.cursor/skills/`, `.devin/skills/`, `.dsh/skills/`, `.gemini/skills/`, `.gi"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:23.399527+00:00"
       },
       {
@@ -4463,18 +4465,18 @@
         "change": "modified",
         "old_sha": "fca207813c4c5eb6eae93e9e9eefe910e5a63a32",
         "new_sha": "a2c8932902bb1b873b194e88f8c12dd8f70f15dd",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `CLAUDE.md` with 43 added and 24 removed non-empty lines (net +28 lines, +1854 est. tokens).",
+        "vibe_shift": "The project moves toward stricter, server-controlled compatibility gating that forces users to update before using newer features.",
+        "summary": "The rules now define server-driven minimum versions that let features refuse to run on outdated installs, with World Builder as the first gated feature. This shifts update enforcement from advisory notices to hard stops, while keeping the public/private repo split unchanged.",
         "key_changes": [
-          "Added: The skill has no runtime of its own. Every command the skill text runs is `{{scripts_path}}/impeccable <verb>` (Setup step 1 says `impeccabl",
-          "Added rule: Mode is not stored in PRODUCT.md. It persists only in that surface's brief under `.impeccable/surfaces/`. There is no `## Register` field an",
-          "Added rule: Live mode, `impeccable detect`, and the design hook are web-only. They operate on a browser / HTML rules, so SKILL.md's routing skips live a",
-          "Added rule: `doctor` is a utility command, not a design command. It follows the `hooks` and `pin` pattern (a line in SKILL.src.md plus `reference/doctor",
-          "Removed: The skill has no runtime of its own. Every command the skill text runs is `{{scripts_path}}/impeccable <verb>` (Setup step 1 says `impeccabl",
-          "Removed rule: Mode is not stored in PRODUCT.md. It persists only in that surface's brief under `.impeccable/surfaces/`. There is no `## Register` field an"
+          "Added section: `Feature minimum versions`",
+          "Added: A feature can refuse to run on an install that is too old for it. The feature's code carries its name; the minimum version comes from the se",
+          "Added rule: Where the numbers live. impeccable-site's `min-versions.json` (for example `{\"world-builder\": \"4.11.0\"}`) is served as `minVersions` on `/ap",
+          "Added rule: How the engine reads them. The daily update check in `compute_update_directive` (`crates/context/src/context_cli.rs`) caches the object in t",
+          "Removed rule: The choice-ping telemetry (`--chosen`) honors `DO_NOT_TRACK` and `IMPECCABLE_NO_TELEMETRY` and only fires for API-dealt rolls. Every roll an",
+          "Removed: Unreleased features sit behind a flag, not on a branch. Anything that would reveal accounts, sign-in or Pro before launch stays off unless t"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:23.401351+00:00"
       },
       {
@@ -5076,8 +5078,8 @@
         "file": "AGENTS.md",
         "old_sha": "146dba6194c8fc892f645ac27316e9e14ec3c863",
         "new_sha": "ee2f7e7711daa104ffa494fc5bd418d77b0aea83",
-        "vibe_shift": "Expanded operational specification (+152 tokens).",
-        "summary": "Updated `AGENTS.md` with 4 added and 3 removed non-empty lines (net +1 lines, +152 est. tokens).",
+        "vibe_shift": "The document moves toward stricter operational guardrails for shared, multi-agent machines while keeping its minimal, pragmatic tone.",
+        "summary": "The rules add GitHub Copilot as a supported provider and introduce a fourth safety hazard: unbounded loop scripts that can exhaust memory and kill other agents' sessions. The guidance now prescribes memory- and time-capped execution for ad hoc build, bundle, or replay scripts.",
         "key_changes": [
           "Added: T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCo",
           "Added section: `The four ways to hurt yourself`",
@@ -5086,7 +5088,9 @@
           "Removed: T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCo",
           "Removed section: `The three ways to hurt yourself`"
         ],
-        "timestamp": "2026-12-25T08:19:04.153728+00:00"
+        "timestamp": "2026-12-25T08:19:04.153728+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       },
       {
         "file": ".agents/skills/contribution-triage/SKILL.md",
@@ -5549,8 +5553,8 @@
         "change": "modified",
         "old_sha": "ee2f7e7711daa104ffa494fc5bd418d77b0aea83",
         "new_sha": "38c980923106e65e8907fdd6acf2e46f96ba39a0",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 36 added and 88 removed non-empty lines (net -62 lines, -2509 est. tokens).",
+        "vibe_shift": "More operational and prescriptive, emphasizing safe local workflows and strict cross-surface completeness over general principles.",
+        "summary": "The rules shift from a broad safety checklist to concrete local-development procedures for protecting the running app and sharing dev servers. Surface parity guidance is tightened, requiring all clients to ship together and adding explicit entry-point and remote-access checks.",
         "key_changes": [
           "Added: T3 Code is a minimal GUI for coding agents. A Node WebSocket server connects web, desktop, and mobile clients to provider CLIs and SDKs.",
           "Added section: `Protect the running app`",
@@ -5559,8 +5563,8 @@
           "Removed: T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCo",
           "Removed section: `Terminology`"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:14.760119+00:00"
       }
     ],
@@ -6410,8 +6414,8 @@
         "file": "AGENTS.md",
         "old_sha": "5fe56735aadb2ea5f5be930f9931559f06a855ea",
         "new_sha": "fc8743fe667e0e3d526376f4994560dbc8e62bb2",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 5 added and 2 removed non-empty lines (net +6 lines, +356 est. tokens).",
+        "vibe_shift": "The guidance moves toward broader, stricter automated enforcement of comment hygiene across the whole repository.",
+        "summary": "The comment-lint guard now covers far more languages and file types, including assembly, HTML templates, build files and shell recipes, with explicit rules for preserving directives and data. CI also checks pushes to main against the previous tip and last verified push, closing gaps where prose comments could slip through.",
         "key_changes": [
           "Added: Run `npm run lint:comments -- --audit [path]` to locate existing prose in JavaScript, TypeScript, YAML, TOML, Python, Ruby, Go, Solidity, C,",
           "Added: The guard checks C-style comments in preprocessed assembly (`.S`) and linker scripts (`.ld`). For plain assembly (`.s`), check the source di",
@@ -6420,7 +6424,9 @@
           "Removed: Run `npm run lint:comments -- --audit [path]` to locate existing prose in JavaScript, TypeScript, YAML, Python, C, C++, Objective-C, C#, Jav",
           "Removed: `npm run lint:comments` checks local changes against HEAD. Pre-commit checks the index and PR CI compares the tested merge with its first pa"
         ],
-        "timestamp": "2026-12-25T08:19:23.387986+00:00"
+        "timestamp": "2026-12-25T08:19:23.387986+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       },
       {
         "file": ".agents/skills/rea-analysis-optimization/SKILL.md",
@@ -6802,8 +6808,8 @@
         "change": "modified",
         "old_sha": "c73e98dc59a3eab8227d5060ab2fb31b82f27dfe",
         "new_sha": "e31ad5f184dcd4e93a52e8ab95188830f8de2e2c",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 40 added and 8 removed non-empty lines (net +38 lines, +600 est. tokens).",
+        "vibe_shift": "Guidance moves toward tighter guardrails on irreversible actions and API compatibility, with more human-in-the-loop decisions.",
+        "summary": "The rules now require explicit permission before committing and add a strict protocol for Administration public API breaks, forbidding snapshot regeneration or self-accepted breaks. The Definition of Done is narrowed to significant changes, and a new Meteor MCP reference for Admin UI and snippet text appears.",
         "key_changes": [
           "Added: Shopware is an open-source e-commerce platform with API-first architecture exposing three distinct APIs (Admin, Store, Sync) alongside a bui",
           "Added: It uses a custom Data Abstraction Layer instead of a traditional ORM, an event-driven extension system replacing decorators, and Flow Builde",
@@ -6812,8 +6818,8 @@
           "Removed: Shopware is an open-source e-commerce platform with API-first architecture exposing three distinct APIs (Admin, Store, Sync) alongside a bui",
           "Removed: This repo ships Agent Skills under `.agents/skills/`, with `.claude/skills` as a symlink for Claude Code compatibility. Skills normally matc"
         ],
-        "llm_powered": false,
-        "analysis_reason": "http_403",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:47:58.351575+00:00"
       },
       {
@@ -7380,8 +7386,8 @@
         "change": "modified",
         "old_sha": "a449e0651b013facf61038500b2712f81460edd4",
         "new_sha": "43c67c2208bade22b63876070ffe93f375f0f1f5",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 4 added and 170 removed non-empty lines (net -212 lines, -2917 est. tokens).",
+        "vibe_shift": "The rules moved from procedural contributor governance toward concise engineering hygiene and performance discipline.",
+        "summary": "The guidance was condensed from a detailed contributor and workflow manual into a short set of operating rules. It now emphasizes private security reporting, lightweight CI on shared hosts, isolated opt-in tests, and removing superseded code rather than layering parallel paths.",
         "key_changes": [
           "Added: Follow [CONTRIBUTING.md](.github/CONTRIBUTING.md) for credit and release scope.",
           "Added: Report suspected vulnerabilities privately via [SECURITY.md](.github/SECURITY.md).",
@@ -7390,8 +7396,8 @@
           "Removed section: `Repository agent guidance`",
           "Removed section: `Contributor authorship`"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:37:51.410006+00:00"
       },
       {
@@ -7399,13 +7405,13 @@
         "change": "modified",
         "old_sha": "894bdde5391a6e3369bb0d5403ff9a51f6675397",
         "new_sha": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
-        "vibe_shift": "Established initial `CLAUDE.md` agent contract (~3 tokens).",
-        "summary": "Updated `CLAUDE.md` with 1 added and 0 removed non-empty lines (net +1 lines, +3 est. tokens).",
+        "vibe_shift": "Slightly leaner and less tool-specific, delegating all guidance to the shared AGENTS.md file.",
+        "summary": "The file drops its heading and now consists solely of an import of AGENTS.md. Guidance is unchanged in substance, but the file no longer labels itself as Claude Code-specific project guidance.",
         "key_changes": [
-          "Modified 1 added and 0 removed non-empty lines in `CLAUDE.md`."
+          "Removed section: `Claude Code project guidance`"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:37:51.410097+00:00"
       },
       {
@@ -7521,8 +7527,8 @@
         "change": "modified",
         "old_sha": "20df6162bdde3990b80c38ff6272adb793f181e0",
         "new_sha": "7d00a6de36723702be56506f0c0c2b95881d38f0",
-        "vibe_shift": "Surgical rule refinement (+3 / -3 lines).",
-        "summary": "Updated `libs/cua-driver/rust/Skills/cua-driver/SKILL.md` with 3 added and 3 removed non-empty lines (net +0 lines, +52 est. tokens).",
+        "vibe_shift": "Incremental hardening: more resilient browser automation and clearer update/permission commands, with no change to the core observe-act-verify loop.",
+        "summary": "The skill bumps to 0.88.2 and adds browser fallbacks: an isolated driver-owned profile when the user's sign-ins aren't needed, plus a workaround for a 0.88.0 named-session bug. macOS permission guidance now points to `update --apply` instead of the installer.",
         "key_changes": [
           "Added: version: 0.88.2 # x-release-please-version",
           "Added: | `browser` | Check `browser.cdp` in `apps` first. For `grant_required` or `unavailable`, use `computer`, or `{\"profile\":\"isolated\"}` for a ",
@@ -7530,8 +7536,8 @@
           "Removed: version: 0.88.0 # x-release-please-version",
           "Removed: | `browser` | Check `browser.cdp` in `apps` first. For `grant_required` or `unavailable`, use `computer`. For `endpoint_required`, only the "
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:21.018471+00:00"
       }
     ],
@@ -7835,21 +7841,23 @@
         "file": "AGENTS.md",
         "old_sha": "ec8b33b66639efd989784b65508757414ba89b4c",
         "new_sha": "234cfe78d4c6910571edfe7cf4b2b6c01bbcae43",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 3 added and 0 removed non-empty lines (net +5 lines, +131 est. tokens).",
+        "vibe_shift": "Slightly stricter tooling enforcement, with clearer guidance on where new code belongs.",
+        "summary": "The rules now forbid invoking raw vitest, since it silently runs on Node, and direct contributors to pnpm test or the pinned Bun runner. A new Architecture section also points to a document mapping processes and ownership.",
         "key_changes": [
           "Added rule: Never run raw `vitest` (`npx vitest`, `node_modules/.bin/vitest`, `node node_modules/vitest/vitest.mjs`, `pnpm exec vitest`): it silently ru",
           "Added section: `Architecture`",
           "Added: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) maps the processes, what each owns, and where new code goes."
         ],
-        "timestamp": "2026-12-25T08:18:54.815218+00:00"
+        "timestamp": "2026-12-25T08:18:54.815218+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       },
       {
         "file": "AGENTS.md",
         "old_sha": "234cfe78d4c6910571edfe7cf4b2b6c01bbcae43",
         "new_sha": "72741ed6d6186e044c43012d35fe28f026366386",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 5 added and 1 removed non-empty lines (net +4 lines, -16 est. tokens).",
+        "vibe_shift": "Tightening test discipline toward minimal, high-signal coverage and away from routine test creation.",
+        "summary": "The testing policy now defaults to no new tests, even for bug fixes, requiring contributors to name a specific high-risk failure before writing one. It also bans new .test.tsx files and directs additions into existing owning tests, reducing test sprawl while keeping coverage for data loss, security, races, and parser breaks.",
         "key_changes": [
           "Added rule: Do not add tests by default, including for bug fixes. Prove the change by running it (app via CDP screenshot, CLI, script).",
           "Added rule: Write one only if you can name the data loss, security hole, race, wire/parser break or cross-platform path bug it catches. Can't name it? D",
@@ -7857,16 +7865,16 @@
           "Added rule: Never create a `.test.tsx`. Never test UI, wiring/IPC glue, mock calls, copy, constants or timing. Critical user flows go in `tests/e2e/gold",
           "Removed rule: Tests are the exception. Prove a change by running it (app via CDP screenshot, CLI, script), not by committing a test. Commit one only for l"
         ],
-        "llm_powered": false,
-        "analysis_reason": "http_403",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-26T07:57:05.474162+00:00"
       },
       {
         "file": "AGENTS.md",
         "old_sha": "72741ed6d6186e044c43012d35fe28f026366386",
         "new_sha": "042aa740d6efadb3d623bc017ef86ef493f69876",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 6 added and 3 removed non-empty lines (net +4 lines, +172 est. tokens).",
+        "vibe_shift": "Tightens shared-machine resource discipline and process hygiene rather than changing code or testing philosophy.",
+        "summary": "The checks section now treats agent-written scripts as resource consumers on shared machines, capping workers and samples and requiring bounded, cleaned-up runs. It also explains that raw vitest is refused by config and that check:changed queues behind other agents.",
         "key_changes": [
           "Added rule: Your own scripts count too. Fuzzers, simulators, benchmarks and before/after comparisons use at most 2 workers and the smallest sample that ",
           "Added rule: `/tmp` is RAM on many Linux machines. Put checkouts, builds, installs and captures in `~/.cache/<task>`, and delete them when you finish.",
@@ -7875,8 +7883,8 @@
           "Removed rule: Run `pnpm check:changed` once, right before pushing. Never `--no-verify`.",
           "Removed rule: While iterating, run only what you touched: `pnpm test <file> --maxWorkers=2`, `pnpm tc:node|tc:web|tc:cli`, `oxlint`/`oxfmt` on your files."
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-27T07:57:22.571475+00:00"
       },
       {
@@ -7884,16 +7892,16 @@
         "change": "modified",
         "old_sha": "042aa740d6efadb3d623bc017ef86ef493f69876",
         "new_sha": "2d509b6599421db6f993ba86d232052ff792775b",
-        "vibe_shift": "Expanded operational specification (+180 tokens).",
-        "summary": "Updated `AGENTS.md` with 4 added and 0 removed non-empty lines (net +6 lines, +180 est. tokens).",
+        "vibe_shift": "The guidance tightens toward preventing render-loop bugs at the tooling level rather than relying on review.",
+        "summary": "The rules add a new section on React update loops, requiring pure renders, bounded synchronous retries, and stable snapshot identity. A new ratchet check enforces this by rejecting render-time setters that compare against freshly created objects.",
         "key_changes": [
           "Added section: `React update loops`",
           "Added rule: Keep render pure, including memo factories. Derive values directly, update state in the owning event, and use `CollapsePresence` from `@/com",
           "Added rule: Measure an independent container or hidden sizing row. If a layout choice affects its own inputs, bound the number of synchronous retries. P",
           "Added rule: `pnpm check:render-write-ratchet` rejects `if (value !== last) setLast(value)` in render when `value` is a new object each time. Compare an "
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:39:48.655922+00:00"
       },
       {
@@ -8105,15 +8113,15 @@
         "change": "modified",
         "old_sha": "e98ec983159a5925b3ea2df042916213ee2ceb21",
         "new_sha": "e3b48a7dfffd7ca013422338384c14cdbb560e4c",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md` with 3 added and 1 removed non-empty lines (net +2 lines, +33 est. tokens).",
+        "vibe_shift": "A small compatibility-focused clarification that tightens how visuals are referenced without changing the overall workflow.",
+        "summary": "The guidance for embedding visuals is clarified: the file attribute must reference an HTML page, and screenshots should be wrapped in an HTML page rather than referenced directly. This prevents older Orca apps from displaying image references as plain text.",
         "key_changes": [
           "Added: `file` is the bare name of the `.html` page, never a path. To show a screenshot, put it in a page",
           "Added: with `<img>`: older Orca apps show a line naming an image as plain text. `title` is optional. At",
           "Removed: `file` is the bare file name, never a path; `title` is optional. At most 8 per reply."
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:56:44.536198+00:00"
       },
       {
@@ -8133,16 +8141,16 @@
         "change": "modified",
         "old_sha": "2d509b6599421db6f993ba86d232052ff792775b",
         "new_sha": "05c754713d8631292825cf555cffa64bc1bad634",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 8 added and 0 removed non-empty lines (net +12 lines, +437 est. tokens).",
+        "vibe_shift": "Toward more disciplined, resource-aware verification with clearer tooling entry points rather than broader testing.",
+        "summary": "The rules now point end-to-end branch review and PR submission to a dedicated skill, and add concrete resource-hygiene guidance for comparison loops, Android emulators, and regression replay. The effect is tighter, more reproducible local verification on a shared machine without expanding test scope.",
         "key_changes": [
           "Added: For end-to-end branch review and PR submission, use [review-and-submit](docs/agents-md-refs/review-and-submit/SKILL.md).",
           "Added rule: In a comparison loop, close any database a case opened for itself in `finally` with `db.close()`. Even `:memory:` databases hold native memo",
           "Added rule: In `mobile/`, `pnpm android:check <AVD> -- <command>` runs a foreground command on a temporary headless emulator and closes it afterward. [S",
           "Added rule: `pnpm test:targets <source-file>` lists direct tests before you edit. Omit the path to preview preflight's selection for the current diff. N"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:32.745650+00:00"
       },
       {
@@ -8162,15 +8170,15 @@
         "change": "modified",
         "old_sha": "734cf6a59fe0e0d203212d44a24c6b56dcea4ec2",
         "new_sha": "7a7b0ee22a4e1233139873bd77223a3dddf8c95f",
-        "vibe_shift": "Surgical rule refinement (+2 / -1 lines).",
-        "summary": "Updated `src/renderer/src/components/native-chat/composer/AGENTS.md` with 2 added and 1 removed non-empty lines (net +1 lines, +18 est. tokens).",
+        "vibe_shift": "Slightly broader and more precise, extending existing layout discipline to approval and IME states.",
+        "summary": "The guidance now covers approval cards alongside question cards and notes that either can sit above the composer during IME message typing. This broadens the surrounding-component checklist so layout and stacking checks account for that transient state.",
         "key_changes": [
           "Added rule: question or approval card (replaces the composer, or sits above it while an IME message is being typed;",
           "Added: the goal banner and MCP tray hide while it shows)",
           "Removed rule: question card (replaces the composer; the goal banner and MCP tray hide while it shows)"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:32.745887+00:00"
       },
       {
@@ -8178,13 +8186,13 @@
         "change": "modified",
         "old_sha": "60b8d7f85d08d4fac6d8dfac9a057ee2cfec7dc8",
         "new_sha": "0aaa8e28621b059c250ca32b40b3cb1668eebbad",
-        "vibe_shift": "Surgical rule refinement (+1 / -0 lines).",
-        "summary": "Updated `tests/AGENTS.md` with 1 added and 0 removed non-empty lines (net +1 lines, +45 est. tokens).",
+        "vibe_shift": "The rules move toward stricter test isolation and safer, more deterministic desktop launches.",
+        "summary": "The test guidance now requires isolating desktop keyring and real agent programs during launches. This makes automated tests more hermetic and prevents them from touching user credentials or invoking real agents.",
         "key_changes": [
           "Added rule: These fixtures hide the desktop keyring and real agent programs: put stand-ins on `PATH` through `launchEnv`, and spread `detachedDesktopSes"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:32.745999+00:00"
       },
       {
@@ -8192,8 +8200,8 @@
         "change": "modified",
         "old_sha": "0e951b1deb318e74a264b4e11767b081d756182a",
         "new_sha": "d2d478fd9c27611733a6f28c577db1526c7a9403",
-        "vibe_shift": "Surgical rule refinement (+6 / -6 lines).",
-        "summary": "Updated `tests/e2e/AGENTS.md` with 6 added and 6 removed non-empty lines (net +0 lines, +4 est. tokens).",
+        "vibe_shift": "The guidance shifts toward a more automated, incremental E2E workflow with clearer rebuild triggers.",
+        "summary": "The E2E guidance now favors running specs directly, with setup handling CLI preparation and E2E-mode builds, and allows reusing unchanged Electron targets across worktrees. This reduces manual build steps and makes spec-only reruns safer while preserving the requirement to rebuild after app edits or store timeouts.",
         "key_changes": [
           "Added rule: Run `ORCA_BACKGROUND_LAUNCH=1 pnpm run test:e2e <spec>` directly. Setup prepares the",
           "Added: CLI and builds with `--mode e2e` to expose `window.__store`. Local builds can reuse",
@@ -8202,8 +8210,8 @@
           "Removed rule: `ORCA_BACKGROUND_LAUNCH=1 pnpm run test:e2e` builds with `--mode e2e`, which exposes",
           "Removed rule: For iteration, build with `pnpm exec electron-vite build --mode e2e`, then run"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:32.746152+00:00"
       }
     ],
@@ -8330,8 +8338,8 @@
         "file": "AGENTS.md",
         "old_sha": "ffb55b072533940b3b5413960419653117f76298",
         "new_sha": "1787e71ca81e747725ae0bb95a7f3a98939053a9",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 9 added and 7 removed non-empty lines (net +4 lines, +769 est. tokens).",
+        "vibe_shift": "The guidance moves from documenting proof after the fact to enforcing verification gates before a PR can be reviewed.",
+        "summary": "The proof requirements for LLM translation PRs are tightened, requiring baseline reproduction, verified provider access, and live proof across every affected endpoint, SDK path, and provider route before review. PRs with blocked cases must stay in draft, which shifts the workflow toward earlier verification and stricter readiness gates.",
         "key_changes": [
           "Added: For all other PRs proof must be the end user's actual flow before and after (with the relevant commands and output from the point of entry).",
           "Added: LLM translation PRs (i.e. those which change how requests/responses/streaming events/tool calls/errors get translated between a LiteLLM endp",
@@ -8340,7 +8348,9 @@
           "Removed: For other PRs, proof must show the end user's real flow before and after, with commands and output against a live proxy and real provider ca",
           "Removed: LLM translation PRs, meaning ones that change how requests, responses, streaming events, tool calls or errors convert between a LiteLLM endp"
         ],
-        "timestamp": "2026-12-25T08:18:59.484376+00:00"
+        "timestamp": "2026-12-25T08:18:59.484376+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -9080,8 +9090,8 @@
         "change": "modified",
         "old_sha": "43421901ae1aeb97076afd59b7d4db7ba5c8bc85",
         "new_sha": "302be61315539bb98112c26bbf9463ded98e5de9",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 66 added and 68 removed non-empty lines (net +0 lines, +13 est. tokens).",
+        "vibe_shift": "From permissive guidance toward stricter, user-impact-focused engineering with clearer architectural boundaries and higher proof standards.",
+        "summary": "The guide now fixes the architecture around one gateway per host, a browser-based Webapp, and a deprecated web dashboard, while tightening contribution and review standards. It also adds explicit rules against losing user work, needless setup, and core bloat, pushing capability to plugins and the catalog.",
         "key_changes": [
           "Added: One core serves CLI, TUI, Desktop, the Webapp (Desktop in a browser), ACP and messaging. One",
           "Added: gateway per host serves every profile and client; never add a per-profile gateway. The",
@@ -9090,8 +9100,8 @@
           "Removed: One core serves CLI, TUI, Desktop, web, ACP and messaging. Extend via plugins and skills.",
           "Removed rule: Make every effort to keep existing workflows working across updates. When making"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:58:09.825626+00:00"
       },
       {
@@ -10935,18 +10945,18 @@
         "change": "modified",
         "old_sha": "75dfce6fbc0db57a208532e2e6f1884ba7d477e3",
         "new_sha": "bd903778044bb2f9812f24c0e6adcd86302354bd",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `skills/AGENTS.md` with 19 added and 19 removed non-empty lines (net +0 lines, +25 est. tokens).",
+        "vibe_shift": "Moves from descriptive conventions toward mechanically enforced, CI-verified standards with clearer lifecycle boundaries.",
+        "summary": "The guidance now derives skill identity and category from directory layout rather than frontmatter fields, and adds concrete validation steps for docs regeneration, path hygiene, and file size. Curator documentation is tightened around actual CLI/config locations and clarifies that LLM consolidation is opt-in and only user-initiated purge deletes skills.",
         "key_changes": [
-          "Added: Applies on top of the root `AGENTS.md`. Long-form: `apps/docs/content/en/developer-guide/creating-skills.md`;",
-          "Added: user docs: `apps/docs/content/en/user-guide/features/skills.md`, `curator.md`.",
           "Added rule: `skills/` — built-in, loadable by default, organised by category (`skills/software-development/`, `skills/media/`).",
           "Added: `OptionalSkillSource`). Reuse a category folder that already exists in either tree.",
-          "Removed: Applies on top of the root `AGENTS.md`. Long-form: `website/docs/developer-guide/creating-skills.md`;",
-          "Removed: user docs: `website/docs/user-guide/features/skills.md`, `curator.md`."
+          "Added: `[linux, macos]`, ...), `metadata.hermes.tags`,",
+          "Added: `metadata.hermes.related_skills` (each must name a shipped skill), `metadata.hermes.config` (config.yaml settings the skill needs —",
+          "Removed rule: `skills/` — built-in, loadable by default, organised by category (`skills/github/`, `skills/mlops/`).",
+          "Removed: `OptionalSkillSource`). Categories: `autonomous-ai-agents, blockchain, communication, creative,"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:58:09.826250+00:00"
       },
       {
@@ -11572,8 +11582,8 @@
         "change": "modified",
         "old_sha": "2cd4f1c70da8854a987aea89f2c9fb79fc474e26",
         "new_sha": "55d9a7f24af0018196bf99be3632e5c79dc72337",
-        "vibe_shift": "Tightened token economy and anti-slop response brevity.",
-        "summary": "Updated `skills/autonomous-ai-agents/hermes-agent/SKILL.md` with 29 added and 1 removed non-empty lines (net +33 lines, +809 est. tokens).",
+        "vibe_shift": "Shifts from a feature overview toward concrete, action-oriented configuration handling with explicit user-facing output rules.",
+        "summary": "The skill's description now frames it around changing behavior and setup, and a new section instructs agents to apply real settings via `hermes config set` rather than promising changes or storing them in memory. It also adds a key lookup table and surface-specific rendering rules for settings.",
         "key_changes": [
           "Added: description: \"Change how you or this app behave; set up and extend Hermes.\"",
           "Added section: `Change or find a setting`",
@@ -11581,8 +11591,8 @@
           "Added rule: Find the key below, else in `references/configuration.md`, else `hermes config get <section>`.",
           "Removed: description: \"Use, configure, theme, extend, and orchestrate Hermes Agent.\""
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:27.803384+00:00"
       },
       {
@@ -12921,8 +12931,8 @@
         "change": "modified",
         "old_sha": "dc821b9a34850d3bb3338d47d3bd3fb834f955d4",
         "new_sha": "fa1093f2b9e2f578cc587f69e76fe94bc22ff0ec",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 8 added and 4 removed non-empty lines (net +4 lines, +208 est. tokens).",
+        "vibe_shift": "Slightly more automation-aware and less prescriptive about PR formatting.",
+        "summary": "The rules now require checking new public HttpApi routes against CodeModeApi.allowed and regenerating the API skill, keeping code-mode exposure in sync with API changes. PR guidance was also relaxed, replacing the verbatim template requirement with a brief description and issue reference.",
         "key_changes": [
           "Added rule: When adding or changing public `HttpApi` routes, check whether they belong in `CodeModeApi.allowed` (`packages/core/src/codemode/api.ts`) an",
           "Added rule: Keep PR descriptions brief: explain the change and how you verified it.",
@@ -12931,8 +12941,8 @@
           "Removed rule: Always use `.github/pull_request_template.md` verbatim, keeping all five required `###` headings (`### Issue for this PR`, `### Type of chan",
           "Removed rule: `fix`, `chore`, and `test` PRs must reference an existing issue (`Closes #<number>` or `Fixes #<number>`) under `### Issue for this PR`; `fe"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:40:01.884365+00:00"
       },
       {
@@ -13393,8 +13403,8 @@
         "change": "modified",
         "old_sha": "da0bdd2cbc8c1e9c471b90f8471c91e3e845df99",
         "new_sha": "ddc182ddbf8771fe359dde2052fd370e407b2457",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 108 added and 258 removed non-empty lines (net -177 lines, -2769 est. tokens).",
+        "vibe_shift": "From a single flat rule list toward a stricter, modular, accuracy-first engineering contract.",
+        "summary": "The guidelines now elevate accuracy to equal priority with performance and replace inline detail with a task-based index into docs/agents/ files. Contributors must read the relevant topic guide before touching type inference, hot paths, demos, or backlog items, making rules more binding and discoverable.",
         "key_changes": [
           "Added: PHPantom is a Rust-based PHP language server with two top priorities:",
           "Added rule: Accuracy. Types, completions, navigation, and diagnostics must match",
@@ -13403,8 +13413,8 @@
           "Removed: This is a Rust-based PHP language server. Performance and memory",
           "Removed: efficiency are critical -- PHPantom is one of the fastest language"
         ],
-        "llm_powered": false,
-        "analysis_reason": "http_403",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:56:00.904652+00:00"
       },
       {
@@ -13865,8 +13875,8 @@
         "file": "AGENTS.md",
         "old_sha": "3d8659cf18cc3007dd2e5afa2c5e867e2aeb8764",
         "new_sha": "c07c535d651822366679d558bd6b57f029f4fd91",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 43 added and 113 removed non-empty lines (net -93 lines, +163 est. tokens).",
+        "vibe_shift": "The guidance becomes more architecture-focused and maintainability-minded, with stricter scrutiny of core code and less inline procedural detail.",
+        "summary": "The guide shifts from procedural contribution rules to design principles emphasizing maintainability, minimal core-file changes, and root-cause fixes. Detailed setup, testing, and PR requirements move to linked workflow docs, while core files and domain guides are explicitly enumerated.",
         "key_changes": [
           "Added section: `Design Principles`",
           "Added: This is your project and your codebase: you will maintain it for a long time, over which a high volume of changes will be made. When making ",
@@ -13875,7 +13885,9 @@
           "Removed: > These instructions apply to **all** AI-assisted contributions to `vllm-project/vllm`.",
           "Removed: > Breaching these guidelines can result in automatic banning."
         ],
-        "timestamp": "2026-12-24T08:00:23.035598+00:00"
+        "timestamp": "2026-12-24T08:00:23.035598+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -15917,8 +15929,8 @@
         "change": "modified",
         "old_sha": "9a86dcccc3d886441abaf4da9c948786a8c1d4e8",
         "new_sha": "96c887116e04b82d89340b53f03a4f36e47b027f",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 35 added and 21 removed non-empty lines (net +15 lines, +301 est. tokens).",
+        "vibe_shift": "The project is moving from a single embedded Dioxus app toward a daemon-centric, multi-platform frontend architecture.",
+        "summary": "The guide now describes a multi-frontend architecture: GPUI desktop, Compose Android, and experimental SwiftUI, with the Dioxus app and its in-process daemon hosting removed. Development commands and layer rules were updated to match, making frontends separate consumers of the daemon over sockets.",
         "key_changes": [
           "Added: A file for [guiding coding agents](https://agents.md/). Kopuz is a Rust",
           "Added: music player with GPUI desktop and Compose Android apps. See",
@@ -15927,8 +15939,8 @@
           "Removed: A file for [guiding coding agents](https://agents.md/). Kopuz is a Rust + Dioxus",
           "Removed: music player; one Cargo workspace holds the daemon and its frontends, laid out by"
         ],
-        "llm_powered": false,
-        "analysis_reason": "http_403",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:35:27.937495+00:00"
       },
       {
@@ -16688,8 +16700,8 @@
         "change": "modified",
         "old_sha": "7edf2d906800d12089261e566091c0e4cc3d8b81",
         "new_sha": "2a9d395887bec875b7cd8adb2e777d23e9732236",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 92 added and 118 removed non-empty lines (net -47 lines, -2666 est. tokens).",
+        "vibe_shift": "More process-driven and policy-linked, emphasizing scoped decisions, evidence-based fixes, and explicit verification over inline command lists.",
+        "summary": "The guide shifts from an inline reference manual to a routing document that delegates contribution rules, priorities, and testing procedures to CONTRIBUTING, ROADMAP, and TESTING. It adds a task-to-guidance table and a correctness triage workflow, making agents follow linked policies rather than self-contained instructions.",
         "key_changes": [
           "Added: Use this file for execution. [CONTRIBUTING.md](CONTRIBUTING.md) owns contribution and",
           "Added: coding rules; [ROADMAP.md](ROADMAP.md) owns priorities and correctness policy;",
@@ -16698,8 +16710,8 @@
           "Removed: This file gives coding agents practical context for working in this repository.",
           "Removed section: `Project shape`"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:35:29.501326+00:00"
       }
     ],
@@ -17762,8 +17774,8 @@
         "change": "modified",
         "old_sha": "87a1d847654c4d352c77a66cf3ea620ba382ef64",
         "new_sha": "19809441a8b951c99a626f905eaa9268bd1e3893",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 9 added and 7 removed non-empty lines (net +3 lines, +72 est. tokens).",
+        "vibe_shift": "The guidance becomes more permissive toward Core contributions while preserving strict separation of Cloud-specific policy.",
+        "summary": "The plugin rule was narrowed to paperclip-cloud and deployment-specific work, explicitly permitting general-purpose integrations in Core. This reduces friction for self-hosted features while keeping Cloud policy out of Core.",
         "key_changes": [
           "Added rule: Build paperclip-cloud work as plugins and keep deployment policy out of Core.",
           "Added: Build hosted-only, Cloud deployment-specific, and internal QA capabilities",
@@ -17772,8 +17784,8 @@
           "Removed rule: Default to plugins and keep deployment policy out of Core.",
           "Removed: Do not implement hosted-only, vendor-specific, internal QA, or optional"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:39:13.180037+00:00"
       },
       {
@@ -19223,8 +19235,8 @@
         "file": "AGENTS.md",
         "old_sha": "4c6c953fdfb7eaf6f240836be721b1ed4f8f7366",
         "new_sha": "6be9a7456e8c700a5b3c42786f8b12f7220ba9df",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 13 added and 6 removed non-empty lines (net +7 lines, +334 est. tokens).",
+        "vibe_shift": "Review guidance becomes more procedural and effect-averse, while integration contribution rules become less explicit.",
+        "summary": "The guidance adds a review rule that classifies findings by cause so only introduced issues block, plus a requirement to challenge every newly added React effect. It also truncates the integration-contribution bullet, dropping the rule that discoverable items own a same-stem doc file and manifests never catalog items.",
         "key_changes": [
           "Added rule: Reviewing: give each finding its cause against the base (introduced,",
           "Added: pre-existing, or depends on an open decision); only an introduced finding",
@@ -19233,8 +19245,8 @@
           "Removed: [StyleX v0.19.1 CSS Support]|Use CSS-native solutions. Don't build JS workarounds for supported features.",
           "Removed: BOOTSTRAP (run every branch, <500ms):"
         ],
-        "llm_powered": false,
-        "analysis_reason": "http_403",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-27T07:57:16.076742+00:00"
       }
     ]
@@ -20000,8 +20012,8 @@
         "change": "modified",
         "old_sha": "b782a3c6aa40a2b37bb11b2bc4a05456fac6473b",
         "new_sha": "35ab56f88f2693fc1fe2108bbbab604cf33d789c",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 46 added and 314 removed non-empty lines (net -280 lines, -5289 est. tokens).",
+        "vibe_shift": "The document becomes more engineering- and safety-oriented, emphasizing disciplined contribution and protecting user data over quick setup.",
+        "summary": "The agent guide shifts from an install-focused protocol to a full contributor handbook covering build, testing, PR landing, and data-safety rules. It also tightens privacy and security expectations, making fail-closed trust and source isolation explicit for development work.",
         "key_changes": [
           "Added: GBrain is memory for people and their AI agents: TypeScript on Bun, on PGLite or Postgres. These are the rules for every agent; [CLAUDE.md](",
           "Added section: `Installing or using GBrain`",
@@ -20010,8 +20022,8 @@
           "Removed: This is your install + operating protocol. Claude Code reads `./CLAUDE.md` automatically.",
           "Removed: Everyone else (Codex, Cursor, OpenClaw, Aider, Continue, or an LLM fetching via URL):"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:37:43.763007+00:00"
       },
       {
@@ -20019,15 +20031,15 @@
         "change": "modified",
         "old_sha": "7751dfc9e817d67b43160943e6003b3f376a23d0",
         "new_sha": "bbccff172ec30fd5f3b6d24b0097b7eb43b50441",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `CLAUDE.md` with 2 added and 434 removed non-empty lines (net -512 lines, -9151 est. tokens).",
+        "vibe_shift": "The guidance moves from a detailed, tool-specific manual toward a single unified source of truth for all agents.",
+        "summary": "The repository's agent guidance was consolidated into a shared AGENTS.md, replacing a long GBrain-specific CLAUDE.md. Claude Code now inherits the same rules as every other agent, reducing duplicated and drifting instructions.",
         "key_changes": [
           "Added: Claude Code gets the same rules as every agent; nothing is special to it.",
           "Removed: GBrain is a personal knowledge brain and GStack mod for agent platforms. Pluggable",
           "Removed: engines: PGLite (embedded Postgres via WASM, zero-config default) or Postgres + pgvector"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:37:43.764096+00:00"
       },
       {
@@ -23901,8 +23913,8 @@
         "change": "modified",
         "old_sha": "b7333fc47fc406d822dbdd84f81e1a2e8bcbeb52",
         "new_sha": "d7706e1d5a9ec9a5ed18b07feb04238207d59bd6",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 19 added and 9 removed non-empty lines (net +15 lines, +971 est. tokens).",
+        "vibe_shift": "Slightly broader hardware-specific guidance with more precise runtime environment wording.",
+        "summary": "The guide adds two new task skills for audio tuning and Snapdragon power tuning, and reframes mise as a narrower tool. It also clarifies that OMARCHY_PATH comes from the session bootstrap rather than the uwsm session environment.",
         "key_changes": [
           "Added rule: [`agents/skills/mise-tools.md`](agents/skills/mise-tools.md) - adding a tool to Omarchy, and what Omarchy still uses mise for",
           "Added rule: [`agents/skills/audio-tuning.md`](agents/skills/audio-tuning.md) - authoring, measuring, and verifying laptop speaker tunings under `default",
@@ -23911,8 +23923,8 @@
           "Removed rule: [`agents/skills/mise-tools.md`](agents/skills/mise-tools.md) - adding or changing mise-managed tools",
           "Removed rule: `$OMARCHY_PATH` is set at the top level by the uwsm session environment and is always available to Omarchy runtime code."
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:39:17.144601+00:00"
       },
       {
@@ -24842,8 +24854,8 @@
         "change": "modified",
         "old_sha": "9a82321be1b0bb7b138904ed0bf2de93e24d1d8b",
         "new_sha": "50943bdb5482a70cb6a7632464e4c8d22a48a372",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 163 added and 55 removed non-empty lines (net +127 lines, +1968 est. tokens).",
+        "vibe_shift": "Slightly more disciplined about where long-form design context lives, pushing detail out of the PR body without loosening ownership expectations.",
+        "summary": "The only substantive change redirects design detail and RCAs away from the PR body toward PR comments or evidence. This keeps the PR body leaner while preserving the no-docs-tree rule and traceability of design decisions.",
         "key_changes": [
           "Added: ledger. Link design detail and RCAs from the PR body to PR comments or evidence. Never cite a repo path that does",
           "Added section: `Commit messages and PR text are public forever: keep confidential context out`",
@@ -24852,8 +24864,8 @@
           "Removed: ledger. Put design detail and RCAs in the PR body. Never cite a repo path that does",
           "Removed: | Release suite | contract lanes (flows, DB, packages) on the release tree, the deployed smoke and the browser journeys against staging, CI,"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:36:01.560110+00:00"
       },
       {
@@ -25985,14 +25997,14 @@
         "file": "AGENTS.md",
         "old_sha": "af30369fa45bc621576e97c2c94772b1167d6eca",
         "new_sha": "844e8f9c30c1fcdcad8467c188e545da4e83bd0d",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +35 est. tokens).",
+        "vibe_shift": "Slightly more observability into CI health while keeping the no-bottleneck, low-friction development philosophy intact.",
+        "summary": "The only substantive change adds two report-only CI checks—one after each merge to main and one on fork pull requests—while preserving the rule that no test blocks merges. This gives maintainers visibility into post-merge and fork health without reintroducing CI friction.",
         "key_changes": [
           "Added rule: CI is never the bottleneck. No test runs on pull requests or merges, but two report-only looks nothing waits for: one after each merge to ma",
           "Removed rule: CI is never the bottleneck. No test runs on pull requests or merges: merge when there are no conflicts, after running the tests your change "
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-26T07:57:16.240542+00:00"
       }
     ]
@@ -26606,16 +26618,14 @@
         "change": "modified",
         "old_sha": "c15e223256bd94cdbfa0ee39b80d2bc12c875059",
         "new_sha": "2ab3cf28a8a18027a16d2e40f0102929187d4b4a",
-        "vibe_shift": "Established initial `.github/copilot-instructions.md` agent contract (~1441 tokens).",
-        "summary": "Updated `.github/copilot-instructions.md` with 41 added and 0 removed non-empty lines (net +57 lines, +1441 est. tokens).",
+        "vibe_shift": "Slightly stricter privacy boundary for agent edits, with no change to workflow or validation rules.",
+        "summary": "The only change expands the protected user-layer list to cover additional private artifacts such as CV facts, voice DNA, writing samples, job descriptions, and batch tracker additions. This tightens the guardrail so agents avoid touching more personal data during repository work.",
         "key_changes": [
-          "Added section: `Instructions for GitHub Copilot in this repository`",
-          "Added: This repository is two things at once, and which one you are working on depends on what you were asked.",
-          "Added rule: A. Helping a person with their job search. If the user runs career-ops as a product (evaluate a posting, tailor a CV, scan portals, track ap",
-          "Added rule: B. Working on the repository itself. If you were asked to reproduce a bug, brief a pull request, write or fix a test, re-sync a translation,"
+          "Added rule: The user layer defined in `DATA_CONTRACT.md`: `cv.md`, `config/profile.yml`, `config/cv-facts.json`, `modes/_profile.md`, `modes/_custom.md`",
+          "Removed rule: The user layer defined in `DATA_CONTRACT.md`: `cv.md`, `config/profile.yml`, `modes/_profile.md`, `modes/_custom.md`, `article-digest.md`, `"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:13.162914+00:00"
       },
       {
@@ -26635,8 +26645,8 @@
         "change": "modified",
         "old_sha": "793766cbb78423dc0cbaf9fd8581693a4750b8f4",
         "new_sha": "0486a9fb6b2a3d9b0b99cdfb46713634bfa6c77f",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 50 added and 52 removed non-empty lines (net -1 lines, -540 est. tokens).",
+        "vibe_shift": "From emphatic, defensive guardrails toward concise, self-enforcing documentation that assumes the reader follows the text.",
+        "summary": "The rules were tightened and trimmed: the CRITICAL labels were dropped, the data-root script guidance was removed, and the auto-memory section was rewritten to state plainly that memory holds no content claims. A new section adds that rules must live in files the harness actually loads, so agents follow only what they read.",
         "key_changes": [
           "Added section: `Data Contract`",
           "Added rule: Read `modes/_custom.md` (if it exists) after `modes/_profile.md` and honor its house rules in every mode, every language and every batch ite",
@@ -26645,8 +26655,8 @@
           "Removed section: `Data Contract (CRITICAL)`",
           "Removed rule: Read `modes/_custom.md` (if it exists) after `modes/_profile.md` and honor its house rules in every mode, every language and every batch ite"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:13.164596+00:00"
       },
       {
@@ -26654,16 +26664,18 @@
         "change": "modified",
         "old_sha": "d86436b3b9826d21539ad4212b46f3be23fb4707",
         "new_sha": "037878c39aee1a35a46762edaa81b3e085e292f7",
-        "vibe_shift": "Established initial `GEMINI.md` agent contract (~101 tokens).",
-        "summary": "Updated `GEMINI.md` with 7 added and 0 removed non-empty lines (net +9 lines, +101 est. tokens).",
+        "vibe_shift": "Moves from deprecation notice to a practical compatibility shim that keeps one canonical instruction source.",
+        "summary": "The file changes from an intentional no-op into a conditional fallback for Gemini CLI users. Antigravity still avoids duplicate loading, while Gemini CLI sessions now get directed to read AGENTS.md first.",
         "key_changes": [
           "Added section: `Gemini CLI context`",
           "Added: If `AGENTS.md` is already in your context, ignore this file. Antigravity loads",
           "Added: both files, so this one does not import `AGENTS.md`: that would load the full",
-          "Added: project instructions twice."
+          "Added: project instructions twice.",
+          "Removed section: `Legacy Gemini CLI context`",
+          "Removed: Gemini CLI consumer access has transitioned to Antigravity CLI. This file is"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:13.164698+00:00"
       },
       {
@@ -26891,8 +26903,8 @@
         "file": "AGENTS.md",
         "old_sha": "76c46102bb82ddc1f70d38ce8523fd2b13f851ae",
         "new_sha": "112092596fd096ac5e723c85918469dc8128d007",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 22 added and 2 removed non-empty lines (net +29 lines, +757 est. tokens).",
+        "vibe_shift": "Moves from general guidance toward a self-sufficient, command-driven playbook that also curbs unnecessary reporting.",
+        "summary": "The guide now absorbs CONTRIBUTING.md content and adds concrete command references for testing, typechecking, linting, types, changesets, and git. It also sets expectations for concise PR comments and chat responses, reducing agent noise while making workflows self-contained.",
         "key_changes": [
           "Added: This guide is for AI coding agents working in the Svelte monorepo. It includes everything agents need from [`CONTRIBUTING.md`](./CONTRIBUTIN",
           "Added: Run these from the repo root:",
@@ -26901,7 +26913,9 @@
           "Removed: This guide is for AI coding agents working in the Svelte monorepo.",
           "Removed rule: Important: Read and follow [`CONTRIBUTING.md`](./CONTRIBUTING.md) as well - it contains essential information about testing, code structure,"
         ],
-        "timestamp": "2026-12-24T08:00:19.093524+00:00"
+        "timestamp": "2026-12-24T08:00:19.093524+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -27122,8 +27136,8 @@
         "file": "AGENTS.md",
         "old_sha": "dc488106066b5c21fca3fa5348c4068aeb04932e",
         "new_sha": "3cffc4cf9111c916a57091753f9d9ea4a0553acd",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 33 added and 17 removed non-empty lines (net +21 lines, +695 est. tokens).",
+        "vibe_shift": "The guidance shifts from PHP-only development toward a parallel Rust API with crate-scoped tooling and parity checks.",
+        "summary": "The guide now documents a Rust API alongside the PHP server, adding cargo test, fmt, clippy, and compat commands plus a Rust section. Developers get explicit per-crate workflows and a warning against full workspace builds, reflecting a dual-language codebase.",
         "key_changes": [
           "Added: | `cargo test -p appwrite-<service>` | Rust tests for one API module, on the host: SQLite files and fakes, no containers |",
           "Added: | `cargo test -p appwrite-<service> --test spec` | Check a module's Rust routes against the PHP actions they port; coverage differs by crate",
@@ -27132,7 +27146,9 @@
           "Removed rule: crates/ -- Rust workspace crates (`appwrite`, `extension`, `tools`, `utopia`) powering Rust workers and tasks. See [apps/README.md](apps/REA",
           "Removed: Action files must be `Get.php`, `Create.php`, `Update.php`, `Delete.php`, or `XList.php` (`List` is reserved). Model non-CRUD work as a prop"
         ],
-        "timestamp": "2026-12-24T08:00:36.853067+00:00"
+        "timestamp": "2026-12-24T08:00:36.853067+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -27191,8 +27207,8 @@
         "file": "AGENTS.md",
         "old_sha": "3352c63dccda623567b04f69ba2386714c0a7b34",
         "new_sha": "1ddc7524cfec82c9d94c28c988e8da2410ebec8d",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 25 added and 462 removed non-empty lines (net -518 lines, -7219 est. tokens).",
+        "vibe_shift": "From a verbose setup manual to a terse, risk-focused rule sheet that trusts automation for routine checks.",
+        "summary": "The guide was cut from a long onboarding document to a short list of hard rules, delegating mechanical checks to tooling and CI. It now emphasizes security confidentiality, policy enforcement points, and focused local testing over full-repo commands.",
         "key_changes": [
           "Added: Minimal repository instructions. Mechanical rules live in `@n8n/code-health`,",
           "Added: ESLint/Oxlint, Vize, Stylelint, and Vitest — rely on them.",
@@ -27201,7 +27217,9 @@
           "Removed: This file provides guidance on how to work with the n8n repository.",
           "Removed section: `Project Overview`"
         ],
-        "timestamp": "2026-12-24T08:00:26.304508+00:00"
+        "timestamp": "2026-12-24T08:00:26.304508+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -27227,15 +27245,17 @@
         "file": "AGENTS.md",
         "old_sha": "0273420290d947813eae0902c0cd9bd737ffb7f5",
         "new_sha": "a8989f862b5d0d2680f5da5d18f5ebf59ea9697c",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 8 added and 0 removed non-empty lines (net +11 lines, +631 est. tokens).",
+        "vibe_shift": "Tightens architectural guardrails, shifting from general correctness principles toward explicit, enforceable invariants on engine state.",
+        "summary": "Adds a new section defining the signals engine's value model: one displayed value, one pending value per hold, and at most one unrevealed lane guess per node. It constrains agents from adding extra engine state or set-aside copies, directing them to escalate such cases to the maintainer instead.",
         "key_changes": [
           "Added section: `The engine's value model: one value on screen, one pending value per hold`",
           "Added: This is the model the signals engine is built to. The rules say what the screen shows; this says what a node may store to show it. It is not",
           "Added rule: A node has the value the screen shows and one pending value per hold. Holds that overlap on a node merge into one (F-2, D-33), so two holds ",
           "Added rule: A lane is a hold of its own over the hold it reads ahead of, and only the author can open one, with a read ahead they wrote: `latest`, `isPe"
         ],
-        "timestamp": "2026-12-24T08:00:16.589917+00:00"
+        "timestamp": "2026-12-24T08:00:16.589917+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -27855,8 +27875,8 @@
         "file": "CLAUDE.md",
         "old_sha": "68756e1854d706ee820a7912b26f558773e4b52b",
         "new_sha": "ad0e5e096139fd992f22601a14702f5b2f213b27",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `CLAUDE.md` with 25 added and 11 removed non-empty lines (net +14 lines, +2374 est. tokens).",
+        "vibe_shift": "The guidance moves toward stricter, doc-first onboarding for a growing set of AI-agent integrations.",
+        "summary": "The rule file adds mandatory reference-doc rows for three new agent-related workspaces: Agent Sandbox, kagent, and Agent Substrate. Contributors must now read dedicated specs before editing these areas, keeping gating, coverage, and severity rules out of the shared file.",
         "key_changes": [
           "Added: | Working on the **Agent Sandbox workspace** (`/agent-sandbox`: Sandboxes, claims, warm pools) | [docs/agent-sandbox.md](docs/agent-sandbox.",
           "Added: | Working on the **kagent workspace** (`/kagent`: Overview, Agents, MCP servers, Models) | [docs/kagent.md](docs/kagent.md) — configuration ",
@@ -27865,8 +27885,8 @@
           "Removed rule: SSE streaming: `/api/events/stream`, `/api/traffic/flows/stream`",
           "Removed rule: Workloads: `/api/workloads/{kind}/{ns}/{name}/...` (logs, restart, scale, pause, resume, revisions, rollback, images, history). `pause`/`res"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-27T07:57:24.994431+00:00"
       }
     ]
@@ -28361,8 +28381,8 @@
         "file": "AGENTS.md",
         "old_sha": "97930d65639e76d3b64f79fded3554f124f3d10b",
         "new_sha": "7f610425c0488aaa57acf51a8dc4267e7874ef98",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 21 added and 5 removed non-empty lines (net +19 lines, +1044 est. tokens).",
+        "vibe_shift": "The guidance becomes more prescriptive and process-heavy, emphasizing disciplined comments and shared-resource coordination.",
+        "summary": "The rules now add a detailed comment-style policy and a shared-device reservation protocol. Development guidance shifts toward stricter comment hygiene and coordinated hardware access across hosts.",
         "key_changes": [
           "Added rule: Comments should be rare, short, factual, in English and explain only non-obvious external constraints, compatibility requirements or busines",
           "Added rule: Do not narrate the code, repeat a function or variable name in prose, state the obvious, or add speculative, conversational, promotional, or",
@@ -28371,8 +28391,8 @@
           "Removed rule: Comments should be rare, factual, and explain only non-obvious external constraints or business invariants.",
           "Removed rule: Every build defaults to the NDK in `tools/ci/toolchains.env`, as CI does. CI runs `testReleaseUnitTest`; when a test fails only in CI, run t"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-26T07:57:06.669032+00:00"
       }
     ]
@@ -28730,8 +28750,8 @@
         "file": "AGENTS.md",
         "old_sha": "8938f9a9db3aacf5c56ea56cc45b9af7b89c518e",
         "new_sha": "4de6aa9003ac191b573e7604cf6be5502510a161",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 18 added and 1 removed non-empty lines (net +19 lines, +337 est. tokens).",
+        "vibe_shift": "Slightly stricter scoping of contributor reading and public documentation boundaries.",
+        "summary": "The rules add a required reading trigger for Workspace Meta, named local Flocks, and their sync/import-export paths, pointing contributors to native engine switch rules. Public documentation guidance now explicitly forbids documenting Developer mode or Beta features.",
         "key_changes": [
           "Added rule: Workspace Meta, named local Flocks, or their sync and import/export paths:",
           "Added: read the [native engine switch rules](packages/shared/src/node/AGENTS.md#native-engine-switch-and-the-legacy-path).",
@@ -28739,7 +28759,9 @@
           "Added: documenting Developer mode or Beta features in public docs — and the",
           "Removed: [`site-docs/content/docs/`](site-docs/content/AGENTS.md) (`en` and `zh`) and the"
         ],
-        "timestamp": "2026-12-25T08:19:15.095397+00:00"
+        "timestamp": "2026-12-25T08:19:15.095397+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       }
     ]
   },
@@ -30368,8 +30390,8 @@
         "change": "modified",
         "old_sha": "9f68262444aae8d3a74e1b6ac553834f5fba09dd",
         "new_sha": "0d67bca26b7ac7d09da86c478f6a9549798c10b9",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 12 added and 8 removed non-empty lines (net +5 lines, +77 est. tokens).",
+        "vibe_shift": "The guide shifts toward enforcing startup performance discipline in the frontend while becoming slightly less prescriptive about PR evidence.",
+        "summary": "The guide adds a frontend bundle-budget rule requiring features to register eagerly but load views, dialogs, parsers and action logic lazily, checked by a new bundle command. It also drops the evals directory reference and trims the PR evidence section.",
         "key_changes": [
           "Added rule: `e2e/` — Playwright UI tests (`pnpm e2e`).",
           "Added rule: A feature's `index.ts` registers; views, dialogs, parsers and what actions do load on first use",
@@ -30378,8 +30400,8 @@
           "Removed rule: `e2e/` — Playwright UI tests (`pnpm e2e`). `evals/` — code-intelligence evals (`pnpm eval`).",
           "Removed: | Code intelligence / language support            | The fixture used and `language_smoke` output; `pnpm eval` numbers for Java              "
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:36:05.346256+00:00"
       },
       {
@@ -31569,8 +31591,8 @@
         "file": "AGENTS.md",
         "old_sha": "68107ad14103bd85163b4afa89f8fa9a4cfb7b83",
         "new_sha": "c72482a496f8b80bfbe51ed15ab339304b511ec8",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 50 added and 10 removed non-empty lines (net +41 lines, +966 est. tokens).",
+        "vibe_shift": "Slightly more explicit and readable, with no substantive policy change beyond the agent-access wording.",
+        "summary": "The guidance is largely unchanged, with two edits: the trust-boundary rule now says coding agents have full access by default, and the iPhone notification preview section is rewritten in clearer, more explicit language. The effect is a small clarification of agent permissions and a more readable description of mobile preview retention and deletion.",
         "key_changes": [
           "Added: policy, IPC sender validation, and their tests. Coding agents already have full access by default.",
           "Added: On iPhone, the Notification Service Extension can store up to 20 sealed previews of replies",
@@ -31579,7 +31601,9 @@
           "Removed: policy, IPC sender validation, and their tests. Coding agents already have `danger-full-access`.",
           "Removed: The iPhone Notification Service Extension also keeps up to 20 recent sealed main-chat reply"
         ],
-        "timestamp": "2026-12-25T08:19:21.139264+00:00"
+        "timestamp": "2026-12-25T08:19:21.139264+00:00",
+        "llm_powered": true,
+        "analysis_reason": "model"
       },
       {
         "file": ".agents/skills/as/SKILL.md",
@@ -31886,16 +31910,16 @@
         "change": "modified",
         "old_sha": "c72482a496f8b80bfbe51ed15ab339304b511ec8",
         "new_sha": "bba172b7046604a5228fa91574982ed81274238b",
-        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
-        "summary": "Updated `AGENTS.md` with 28 added and 1 removed non-empty lines (net +27 lines, +658 est. tokens).",
+        "vibe_shift": "Redaction becomes more precise and context-aware, trading blanket masking for fewer false positives.",
+        "summary": "The secret-redaction rule gained new exceptions for short saved values, Vault login passwords, and 4-to-7 digit numbers. This narrows masking to reduce false positives while keeping publish checks and labeled-password rules strict.",
         "key_changes": [
           "Added: 2026-12-16. A saved value of fewer than 4 characters is not masked on any path, because it hides",
           "Added: ordinary numbers and words (`MIN_SHORT_SECRET_LENGTH`). The rules for labeled passwords and key",
           "Added: formats still apply to it. Decided by the developer on 2026-12-28. The password of a Vault login is",
           "Added: masked only after OpenBot fills it, or types it in a page and saves it, until the app stops"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:58:51.098727+00:00"
       },
       {
@@ -34263,8 +34287,8 @@
         "change": "modified",
         "old_sha": "a908febb04c7be9fcaec1732bf49176d08986642",
         "new_sha": "5f441d7eb3472f90c03c195b998cba90e4496078",
-        "vibe_shift": "Expanded operational specification (+364 tokens).",
-        "summary": "Updated `SKILL.md` with 28 added and 5 removed non-empty lines (net +33 lines, +364 est. tokens).",
+        "vibe_shift": "From a flexible drawing guide toward a stricter, more auditable delivery workflow with explicit failure handling.",
+        "summary": "The skill now routes export specs to the matching style, adds a mandatory step checklist with early delivery, and defines a browserless fallback. It also tightens licensing guidance and clarifies that self-check cannot be reported as passed without a browser.",
         "key_changes": [
           "Added: 用户给了导出规格时，由规格决定风格，不套用默认的分层动态：",
           "Added: | 线宽（stroke）、线性双色（line-duo）等变体（variant）、24 网格 | 线性 |",
@@ -34273,8 +34297,8 @@
           "Removed rule: `scripts/check.mjs`：自检脚本。在无头 Chrome 里截出静止、悬停、悬停过程的中间帧、24px、28px 和所有色板，读出每一页的脚本报错，并用 `scripts/measure.js` 对照 `PROMPT.md` 里能量化的规则逐个测量，结果写进 `fi",
           "Removed rule: 新做一套：把本 skill 的 `index.html`、`src/`、`scripts/` 复制到目标位置（一个新目录或新仓库），在那份副本里工作。保留每个文件开头的版权声明；`PROMPT.md` 和 `SKILL.md` 只留在 skill 里，不要复制进去（见 `LICE"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:36:03.334701+00:00"
       },
       {
@@ -35204,8 +35228,8 @@
         "change": "modified",
         "old_sha": "a271a2e076aacb3cbeb008b0663d0c565ae6e4c3",
         "new_sha": "b7c159806a7938c3f1e375e9aa4336434352af0f",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 6 added and 6 removed non-empty lines (net +0 lines, +246 est. tokens).",
+        "vibe_shift": "A narrow, incremental scope expansion reflecting a new storage provider rather than a change in agent guidance philosophy.",
+        "summary": "The only substantive change expands the storage module guide's scope to cover Google Cloud Storage alongside local, S3 and Azure providers. This signals that GCS is now a supported blob storage backend that agents must account for when working on storage routes.",
         "key_changes": [
           "Added: | [`backend/nodejs/apps/src/modules/storage/`](./backend/nodejs/apps/src/modules/storage/AGENTS.md) | Blob storage routes and the local, S3,",
           "Added: | Graph | `DATA_STORE` | `neo4j` (the default in Helm, `backend/env.template`, and `install.sh` with `PIPESHUB_STORES=classic`, eval, an off",
@@ -35214,8 +35238,8 @@
           "Removed: | [`backend/nodejs/apps/src/modules/storage/`](./backend/nodejs/apps/src/modules/storage/AGENTS.md) | Blob storage routes and the local, S3 ",
           "Removed: | Graph | `DATA_STORE` | `neo4j` (the default for a new install in `install.sh`, Helm and `backend/env.template`; an install that keeps exis"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:56:27.356834+00:00"
       },
       {
@@ -35863,11 +35887,13 @@
       "CLAUDE.md": "30894753884e2bf3a943424a2bb72df3dcf6a6b1"
     },
     "source": "trending",
-    "archetype": "Anti-Slop Minimalist",
-    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Ship one clean concern at a time, keep the workspace plumbing intact, and never let a stale training cutoff override the authors' reality.",
     "discovered_at": "2026-12-24T08:00:40.408294+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "pydantic/pydantic": {
     "stars": 30331,
@@ -35880,11 +35906,13 @@
       "AGENTS.md": "210125cc7db996036876b2a34033c156498a4960"
     },
     "source": "trending",
-    "archetype": "Pragmatic Systems",
-    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "archetype": "Engineering Craft",
+    "vibe": "A terse, process-first contributor guide that delegates craft to CONTRIBUTING.md and trusts the repo's conventions over prose.",
     "discovered_at": "2026-12-24T08:00:42.517274+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "apache/kafka": {
     "stars": 34510,
@@ -35897,11 +35925,13 @@
       "AGENTS.md": "12a46fa7dfb67b9c403c76796866ed0868c42dd2"
     },
     "source": "trending",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "archetype": "Pragmatic Systems",
+    "vibe": "A disciplined, process-first guide that treats agents like junior committers on a 34k-star distributed system.",
     "discovered_at": "2026-12-24T08:00:44.589765+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "electron/electron": {
     "stars": 124586,
@@ -35917,10 +35947,12 @@
     },
     "source": "trending",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "vibe": "Never trust the registry, never trust the GC, never trust a patch to survive a roll.",
     "discovered_at": "2026-12-24T08:00:47.354535+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "eslint/eslint": {
     "stars": 27801,
@@ -35934,10 +35966,12 @@
     },
     "source": "trending",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "vibe": "Strict layered purity, 99% coverage gates, and no hand-edited generated files — discipline as a feature.",
     "discovered_at": "2026-12-24T08:00:50.036035+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "f/prompts.chat": {
     "stars": 181382,
@@ -35952,11 +35986,13 @@
       "CLAUDE.md": "dd0db19a332cae6298f17d938c81aacaccbb7884"
     },
     "source": "trending",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Ship fast with strict types, server-first React, and zero hardcoded strings.",
     "discovered_at": "2026-12-25T08:19:26.573993+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "pydantic/monty": {
     "stars": 9969,
@@ -35969,11 +36005,13 @@
       "AGENTS.md": "67bdd4f5dc51fa9c4feee42d5c823ea2e109226d"
     },
     "source": "trending",
-    "archetype": "Anti-Slop Minimalist",
-    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+    "archetype": "Defensive Architect",
+    "vibe": "Sandbox paranoia as a design principle: structural confinement over runtime checks, and no cleverness that widens the blast radius.",
     "discovered_at": "2026-12-25T08:19:28.484178+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "yetone/alma": {
     "stars": 2972,
@@ -35988,11 +36026,13 @@
       "CLAUDE.md": "0308a4b4dbb603234c97645315e4196d9656a170"
     },
     "source": "popular_stars",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "archetype": "Pragmatic Systems",
+    "vibe": "One UI stack, one rulebook, and every reporter gets their name on the wall.",
     "discovered_at": "2026-12-25T08:19:30.331004+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "storytold/cadcraft": {
     "stars": 9287,
@@ -36007,10 +36047,12 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "vibe": "Clean-room discipline with a compiler-enforced layer cake: no unsafe, no shortcuts, no pretending it works.",
     "discovered_at": "2026-12-25T08:19:32.291191+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "anomalyco/blood": {
     "stars": 10209,
@@ -36040,7 +36082,7 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "vibe": "Self-hosting purist who deletes the old path, extends the owner, and measures before touching a single line.",
     "discovered_at": "2026-12-25T08:19:33.858140+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -36049,8 +36091,8 @@
         "file": "AGENTS.md",
         "old_sha": "b7699602564796053062c2fc776b692c469c46a0",
         "new_sha": "a252ba8b9be7264ac5fc43eaead89fb4ef91a67d",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 9 added and 6 removed non-empty lines (net +5 lines, +249 est. tokens).",
+        "vibe_shift": "Tightens process discipline, moving from advisory guidance to enforced pre-edit reading and gated merge checks.",
+        "summary": "The guide now mandates reading the core skill, style, and invariants docs before any edit or PR, and adds an explicit finish/PR gate with ratchet, kaizen, and breaking-change tagging. Workflow commands shift to a user-cache store with a stage-only load and a renamed dev binary.",
         "key_changes": [
           "Added: Self-hosting programming language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (typ",
           "Added: Read [skills/blood/SKILL.md](skills/blood/SKILL.md), [docs/style.md](docs/style.md), and [docs/invariants.md](docs/invariants.md) before edi",
@@ -36059,8 +36101,8 @@
           "Removed: Self-hosting systems language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (types, ",
           "Removed rule: Architecture, canonical owners & PR review: check [docs/invariants.md](docs/invariants.md) and [docs/style.md](docs/style.md) before writing"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-27T07:57:19.069226+00:00"
       },
       {
@@ -36068,8 +36110,8 @@
         "change": "modified",
         "old_sha": "a252ba8b9be7264ac5fc43eaead89fb4ef91a67d",
         "new_sha": "9a3916ba1dccee23a9acedde381318e679075f35",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 5 added and 5 removed non-empty lines (net +0 lines, +2 est. tokens).",
+        "vibe_shift": "A consolidation toward self-hosted, Blood-only tooling with slightly tighter retirement and documentation hygiene.",
+        "summary": "The guidance now routes kaizen enforcement through the Blood-native `blood-dev kaizen` command instead of the external `tools/kaizen-check` script, aligning tooling with the repo's write-in-Blood invariant. It also adds `daemon` to the retired-verb list and points the std-store toggle at its defaults doc.",
         "key_changes": [
           "Added: Set `BLOOD_STD_STORE=0` (or empty) to disable the sealed `std-store` ([blood-defaults.md](docs/blood-defaults.md)).",
           "Added rule: Finish & PR gate: run `blood check`, `blood lint`, `blood-dev ci ratchet-diff --base REF --ratchet lint --scope std --scope compiler --inclu",
@@ -36078,8 +36120,8 @@
           "Removed: Set `BLOOD_STD_STORE=0` (or empty) to disable mounting the sealed `std-store`; an invalid explicit path fails closed.",
           "Removed rule: Finish & PR gate: run `blood check`, `blood lint`, `blood-dev ci ratchet-diff --base REF --ratchet lint --scope std --scope compiler --inclu"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:36:44.908963+00:00"
       },
       {
@@ -36171,8 +36213,8 @@
         "change": "modified",
         "old_sha": "9a3916ba1dccee23a9acedde381318e679075f35",
         "new_sha": "befbc25a1df1a79966c7997d3c3dbc2f708ca87c",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `AGENTS.md` with 12 added and 12 removed non-empty lines (net +0 lines, +1 est. tokens).",
+        "vibe_shift": "Slightly stricter release hygiene with more concise, less verbose guidance.",
+        "summary": "The main change tightens the PR gate: behavioral breaks now require a migration note in the unreleased migrations file, not just a Breaking line. Wording elsewhere is trimmed for brevity without altering the underlying rules.",
         "key_changes": [
           "Added: Self-hosting language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (types, ownershi",
           "Added rule: Style, naming, UI & build DSLs: [docs/style.md](docs/style.md) (naming, folders, visibility, APIs, [build DSLs](docs/style.md#build-dsls-fro",
@@ -36181,8 +36223,8 @@
           "Removed: Self-hosting programming language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (typ",
           "Removed rule: Style, naming, UI & build DSLs: [Blood style and naming](docs/style.md) (naming, folders, visibility, APIs, [build DSLs](docs/style.md#build"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:10.338270+00:00"
       },
       {
@@ -36190,14 +36232,14 @@
         "change": "modified",
         "old_sha": "bd0aa82654ba1e64a72eed8b64a641a7f9f4c969",
         "new_sha": "77fc0fedbe15d84a986c2e3c543aff6d669ce28e",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `compiler/llvm/AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +0 est. tokens).",
+        "vibe_shift": "Essentially stable guidance with a single wire-format version increment.",
+        "summary": "The only substantive change bumps the unified BIR wire format from v32 to v33 in the LLVM emission guidance. All other rules, including ABI rendering, loop metadata, shard batching, and runtime declaration handling, remain unchanged.",
         "key_changes": [
           "Added rule: `BirModule` uses unified `@derive(bind.Pack)` BIR wire v33 (`BirWireEnvelope`, `BirPackedFunction`, `BirFrames`); `BirModule.refs` is typed ",
           "Removed rule: `BirModule` uses unified `@derive(bind.Pack)` BIR wire v32 (`BirWireEnvelope`, `BirPackedFunction`, `BirFrames`); `BirModule.refs` is typed "
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:10.338459+00:00"
       },
       {
@@ -36205,8 +36247,8 @@
         "change": "modified",
         "old_sha": "b0c75633146dd3f76df84242ae25d65d4e1c9775",
         "new_sha": "62dd9d242b123e0f20c16aec37d193f474f8ae03",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `pkg/ui/AGENTS.md` with 16 added and 5 removed non-empty lines (net +11 lines, +280 est. tokens).",
+        "vibe_shift": "More precise and defensive, emphasizing correct unit decoding and explicit handling of edge-case markers.",
+        "summary": "The guide now documents a finer run-size encoding (1/64 pt) with decode helpers, marker and overlay-bit rules, and scaled-text shift semantics. It also adds pointers to new style, memo, semantic, and ABI files, reducing the risk of mis-decoding sizes or missing modules.",
         "key_changes": [
           "Added rule: Run size units, markers & overlay bit: `TextRun.size_milli` and `IconRun.size_milli` encode",
           "Added: 1/64 pt (`ui.engine.RUN_SIZE_UNITS_PER_PT = 64.0`, max `1023.984375` pt; changed from 1/16 pt in",
@@ -36215,8 +36257,8 @@
           "Removed rule: `pkg/ui/gpu/abi.blood` + `pkg/ui/host/abi.blood` + `pkg/ui/window/shell.blood` + `pkg/ui/window/display.blood` — the `@repr(C, nopad)` GPU A",
           "Removed rule: `ui.blood`, `app.blood`, `step.blood`, `view.blood`, `slab/slab.blood`, `slab/layout.blood` — core geometry and identity, `Effect`/`Cmds`, f"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:10.339204+00:00"
       },
       {
@@ -36224,8 +36266,8 @@
         "change": "modified",
         "old_sha": "dea6ad8f37d9d88ae8e14d4c1e64314bab1caa57",
         "new_sha": "3cfbd21c2b17d6da98db7eccc2c3b86ab4282182",
-        "vibe_shift": "Surgical rule refinement (+4 / -4 lines).",
-        "summary": "Updated `skills/blood/SKILL.md` with 4 added and 4 removed non-empty lines (net +0 lines, -3 est. tokens).",
+        "vibe_shift": "A routine version bump with no directional change in guidance or expectations.",
+        "summary": "The only substantive change is bumping the documented snapshot from v0.0.26 to v0.0.27. Guidance, workflow steps, and std signatures are otherwise unchanged, so development practice stays the same.",
         "key_changes": [
           "Added: The `v0.0.27` snapshot matches the syntax below.",
           "Added rule: Net: tls grpc quic jsonrpc jwt mcp | Text: regex diff fuzzy syntax grammar tree_sitter ansi text.font | UI/media: ui tui terminal vt pty ima",
@@ -36233,12 +36275,14 @@
           "Removed: The `v0.0.26` snapshot matches the syntax below.",
           "Removed rule: Net: tls grpc quic jsonrpc jwt mcp | Text: regex diff fuzzy syntax grammar tree_sitter ansi | UI/media: ui tui terminal vt pty image audio f"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:10.339715+00:00"
       }
     ],
-    "source_commit": "700870e281969989680c471b9897971a1836aee4"
+    "source_commit": "700870e281969989680c471b9897971a1836aee4",
+    "llm_powered": true,
+    "analysis_reason": "model"
   },
   "Gamer92000/echo-dot-assist": {
     "stars": 3861,
@@ -36251,10 +36295,10 @@
       "CLAUDE.md": "30287f2862720abe345d67bda62f0b9394f105f2"
     },
     "source": "trending",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Reverse-engineers Amazon's firmware, then builds a C daemon that speaks Home Assistant without a single cloud packet.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-26T07:57:17.653184+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -36288,10 +36332,10 @@
       ".agents/skills/vuln-check/SKILL.md": "ebb4c68ee204a43d31530c560d39d6fed0ab6d0d"
     },
     "source": "trending",
-    "archetype": "Engineering Craft",
-    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Defensive Architect",
+    "vibe": "Zero-core-change discipline: every boundary is a gate, every fact has one source of truth, and the renderer stays silent.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-26T07:57:18.347422+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -36431,9 +36475,9 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Ships a Windows shell replacement with a safety harness: 300-line modules, dry-run installs, and never touching the live system unasked.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-26T07:57:18.929267+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -36450,10 +36494,10 @@
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
     },
     "source": "popular_stars",
-    "archetype": "Engineering Craft",
-    "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Speak the wire protocol directly, mirror the stdlib, and test against a real cluster — no mocks, no JVM, no excuses.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-26T07:57:19.742768+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -36469,10 +36513,10 @@
       "AGENTS.md": "cb0df3f317690fa94026a8b7692cc4cedfccbf2d"
     },
     "source": "popular_stars",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Ships a cross-platform desktop framework with zero-cgo discipline, measured binary budgets, and a ruthless 'apps pay only for what they use' ethos.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-26T07:57:20.307522+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -36489,9 +36533,9 @@
     },
     "source": "trending",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Ships a GitHub Action like a production service: strict types, explicit lifecycles, and a firewall that fails the build if you get sloppy.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-27T07:57:31.509142+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -36562,9 +36606,9 @@
     },
     "source": "trending",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Ships a 12-skill bundle like a regulated product: pinned invariants, layered clients, and a validation gauntlet before every push.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-27T07:57:32.510148+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -36886,9 +36930,9 @@
     },
     "source": "trending",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Ship the honest contract, guard the invariants, and refuse to play whack-a-mole with edge cases.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-27T07:57:33.121797+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -36919,10 +36963,10 @@
       "AGENTS.md": "0e43367e4a04768d288deefb1a2faa5db956704d"
     },
     "source": "trending",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "A disciplined systems engineer who fixes root causes, freezes scope, and lets tests hold the rules instead of prose.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-27T07:57:33.726923+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -36931,8 +36975,8 @@
         "file": "AGENTS.md",
         "old_sha": "91ff505c1e3fb3259c95bf4938d4ca47ac99b0eb",
         "new_sha": "0e43367e4a04768d288deefb1a2faa5db956704d",
-        "vibe_shift": "Surgical rule refinement (+3 / -3 lines).",
-        "summary": "Updated `AGENTS.md` with 3 added and 3 removed non-empty lines (net +0 lines, +42 est. tokens).",
+        "vibe_shift": "A minor documentation refinement that sharpens ownership boundaries for custom UI input code.",
+        "summary": "The only substantive change is a new file mapping, `lib/custom-ui-input.ts`, added to the sessions topic note. This routes custom UI key-input work to the session lifecycle documentation rather than the chat transcript area.",
         "key_changes": [
           "Added rule: [sessions.md](docs/agents/sessions.md): AgentSession lifecycle, `!` commands, fork and branching, session file reads and rewrites, SSE recon",
           "Added rule: [files-and-access.md](docs/agents/files-and-access.md): the `/api/files` allow-list (the security boundary), worktrees and project grouping,",
@@ -36940,8 +36984,8 @@
           "Removed rule: [sessions.md](docs/agents/sessions.md): AgentSession lifecycle, `!` commands, fork and branching, session file reads and rewrites, SSE recon",
           "Removed rule: [files-and-access.md](docs/agents/files-and-access.md): the `/api/files` allow-list (the security boundary), worktrees and project grouping,"
         ],
-        "llm_powered": false,
-        "analysis_reason": "http_403",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-28T08:59:48.080667+00:00"
       }
     ]
@@ -36957,10 +37001,10 @@
       "AGENTS.md": "a7a57a16f52ae540fef864e9d21c6ec88d2303a5"
     },
     "source": "popular_stars",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Measure everything, virtualize everything, and never ship a cue you can't justify with a native capture.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-27T07:57:34.323695+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -36987,9 +37031,9 @@
     },
     "source": "trending",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "One codebase, one patch series, zero platform forks — and every field must survive the round trip.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-28T09:00:03.529019+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -37023,8 +37067,8 @@
         "change": "modified",
         "old_sha": "112a327590dd3c822fc33f6d191c24c53501ae8b",
         "new_sha": "e45cfa8a2ec4c0388fa5e29dfbc73c5f76c99354",
-        "vibe_shift": "Surgical rule refinement (+7 / -6 lines).",
-        "summary": "Updated `AGENTS.md` with 7 added and 6 removed non-empty lines (net +1 lines, +17 est. tokens).",
+        "vibe_shift": "The project is incrementally refining native desktop UI polish while keeping its patch and capability bookkeeping precise.",
+        "summary": "The guide now documents a 41st native capability, moltskin-panel-wco, which gives the Windows panel a frameless window-controls overlay. It also raises the MCP tool count to 72 and updates patch statistics, so developers must account for the new flag in capability checks and UI work.",
         "key_changes": [
           "Added: ├── chromium.py              Chromium 启动参数与 41 项能力校验",
           "Added: ├── mcp_server.py            72 个结构化 MCP 工具服务端",
@@ -37033,8 +37077,8 @@
           "Removed: ├── chromium.py              Chromium 启动参数与 40 项能力校验",
           "Removed: ├── mcp_server.py            71 个结构化 MCP 工具服务端"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T03:36:14.067174+00:00"
       },
       {
@@ -37097,10 +37141,10 @@
       ".codex/skills/warp-release-notes/SKILL.md": "78093d5c74b00b1a4221b5d96333a5c93a892c53"
     },
     "source": "trending",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Engineering Craft",
+    "vibe": "A disciplined GPU-systems shop where every rule exists because something once crashed, flaked, or confused a user.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-28T09:00:04.110864+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -37251,10 +37295,10 @@
       "AGENTS.md": "1c81d86c5c311458bb805b716235fac34d226af6"
     },
     "source": "popular_stars",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Ship the general fix, gate the game-specific hack, and write down why — or don't merge it.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-28T09:00:04.712270+00:00",
     "pr_url": null,
     "status": "discovered",
@@ -37276,9 +37320,9 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Ships a cross-agent book pipeline where every invariant is enforced by a test, not a hope.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-28T09:00:05.701494+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -37297,9 +37341,9 @@
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Treats AI agents as junior committers with a badge, a rate limit, and a flaky-test detector.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-28T09:00:06.678124+00:00",
     "pr_url": null,
     "status": "discovered"
@@ -37309,9 +37353,9 @@
     "language": "Python",
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Code-drawn art as a declared last resort, with seam proofs, strict QC gates, and zero silent substitutions.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T03:40:08.241529+00:00",
     "source": "trending",
     "pr_url": null,
@@ -37371,10 +37415,10 @@
     "stars": 22847,
     "language": "Python",
     "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "A calm, evidence-first operator that separates what's configured from what's actually proven to work.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T03:40:08.798884+00:00",
     "source": "trending",
     "pr_url": null,
@@ -37391,10 +37435,10 @@
     "stars": 3953,
     "language": "Rust",
     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "archetype": "Anti-Slop Minimalist",
-    "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Defensive Architect",
+    "vibe": "Reverse-engineers WeChat with the discipline of a bank core: one writer per profile, no stringly-typed errors, and no parallel state.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T03:40:10.859173+00:00",
     "source": "trending",
     "pr_url": null,
@@ -37423,10 +37467,10 @@
     "stars": 2712,
     "language": "TypeScript",
     "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Ship small, verified, real-device changes with honest disclosure and zero clever shortcuts.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T03:40:40.182224+00:00",
     "source": "trending",
     "pr_url": null,
@@ -37693,14 +37737,14 @@
         "change": "modified",
         "old_sha": "ce4fddd0a03376b72dc929e129b8bd041999eba3",
         "new_sha": "310e8b64d583917b31ba447e4bc073611688d50a",
-        "vibe_shift": "Surgical rule refinement (+2 / -0 lines).",
-        "summary": "Updated `skills/google-maps/SKILL.md` with 2 added and 0 removed non-empty lines (net +2 lines, +93 est. tokens).",
+        "vibe_shift": "Slightly more cautious and platform-specific, adding verification steps for Android route accuracy.",
+        "summary": "The Google Maps skill now adds an Android-specific directions reference and requires reading it before reporting routes. This makes route guidance more reliable by flagging saved options like Avoid tolls that can alter or be ignored in driving times.",
         "key_changes": [
           "Added rule: On Android, read [references/android-directions.md](references/android-directions.md) first. Saved route options such as Avoid tolls can cha",
           "Added rule: [references/android-directions.md](references/android-directions.md): directions on Android, with route links, saved route options, transit "
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:56:33.870621+00:00"
       },
       {
@@ -37708,8 +37752,8 @@
         "change": "modified",
         "old_sha": "c8fa3806f65d797995d8de59d98d32cc0fbd8073",
         "new_sha": "abfd13f71d1f23593d59fe609c1a7161e1e094ec",
-        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
-        "summary": "Updated `skills/settings/SKILL.md` with 5 added and 3 removed non-empty lines (net +2 lines, +180 est. tokens).",
+        "vibe_shift": "The guidance becomes more defensive and platform-adaptive, emphasizing verified navigation over fixed assumptions.",
+        "summary": "The settings skill now routes iPhone navigation through phone_goto instead of app:// URLs and explains when phone_scrape is unavailable. It also adds guidance for iOS 27's Appearance versus Display & Brightness naming and for switching Dark/Light mode safely.",
         "key_changes": [
           "Added rule: Reach a known page with `phone_goto`, naming each row by the words on screen. Routes differ by platform: `phone_goto({route: [\"General\", \"Ab",
           "Added rule: `phone_scrape` reads a page without changing anything, and requires screenshots in `hybrid` or `screen` read mode. A tree-only session refus",
@@ -37718,8 +37762,8 @@
           "Removed rule: Read a known page without changing anything with `phone_scrape`, and reach a page with `phone_goto`. Both name each row by the words on scre",
           "Removed rule: Row names differ by maker and OS version. When a row is not on screen, scroll the whole list or use the Settings search before deciding it i"
         ],
-        "llm_powered": false,
-        "analysis_reason": "provider_blocked",
+        "llm_powered": true,
+        "analysis_reason": "model",
         "timestamp": "2026-12-29T08:56:33.870827+00:00"
       }
     ]
@@ -37729,9 +37773,9 @@
     "language": "Rust",
     "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. ",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Ship fast on main, but every rule is a ratchet, every claim needs a failing check, and every word is written as if public.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T03:40:44.180866+00:00",
     "source": "popular_stars",
     "pr_url": null,
@@ -37795,9 +37839,9 @@
     "language": "TypeScript",
     "description": "record and replay the web",
     "archetype": "Pragmatic Systems",
-    "vibe": "Clean and practical instructions tailored for real-world development.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Ship the change, but prove the pixels — replay evidence or it didn't happen.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T08:58:53.868732+00:00",
     "source": "popular_stars",
     "pr_url": null,
@@ -37816,10 +37860,10 @@
     "stars": 1233,
     "language": "Python",
     "description": "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
-    "archetype": "Hacker Velocity",
-    "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Defensive Architect",
+    "vibe": "Ask first, verify every step, write it down before the context dies.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T08:58:54.598608+00:00",
     "source": "popular_stars",
     "pr_url": null,
@@ -37836,10 +37880,10 @@
     "stars": 3296,
     "language": "TypeScript",
     "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Engineering Craft",
+    "vibe": "Beauty is productivity — every pixel, frame, and process boundary is a deliberate design decision.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T08:58:55.784438+00:00",
     "source": "popular_stars",
     "pr_url": null,
@@ -37860,10 +37904,10 @@
     "stars": 7508,
     "language": "Python",
     "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Engineering Craft",
+    "vibe": "One design system, zero hand-rolled pixels — every screen looks like it was written by the same person.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T08:58:59.028113+00:00",
     "source": "popular_stars",
     "pr_url": null,
@@ -37901,9 +37945,9 @@
     "language": "C",
     "description": "A code-first film studio written in Blood",
     "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "Every film is a pure function of time, and every rule is enforced by a linter that will reject your PR.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-29T08:58:59.901848+00:00",
     "source": "popular_stars",
     "pr_url": null,
@@ -37942,10 +37986,10 @@
     "stars": 8456,
     "language": "TypeScript",
     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Cut by words, not timelines — one scene that reads what differs, rendered deterministically on your own GPU.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-30T08:49:46.359217+00:00",
     "source": "trending",
     "pr_url": null,
@@ -37983,10 +38027,10 @@
     "stars": 96911,
     "language": "Go",
     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-    "archetype": "Defensive Architect",
-    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Anti-Slop Minimalist",
+    "vibe": "Delete the shim, kill the legacy path, and make the compiler prove the rest.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-30T08:49:48.918350+00:00",
     "source": "trending",
     "pr_url": null,
@@ -38017,10 +38061,10 @@
     "stars": 18280,
     "language": "JavaScript",
     "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-    "archetype": "Pragmatic Systems",
-    "vibe": "Clean and practical instructions tailored for real-world development.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Defensive Architect",
+    "vibe": "Ships original document engines with license hygiene, spec citations, and a hard refusal to silently corrupt user files.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-30T08:49:49.655459+00:00",
     "source": "trending",
     "pr_url": null,
@@ -38038,9 +38082,9 @@
     "language": "General",
     "description": "OpenGithub 社区：让每一个开源项目被发现、被看见。欢迎投稿，成为社区贡献者 🎉  OpenGithub Community: Let every open-source project be discovered and seen. Submit your PR project and become a community contributor  ",
     "archetype": "Pragmatic Systems",
-    "vibe": "Clean and practical instructions tailored for real-world development.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "vibe": "A surgical content-sync pipeline: touch only the three tables you were told to touch, verify the counts, and never commit on the user's behalf.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-30T08:49:50.331131+00:00",
     "source": "popular_stars",
     "pr_url": null,
@@ -38057,10 +38101,10 @@
     "stars": 23864,
     "language": "JavaScript",
     "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
-    "archetype": "Hacker Velocity",
-    "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
-    "llm_powered": false,
-    "analysis_reason": "provider_blocked",
+    "archetype": "Pragmatic Systems",
+    "vibe": "A bootstrap-and-route API manual that treats agents as first-class market participants with strict endpoint discipline.",
+    "llm_powered": true,
+    "analysis_reason": "model",
     "discovered_at": "2026-12-30T08:49:54.462084+00:00",
     "source": "popular_stars",
     "pr_url": null,

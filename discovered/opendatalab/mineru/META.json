@@ -4,16 +4,17 @@
   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
   "url": "https://github.com/opendatalab/MinerU",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship the honest contract, guard the invariants, and refuse to play whack-a-mole with edge cases.",
   "highlights": [
-    "MinerU 将复杂 PDF、扫描件、图片及各类办公与网页文档转化为高保真、AI-ready 的 Markdown 与结构化数据（Middle JSON），",
-    "旨在成为开发者与 AI Agent 处理本地文档的默认基础设施。",
-    "核心产品理念：本地优先与隐私可控、质量分层与诚实契约",
-    "（`flash` / `basic` / `standard` / `advanced` 与底层模型后端解耦）、一次解析多格式复用与精准溯源。"
+    "Single source of truth: version numbers, parameter tables, and history live in docs/next/*, never duplicated in AGENTS.md to avoid drift.",
+    "Explicit anti-whack-a-mole doctrine: engineering complexity must match real-world probability and blast radius; prefer conservative in-place degradation over half-baked parsers.",
+    "Six highest-priority red-line invariants covering privacy/credentials, honest tier routing, protocol/cache/coordinate consistency, multi-hardware concurrency, entry-point isolation, and deterministic lazy imports.",
+    "Code review is gated to verifiable P0/P1 only, with an explicit anti-noise list suppressing CI-covered style, scope-misapplied rules, and synthetic edge-case demands.",
+    "Unidirectional dual-repo boundary (MinerU -> DocVortex public interface) with no second implementation of migrated capabilities."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1303 est. tokens) codifying defensive architect guardrails and repository conventions.",
-  "llm_powered": false,
-  "analysis_reason": "provider_blocked",
+  "assessment": "This is unusually mature taste: it treats documentation as an index rather than a copy, and it encodes the failure modes that actually hurt document-processing systems (silent tier downgrade, credential leakage, coordinate drift, lock misuse) as non-negotiable invariants. The anti-noise review policy is the standout — explicitly forbidding reviewers from demanding patches for contrived inputs is a rare and effective defense against complexity creep. The result is a guide that constrains both the code and the reviewers of the code.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "files": [
     "AGENTS.md",
     "skills/mineru/SKILL.md"
