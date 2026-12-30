@@ -104,6 +104,36 @@ class ModelHealthTest(unittest.TestCase):
         self.assertNotIn(VALID_TASTE["one_line_vibe"], output)
         self.assertNotIn("PRIVATE", output)
 
+    def test_flash_preserves_output_budget_for_intake_and_evolution(self):
+        flash = LLMTasteClient(api_key="test-placeholder", model="deepseek-v4.1-flash")
+        with patch("scripts.llm_client._post_json_with_retry",
+                   side_effect=[response(VALID_TASTE), response(VALID_EVOLUTION), response(VALID_TASTE)]) as post:
+            self.assertTrue(self.taste(flash)["llm_powered"])
+            self.assertTrue(self.evolution(flash)["llm_powered"])
+            self.assertTrue(self.taste()["llm_powered"])
+            intake, evolution, generic = (c.args[1] for c in post.call_args_list)
+            self.assertEqual(intake["thinking"], {"type": "disabled"})
+            self.assertEqual(evolution["thinking"], {"type": "disabled"})
+            self.assertEqual((intake["max_tokens"], evolution["max_tokens"]), (1000, 800))
+            self.assertNotIn("thinking", generic)
+        validate_analysis_receipt(flash.analysis_receipt())
+
+    def test_length_cutoff_is_reported_even_if_the_partial_object_parses(self):
+        cut = response(VALID_TASTE)
+        cut["choices"][0]["finish_reason"] = "length"
+        partial = {"choices": [{"finish_reason": "length", "message": {"content": '{"summary":"PRIVATE'}}]}
+        with patch("scripts.llm_client._post_json_with_retry",
+                   side_effect=[cut, partial, response(VALID_EVOLUTION)]):
+            self.assertEqual(self.taste()["analysis_reason"], "output_truncated")
+            self.assertEqual(self.evolution()["analysis_reason"], "output_truncated")
+            self.assertTrue(self.evolution()["llm_powered"])
+        receipt = self.client.analysis_receipt()
+        validate_analysis_receipt(receipt)
+        self.assertEqual(receipt["reasons"], {"output_truncated": 2, "model": 1})
+        self.assertEqual(receipt["provider_failures"], 2)
+        self.assertEqual(receipt["state"], "degraded")
+        self.assertNotIn("PRIVATE", self.stdout.getvalue())
+
     def test_check_distinguishes_denial_from_missing_model_without_leaking_details(self):
         for body, hint in [
             (b'{"error":{"message":"No access to model PRIVATE"}}', "model_access"),

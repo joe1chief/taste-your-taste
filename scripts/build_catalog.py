@@ -233,7 +233,7 @@ def update_readme(original, catalog):
 
 def safe_analysis_reason(reason):
     ordinary = {"model", "not_configured", "provider_blocked", "trivial",
-                "identical_prompt_slices", "request_error"}
+                "identical_prompt_slices", "request_error", "output_truncated"}
     return isinstance(reason, str) and (reason in ordinary or bool(re.fullmatch(r"http_[1-5][0-9]{2}", reason)))
 
 
@@ -256,7 +256,8 @@ def validate_analysis_receipt(receipt):
         for key, value in reasons.items()
     ):
         raise ValueError("Invalid model analysis receipt reasons")
-    failure_count = sum(value for key, value in reasons.items() if key.startswith("http_") or key == "request_error")
+    failure_count = sum(value for key, value in reasons.items()
+                        if key.startswith("http_") or key in {"request_error", "output_truncated"})
     model_count = reasons.get("model", 0)
     blocked = receipt["blocked_http_status"]
     error_code = receipt["blocked_error_code"]

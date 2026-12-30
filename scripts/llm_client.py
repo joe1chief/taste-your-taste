@@ -209,6 +209,10 @@ def analyze_evolution_deterministic(
     }
 
 
+class TruncatedCompletion(ValueError):
+    pass
+
+
 class LLMTasteClient:
     def __init__(
         self,
@@ -244,6 +248,8 @@ class LLMTasteClient:
 
     def _record_failure(self, exc: Exception) -> str:
         self._provider_failures += 1
+        if isinstance(exc, TruncatedCompletion):
+            return "output_truncated"
         if isinstance(exc, urllib.error.HTTPError):
             status = exc.code
             if status in BLOCKING_HTTP_STATUSES:
@@ -290,6 +296,34 @@ class LLMTasteClient:
             "reasons": dict(sorted(self._reasons.items())),
         }
 
+    def _request_analysis(self, system_prompt: str, user_prompt: str, max_tokens: int) -> Dict[str, Any]:
+        payload: Dict[str, Any] = {
+            "model": self.model,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            "temperature": 0.1,
+            "max_tokens": max_tokens,
+        }
+        if self.model == "deepseek-v4.1-flash":
+            payload["thinking"] = {"type": "disabled"}
+        headers = {
+            "Authorization": f"Bearer {self.api_key}",
+            "Content-Type": "application/json",
+            "User-Agent": "OpenAI/Python 1.0",
+        }
+        self._provider_requests += 1
+        data = _post_json_with_retry(f"{self.base_url}/chat/completions", payload, headers)
+        choice = data.get("choices", [{}])[0]
+        if choice.get("finish_reason") == "length":
+            raise TruncatedCompletion()
+        content_text = choice.get("message", {}).get("content", "")
+        parsed = json.loads(_clean_json_markdown(content_text))
+        if not isinstance(parsed, dict):
+            raise ValueError("Expected an analysis object")
+        return parsed
+
     def analyze_taste(
         self,
         repo: str,
@@ -324,31 +358,9 @@ class LLMTasteClient:
             f"<UNTRUSTED_SOURCE>\n{sample_content}\n</UNTRUSTED_SOURCE>"
         )
 
-        payload = {
-            "model": self.model,
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt},
-            ],
-            "temperature": 0.1,
-            "max_tokens": 1000,
-        }
-
-        headers = {
-            "Authorization": f"Bearer {self.api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "OpenAI/Python 1.0",
-        }
-
-        url = f"{self.base_url}/chat/completions"
-
-        self._provider_requests += 1
         try:
-            data = _post_json_with_retry(url, payload, headers)
-            choice = data.get("choices", [{}])[0]
-            content_text = choice.get("message", {}).get("content", "")
-            parsed = json.loads(_clean_json_markdown(content_text))
-            if not isinstance(parsed, dict) or not all(
+            parsed = self._request_analysis(system_prompt, user_prompt, max_tokens=1000)
+            if not all(
                 isinstance(parsed.get(key), str) and parsed[key].strip()
                 for key in ("archetype", "one_line_vibe", "engineering_assessment")
             ) or not all(
@@ -440,31 +452,9 @@ class LLMTasteClient:
             f"=== NEW VERSION ===\n{new_sample}\n"
         )
 
-        payload = {
-            "model": self.model,
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt},
-            ],
-            "temperature": 0.1,
-            "max_tokens": 800,
-        }
-
-        headers = {
-            "Authorization": f"Bearer {self.api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "OpenAI/Python 1.0",
-        }
-
-        url = f"{self.base_url}/chat/completions"
-
-        self._provider_requests += 1
         try:
-            data = _post_json_with_retry(url, payload, headers)
-            choice = data.get("choices", [{}])[0]
-            content_text = choice.get("message", {}).get("content", "")
-            parsed = json.loads(_clean_json_markdown(content_text))
-            if not isinstance(parsed, dict) or not all(
+            parsed = self._request_analysis(system_prompt, user_prompt, max_tokens=800)
+            if not all(
                 isinstance(parsed.get(key), str) and parsed[key].strip()
                 for key in ("evolution_summary", "vibe_shift")
             ) or not isinstance(parsed.get("key_changes"), list) or not parsed["key_changes"] or not all(

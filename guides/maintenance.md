@@ -37,6 +37,8 @@ Radar uses `RADAR_MODEL` for both discoveries and rule changes when set. Leave i
 
 With an override, the check requires the model to appear in `/models` before sending the sample. For the original model, it only looks up the catalog after HTTP 403. A listed model may still deny generation. Treat `denial_hint` as a clue from the error response. Neither the provider response nor the model list is printed. Regular scans continue archiving on model failure. In `data/radar_status.json`, check that `analysis.state` is `healthy`, `model_completed` is positive and `provider_failures` is zero to verify a live scan.
 
+For `deepseek-v4.1-flash`, Radar disables thinking so the response budget goes to the JSON analysis. The limits remain 1,000 tokens for a discovery and 800 for a rule change. If the service reports `finish_reason=length`, Radar records `output_truncated` and uses deterministic analysis even if the partial JSON parses.
+
 ## Visual assets and tests
 
 The masthead and badges are generated from [the almanac template](../scripts/almanac_assets.py), [shared tokens](../src/almanac-tokens.json), and the catalog. Planche VI is from Lavoisier’s `Traité élémentaire de chimie` (1789). The scan is credited to Internet Archive Book Images and the Countway Library of Medicine. It has no known copyright restrictions, as documented in the [Wikimedia record](https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104).
