@@ -33,7 +33,7 @@ Reserve `--record-scan --run-url <workflow-run-url>` for a completed Radar run. 
 
 Select `check_model` when running Taste Radar on `main` to check the configured model without scanning, committing, or publishing. For a local check, run `python3 -m scripts.check_model` with `OPENAI_API_KEY`, `OPENAI_BASE_URL` and `LLM_MODEL` set in the environment. The check sends one sample through the normal analysis client. It exits 0 only when the response passes the same validation as a new discovery.
 
-After HTTP 403, the check also reads `/models` on the configured service. A listed model may still deny generation. Treat `denial_hint` as a clue from the error response. Neither the provider response nor the model list is printed. Regular scans continue archiving on model failure and report `degraded` in `data/radar_status.json`.
+To test a replacement on the same service, set `RADAR_MODEL` in the environment or in the repository's Actions secrets. The check requires the replacement to appear in `/models` before sending the sample. For the original model, the check only looks up the catalog after HTTP 403. A listed model may still deny generation. Treat `denial_hint` as a clue from the error response. Neither the provider response nor the model list is printed. Regular scans continue archiving on model failure and report `degraded` in `data/radar_status.json`.
 
 ## Visual assets and tests
 

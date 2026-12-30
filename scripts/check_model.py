@@ -1,6 +1,8 @@
 import json
+import os
 import urllib.error
 import urllib.request
+from http.client import HTTPException
 
 from scripts.llm_client import LLMTasteClient
 
@@ -13,7 +15,7 @@ def catalog_status(client: LLMTasteClient) -> str:
             body = json.loads(response.read(1_000_000))
     except urllib.error.HTTPError as exc:
         return f"http_{exc.code}"
-    except (OSError, ValueError):
+    except (OSError, ValueError, HTTPException):
         return "unavailable"
     models = body.get("data") if isinstance(body, dict) else None
     if not isinstance(models, list) or any(not isinstance(m, dict) or not isinstance(m.get("id"), str) for m in models):
@@ -22,7 +24,14 @@ def catalog_status(client: LLMTasteClient) -> str:
 
 
 def main() -> int:
-    client = LLMTasteClient()
+    override = os.environ.get("RADAR_MODEL")
+    client = LLMTasteClient(model=override)
+    catalog = None
+    if override and client.is_enabled:
+        catalog = catalog_status(client)
+        print(f"[Radar] catalog={catalog}")
+        if catalog != "listed":
+            return 1
     client.analyze_taste(
         "example/cli", 1000, "A command-line tool", "AGENTS.md",
         "Run unit tests before committing. Keep errors actionable. Never log credentials. Use typed interfaces.",
@@ -30,7 +39,7 @@ def main() -> int:
     receipt = client.analysis_receipt()
     print(f"[Radar] Model analysis: {json.dumps(receipt, sort_keys=True)}")
     if receipt["blocked_http_status"] == 403:
-        print(f"[Radar] denial_hint={client.denial_hint or 'unknown'} catalog={catalog_status(client)}")
+        print(f"[Radar] denial_hint={client.denial_hint or 'unknown'} catalog={catalog or catalog_status(client)}")
     return 0 if receipt["model_completed"] == 1 else 1
 
 

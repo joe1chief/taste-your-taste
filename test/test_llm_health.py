@@ -123,6 +123,25 @@ class ModelHealthTest(unittest.TestCase):
                 self.assertIn("catalog=not_listed", self.stdout.getvalue())
                 self.assertNotIn("PRIVATE", self.stdout.getvalue())
 
+    def test_radar_candidate_must_be_listed_and_return_a_valid_analysis(self):
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "PRIVATE-KEY", "LLM_MODEL": "original",
+                                     "RADAR_MODEL": "candidate", "OPENAI_BASE_URL": "https://example.invalid/v1"}), \
+                patch("urllib.request.urlopen", side_effect=[
+                    io.BytesIO(b'{"data":[{"id":"original"}]}'),
+                    io.BytesIO(b'{"data":[{"id":"candidate"}]}'),
+                    io.BytesIO(b'{"data":[{"id":"candidate"}]}'),
+                ]) as catalog, patch("scripts.llm_client._post_json_with_retry",
+                                      side_effect=[response({}), response(VALID_TASTE)]) as post:
+            self.assertEqual(check_model(), 1)
+            post.assert_not_called()
+            self.assertEqual(check_model(), 1)
+            self.assertEqual(check_model(), 0)
+            self.assertEqual(catalog.call_args.args[0].full_url, "https://example.invalid/v1/models")
+            self.assertEqual(post.call_args.args[0], "https://example.invalid/v1/chat/completions")
+            self.assertEqual(post.call_args.args[1]["model"], "candidate")
+            self.assertEqual(LLMTasteClient().model, "original")
+            self.assertNotIn("candidate", self.stdout.getvalue())
+
     def test_check_reports_only_membership_or_status_of_the_configured_catalog(self):
         with patch.dict(os.environ, {"OPENAI_API_KEY": "PRIVATE", "LLM_MODEL": "PRIVATE-MODEL"}), \
                 patch("scripts.llm_client._post_json_with_retry", side_effect=[denied(), denied()]), \

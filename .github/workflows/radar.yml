@@ -51,6 +51,7 @@ jobs:
           python-version: '3.11'
       - name: Require a valid model analysis
         env:
+          RADAR_MODEL: ${{ secrets.RADAR_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL || 'https://api.openai.com/v1' }}
           LLM_MODEL: ${{ secrets.LLM_MODEL || 'gpt-4o-mini' }}
