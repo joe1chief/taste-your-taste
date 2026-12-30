@@ -170,7 +170,13 @@ def build_catalog(root, scan=None):
         if type(provenance.get("llm_powered")) is bool:
             projects[-1]["llm_powered"] = provenance["llm_powered"]
             reason = provenance.get("analysis_reason")
-            projects[-1]["analysis_reason"] = reason if safe_analysis_reason(reason) else "unknown"
+            change = provenance.get("change")
+            if (evolved and not provenance["llm_powered"] and change in ("added", "deleted")
+                    and reason == f"file_{change}"):
+                projects[-1]["analysis_reason"] = reason
+                projects[-1]["latest_change"] = f"File {change}"
+            else:
+                projects[-1]["analysis_reason"] = reason if safe_analysis_reason(reason) else "unknown"
     projects.sort(key=lambda p: p["repo"].lower())
     projects.sort(key=lambda p: p["updated_at"] or "", reverse=True)
     counts = {"total": len(projects)}

@@ -435,9 +435,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/426",
       "discovered_at": "2026-11-25T10:41:20Z",
       "updated_at": "2026-12-30T09:37:41Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "heygen-com/hyperframes",
@@ -662,9 +662,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/3",
       "discovered_at": "2026-10-01T07:59:00Z",
       "updated_at": "2026-12-30T09:37:07Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "openbot-hub/openbot",
@@ -1568,9 +1568,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/460",
       "discovered_at": "2026-12-02T23:34:01Z",
       "updated_at": "2026-12-30T09:36:12Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "GoogleChrome/modern-web-guidance-src",
@@ -1675,9 +1675,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/306",
       "discovered_at": "2026-11-12T08:57:18Z",
       "updated_at": "2026-12-30T09:36:06Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "google/perfetto",
@@ -1707,9 +1707,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-18T07:30:10Z",
       "updated_at": "2026-12-30T09:35:58Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "ShayanAbbas1/dbdelve",
@@ -2421,9 +2421,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-20T07:21:21Z",
       "updated_at": "2026-12-30T09:29:34Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "cloudflare/cloudflare-os",
@@ -2548,9 +2548,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/25",
       "discovered_at": "2026-10-04T07:34:17Z",
       "updated_at": "2026-12-30T09:28:56Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "cjpais/Handy",
@@ -2692,9 +2692,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/48",
       "discovered_at": "2026-10-07T07:54:08Z",
       "updated_at": "2026-12-30T09:28:41Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -2764,9 +2764,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/330",
       "discovered_at": "2026-11-15T08:37:13Z",
       "updated_at": "2026-12-30T09:28:29Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "ccch1mneyyy/dsh-TUI",
@@ -2841,9 +2841,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-26T07:57:18Z",
       "updated_at": "2026-12-30T09:28:20Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "glanderness/BeefTV",
@@ -3773,9 +3773,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
       "discovered_at": "2026-11-29T09:38:29Z",
       "updated_at": "2026-12-30T09:15:52Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "makecindy/cindy",
@@ -4035,9 +4035,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
       "discovered_at": "2026-10-25T07:05:42Z",
       "updated_at": "2026-12-30T09:15:34Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "anomalyco/bloodshot",
@@ -4229,9 +4229,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/108",
       "discovered_at": "2026-10-16T06:33:59Z",
       "updated_at": "2026-12-30T09:14:30Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "anomalyco/hex",
@@ -4286,9 +4286,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/232",
       "discovered_at": "2026-11-02T08:36:32Z",
       "updated_at": "2026-12-30T09:14:13Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "shinyobjectz/raea",
@@ -4380,9 +4380,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/253",
       "discovered_at": "2026-11-05T08:42:14Z",
       "updated_at": "2026-12-30T09:13:39Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "NVIDIA-NeMo/Megatron-Bridge",
@@ -4587,9 +4587,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/459",
       "discovered_at": "2026-12-01T18:18:43Z",
       "updated_at": "2026-12-30T09:13:31Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "NVIDIA-NeMo/Gym",
@@ -4719,9 +4719,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-15T20:59:02Z",
       "updated_at": "2026-12-30T09:13:17Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "nodejs/node",
@@ -4951,9 +4951,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/163",
       "discovered_at": "2026-10-24T06:40:12Z",
       "updated_at": "2026-12-30T09:13:01Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "HKUDS/AI-Trader",
@@ -5323,9 +5323,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-13T15:13:15Z",
       "updated_at": "2026-12-30T08:49:16Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "morluto/rea",
@@ -5729,9 +5729,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/342",
       "discovered_at": "2026-11-16T08:45:58Z",
       "updated_at": "2026-12-30T08:49:13Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "anomalyco/blood",
@@ -7170,9 +7170,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/11",
       "discovered_at": "2026-10-02T07:44:16Z",
       "updated_at": "2026-12-30T08:48:23Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "mattpocock/skills",
@@ -7397,9 +7397,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/2",
       "discovered_at": "2026-10-01T07:58:56Z",
       "updated_at": "2026-12-30T08:48:15Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
@@ -7601,9 +7601,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/47",
       "discovered_at": "2026-10-07T07:54:02Z",
       "updated_at": "2026-12-30T08:47:58Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
@@ -7678,9 +7678,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-16T12:58:49Z",
       "updated_at": "2026-12-30T08:47:46Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "future-agi/future-agi",
@@ -7904,9 +7904,9 @@
       "issue_url": null,
       "discovered_at": null,
       "updated_at": "2026-12-29T08:57:08Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "storytold/craft-anything",
@@ -7946,9 +7946,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/418",
       "discovered_at": "2026-11-24T11:47:45Z",
       "updated_at": "2026-12-29T08:57:06Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "expo/exact",
@@ -8967,9 +8967,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-23T08:01:32Z",
       "updated_at": "2026-12-29T08:56:27Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "PHPantom-dev/phpantom_lsp",
@@ -8999,9 +8999,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/121",
       "discovered_at": "2026-10-18T06:47:34Z",
       "updated_at": "2026-12-29T08:56:00Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File deleted",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_deleted"
     },
     {
       "repo": "thisnick/agent-wechat",
@@ -9345,9 +9345,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/120",
       "discovered_at": "2026-10-18T06:47:28Z",
       "updated_at": "2026-12-29T03:40:01Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "omacom/omarchy",
@@ -9432,9 +9432,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/308",
       "discovered_at": "2026-11-12T08:57:22Z",
       "updated_at": "2026-12-29T03:39:17Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "paperclipai/paperclip",
@@ -10019,9 +10019,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/240",
       "discovered_at": "2026-11-03T08:49:19Z",
       "updated_at": "2026-12-29T03:39:13Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "garrytan/gbrain",
@@ -11416,9 +11416,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/288",
       "discovered_at": "2026-11-10T08:56:24Z",
       "updated_at": "2026-12-29T03:37:43Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "sergebulaev/linkedin-skills",
@@ -11583,9 +11583,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-27T07:57:32Z",
       "updated_at": "2026-12-29T03:36:19Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "opendatalab/MinerU",
@@ -11620,9 +11620,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-27T07:57:33Z",
       "updated_at": "2026-12-29T03:36:15Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -11652,9 +11652,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/16",
       "discovered_at": "2026-10-03T07:17:02Z",
       "updated_at": "2026-12-29T03:36:14Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "yushui2022/Moltskin-Browser",
@@ -11709,9 +11709,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-28T09:00:03Z",
       "updated_at": "2026-12-29T03:36:14Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "NVIDIA/warp",
@@ -11796,9 +11796,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-28T09:00:04Z",
       "updated_at": "2026-12-29T03:36:11Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "l0ng-ai/openidea",
@@ -11843,9 +11843,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/480",
       "discovered_at": "2026-12-07T10:43:32Z",
       "updated_at": "2026-12-29T03:36:05Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "kubai087/kubai-icons",
@@ -11890,9 +11890,9 @@
       "issue_url": null,
       "discovered_at": "2026-12-16T12:59:10Z",
       "updated_at": "2026-12-29T03:36:03Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "kortix-ai/CompanyOS",
@@ -12527,9 +12527,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/314",
       "discovered_at": "2026-11-13T08:53:26Z",
       "updated_at": "2026-12-29T03:36:01Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "kornia/kornia",
@@ -12611,9 +12611,9 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/189",
       "discovered_at": "2026-10-27T07:01:24Z",
       "updated_at": "2026-12-29T03:35:27Z",
-      "latest_change": "Rules updated",
+      "latest_change": "File added",
       "llm_powered": false,
-      "analysis_reason": "unknown"
+      "analysis_reason": "file_added"
     },
     {
       "repo": "apache/camel",

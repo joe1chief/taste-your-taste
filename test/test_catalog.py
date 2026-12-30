@@ -63,6 +63,18 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog["projects"][0]["latest_change"], "Rules updated")
         self.assertEqual(catalog["latest_update"], "2026-10-10T01:00:00Z")
 
+    def test_unrecognized_or_conflicting_file_events_stay_unknown(self):
+        for change, reason in [("renamed", "file_renamed"), ("added", "file_deleted")]:
+            with self.subTest(change=change, reason=reason):
+                self.data["team/chosen"]["evolution_history"] = [{
+                    "timestamp": "2026-10-10T01:00:00Z", "change": change,
+                    "llm_powered": False, "analysis_reason": reason,
+                }]
+                self.save_data()
+                project = build_catalog(self.root)["projects"][0]
+                self.assertEqual(project["analysis_reason"], "unknown")
+                self.assertEqual(project["latest_change"], "Rules updated")
+
     def test_rebuild_is_deterministic_and_check_writes_nothing(self):
         first = generate(self.root)
         outputs = [self.root / "README.md", self.root / "docs/catalog.json"]

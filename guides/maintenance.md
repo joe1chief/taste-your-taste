@@ -19,6 +19,8 @@ Repeat `--refresh` for more repositories. New targets still need to meet the sta
 
 Each scan compares the full path set and checks local bytes against Git blob IDs. Missing or stale copies are repaired without inventing upstream changes. Only a complete tree can remove tracked rules. Truncated responses are retried by subtree. A failed read, invalid blob or budget overrun defers the entire repository and logs a retry command. Each repository has a limit of 64 tree requests, 256 distinct blob downloads and 1 MiB per file. Targeted runs exit nonzero for deferred snapshots. Batch scans continue with the other repositories and report deferrals.
 
+When the latest change adds or deletes a rule file, the gallery shows **File added** or **File deleted**. The catalog records `file_added` or `file_deleted` in `analysis_reason` and sets `llm_powered` to `false`. Radar identifies these changes from the file paths without calling a model.
+
 After a completed scan, the catalog generator refreshes the README masthead, activity ledger, and `docs/catalog.json`. The scan receipt advances even when no rule content changes. To rebuild locally without recording a scan:
 
 ```sh

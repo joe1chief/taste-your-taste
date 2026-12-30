@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from scripts.build_catalog import raw_file_entries
+from scripts.build_catalog import build_catalog, raw_file_entries
 from scripts.radar import GitHubAPI, TasteRadar, resolve_archive_dir, write_archive
 
 
@@ -218,6 +218,12 @@ class SnapshotTest(unittest.TestCase):
         self.assertEqual(self.radar.db[REPO]["files"], [])
         self.assertFalse((self.archive / "AGENTS.md").exists())
         self.assertEqual(self.radar.db[REPO]["evolution_history"][0]["change"], "deleted")
+        project = build_catalog(Path.cwd())["projects"][0]
+        self.assertEqual(project["analysis_reason"], "file_deleted")
+        self.assertEqual(project["latest_change"], "File deleted")
+        self.assertIs(project["llm_powered"], False)
+        self.radar.llm.analyze_evolution.assert_not_called()
+        self.radar.llm.analyze_taste.assert_not_called()
 
     def test_baseline_dry_run_and_addition_only(self):
         self.radar.db[REPO] = {"status": "discovered"}
@@ -234,6 +240,12 @@ class SnapshotTest(unittest.TestCase):
         self.serve("new")
         self.radar.check_and_handle_evolution(REPO, {**snapshot, "nested/SKILL.md": blob("new")})
         self.assertEqual(self.radar.db[REPO]["evolution_history"][0]["change"], "added")
+        project = build_catalog(Path.cwd())["projects"][0]
+        self.assertEqual(project["analysis_reason"], "file_added")
+        self.assertEqual(project["latest_change"], "File added")
+        self.assertIs(project["llm_powered"], False)
+        self.radar.llm.analyze_evolution.assert_not_called()
+        self.radar.llm.analyze_taste.assert_not_called()
 
     def test_code_search_expands_the_whole_tree_and_rejects_partial_intake(self):
         self.setup_tree([item("skills/a/SKILL.md"), item("AGENTS.md", "other")])
