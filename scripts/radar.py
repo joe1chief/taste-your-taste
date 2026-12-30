@@ -368,7 +368,7 @@ class TasteRadar:
         self.save_tastes = save_tastes
         self.create_pr = create_pr
         self.db: Dict[str, Any] = self._load_db()
-        self.llm = LLMTasteClient()
+        self.llm = LLMTasteClient(model=os.environ.get("RADAR_MODEL"))
         self.source_commits: Dict[str, str] = {}
         self.visited: Optional[Set[str]] = None
         self.failed: Set[str] = set()

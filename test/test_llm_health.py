@@ -153,6 +153,24 @@ class ModelHealthTest(unittest.TestCase):
         self.assertIn("catalog=http_403", output)
         self.assertNotIn("PRIVATE", output)
 
+    def test_radar_override_covers_intake_and_evolution_and_can_be_removed(self):
+        with tempfile.TemporaryDirectory() as root, patch.dict(os.environ, {
+            "OPENAI_API_KEY": "test-placeholder", "OPENAI_BASE_URL": "https://example.invalid/v1",
+            "LLM_MODEL": "original", "RADAR_MODEL": "verified",
+        }), patch("scripts.llm_client._post_json_with_retry",
+                  side_effect=[response(VALID_TASTE), response(VALID_EVOLUTION), response(VALID_TASTE)]) as post:
+            db = str(Path(root) / "seen.json")
+            client = TasteRadar(Mock(), db_path=db).llm
+            self.assertTrue(self.taste(client)["llm_powered"])
+            self.assertTrue(self.evolution(client)["llm_powered"])
+            self.assertEqual(client.analysis_receipt()["model_completed"], 2)
+            os.environ["RADAR_MODEL"] = ""
+            self.assertTrue(self.taste(TasteRadar(Mock(), db_path=db).llm)["llm_powered"])
+            self.assertEqual([c.args[1]["model"] for c in post.call_args_list],
+                             ["verified", "verified", "original"])
+            self.assertTrue(all(c.args[0] == "https://example.invalid/v1/chat/completions"
+                                for c in post.call_args_list))
+
     def test_actual_http_retry_policy_retains_transient_retries(self):
         for code in (429, 500):
             with self.subTest(code=code):

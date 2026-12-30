@@ -33,7 +33,9 @@ Reserve `--record-scan --run-url <workflow-run-url>` for a completed Radar run. 
 
 Select `check_model` when running Taste Radar on `main` to check the configured model without scanning, committing, or publishing. For a local check, run `python3 -m scripts.check_model` with `OPENAI_API_KEY`, `OPENAI_BASE_URL` and `LLM_MODEL` set in the environment. The check sends one sample through the normal analysis client. It exits 0 only when the response passes the same validation as a new discovery.
 
-To test a replacement on the same service, set `RADAR_MODEL` in the environment or in the repository's Actions secrets. The check requires the replacement to appear in `/models` before sending the sample. For the original model, the check only looks up the catalog after HTTP 403. A listed model may still deny generation. Treat `denial_hint` as a clue from the error response. Neither the provider response nor the model list is printed. Regular scans continue archiving on model failure and report `degraded` in `data/radar_status.json`.
+Radar uses `RADAR_MODEL` for both discoveries and rule changes when set. Leave it empty to use `LLM_MODEL`. This override does not affect Roast. To test a replacement on the same service, set `RADAR_MODEL` locally and run the check. Before changing the repository's `RADAR_MODEL` Actions secret, verify that the sample passes. Run `check_model` again on GitHub after the change. Remove the override to restore the previous selection.
+
+With an override, the check requires the model to appear in `/models` before sending the sample. For the original model, it only looks up the catalog after HTTP 403. A listed model may still deny generation. Treat `denial_hint` as a clue from the error response. Neither the provider response nor the model list is printed. Regular scans continue archiving on model failure. In `data/radar_status.json`, check that `analysis.state` is `healthy`, `model_completed` is positive and `provider_failures` is zero to verify a live scan.
 
 ## Visual assets and tests
 
