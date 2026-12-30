@@ -13,13 +13,32 @@
   ],
   "assessment": "Structured `AGENTS.md` specification (~6357 est. tokens) codifying defensive architect guardrails and repository conventions.",
   "files": [
-    "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "skills/paseo-advisor/SKILL.md",
+    "skills/paseo-committee/SKILL.md",
+    "skills/paseo-handoff/SKILL.md",
+    "skills/paseo-help/SKILL.md",
+    "skills/paseo-plugin/SKILL.md",
+    "skills/paseo/SKILL.md",
+    ".agents/skills/release-beta/SKILL.md",
+    ".agents/skills/release-stable/SKILL.md",
+    ".claude/skills/store-screenshots/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
-    "CLAUDE.md": "5962101e3eea008bcb0112041fb5e52468168fa0"
+    "CLAUDE.md": "a965ac850ef6ed0e6ed9b410964a3c1e7a863a80",
+    "skills/paseo-advisor/SKILL.md": "6f24cdc70105ee89b391486c53eb0d2336ec2d1e",
+    "skills/paseo-committee/SKILL.md": "db07dacdd5cbbdaa03ccb91ec298bfb1a74c0ee2",
+    "skills/paseo-handoff/SKILL.md": "c582f1fc9fcc20e450ce3e7d131a8c54d1b907f5",
+    "skills/paseo-help/SKILL.md": "34686cc1dd4c7cfbd12f93b1bd224239c62b30e3",
+    "skills/paseo-plugin/SKILL.md": "510c0ae41c080cb8521a5b2d689959e7db94daee",
+    "skills/paseo/SKILL.md": "7c0f28b20064cd440781bf06228b1358243fac25",
+    ".agents/skills/release-beta/SKILL.md": "ec8b7cd971f8268bc70154539cc47f9d4122f3a1",
+    ".agents/skills/release-stable/SKILL.md": "df33b07d0b1c22e26090c8ca7a6c61f4e778e61e",
+    ".claude/skills/store-screenshots/SKILL.md": "f0c319dd058523f99e77ac5865e52fa8959e9b56"
   },
   "discovered_at": "2026-11-29T09:38:28.407037+00:00",
-  "repo": "getpaseo/paseo"
+  "repo": "getpaseo/paseo",
+  "source_commit": "bf01b21c070e99abb66838605a2e14ebed87c155",
+  "references": {},
+  "context_paths": []
 }

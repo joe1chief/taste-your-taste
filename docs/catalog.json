@@ -1,33 +1,2143 @@
 {
   "schema_version": 2,
-  "source_sha256": "9d0275e9af4ec2ed2c1c8b84b5354083d1c1011560b7fbfc34e81264b7fdb816",
+  "source_sha256": "95874d6ea4a8a42c24e1404ef1fe8b9ed88cc18beaf9be8d0bfca72eda4b22ed",
   "last_scan": {
-    "completed_at": "2026-12-30T08:49:54Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52714873374",
+    "completed_at": "2026-12-30T09:17:21Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52718758194",
     "analysis": {
       "state": "degraded",
       "configured": true,
-      "analyses": 33,
-      "model_completed": 0,
-      "deterministic": 33,
-      "provider_requests": 1,
-      "provider_failures": 1,
-      "blocked_http_status": 403,
+      "analyses": 13,
+      "model_completed": 8,
+      "deterministic": 5,
+      "provider_requests": 12,
+      "provider_failures": 4,
+      "blocked_http_status": null,
       "blocked_error_code": null,
       "reasons": {
-        "http_403": 1,
-        "identical_prompt_slices": 7,
-        "provider_blocked": 25
+        "identical_prompt_slices": 1,
+        "model": 8,
+        "request_error": 4
       }
     }
   },
-  "latest_update": "2026-12-30T08:49:54Z",
+  "latest_update": "2026-12-30T09:17:21Z",
   "counts": {
-    "total": 477,
+    "total": 482,
     "curated": 26,
-    "discovered": 451
+    "discovered": 456
   },
   "projects": [
+    {
+      "repo": "glanderness/BeefTV",
+      "status": "discovered",
+      "stars": 3107,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, plugin-packages/beeftv-plugin-drama-delivery/skills/beeftv-drama-delivery/SKILL.md, plugin-packages/beeftv-plugin-slot-test/skills/slot-test/SKILL.md, plugins/beeftv-skills/skills/14811816970252/SKILL.md, plugins/beeftv-skills/skills/beeftv-canvas-guide/SKILL.md, plugins/beeftv-skills/skills/beeftv-canvas/SKILL.md, plugins/beeftv-skills/skills/beeftv-climax-first/SKILL.md, plugins/beeftv-skills/skills/beeftv-computer-use/SKILL.md, plugins/beeftv-skills/skills/beeftv-dcc-handoff/SKILL.md, plugins/beeftv-skills/skills/beeftv-director-stage/SKILL.md, plugins/beeftv-skills/skills/beeftv-director-styles/SKILL.md, plugins/beeftv-skills/skills/beeftv-drama-precheck/SKILL.md, plugins/beeftv-skills/skills/beeftv-ecosystem/SKILL.md, plugins/beeftv-skills/skills/beeftv-feishu-review/SKILL.md, plugins/beeftv-skills/skills/beeftv-h3-prompt/SKILL.md, plugins/beeftv-skills/skills/beeftv-happywan-prompt/SKILL.md, plugins/beeftv-skills/skills/beeftv-kling3-prompt/SKILL.md, plugins/beeftv-skills/skills/beeftv-kling4-prompt/SKILL.md, plugins/beeftv-skills/skills/beeftv-media-review/SKILL.md, plugins/beeftv-skills/skills/beeftv-seed-audio-prompt/SKILL.md, plugins/beeftv-skills/skills/beeftv-seedance25-prompt/SKILL.md, plugins/beeftv-skills/skills/beeftv-seedream-prompt/SKILL.md, plugins/beeftv-skills/skills/beeftv-timeline-deliver/SKILL.md, plugins/beeftv-skills/skills/beeftv-wan3-prompt/SKILL.md, plugins/beeftv-skills/skills/find-beeftv-skill/SKILL.md, plugins/beeftv-skills/skills/product-multilingual-ugc/SKILL.md, plugins/beeftv-skills/skills/publish-beeftv-skill/SKILL.md, plugins/beeftv-skills/skills/talking-head-auto-edit/SKILL.md, plugins/beeftv-skills/skills/viral-video-clone/SKILL.md, backend/internal/agentguide/skilldata/14811816970252/SKILL.md, backend/internal/agentguide/skilldata/beeftv-canvas-guide/SKILL.md, backend/internal/agentguide/skilldata/beeftv-canvas/SKILL.md, backend/internal/agentguide/skilldata/beeftv-climax-first/SKILL.md, backend/internal/agentguide/skilldata/beeftv-computer-use/SKILL.md, backend/internal/agentguide/skilldata/beeftv-dcc-handoff/SKILL.md, backend/internal/agentguide/skilldata/beeftv-director-stage/SKILL.md, backend/internal/agentguide/skilldata/beeftv-director-styles/SKILL.md, backend/internal/agentguide/skilldata/beeftv-drama-precheck/SKILL.md, backend/internal/agentguide/skilldata/beeftv-ecosystem/SKILL.md, backend/internal/agentguide/skilldata/beeftv-feishu-review/SKILL.md, backend/internal/agentguide/skilldata/beeftv-h3-prompt/SKILL.md, backend/internal/agentguide/skilldata/beeftv-happywan-prompt/SKILL.md, backend/internal/agentguide/skilldata/beeftv-kling3-prompt/SKILL.md, backend/internal/agentguide/skilldata/beeftv-kling4-prompt/SKILL.md, backend/internal/agentguide/skilldata/beeftv-media-review/SKILL.md, backend/internal/agentguide/skilldata/beeftv-seed-audio-prompt/SKILL.md, backend/internal/agentguide/skilldata/beeftv-seedance25-prompt/SKILL.md, backend/internal/agentguide/skilldata/beeftv-seedream-prompt/SKILL.md, backend/internal/agentguide/skilldata/beeftv-timeline-deliver/SKILL.md, backend/internal/agentguide/skilldata/beeftv-wan3-prompt/SKILL.md, backend/internal/agentguide/skilldata/product-multilingual-ugc/SKILL.md, backend/internal/agentguide/skilldata/talking-head-auto-edit/SKILL.md, backend/internal/agentguide/skilldata/viral-video-clone/SKILL.md",
+      "highlight": "\u672c\u6587\u4ef6\u662f BeefTV \u4ed3\u5e93\u4e2d AI\u3001\u81ea\u52a8\u5316\u5de5\u5177\u4e0e\u534f\u4f5c\u8005\u7684\u516c\u5f00\u5de5\u7a0b\u7ea6\u5b9a\u3002\u5f53\u524d\u7528\u6237\u6307\u4ee4\u4f18\u5148\u4e8e\u672c\u6587\u4ef6\uff1b\u6240\u6709\u7ed3\u8bba\u987b\u56de\u6eaf\u5230\u4ee3\u7801\u3001\u914d\u7f6e\u3001\u6d4b\u8bd5\u6216\u8fd0\u884c\u7ed3\u679c\uff0c\u4e0d\u7528\u5386\u53f2\u5370\u8c61\u66ff\u4ee3\u73b0\u72b6\u3002",
+      "highlights": [
+        "\u672c\u6587\u4ef6\u662f BeefTV \u4ed3\u5e93\u4e2d AI\u3001\u81ea\u52a8\u5316\u5de5\u5177\u4e0e\u534f\u4f5c\u8005\u7684\u516c\u5f00\u5de5\u7a0b\u7ea6\u5b9a\u3002\u5f53\u524d\u7528\u6237\u6307\u4ee4\u4f18\u5148\u4e8e\u672c\u6587\u4ef6\uff1b\u6240\u6709\u7ed3\u8bba\u987b\u56de\u6eaf\u5230\u4ee3\u7801\u3001\u914d\u7f6e\u3001\u6d4b\u8bd5\u6216\u8fd0\u884c\u7ed3\u679c\uff0c\u4e0d\u7528\u5386\u53f2\u5370\u8c61\u66ff\u4ee3\u73b0\u72b6\u3002",
+        "BeefTV\uff08`glanderness/BeefTV`\uff09\u662f\u9762\u5411 AI \u5f71\u89c6\u4e0e\u77ed\u5267\u521b\u4f5c\u7684\u672c\u5730\u4f18\u5148\u5de5\u4f5c\u53f0\uff0c\u5904\u4e8e\u5feb\u901f\u8fed\u4ee3\u671f\uff1b\u9664\u975e\u4efb\u52a1\u660e\u786e\u8981\u6c42\uff0c\u4e0d\u4e3a\u65e7\u5b57\u6bb5\u3001\u65e7\u63a5\u53e3\u6216\u65e7\u6570\u636e\u4fdd\u7559\u517c\u5bb9\u5c42\u3002\u4e3b\u7ebf\u4e0d\u4f9d\u8d56 PostgreSQL\u3001Redis\u3001\u8d26\u53f7\u767b\u5f55\u6216\u591a\u79df\u6237\u90e8\u7f72\u3002",
+        "\u5f7b\u5e95\u672c\u5730\u4f18\u5148\uff0c\u53ea\u8ba4\u4e00\u4efd\u771f\u6570\u636e\uff1a\u5355\u673a\u5de5\u4f5c\u53f0\u4ee5\u672c\u5730 SQLite \u548c\u672c\u5730\u78c1\u76d8\u6587\u4ef6\u4e3a\u552f\u4e00\u4e8b\u5b9e\u6e90\uff1b\u4e0d\u518d\u4e3a\u5df2\u9000\u573a\u7684\u591a\u79df\u6237\u4e91 SaaS\u3001\u591a\u7aef\u79bb\u7ebf\u62a2\u5199\u6216\u8fd0\u884c\u4e2d\u5207\u8d26\u53f7\u4fdd\u7559\u53cc\u5199\u7f13\u5b58\u3001\u51b2\u7a81\u505c\u673a\u5f39\u7a97\u3001\u4f2a\u914d\u989d\u8d26\u672c\u4e0e\u9632\u4f5c\u5f0a\u786c\u62e6\u622a\u3002"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/glanderness/beeftv/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/AGENTS.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/14811816970252/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/14811816970252/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/14811816970252/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-canvas/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-canvas/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-canvas/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-canvas-guide/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-canvas-guide/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-canvas-guide/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-climax-first/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-climax-first/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-climax-first/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-computer-use/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-computer-use/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-computer-use/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-dcc-handoff/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-dcc-handoff/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-dcc-handoff/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-director-stage/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-director-stage/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-director-stage/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-director-styles/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-director-styles/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-director-styles/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-drama-precheck/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-drama-precheck/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-drama-precheck/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-ecosystem/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-ecosystem/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-ecosystem/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-feishu-review/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-feishu-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-feishu-review/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-h3-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-h3-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-h3-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-happywan-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-happywan-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-happywan-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-kling3-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-kling3-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-kling3-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-kling4-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-kling4-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-kling4-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-media-review/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-media-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-media-review/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-seed-audio-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-seed-audio-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-seed-audio-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-seedance25-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-seedance25-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-seedance25-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-seedream-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-seedream-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-seedream-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-timeline-deliver/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-timeline-deliver/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-timeline-deliver/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/beeftv-wan3-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-wan3-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/beeftv-wan3-prompt/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/product-multilingual-ugc/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/product-multilingual-ugc/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/product-multilingual-ugc/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/talking-head-auto-edit/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/talking-head-auto-edit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/talking-head-auto-edit/SKILL.md"
+        },
+        {
+          "name": "backend/internal/agentguide/skilldata/viral-video-clone/SKILL.md",
+          "path": "discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/viral-video-clone/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/backend/internal/agentguide/skilldata/viral-video-clone/SKILL.md"
+        },
+        {
+          "name": "plugin-packages/beeftv-plugin-drama-delivery/skills/beeftv-drama-delivery/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugin-packages/beeftv-plugin-drama-delivery/skills/beeftv-drama-delivery/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugin-packages/beeftv-plugin-drama-delivery/skills/beeftv-drama-delivery/SKILL.md"
+        },
+        {
+          "name": "plugin-packages/beeftv-plugin-slot-test/skills/slot-test/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugin-packages/beeftv-plugin-slot-test/skills/slot-test/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugin-packages/beeftv-plugin-slot-test/skills/slot-test/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/14811816970252/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/14811816970252/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/14811816970252/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-canvas/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-canvas/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-canvas/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-canvas-guide/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-canvas-guide/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-canvas-guide/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-climax-first/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-climax-first/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-climax-first/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-computer-use/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-computer-use/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-computer-use/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-dcc-handoff/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-dcc-handoff/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-dcc-handoff/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-director-stage/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-director-stage/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-director-stage/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-director-styles/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-director-styles/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-director-styles/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-drama-precheck/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-drama-precheck/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-drama-precheck/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-ecosystem/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-ecosystem/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-ecosystem/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-feishu-review/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-feishu-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-feishu-review/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-h3-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-h3-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-h3-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-happywan-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-happywan-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-happywan-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-kling3-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-kling3-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-kling3-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-kling4-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-kling4-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-kling4-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-media-review/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-media-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-media-review/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-seed-audio-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-seed-audio-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-seed-audio-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-seedance25-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-seedance25-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-seedance25-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-seedream-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-seedream-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-seedream-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-timeline-deliver/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-timeline-deliver/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-timeline-deliver/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/beeftv-wan3-prompt/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-wan3-prompt/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/beeftv-wan3-prompt/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/find-beeftv-skill/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/find-beeftv-skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/find-beeftv-skill/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/product-multilingual-ugc/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/product-multilingual-ugc/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/product-multilingual-ugc/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/publish-beeftv-skill/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/publish-beeftv-skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/publish-beeftv-skill/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/talking-head-auto-edit/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/talking-head-auto-edit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/talking-head-auto-edit/SKILL.md"
+        },
+        {
+          "name": "plugins/beeftv-skills/skills/viral-video-clone/SKILL.md",
+          "path": "discovered/glanderness/beeftv/plugins/beeftv-skills/skills/viral-video-clone/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/glanderness/beeftv/plugins/beeftv-skills/skills/viral-video-clone/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/glanderness/BeefTV",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/glanderness/beeftv",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:17:21Z",
+      "updated_at": "2026-12-30T09:17:21Z",
+      "latest_change": "New discovery",
+      "llm_powered": false,
+      "analysis_reason": "request_error"
+    },
+    {
+      "repo": "metadist/synaplan",
+      "status": "discovered",
+      "stars": 1753,
+      "language": "PHP",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship it through the gate: no secrets, no silenced reds, no attribution \u2014 one topic, one branch, one green PR.",
+      "file": "AGENTS.md, _devextras/planning/AGENTS.md",
+      "highlight": "Secrets rule is absolute and mechanically enforced: a dedicated test fails if git holds any env file, backup copy, or template containing a real-looking key, and staging is by explicit filename only.",
+      "highlights": [
+        "Secrets rule is absolute and mechanically enforced: a dedicated test fails if git holds any env file, backup copy, or template containing a real-looking key, and staging is by explicit filename only.",
+        "Configuration precedence is inverted for infrastructure-as-code: environment beats stored value beats code default, and every new admin setting must be env-overridable, documented, and tested in the same PR.",
+        "Ratchet baselines (file size, constructor/method length, deptrac layers) only shrink \u2014 new violations are never hidden by adding a row; new code goes in a new class."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/metadist/synaplan/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/metadist/synaplan/AGENTS.md"
+        },
+        {
+          "name": "_devextras/planning/AGENTS.md",
+          "path": "discovered/metadist/synaplan/_devextras/planning/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/metadist/synaplan/_devextras/planning/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/metadist/synaplan",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metadist/synaplan",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:17:01Z",
+      "updated_at": "2026-12-30T09:17:01Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "Sagargupta16/awesome-mcp-servers",
+      "status": "discovered",
+      "stars": 1137,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Treats a README like production infrastructure: every gate, cron, and column width is a contract that must not silently break.",
+      "file": "CLAUDE.md, skills/find-mcp-server/SKILL.md",
+      "highlight": "Fixed-width table padding is frozen in validate.COLUMN_WIDTHS so a re-pad never dirties every open PR at once",
+      "highlights": [
+        "Fixed-width table padding is frozen in validate.COLUMN_WIDTHS so a re-pad never dirties every open PR at once",
+        "Documented rules and the enforcing gate must change in the same commit \u2014 a bar the gate doesn't enforce is named as the repo's recurring defect",
+        "Link checking is split by event: PRs only fail on newly introduced links, while push/schedule/dispatch verify the whole file"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/sagargupta16/awesome-mcp-servers/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sagargupta16/awesome-mcp-servers/CLAUDE.md"
+        },
+        {
+          "name": "skills/find-mcp-server/SKILL.md",
+          "path": "discovered/sagargupta16/awesome-mcp-servers/skills/find-mcp-server/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/sagargupta16/awesome-mcp-servers/skills/find-mcp-server/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sagargupta16/awesome-mcp-servers",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:16:51Z",
+      "updated_at": "2026-12-30T09:16:51Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "Flagsmith/flagsmith",
+      "status": "discovered",
+      "stars": 10558,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "A monorepo router, not a lecture: point agents at the right README and get out of the way.",
+      "file": "AGENTS.md, CLAUDE.md, frontend/AGENTS.md, frontend/CLAUDE.md",
+      "highlight": "Delegated context architecture: the root file is a thin index that routes agents to api/, frontend/, docs/, and mcp/ READMEs instead of duplicating guidance.",
+      "highlights": [
+        "Delegated context architecture: the root file is a thin index that routes agents to api/, frontend/, docs/, and mcp/ READMEs instead of duplicating guidance.",
+        "Local override precedence: '@AGENTS.local.md' takes priority, letting individual developers layer personal or machine-specific rules without polluting the shared file.",
+        "Explicit tooling bootstrap: 'make install-hooks' is called out as a task, so agents set up Git hooks before contributing rather than discovering lint failures later."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/flagsmith/flagsmith/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/flagsmith/flagsmith/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/flagsmith/flagsmith/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/flagsmith/flagsmith/CLAUDE.md"
+        },
+        {
+          "name": "frontend/AGENTS.md",
+          "path": "discovered/flagsmith/flagsmith/frontend/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/flagsmith/flagsmith/frontend/AGENTS.md"
+        },
+        {
+          "name": "frontend/CLAUDE.md",
+          "path": "discovered/flagsmith/flagsmith/frontend/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/flagsmith/flagsmith/frontend/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Flagsmith/flagsmith",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/flagsmith/flagsmith",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:16:40Z",
+      "updated_at": "2026-12-30T09:16:40Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "status": "discovered",
+      "stars": 19381,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Detect from evidence, open the right skill, ship something playable \u2014 and never let a toolchain outrank the user.",
+      "file": "router/SKILL.md, skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md, skills/disciplines/audio-design/SKILL.md, skills/disciplines/camera-systems/SKILL.md, skills/disciplines/create-game-assets/SKILL.md, skills/disciplines/dialogue-systems/SKILL.md, skills/disciplines/game-ai/SKILL.md, skills/disciplines/game-feel/SKILL.md, skills/disciplines/game-ui-ux/SKILL.md, skills/disciplines/game-visuals/SKILL.md, skills/disciplines/input-systems/SKILL.md, skills/disciplines/level-design/SKILL.md, skills/disciplines/performance-optimization/SKILL.md, skills/disciplines/physics-tuning/SKILL.md, skills/disciplines/procedural-gen/SKILL.md, skills/disciplines/save-systems/SKILL.md, skills/disciplines/shader-programming/SKILL.md, skills/ebitengine/ebitengine-game/SKILL.md, skills/genres/card-game/SKILL.md, skills/genres/fps-shooter/SKILL.md, skills/genres/platformer/SKILL.md, skills/genres/puzzle/SKILL.md, skills/genres/roguelike/SKILL.md, skills/genres/rpg/SKILL.md, skills/genres/survival-crafting/SKILL.md, skills/genres/tower-defense/SKILL.md, skills/genres/visual-novel/SKILL.md, skills/godot/godot-2d-movement/SKILL.md, skills/godot/godot-3d-essentials/SKILL.md, skills/godot/godot-animation/SKILL.md, skills/godot/godot-audio/SKILL.md, skills/godot/godot-csharp/SKILL.md, skills/godot/godot-export/SKILL.md, skills/godot/godot-gdscript-headless-testing/SKILL.md, skills/godot/godot-gdscript/SKILL.md, skills/godot/godot-multiplayer/SKILL.md, skills/godot/godot-nodes-scenes/SKILL.md, skills/godot/godot-physics/SKILL.md, skills/godot/godot-resources/SKILL.md, skills/godot/godot-shaders/SKILL.md, skills/godot/godot-signals-groups/SKILL.md, skills/godot/godot-tilemap/SKILL.md, skills/godot/godot-ui-control/SKILL.md, skills/other-engines/bevy-ecs/SKILL.md, skills/other-engines/defold-core/SKILL.md, skills/other-engines/love2d-core/SKILL.md, skills/other-engines/pygame-core/SKILL.md, skills/other-engines/roblox-characters/SKILL.md, skills/other-engines/roblox-datastores/SKILL.md, skills/other-engines/roblox-luau/SKILL.md, skills/other-engines/roblox-networking/SKILL.md, skills/other-engines/roblox-physics/SKILL.md, skills/other-engines/roblox-simulator-economy/SKILL.md, skills/other-engines/roblox-studio-workflow/SKILL.md, skills/other-engines/roblox-ui/SKILL.md, skills/unity/unity-animation/SKILL.md, skills/unity/unity-build-pipeline/SKILL.md, skills/unity/unity-build-size/SKILL.md, skills/unity/unity-csharp-scripting/SKILL.md, skills/unity/unity-input-system/SKILL.md, skills/unity/unity-navmesh/SKILL.md, skills/unity/unity-physics/SKILL.md, skills/unity/unity-scriptableobjects/SKILL.md, skills/unity/unity-tilemap-2d/SKILL.md, skills/unreal/unreal-behavior-trees/SKILL.md, skills/unreal/unreal-blueprints/SKILL.md, skills/unreal/unreal-cpp-gameplay/SKILL.md, skills/unreal/unreal-enhanced-input/SKILL.md, skills/unreal/unreal-niagara/SKILL.md, skills/unreal/unreal-packaging/SKILL.md, skills/web-engines/phaser-arcade-physics/SKILL.md, skills/web-engines/phaser-core/SKILL.md, skills/web-engines/pixijs-rendering/SKILL.md, skills/web-engines/threejs-gltf-loading/SKILL.md, skills/web-engines/threejs-materials-lighting/SKILL.md, skills/web-engines/threejs-scene-setup/SKILL.md, skills/web-engines/web-game-playtest/SKILL.md, skills/workflows/game-docs/SKILL.md, skills/workflows/game-jam/SKILL.md, skills/workflows/game-loop/SKILL.md, skills/workflows/itch-publish/SKILL.md, skills/workflows/prototype-fast/SKILL.md, skills/workflows/steam-publish/SKILL.md",
+      "highlight": "Evidence-first engine detection: match on concrete file signals (project.godot, *.uproject, Cargo.toml with bevy) and prefer the target subproject over the first match in a monorepo.",
+      "highlights": [
+        "Evidence-first engine detection: match on concrete file signals (project.godot, *.uproject, Cargo.toml with bevy) and prefer the target subproject over the first match in a monorepo.",
+        "Bias to action with a single escape hatch: start work as soon as there is enough information, and ask exactly one targeted question only when the missing answer blocks progress.",
+        "Layered skill composition: engine skill for APIs, discipline for cross-engine technique, genre guide for structure \u2014 add a second guide only when it solves a specific remaining problem."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "router/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/router/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/router/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/audio-design/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/audio-design/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/audio-design/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/camera-systems/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/camera-systems/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/camera-systems/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/create-game-assets/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/create-game-assets/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/dialogue-systems/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/dialogue-systems/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/dialogue-systems/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/game-ai/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-ai/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/game-feel/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-feel/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-feel/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/game-ui-ux/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-ui-ux/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-ui-ux/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/game-visuals/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-visuals/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/game-visuals/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/input-systems/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/input-systems/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/input-systems/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/level-design/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/level-design/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/level-design/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/performance-optimization/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/performance-optimization/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/performance-optimization/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/physics-tuning/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/physics-tuning/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/physics-tuning/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/procedural-gen/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/procedural-gen/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/procedural-gen/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/save-systems/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/save-systems/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/save-systems/SKILL.md"
+        },
+        {
+          "name": "skills/disciplines/shader-programming/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/shader-programming/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/disciplines/shader-programming/SKILL.md"
+        },
+        {
+          "name": "skills/ebitengine/ebitengine-game/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/ebitengine/ebitengine-game/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/ebitengine/ebitengine-game/SKILL.md"
+        },
+        {
+          "name": "skills/genres/card-game/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/card-game/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/card-game/SKILL.md"
+        },
+        {
+          "name": "skills/genres/fps-shooter/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/fps-shooter/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/fps-shooter/SKILL.md"
+        },
+        {
+          "name": "skills/genres/platformer/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/platformer/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/platformer/SKILL.md"
+        },
+        {
+          "name": "skills/genres/puzzle/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/puzzle/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/puzzle/SKILL.md"
+        },
+        {
+          "name": "skills/genres/roguelike/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/roguelike/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/roguelike/SKILL.md"
+        },
+        {
+          "name": "skills/genres/rpg/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/rpg/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/rpg/SKILL.md"
+        },
+        {
+          "name": "skills/genres/survival-crafting/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/survival-crafting/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/survival-crafting/SKILL.md"
+        },
+        {
+          "name": "skills/genres/tower-defense/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/tower-defense/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/tower-defense/SKILL.md"
+        },
+        {
+          "name": "skills/genres/visual-novel/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/visual-novel/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/genres/visual-novel/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-2d-movement/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-2d-movement/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-2d-movement/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-3d-essentials/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-3d-essentials/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-3d-essentials/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-animation/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-animation/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-animation/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-audio/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-audio/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-audio/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-csharp/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-csharp/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-csharp/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-export/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-export/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-export/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-gdscript/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-gdscript/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-gdscript/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-gdscript-headless-testing/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-gdscript-headless-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-gdscript-headless-testing/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-multiplayer/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-multiplayer/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-multiplayer/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-nodes-scenes/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-nodes-scenes/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-nodes-scenes/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-physics/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-physics/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-physics/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-resources/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-resources/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-resources/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-shaders/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-shaders/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-shaders/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-signals-groups/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-signals-groups/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-signals-groups/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-tilemap/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-tilemap/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-tilemap/SKILL.md"
+        },
+        {
+          "name": "skills/godot/godot-ui-control/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-ui-control/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/godot/godot-ui-control/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/bevy-ecs/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/bevy-ecs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/bevy-ecs/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/defold-core/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/defold-core/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/defold-core/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/love2d-core/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/love2d-core/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/love2d-core/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/pygame-core/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/pygame-core/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/pygame-core/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-characters/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-characters/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-characters/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-datastores/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-datastores/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-datastores/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-luau/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-luau/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-luau/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-networking/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-networking/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-networking/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-physics/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-physics/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-physics/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-simulator-economy/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-simulator-economy/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-simulator-economy/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-studio-workflow/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-studio-workflow/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-studio-workflow/SKILL.md"
+        },
+        {
+          "name": "skills/other-engines/roblox-ui/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-ui/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/other-engines/roblox-ui/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-animation/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-animation/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-animation/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-build-pipeline/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-build-pipeline/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-build-pipeline/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-build-size/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-build-size/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-build-size/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-csharp-scripting/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-csharp-scripting/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-csharp-scripting/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-input-system/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-input-system/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-input-system/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-navmesh/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-navmesh/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-navmesh/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-physics/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-physics/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-physics/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-scriptableobjects/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-scriptableobjects/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-scriptableobjects/SKILL.md"
+        },
+        {
+          "name": "skills/unity/unity-tilemap-2d/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-tilemap-2d/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unity/unity-tilemap-2d/SKILL.md"
+        },
+        {
+          "name": "skills/unreal/unreal-behavior-trees/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-behavior-trees/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-behavior-trees/SKILL.md"
+        },
+        {
+          "name": "skills/unreal/unreal-blueprints/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-blueprints/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-blueprints/SKILL.md"
+        },
+        {
+          "name": "skills/unreal/unreal-cpp-gameplay/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-cpp-gameplay/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-cpp-gameplay/SKILL.md"
+        },
+        {
+          "name": "skills/unreal/unreal-enhanced-input/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-enhanced-input/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-enhanced-input/SKILL.md"
+        },
+        {
+          "name": "skills/unreal/unreal-niagara/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-niagara/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-niagara/SKILL.md"
+        },
+        {
+          "name": "skills/unreal/unreal-packaging/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-packaging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/unreal/unreal-packaging/SKILL.md"
+        },
+        {
+          "name": "skills/web-engines/phaser-arcade-physics/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/phaser-arcade-physics/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/phaser-arcade-physics/SKILL.md"
+        },
+        {
+          "name": "skills/web-engines/phaser-core/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/phaser-core/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/phaser-core/SKILL.md"
+        },
+        {
+          "name": "skills/web-engines/pixijs-rendering/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/pixijs-rendering/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/pixijs-rendering/SKILL.md"
+        },
+        {
+          "name": "skills/web-engines/threejs-gltf-loading/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/threejs-gltf-loading/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/threejs-gltf-loading/SKILL.md"
+        },
+        {
+          "name": "skills/web-engines/threejs-materials-lighting/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/threejs-materials-lighting/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/threejs-materials-lighting/SKILL.md"
+        },
+        {
+          "name": "skills/web-engines/threejs-scene-setup/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/threejs-scene-setup/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/threejs-scene-setup/SKILL.md"
+        },
+        {
+          "name": "skills/web-engines/web-game-playtest/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/web-game-playtest/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/web-engines/web-game-playtest/SKILL.md"
+        },
+        {
+          "name": "skills/workflows/game-docs/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/game-docs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/game-docs/SKILL.md"
+        },
+        {
+          "name": "skills/workflows/game-jam/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/game-jam/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/game-jam/SKILL.md"
+        },
+        {
+          "name": "skills/workflows/game-loop/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/game-loop/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/game-loop/SKILL.md"
+        },
+        {
+          "name": "skills/workflows/itch-publish/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/itch-publish/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/itch-publish/SKILL.md"
+        },
+        {
+          "name": "skills/workflows/prototype-fast/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/prototype-fast/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/prototype-fast/SKILL.md"
+        },
+        {
+          "name": "skills/workflows/steam-publish/SKILL.md",
+          "path": "discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/steam-publish/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/gamedev-skills/awesome-gamedev-agent-skills/skills/workflows/steam-publish/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gamedev-skills/awesome-gamedev-agent-skills",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:16:31Z",
+      "updated_at": "2026-12-30T09:16:31Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "getpaseo/paseo",
+      "status": "discovered",
+      "stars": 26190,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "CLAUDE.md, skills/paseo-advisor/SKILL.md, skills/paseo-committee/SKILL.md, skills/paseo-handoff/SKILL.md, skills/paseo-help/SKILL.md, skills/paseo-plugin/SKILL.md, skills/paseo/SKILL.md, .agents/skills/release-beta/SKILL.md, .agents/skills/release-stable/SKILL.md, .claude/skills/store-screenshots/SKILL.md",
+      "highlight": "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
+      "highlights": [
+        "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
+        "Supported agents: Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity, and Muse Code.",
+        "This is an npm workspace monorepo:"
+      ],
+      "evolution_count": 12,
+      "raw_files": [
+        {
+          "name": ".agents/skills/release-beta/SKILL.md",
+          "path": "discovered/getpaseo/paseo/.agents/skills/release-beta/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/.agents/skills/release-beta/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/release-stable/SKILL.md",
+          "path": "discovered/getpaseo/paseo/.agents/skills/release-stable/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/.agents/skills/release-stable/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/store-screenshots/SKILL.md",
+          "path": "discovered/getpaseo/paseo/.claude/skills/store-screenshots/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/.claude/skills/store-screenshots/SKILL.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/getpaseo/paseo/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/CLAUDE.md"
+        },
+        {
+          "name": "skills/paseo/SKILL.md",
+          "path": "discovered/getpaseo/paseo/skills/paseo/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/skills/paseo/SKILL.md"
+        },
+        {
+          "name": "skills/paseo-advisor/SKILL.md",
+          "path": "discovered/getpaseo/paseo/skills/paseo-advisor/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/skills/paseo-advisor/SKILL.md"
+        },
+        {
+          "name": "skills/paseo-committee/SKILL.md",
+          "path": "discovered/getpaseo/paseo/skills/paseo-committee/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/skills/paseo-committee/SKILL.md"
+        },
+        {
+          "name": "skills/paseo-handoff/SKILL.md",
+          "path": "discovered/getpaseo/paseo/skills/paseo-handoff/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/skills/paseo-handoff/SKILL.md"
+        },
+        {
+          "name": "skills/paseo-help/SKILL.md",
+          "path": "discovered/getpaseo/paseo/skills/paseo-help/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/skills/paseo-help/SKILL.md"
+        },
+        {
+          "name": "skills/paseo-plugin/SKILL.md",
+          "path": "discovered/getpaseo/paseo/skills/paseo-plugin/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/skills/paseo-plugin/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/getpaseo/paseo",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getpaseo/paseo",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
+      "discovered_at": "2026-11-29T09:38:29Z",
+      "updated_at": "2026-12-30T09:15:52Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "makecindy/cindy",
+      "status": "discovered",
+      "stars": 4272,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, apps/cindy-headless/AGENTS.md, apps/desktop/AGENTS.md, apps/docs/AGENTS.md, apps/harmony/AGENTS.md, apps/mobile/AGENTS.md, packages/maker-core/AGENTS.md, packages/model-providers/AGENTS.md, docs/examples/cindy-buddy-workflow/SKILL.md, apps/desktop/native/agent-island/AGENTS.md, apps/desktop/native/desktop-widgets/AGENTS.md, deploy/linux-desktop/runtime-skills/cloud-instance-dev/SKILL.md, apps/desktop/resources/system-skills/cindy-plugin-creator/SKILL.md, apps/desktop/resources/system-skills/cindy-skill-creator/SKILL.md, apps/desktop/resources/system-skills/cindy-theme-creator/SKILL.md, apps/desktop/resources/system-skills/learn/SKILL.md, apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-evidence/SKILL.md, apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-getting-started/SKILL.md, apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-ops/SKILL.md, apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-evidence/SKILL.md, apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-getting-started/SKILL.md, apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-ops/SKILL.md, apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-evidence/SKILL.md, apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-getting-started/SKILL.md, apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-ops/SKILL.md, apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-evidence/SKILL.md, apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-getting-started/SKILL.md, apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-ops/SKILL.md, apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-evidence/SKILL.md, apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-getting-started/SKILL.md, apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-ops/SKILL.md, apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-evidence/SKILL.md, apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-getting-started/SKILL.md, apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-ops/SKILL.md, apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-evidence/SKILL.md, apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-getting-started/SKILL.md, apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-ops/SKILL.md, apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-evidence/SKILL.md, apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-getting-started/SKILL.md, apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-ops/SKILL.md, apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-evidence/SKILL.md, apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-getting-started/SKILL.md, apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-ops/SKILL.md, apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-evidence/SKILL.md, apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-getting-started/SKILL.md, apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-ops/SKILL.md",
+      "highlight": "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
+      "highlights": [
+        "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
+        "> \u672c\u6587\u4ef6\u662f Codex \u4e0e Claude Code \u5171\u7528\u7684\u9879\u76ee\u6307\u4ee4\u6b63\u672c\u3002`CLAUDE.md` \u53ea\u4fdd\u7559",
+        "> `@AGENTS.md`\uff0c\u4e0d\u8981\u5728\u4e24\u5904\u91cd\u590d\u7ef4\u62a4\u89c4\u5219\u3002"
+      ],
+      "evolution_count": 49,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/makecindy/cindy/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/makecindy/cindy/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/CLAUDE.md"
+        },
+        {
+          "name": "apps/cindy-headless/AGENTS.md",
+          "path": "discovered/makecindy/cindy/apps/cindy-headless/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/cindy-headless/AGENTS.md"
+        },
+        {
+          "name": "apps/desktop/AGENTS.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/AGENTS.md"
+        },
+        {
+          "name": "apps/desktop/native/agent-island/AGENTS.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/native/agent-island/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/native/agent-island/AGENTS.md"
+        },
+        {
+          "name": "apps/desktop/native/desktop-widgets/AGENTS.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/native/desktop-widgets/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/native/desktop-widgets/AGENTS.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/ad-spend-watch/0.5.2/skills/ad-spend-watch-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/apple-search-ads-review/0.5.2/skills/apple-search-ads-review-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/cooper/0.5.2/skills/cooper-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/engineer-bot/0.5.2/skills/engineer-bot-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/nightly-audit-engineer/0.5.2/skills/nightly-audit-engineer-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/proto-bot/0.5.2/skills/proto-bot-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/sable-game-art/0.5.2/skills/sable-game-art-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/seo-aeo-desk/0.5.2/skills/seo-aeo-desk-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/startup-qa-bot/0.5.2/skills/startup-qa-bot-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-evidence/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-evidence/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-evidence/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-getting-started/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-getting-started/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-getting-started/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-ops/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-ops/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/bot-packages/video-editor/0.5.2/skills/video-editor-ops/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/system-skills/cindy-plugin-creator/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/system-skills/cindy-plugin-creator/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/system-skills/cindy-plugin-creator/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/system-skills/cindy-skill-creator/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/system-skills/cindy-skill-creator/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/system-skills/cindy-skill-creator/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/system-skills/cindy-theme-creator/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/system-skills/cindy-theme-creator/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/system-skills/cindy-theme-creator/SKILL.md"
+        },
+        {
+          "name": "apps/desktop/resources/system-skills/learn/SKILL.md",
+          "path": "discovered/makecindy/cindy/apps/desktop/resources/system-skills/learn/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/desktop/resources/system-skills/learn/SKILL.md"
+        },
+        {
+          "name": "apps/docs/AGENTS.md",
+          "path": "discovered/makecindy/cindy/apps/docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/docs/AGENTS.md"
+        },
+        {
+          "name": "apps/harmony/AGENTS.md",
+          "path": "discovered/makecindy/cindy/apps/harmony/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/harmony/AGENTS.md"
+        },
+        {
+          "name": "apps/mobile/AGENTS.md",
+          "path": "discovered/makecindy/cindy/apps/mobile/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/apps/mobile/AGENTS.md"
+        },
+        {
+          "name": "deploy/linux-desktop/runtime-skills/cloud-instance-dev/SKILL.md",
+          "path": "discovered/makecindy/cindy/deploy/linux-desktop/runtime-skills/cloud-instance-dev/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/deploy/linux-desktop/runtime-skills/cloud-instance-dev/SKILL.md"
+        },
+        {
+          "name": "docs/examples/cindy-buddy-workflow/SKILL.md",
+          "path": "discovered/makecindy/cindy/docs/examples/cindy-buddy-workflow/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/docs/examples/cindy-buddy-workflow/SKILL.md"
+        },
+        {
+          "name": "packages/maker-core/AGENTS.md",
+          "path": "discovered/makecindy/cindy/packages/maker-core/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/packages/maker-core/AGENTS.md"
+        },
+        {
+          "name": "packages/model-providers/AGENTS.md",
+          "path": "discovered/makecindy/cindy/packages/model-providers/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/packages/model-providers/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/makecindy/cindy",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/makecindy/cindy",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
+      "discovered_at": "2026-10-25T07:05:42Z",
+      "updated_at": "2026-12-30T09:15:34Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "anomalyco/bloodshot",
+      "status": "discovered",
+      "stars": 6314,
+      "language": "C",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/bloodshot/SKILL.md",
+      "highlight": "Bloodshot: rules for agents",
+      "highlights": [
+        "Bloodshot: rules for agents",
+        "A deterministic, code-first, agent-native film studio in Blood \u2014 2D/2.5D compositing, pre-comp layers,",
+        "tracking, kinetic typography, MetalRT path tracing, OpenPBR materials, procedural geometry and"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/bloodshot/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/bloodshot/AGENTS.md"
+        },
+        {
+          "name": "skills/bloodshot/SKILL.md",
+          "path": "discovered/anomalyco/bloodshot/skills/bloodshot/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/bloodshot/skills/bloodshot/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/bloodshot",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/bloodshot",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-29T08:58:59Z",
+      "updated_at": "2026-12-30T09:15:11Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "identical_prompt_slices"
+    },
+    {
+      "repo": "langgenius/dify",
+      "status": "discovered",
+      "stars": 158610,
+      "language": "Python",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Monorepo discipline with scoped rules and zero tolerance for local test theater.",
+      "file": "AGENTS.md, api/AGENTS.md, cli/AGENTS.md, dify-agent/AGENTS.md, e2e/AGENTS.md, web/AGENTS.md, .github/instructions/code-review.instructions.md, api/tests/AGENTS.md, packages/dify-ui-docs/AGENTS.md, packages/dify-ui/AGENTS.md, skills/difyctl/SKILL.md, .agents/skills/backend-code-review/SKILL.md, .agents/skills/dify-openspec/SKILL.md, .agents/skills/e2e-cucumber-playwright/SKILL.md, .agents/skills/frontend-data-fetching/SKILL.md, .agents/skills/frontend-testing/SKILL.md, .agents/skills/how-to-write-component/SKILL.md, cli/src/commands/AGENTS.md, e2e/features/agent-v2/AGENTS.md, web/features/agent-v2/AGENTS.md, connectors/agent-plugin/skills/connect-app/SKILL.md, connectors/agent-plugin/skills/doctor/SKILL.md, connectors/agent-plugin/skills/logout/SKILL.md, connectors/agent-plugin/skills/new-app/SKILL.md, connectors/agent-plugin/skills/setup/SKILL.md, e2e/fixtures/test-materials/e2e-summary-skill/SKILL.md",
+      "highlight": "Scoped AGENTS.md files override root guidance based on the nearest file being edited.",
+      "highlights": [
+        "Scoped AGENTS.md files override root guidance based on the nearest file being edited.",
+        "Backend commands must be run through `uv run --project api` to ensure environment consistency.",
+        "Backend integration tests are explicitly CI-only, preventing wasted local cycles."
+      ],
+      "evolution_count": 27,
+      "raw_files": [
+        {
+          "name": ".agents/skills/backend-code-review/SKILL.md",
+          "path": "discovered/langgenius/dify/.agents/skills/backend-code-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/.agents/skills/backend-code-review/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dify-openspec/SKILL.md",
+          "path": "discovered/langgenius/dify/.agents/skills/dify-openspec/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/.agents/skills/dify-openspec/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/e2e-cucumber-playwright/SKILL.md",
+          "path": "discovered/langgenius/dify/.agents/skills/e2e-cucumber-playwright/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/.agents/skills/e2e-cucumber-playwright/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/frontend-data-fetching/SKILL.md",
+          "path": "discovered/langgenius/dify/.agents/skills/frontend-data-fetching/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/.agents/skills/frontend-data-fetching/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/frontend-testing/SKILL.md",
+          "path": "discovered/langgenius/dify/.agents/skills/frontend-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/.agents/skills/frontend-testing/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/how-to-write-component/SKILL.md",
+          "path": "discovered/langgenius/dify/.agents/skills/how-to-write-component/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/.agents/skills/how-to-write-component/SKILL.md"
+        },
+        {
+          "name": ".github/instructions/code-review.instructions.md",
+          "path": "discovered/langgenius/dify/.github/instructions/code-review.instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/.github/instructions/code-review.instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/langgenius/dify/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/AGENTS.md"
+        },
+        {
+          "name": "api/AGENTS.md",
+          "path": "discovered/langgenius/dify/api/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/api/AGENTS.md"
+        },
+        {
+          "name": "api/tests/AGENTS.md",
+          "path": "discovered/langgenius/dify/api/tests/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/api/tests/AGENTS.md"
+        },
+        {
+          "name": "cli/AGENTS.md",
+          "path": "discovered/langgenius/dify/cli/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/cli/AGENTS.md"
+        },
+        {
+          "name": "cli/src/commands/AGENTS.md",
+          "path": "discovered/langgenius/dify/cli/src/commands/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/cli/src/commands/AGENTS.md"
+        },
+        {
+          "name": "connectors/agent-plugin/skills/connect-app/SKILL.md",
+          "path": "discovered/langgenius/dify/connectors/agent-plugin/skills/connect-app/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/connectors/agent-plugin/skills/connect-app/SKILL.md"
+        },
+        {
+          "name": "connectors/agent-plugin/skills/doctor/SKILL.md",
+          "path": "discovered/langgenius/dify/connectors/agent-plugin/skills/doctor/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/connectors/agent-plugin/skills/doctor/SKILL.md"
+        },
+        {
+          "name": "connectors/agent-plugin/skills/logout/SKILL.md",
+          "path": "discovered/langgenius/dify/connectors/agent-plugin/skills/logout/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/connectors/agent-plugin/skills/logout/SKILL.md"
+        },
+        {
+          "name": "connectors/agent-plugin/skills/new-app/SKILL.md",
+          "path": "discovered/langgenius/dify/connectors/agent-plugin/skills/new-app/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/connectors/agent-plugin/skills/new-app/SKILL.md"
+        },
+        {
+          "name": "connectors/agent-plugin/skills/setup/SKILL.md",
+          "path": "discovered/langgenius/dify/connectors/agent-plugin/skills/setup/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/connectors/agent-plugin/skills/setup/SKILL.md"
+        },
+        {
+          "name": "dify-agent/AGENTS.md",
+          "path": "discovered/langgenius/dify/dify-agent/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/dify-agent/AGENTS.md"
+        },
+        {
+          "name": "e2e/AGENTS.md",
+          "path": "discovered/langgenius/dify/e2e/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/e2e/AGENTS.md"
+        },
+        {
+          "name": "e2e/features/agent-v2/AGENTS.md",
+          "path": "discovered/langgenius/dify/e2e/features/agent-v2/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/e2e/features/agent-v2/AGENTS.md"
+        },
+        {
+          "name": "e2e/fixtures/test-materials/e2e-summary-skill/SKILL.md",
+          "path": "discovered/langgenius/dify/e2e/fixtures/test-materials/e2e-summary-skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/e2e/fixtures/test-materials/e2e-summary-skill/SKILL.md"
+        },
+        {
+          "name": "packages/dify-ui/AGENTS.md",
+          "path": "discovered/langgenius/dify/packages/dify-ui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/packages/dify-ui/AGENTS.md"
+        },
+        {
+          "name": "packages/dify-ui-docs/AGENTS.md",
+          "path": "discovered/langgenius/dify/packages/dify-ui-docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/packages/dify-ui-docs/AGENTS.md"
+        },
+        {
+          "name": "skills/difyctl/SKILL.md",
+          "path": "discovered/langgenius/dify/skills/difyctl/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/skills/difyctl/SKILL.md"
+        },
+        {
+          "name": "web/AGENTS.md",
+          "path": "discovered/langgenius/dify/web/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/web/AGENTS.md"
+        },
+        {
+          "name": "web/features/agent-v2/AGENTS.md",
+          "path": "discovered/langgenius/dify/web/features/agent-v2/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/web/features/agent-v2/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/langgenius/dify",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langgenius/dify",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/108",
+      "discovered_at": "2026-10-16T06:33:59Z",
+      "updated_at": "2026-12-30T09:14:30Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "anomalyco/hex",
+      "status": "discovered",
+      "stars": 3676,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, site/public/skill.md, skills/hex-annotate/SKILL.md, skills/hex-personal-commands/SKILL.md, skills/hex/SKILL.md, src/personal_commands/AGENTS.md",
+      "highlight": "<!-- tallow -->",
+      "highlights": [
+        "<!-- tallow -->",
+        "Hex Agent Guide",
+        "Private Kit Tool"
+      ],
+      "evolution_count": 8,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/hex/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/hex/AGENTS.md"
+        },
+        {
+          "name": "site/public/skill.md",
+          "path": "discovered/anomalyco/hex/site/public/skill.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/hex/site/public/skill.md"
+        },
+        {
+          "name": "skills/hex/SKILL.md",
+          "path": "discovered/anomalyco/hex/skills/hex/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/hex/skills/hex/SKILL.md"
+        },
+        {
+          "name": "skills/hex-annotate/SKILL.md",
+          "path": "discovered/anomalyco/hex/skills/hex-annotate/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/hex/skills/hex-annotate/SKILL.md"
+        },
+        {
+          "name": "skills/hex-personal-commands/SKILL.md",
+          "path": "discovered/anomalyco/hex/skills/hex-personal-commands/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/hex/skills/hex-personal-commands/SKILL.md"
+        },
+        {
+          "name": "src/personal_commands/AGENTS.md",
+          "path": "discovered/anomalyco/hex/src/personal_commands/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/hex/src/personal_commands/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/hex",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/hex",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/232",
+      "discovered_at": "2026-11-02T08:36:32Z",
+      "updated_at": "2026-12-30T09:14:13Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "status": "discovered",
+      "stars": 8456,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "skills/raea/SKILL.md",
+      "highlight": "Footage is cut by its words, on the command line. What's drawn over it is a scene: a `.tsx` file in Solid and Three.js. Start with `raea brief`: the job, the notes to answer, and w",
+      "highlights": [
+        "Footage is cut by its words, on the command line. What's drawn over it is a scene: a `.tsx` file in Solid and Three.js. Start with `raea brief`: the job, the notes to answer, and w",
+        "`raea add clips/*.mp4` starts a space, whose footage all its projects share, and hears what's said and who says it. If you have a transcript, put it beside its clip first, as `clip",
+        "`raea find` gives every word a number, and they are what you cut by: `raea keep 212-240`, `raea remove 218`. `raea cut` shows the result. A stretch is also `s2:1.5-4`, a pick `p7`,"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "skills/raea/SKILL.md",
+          "path": "discovered/shinyobjectz/raea/skills/raea/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/shinyobjectz/raea/skills/raea/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shinyobjectz/raea",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T08:49:46Z",
+      "updated_at": "2026-12-30T09:13:52Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "request_error"
+    },
+    {
+      "repo": "NVIDIA/auto-ontology",
+      "status": "discovered",
+      "stars": 5982,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md, frontend/AGENTS.md, frontend/CLAUDE.md, skills/nvidia-ontology-management/SKILL.md, skills/nvidia-ontology-query/SKILL.md, skills/nvidia-ontology-setup/SKILL.md",
+      "highlight": "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
+      "highlights": [
+        "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
+        "All rights reserved.",
+        "SPDX-License-Identifier: Apache-2.0"
+      ],
+      "evolution_count": 7,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nvidia/auto-ontology/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/nvidia/auto-ontology/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/CLAUDE.md"
+        },
+        {
+          "name": "frontend/AGENTS.md",
+          "path": "discovered/nvidia/auto-ontology/frontend/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/frontend/AGENTS.md"
+        },
+        {
+          "name": "frontend/CLAUDE.md",
+          "path": "discovered/nvidia/auto-ontology/frontend/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/frontend/CLAUDE.md"
+        },
+        {
+          "name": "skills/nvidia-ontology-management/SKILL.md",
+          "path": "discovered/nvidia/auto-ontology/skills/nvidia-ontology-management/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/skills/nvidia-ontology-management/SKILL.md"
+        },
+        {
+          "name": "skills/nvidia-ontology-query/SKILL.md",
+          "path": "discovered/nvidia/auto-ontology/skills/nvidia-ontology-query/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/skills/nvidia-ontology-query/SKILL.md"
+        },
+        {
+          "name": "skills/nvidia-ontology-setup/SKILL.md",
+          "path": "discovered/nvidia/auto-ontology/skills/nvidia-ontology-setup/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/skills/nvidia-ontology-setup/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/NVIDIA/auto-ontology",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/auto-ontology",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/253",
+      "discovered_at": "2026-11-05T08:42:14Z",
+      "updated_at": "2026-12-30T09:13:39Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Megatron-Bridge",
+      "status": "discovered",
+      "stars": 1013,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/adding-model-support/SKILL.md, skills/build-and-dependency/SKILL.md, skills/bump-dependency/SKILL.md, skills/cicd/SKILL.md, skills/create-model-verification-card/SKILL.md, skills/linting-and-formatting/SKILL.md, skills/nemo-mbridge-memory-snapshot-analysis/SKILL.md, skills/nemo-mbridge-mlm-bridge-training/SKILL.md, skills/nemo-mbridge-multi-node-slurm/SKILL.md, skills/nemo-mbridge-perf-activation-recompute/SKILL.md, skills/nemo-mbridge-perf-cpu-offloading/SKILL.md, skills/nemo-mbridge-perf-cuda-graphs/SKILL.md, skills/nemo-mbridge-perf-expert-parallel-overlap/SKILL.md, skills/nemo-mbridge-perf-hierarchical-context-parallel/SKILL.md, skills/nemo-mbridge-perf-megatron-fsdp/SKILL.md, skills/nemo-mbridge-perf-memory-tuning/SKILL.md, skills/nemo-mbridge-perf-moe-comm-overlap/SKILL.md, skills/nemo-mbridge-perf-moe-dispatcher-selection/SKILL.md, skills/nemo-mbridge-perf-moe-hardware-configs/SKILL.md, skills/nemo-mbridge-perf-moe-long-context/SKILL.md, skills/nemo-mbridge-perf-moe-optimization-workflow/SKILL.md, skills/nemo-mbridge-perf-moe-vlm-training/SKILL.md, skills/nemo-mbridge-perf-nsys-analysis/SKILL.md, skills/nemo-mbridge-perf-parallelism-strategies/SKILL.md, skills/nemo-mbridge-perf-sequence-packing/SKILL.md, skills/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md, skills/nemo-mbridge-perf-vision-dp-over-cp/SKILL.md, skills/nemo-mbridge-recipe-recommender/SKILL.md, skills/nemo-mbridge-resiliency/SKILL.md, skills/nemo-rl-e2e-testing/SKILL.md, skills/parity-testing/SKILL.md, skills/pr-review/SKILL.md, skills/review-pr/SKILL.md, skills/testing/SKILL.md, skills/verl-e2e-testing/SKILL.md",
+      "highlight": "AGENTS.md \u2014 Megatron Bridge",
+      "highlights": [
+        "AGENTS.md \u2014 Megatron Bridge",
+        "> Project: PyTorch-native bridge between Hugging Face and Megatron-Core.",
+        "> Bidirectional checkpoint conversion, pretraining, SFT, and LoRA recipes"
+      ],
+      "evolution_count": 36,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/AGENTS.md"
+        },
+        {
+          "name": "skills/adding-model-support/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/adding-model-support/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/adding-model-support/SKILL.md"
+        },
+        {
+          "name": "skills/build-and-dependency/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/build-and-dependency/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/build-and-dependency/SKILL.md"
+        },
+        {
+          "name": "skills/bump-dependency/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/bump-dependency/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/bump-dependency/SKILL.md"
+        },
+        {
+          "name": "skills/cicd/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/cicd/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/cicd/SKILL.md"
+        },
+        {
+          "name": "skills/create-model-verification-card/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/create-model-verification-card/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/create-model-verification-card/SKILL.md"
+        },
+        {
+          "name": "skills/linting-and-formatting/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/linting-and-formatting/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/linting-and-formatting/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-memory-snapshot-analysis/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-memory-snapshot-analysis/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-memory-snapshot-analysis/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-mlm-bridge-training/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-mlm-bridge-training/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-mlm-bridge-training/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-multi-node-slurm/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-multi-node-slurm/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-multi-node-slurm/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-activation-recompute/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-activation-recompute/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-activation-recompute/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-cpu-offloading/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-cpu-offloading/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-cpu-offloading/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-cuda-graphs/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-cuda-graphs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-cuda-graphs/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-expert-parallel-overlap/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-expert-parallel-overlap/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-expert-parallel-overlap/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-hierarchical-context-parallel/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-hierarchical-context-parallel/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-hierarchical-context-parallel/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-megatron-fsdp/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-megatron-fsdp/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-megatron-fsdp/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-memory-tuning/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-memory-tuning/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-memory-tuning/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-moe-comm-overlap/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-comm-overlap/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-comm-overlap/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-moe-dispatcher-selection/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-dispatcher-selection/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-dispatcher-selection/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-moe-hardware-configs/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-hardware-configs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-hardware-configs/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-moe-long-context/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-long-context/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-long-context/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-moe-optimization-workflow/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-optimization-workflow/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-optimization-workflow/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-moe-vlm-training/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-vlm-training/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-moe-vlm-training/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-nsys-analysis/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-nsys-analysis/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-nsys-analysis/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-parallelism-strategies/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-parallelism-strategies/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-parallelism-strategies/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-sequence-packing/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-sequence-packing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-sequence-packing/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-perf-vision-dp-over-cp/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-vision-dp-over-cp/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-perf-vision-dp-over-cp/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-recipe-recommender/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-recipe-recommender/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-recipe-recommender/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-mbridge-resiliency/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-resiliency/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-mbridge-resiliency/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-rl-e2e-testing/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/nemo-rl-e2e-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/nemo-rl-e2e-testing/SKILL.md"
+        },
+        {
+          "name": "skills/parity-testing/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/parity-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/parity-testing/SKILL.md"
+        },
+        {
+          "name": "skills/pr-review/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/pr-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/pr-review/SKILL.md"
+        },
+        {
+          "name": "skills/review-pr/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/review-pr/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/review-pr/SKILL.md"
+        },
+        {
+          "name": "skills/testing/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/testing/SKILL.md"
+        },
+        {
+          "name": "skills/verl-e2e-testing/SKILL.md",
+          "path": "discovered/nvidia-nemo/megatron-bridge/skills/verl-e2e-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/skills/verl-e2e-testing/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/megatron-bridge",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/459",
+      "discovered_at": "2026-12-01T18:18:43Z",
+      "updated_at": "2026-12-30T09:13:31Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "NVIDIA-NeMo/Gym",
+      "status": "discovered",
+      "stars": 1424,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/nemo-gym-analyzing-results/SKILL.md, skills/nemo-gym-reward-profiling/SKILL.md, skills/nemo-gym-run-and-babysit-eval/SKILL.md, .agents/skills/add-benchmark/SKILL.md, .agents/skills/add-harness/SKILL.md, .agents/skills/add-model-eval-config/SKILL.md, .agents/skills/gh-stack/SKILL.md, .agents/skills/nemo-gym-blade-analysis/SKILL.md, .agents/skills/nemo-gym-debugging/SKILL.md, .agents/skills/nemo-gym-docs/SKILL.md, .agents/skills/nemo-gym-pivot-datasets/SKILL.md, .agents/skills/nemo-gym-pr-checks-and-labels/SKILL.md, .agents/skills/nemo-gym-release-notes/SKILL.md, .agents/skills/nemo-gym-release-publish/SKILL.md, .agents/skills/nemo-gym-repeat-planning/SKILL.md, .agents/skills/nemo-gym-score-triage/SKILL.md, .agents/skills/pr-review/SKILL.md, .agents/skills/review-pr-team/SKILL.md, .agents/skills/run-and-babysit-eval/SKILL.md, resources_servers/terminal_multi_harness/docs/AGENTS.md",
+      "highlight": "Unified root instructions for AI coding assistants (Cursor, Claude, Codex, OpenCode, Copilot, and similar).",
+      "highlights": [
+        "Unified root instructions for AI coding assistants (Cursor, Claude, Codex, OpenCode, Copilot, and similar).",
+        "`CLAUDE.md` is a symlink to this file so Claude Code and other tools share one source of truth.",
+        "Humans: see [Development Setup \u2192 Use of AI and LLM Tools](https://docs.nvidia.com/nemo/gym/latest/contribute/development-setup#use-of-ai-and-llm-tools) (maintainer response policy)"
+      ],
+      "evolution_count": 22,
+      "raw_files": [
+        {
+          "name": ".agents/skills/add-benchmark/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/add-benchmark/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/add-benchmark/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/add-harness/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/add-harness/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/add-harness/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/add-model-eval-config/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/add-model-eval-config/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/add-model-eval-config/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/gh-stack/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/gh-stack/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/gh-stack/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-blade-analysis/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-blade-analysis/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-blade-analysis/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-debugging/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-debugging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-debugging/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-docs/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-docs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-docs/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-pivot-datasets/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-pivot-datasets/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-pivot-datasets/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-pr-checks-and-labels/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-pr-checks-and-labels/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-pr-checks-and-labels/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-release-notes/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-release-notes/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-release-notes/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-release-publish/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-release-publish/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-release-publish/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-repeat-planning/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-repeat-planning/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-repeat-planning/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/nemo-gym-score-triage/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-score-triage/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/nemo-gym-score-triage/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/pr-review/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/pr-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/pr-review/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/review-pr-team/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/review-pr-team/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/review-pr-team/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/run-and-babysit-eval/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/.agents/skills/run-and-babysit-eval/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/.agents/skills/run-and-babysit-eval/SKILL.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nvidia-nemo/gym/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/AGENTS.md"
+        },
+        {
+          "name": "resources_servers/terminal_multi_harness/docs/AGENTS.md",
+          "path": "discovered/nvidia-nemo/gym/resources_servers/terminal_multi_harness/docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/resources_servers/terminal_multi_harness/docs/AGENTS.md"
+        },
+        {
+          "name": "skills/nemo-gym-analyzing-results/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/skills/nemo-gym-analyzing-results/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/skills/nemo-gym-analyzing-results/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-gym-reward-profiling/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/skills/nemo-gym-reward-profiling/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/skills/nemo-gym-reward-profiling/SKILL.md"
+        },
+        {
+          "name": "skills/nemo-gym-run-and-babysit-eval/SKILL.md",
+          "path": "discovered/nvidia-nemo/gym/skills/nemo-gym-run-and-babysit-eval/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/skills/nemo-gym-run-and-babysit-eval/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/NVIDIA-NeMo/Gym",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/gym",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-15T20:59:02Z",
+      "updated_at": "2026-12-30T09:13:17Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "nodejs/node",
+      "status": "discovered",
+      "stars": 122970,
+      "language": "JavaScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, deps/v8/experimental/redline/AGENTS.md, deps/v8/agents/skills/agent-evaluation-framework/SKILL.md, deps/v8/agents/skills/agent-self-improvement/SKILL.md, deps/v8/agents/skills/cl-priority-prefix/SKILL.md, deps/v8/agents/skills/clangd-setup/SKILL.md, deps/v8/agents/skills/clusterfuzz/SKILL.md, deps/v8/agents/skills/crossbench/SKILL.md, deps/v8/agents/skills/doc-invalidation-checker/SKILL.md, deps/v8/agents/skills/ecmascript-evaluation/SKILL.md, deps/v8/agents/skills/header-cycle-breaker/SKILL.md, deps/v8/agents/skills/jsvu/SKILL.md, deps/v8/agents/skills/minimize-reproducer/SKILL.md, deps/v8/agents/skills/torque/SKILL.md, deps/v8/agents/skills/v8-ciderg-paths/SKILL.md, deps/v8/agents/skills/v8-commands/SKILL.md, deps/v8/agents/skills/v8-features/SKILL.md, deps/v8/agents/skills/v8-log/SKILL.md, deps/v8/agents/skills/v8-poc-classification/SKILL.md, deps/v8/agents/skills/v8-profile/SKILL.md, deps/v8/agents/skills/v8-regression-testing/SKILL.md, deps/v8/agents/skills/v8-review/SKILL.md, deps/v8/agents/skills/v8-security-triaging/SKILL.md, deps/v8/agents/skills/v8-setup/SKILL.md, deps/v8/agents/skills/v8-structure/SKILL.md, deps/v8/agents/skills/v8-testing/SKILL.md, deps/v8/agents/skills/v8-turboshaft/SKILL.md, deps/v8/agents/skills/v8-understanding/SKILL.md, deps/v8/agents/skills/v8-workflow/SKILL.md, deps/v8/agents/skills/wasm-d8-perf/SKILL.md, deps/v8/agents/skills/workflow-debugging/SKILL.md, deps/v8/agents/skills/workflow-general-debugging/SKILL.md, deps/v8/agents/skills/workflow-gerrit-fix/SKILL.md, deps/v8/agents/skills/workflow-perf/SKILL.md, deps/v8/experimental/redline/skills/redline-ab-testing/SKILL.md, deps/v8/experimental/redline/skills/redline-bug-reinjection/SKILL.md, deps/v8/experimental/redline/skills/redline-change-fuzzing/SKILL.md, deps/v8/experimental/redline/skills/redline-generators/SKILL.md, deps/v8/experimental/redline/skills/redline-presubmit/SKILL.md, deps/v8/experimental/redline/skills/redline-ste/SKILL.md, deps/v8/agents/plugins/trace_processor/skills/trace_processor/SKILL.md",
+      "highlight": "Agents and Automated Tools",
+      "highlights": [
+        "Agents and Automated Tools",
+        "This document outlines rules and requirements for AI automation agents and automated",
+        "tooling that interact with the Node.js project."
+      ],
+      "evolution_count": 41,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/nodejs/node/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/AGENTS.md"
+        },
+        {
+          "name": "deps/v8/agents/plugins/trace_processor/skills/trace_processor/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/plugins/trace_processor/skills/trace_processor/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/plugins/trace_processor/skills/trace_processor/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/agent-evaluation-framework/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/agent-evaluation-framework/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/agent-evaluation-framework/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/agent-self-improvement/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/agent-self-improvement/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/agent-self-improvement/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/cl-priority-prefix/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/cl-priority-prefix/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/cl-priority-prefix/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/clangd-setup/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/clangd-setup/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/clangd-setup/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/clusterfuzz/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/clusterfuzz/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/clusterfuzz/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/crossbench/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/crossbench/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/crossbench/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/doc-invalidation-checker/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/doc-invalidation-checker/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/doc-invalidation-checker/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/ecmascript-evaluation/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/ecmascript-evaluation/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/ecmascript-evaluation/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/header-cycle-breaker/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/header-cycle-breaker/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/header-cycle-breaker/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/jsvu/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/jsvu/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/jsvu/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/minimize-reproducer/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/minimize-reproducer/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/minimize-reproducer/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/torque/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/torque/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/torque/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-ciderg-paths/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-ciderg-paths/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-ciderg-paths/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-commands/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-commands/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-commands/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-features/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-features/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-features/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-log/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-log/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-log/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-poc-classification/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-poc-classification/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-poc-classification/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-profile/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-profile/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-profile/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-regression-testing/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-regression-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-regression-testing/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-review/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-review/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-security-triaging/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-security-triaging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-security-triaging/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-setup/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-setup/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-setup/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-structure/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-structure/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-structure/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-testing/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-testing/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-turboshaft/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-turboshaft/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-turboshaft/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-understanding/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-understanding/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-understanding/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/v8-workflow/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/v8-workflow/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/v8-workflow/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/wasm-d8-perf/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/wasm-d8-perf/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/wasm-d8-perf/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/workflow-debugging/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/workflow-debugging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/workflow-debugging/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/workflow-general-debugging/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/workflow-general-debugging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/workflow-general-debugging/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/workflow-gerrit-fix/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/workflow-gerrit-fix/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/workflow-gerrit-fix/SKILL.md"
+        },
+        {
+          "name": "deps/v8/agents/skills/workflow-perf/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/agents/skills/workflow-perf/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/agents/skills/workflow-perf/SKILL.md"
+        },
+        {
+          "name": "deps/v8/experimental/redline/AGENTS.md",
+          "path": "discovered/nodejs/node/deps/v8/experimental/redline/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/experimental/redline/AGENTS.md"
+        },
+        {
+          "name": "deps/v8/experimental/redline/skills/redline-ab-testing/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-ab-testing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-ab-testing/SKILL.md"
+        },
+        {
+          "name": "deps/v8/experimental/redline/skills/redline-bug-reinjection/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-bug-reinjection/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-bug-reinjection/SKILL.md"
+        },
+        {
+          "name": "deps/v8/experimental/redline/skills/redline-change-fuzzing/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-change-fuzzing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-change-fuzzing/SKILL.md"
+        },
+        {
+          "name": "deps/v8/experimental/redline/skills/redline-generators/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-generators/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-generators/SKILL.md"
+        },
+        {
+          "name": "deps/v8/experimental/redline/skills/redline-presubmit/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-presubmit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-presubmit/SKILL.md"
+        },
+        {
+          "name": "deps/v8/experimental/redline/skills/redline-ste/SKILL.md",
+          "path": "discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-ste/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/deps/v8/experimental/redline/skills/redline-ste/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/nodejs/node",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nodejs/node",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/163",
+      "discovered_at": "2026-10-24T06:40:12Z",
+      "updated_at": "2026-12-30T09:13:01Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
     {
       "repo": "HKUDS/AI-Trader",
       "status": "discovered",
@@ -257,38 +2367,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-30T08:49:48Z",
       "updated_at": "2026-12-30T08:49:48Z",
-      "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
-    },
-    {
-      "repo": "shinyobjectz/raea",
-      "status": "discovered",
-      "stars": 8456,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "skills/raea/SKILL.md",
-      "highlight": "Footage is cut by its words, on the command line. What's drawn over it is a scene: a `.tsx` file in Solid and Three.js. Start with `raea brief`: the job, the notes to answer, and w",
-      "highlights": [
-        "Footage is cut by its words, on the command line. What's drawn over it is a scene: a `.tsx` file in Solid and Three.js. Start with `raea brief`: the job, the notes to answer, and w",
-        "`raea add clips/*.mp4` starts a space, whose footage all its projects share, and hears what's said and who says it. If you have a transcript, put it beside its clip first, as `clip",
-        "`raea find` gives every word a number, and they are what you cut by: `raea keep 212-240`, `raea remove 218`. `raea cut` shows the result. A stretch is also `s2:1.5-4`, a pick `p7`,"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "skills/raea/SKILL.md",
-          "path": "discovered/shinyobjectz/raea/skills/raea/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/shinyobjectz/raea/skills/raea/SKILL.md"
-        }
-      ],
-      "source_url": "https://github.com/shinyobjectz/raea",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shinyobjectz/raea",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-30T08:49:46Z",
-      "updated_at": "2026-12-30T08:49:46Z",
       "latest_change": "New discovery",
       "llm_powered": false,
       "analysis_reason": "provider_blocked"
@@ -2786,43 +4864,6 @@
       "latest_change": "Rules updated",
       "llm_powered": false,
       "analysis_reason": "unknown"
-    },
-    {
-      "repo": "anomalyco/bloodshot",
-      "status": "discovered",
-      "stars": 6314,
-      "language": "C",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, skills/bloodshot/SKILL.md",
-      "highlight": "Bloodshot: rules for agents",
-      "highlights": [
-        "Bloodshot: rules for agents",
-        "A deterministic, code-first, agent-native film studio in Blood \u2014 2D/2.5D compositing, pre-comp layers,",
-        "tracking, kinetic typography, MetalRT path tracing, OpenPBR materials, procedural geometry and"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/bloodshot/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/bloodshot/AGENTS.md"
-        },
-        {
-          "name": "skills/bloodshot/SKILL.md",
-          "path": "discovered/anomalyco/bloodshot/skills/bloodshot/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/bloodshot/skills/bloodshot/SKILL.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/bloodshot",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/bloodshot",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-29T08:58:59Z",
-      "updated_at": "2026-12-29T08:58:59Z",
-      "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
     },
     {
       "repo": "future-agi/future-agi",
@@ -10308,36 +12349,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "makecindy/cindy",
-      "status": "discovered",
-      "stars": 4272,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
-      "highlights": [
-        "Cindy \u5ba2\u6237\u7aef\u4ed3\uff1aAgent \u5de5\u4f5c\u5165\u53e3",
-        "> \u672c\u6587\u4ef6\u662f Codex \u4e0e Claude Code \u5171\u7528\u7684\u9879\u76ee\u6307\u4ee4\u6b63\u672c\u3002`CLAUDE.md` \u53ea\u4fdd\u7559",
-        "> `@AGENTS.md`\uff0c\u4e0d\u8981\u5728\u4e24\u5904\u91cd\u590d\u7ef4\u62a4\u89c4\u5219\u3002"
-      ],
-      "evolution_count": 3,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/makecindy/cindy/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/makecindy/cindy/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/makecindy/cindy",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/makecindy/cindy",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/170",
-      "discovered_at": "2026-10-25T07:05:42Z",
-      "updated_at": "2026-12-21T08:04:00Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "multica-ai/multica",
       "status": "discovered",
       "stars": 57425,
@@ -10365,41 +12376,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/409",
       "discovered_at": "2026-11-23T09:59:18Z",
       "updated_at": "2026-12-21T08:03:47Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "getpaseo/paseo",
-      "status": "discovered",
-      "stars": 26190,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
-      "highlights": [
-        "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
-        "Supported agents: Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity, and Muse Code.",
-        "This is an npm workspace monorepo:"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/getpaseo/paseo/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/getpaseo/paseo/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/getpaseo/paseo/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/getpaseo/paseo",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/getpaseo/paseo",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/445",
-      "discovered_at": "2026-11-29T09:38:29Z",
-      "updated_at": "2026-12-21T08:03:31Z",
       "latest_change": "Rules updated"
     },
     {
@@ -11616,41 +13592,6 @@
       "discovered_at": "2026-12-07T10:43:19Z",
       "updated_at": "2026-12-16T12:58:26Z",
       "latest_change": "Rules updated"
-    },
-    {
-      "repo": "NVIDIA-NeMo/Gym",
-      "status": "discovered",
-      "stars": 1424,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Unified root instructions for AI coding assistants (Cursor, Claude, Codex, OpenCode, Copilot, and similar).",
-      "highlights": [
-        "Unified root instructions for AI coding assistants (Cursor, Claude, Codex, OpenCode, Copilot, and similar).",
-        "`CLAUDE.md` is a symlink to this file so Claude Code and other tools share one source of truth.",
-        "Humans: see [Development Setup \u2192 Use of AI and LLM Tools](https://docs.nvidia.com/nemo/gym/latest/contribute/development-setup#use-of-ai-and-llm-tools) (maintainer response policy)"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nvidia-nemo/gym/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/nvidia-nemo/gym/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/gym/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/NVIDIA-NeMo/Gym",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/gym",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-15T20:59:02Z",
-      "updated_at": "2026-12-15T20:59:02Z",
-      "latest_change": "New discovery"
     },
     {
       "repo": "mastra-ai/mastra",
@@ -13233,36 +15174,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "nodejs/node",
-      "status": "discovered",
-      "stars": 122970,
-      "language": "JavaScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md",
-      "highlight": "Agents and Automated Tools",
-      "highlights": [
-        "Agents and Automated Tools",
-        "This document outlines rules and requirements for AI automation agents and automated",
-        "tooling that interact with the Node.js project."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nodejs/node/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nodejs/node/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/nodejs/node",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nodejs/node",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/163",
-      "discovered_at": "2026-10-24T06:40:12Z",
-      "updated_at": "2026-12-08T12:33:44Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "ruvnet/ruflo",
       "status": "discovered",
       "stars": 75278,
@@ -14093,41 +16004,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "NVIDIA-NeMo/Megatron-Bridge",
-      "status": "discovered",
-      "stars": 1013,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "AGENTS.md \u2014 Megatron Bridge",
-      "highlights": [
-        "AGENTS.md \u2014 Megatron Bridge",
-        "> Project: PyTorch-native bridge between Hugging Face and Megatron-Core.",
-        "> Bidirectional checkpoint conversion, pretraining, SFT, and LoRA recipes"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nvidia-nemo/megatron-bridge/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/nvidia-nemo/megatron-bridge/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia-nemo/megatron-bridge/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia-nemo/megatron-bridge",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/459",
-      "discovered_at": "2026-12-01T18:18:43Z",
-      "updated_at": "2026-12-01T18:18:43Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "super-productivity/super-productivity",
       "status": "discovered",
       "stars": 24257,
@@ -14556,41 +16432,6 @@
       "discovered_at": "2026-11-29T09:38:52Z",
       "updated_at": "2026-11-29T09:38:52Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "NVIDIA/auto-ontology",
-      "status": "discovered",
-      "stars": 5982,
-      "language": "Python",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
-      "highlights": [
-        "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
-        "All rights reserved.",
-        "SPDX-License-Identifier: Apache-2.0"
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/nvidia/auto-ontology/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/nvidia/auto-ontology/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/auto-ontology/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/NVIDIA/auto-ontology",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/auto-ontology",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/253",
-      "discovered_at": "2026-11-05T08:42:14Z",
-      "updated_at": "2026-11-29T09:38:16Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "LUC4N3X/Levyra-deepsound",
@@ -15566,36 +17407,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "anomalyco/hex",
-      "status": "discovered",
-      "stars": 3676,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "<!-- tallow -->",
-      "highlights": [
-        "<!-- tallow -->",
-        "Hex Agent Guide",
-        "Private Kit Tool"
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/hex/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/hex/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/hex",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/hex",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/232",
-      "discovered_at": "2026-11-02T08:36:32Z",
-      "updated_at": "2026-11-22T09:00:31Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "garrytan/gstack",
       "status": "discovered",
       "stars": 135243,
@@ -16194,36 +18005,6 @@
       "discovered_at": "2026-11-18T09:27:55Z",
       "updated_at": "2026-11-18T09:27:55Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "langgenius/dify",
-      "status": "discovered",
-      "stars": 158610,
-      "language": "Python",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Monorepo discipline with scoped rules and zero tolerance for local test theater.",
-      "file": "AGENTS.md",
-      "highlight": "Scoped AGENTS.md files override root guidance based on the nearest file being edited.",
-      "highlights": [
-        "Scoped AGENTS.md files override root guidance based on the nearest file being edited.",
-        "Backend commands must be run through `uv run --project api` to ensure environment consistency.",
-        "Backend integration tests are explicitly CI-only, preventing wasted local cycles."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/langgenius/dify/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/langgenius/dify/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/langgenius/dify",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/langgenius/dify",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/108",
-      "discovered_at": "2026-10-16T06:33:59Z",
-      "updated_at": "2026-11-18T09:27:46Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "PostHog/posthog",

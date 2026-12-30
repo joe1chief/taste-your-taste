@@ -13,9 +13,9 @@
   ],
   "file_shas": {
     "AGENTS.md": "3f9a108dc5a129a9717f8d81e0fbe1b2c6eba102",
-    "skills/bloodshot/SKILL.md": "4b55e2c1975725fe5c075743bff50fd34a78b558"
+    "skills/bloodshot/SKILL.md": "65db1b8985aa0046d461907a9a7b7d8dd26eea47"
   },
-  "source_commit": "42adf2e5c4960aa8da13e8fb3227081956ce3fec",
+  "source_commit": "900325eac78b9611ec52ecf25d9494f9fc877b01",
   "references": {},
   "context_paths": [],
   "url": "https://github.com/anomalyco/bloodshot",

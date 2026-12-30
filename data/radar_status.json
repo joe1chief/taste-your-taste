@@ -1,20 +1,20 @@
 {
-  "completed_at": "2026-12-30T08:49:54Z",
-  "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52714873374",
+  "completed_at": "2026-12-30T09:17:21Z",
+  "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52718758194",
   "analysis": {
     "state": "degraded",
     "configured": true,
-    "analyses": 33,
-    "model_completed": 0,
-    "deterministic": 33,
-    "provider_requests": 1,
-    "provider_failures": 1,
-    "blocked_http_status": 403,
+    "analyses": 13,
+    "model_completed": 8,
+    "deterministic": 5,
+    "provider_requests": 12,
+    "provider_failures": 4,
+    "blocked_http_status": null,
     "blocked_error_code": null,
     "reasons": {
-      "http_403": 1,
-      "identical_prompt_slices": 7,
-      "provider_blocked": 25
+      "identical_prompt_slices": 1,
+      "model": 8,
+      "request_error": 4
     }
   }
 }

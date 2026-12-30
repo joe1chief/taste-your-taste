@@ -1,0 +1,31 @@
+{
+  "stars": 1753,
+  "language": "PHP",
+  "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship it through the gate: no secrets, no silenced reds, no attribution — one topic, one branch, one green PR.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:17:01.223332+00:00",
+  "files": [
+    "AGENTS.md",
+    "_devextras/planning/AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "f25c12cbf9e2e995cf441d891373f04aa75297ae",
+    "_devextras/planning/AGENTS.md": "3d6c7459cbdfe8493b61469a2417b06db659e52e"
+  },
+  "source_commit": "4d71a7228cc0303fb2136abffa3a65442e07dbe1",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/metadist/synaplan",
+  "highlights": [
+    "Secrets rule is absolute and mechanically enforced: a dedicated test fails if git holds any env file, backup copy, or template containing a real-looking key, and staging is by explicit filename only.",
+    "Configuration precedence is inverted for infrastructure-as-code: environment beats stored value beats code default, and every new admin setting must be env-overridable, documented, and tested in the same PR.",
+    "Ratchet baselines (file size, constructor/method length, deptrac layers) only shrink — new violations are never hidden by adding a row; new code goes in a new class.",
+    "CI is the single source of truth: the agent is told not to run the full suite locally, to run only scoped quick checks, and to push once rather than iterate against duplicated local runs.",
+    "The agent owns the whole loop — branch, implement, commit, push, open PR, answer every review thread, wait for green — with explicit bans on AI attribution and on merging its own work."
+  ],
+  "assessment": "This is an unusually disciplined instruction file: instead of vague style advice it encodes enforceable invariants — a test that guards the secret policy, ratchets that can only tighten, and a layered architecture contract — so taste is backed by CI rather than trust. The env-over-stored-over-default rule is a genuinely sharp architectural insight for a self-hosted product sold via Helm, and the explicit 'do not silence a red check' stance blocks the most common agent failure mode of papering over violations. The cost is verbosity and heavy process coupling to one specific CI setup, but the rules are concrete, falsifiable, and mostly free of hand-waving.",
+  "repo": "metadist/synaplan"
+}

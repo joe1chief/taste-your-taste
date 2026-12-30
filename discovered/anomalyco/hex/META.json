@@ -13,11 +13,24 @@
   ],
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "site/public/skill.md",
+    "skills/hex-annotate/SKILL.md",
+    "skills/hex-personal-commands/SKILL.md",
+    "skills/hex/SKILL.md",
+    "src/personal_commands/AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "17aecbcc4225493061b6b91f3af4b45b56a7f081"
+    "AGENTS.md": "f9523a06cabbae8ea800afe46a4d55a06118c963",
+    "site/public/skill.md": "6bf64748a76c6d2f88be118612ecba3bda86b72f",
+    "skills/hex-annotate/SKILL.md": "1f3328c1969552ab48167f1b3148d4f6ec2af6bf",
+    "skills/hex-personal-commands/SKILL.md": "f4f70d4160d6a5a8f5b86551c5db1e8413f24742",
+    "skills/hex/SKILL.md": "6bf64748a76c6d2f88be118612ecba3bda86b72f",
+    "src/personal_commands/AGENTS.md": "5946b451f5152c1965040512d822a774c24cd37a"
   },
   "discovered_at": "2026-11-02T08:36:31.237474+00:00",
-  "repo": "anomalyco/hex"
+  "repo": "anomalyco/hex",
+  "source_commit": "6266009ad475b9e7dfc730c24e597a68cfc1a238",
+  "references": {},
+  "context_paths": []
 }

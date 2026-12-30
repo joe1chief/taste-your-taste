@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=1e19546dfa1e1019">
-    <img src="assets/almanac/masthead.svg?v=307f9203f14efd47" alt="Taste Your Taste: 477 tracked projects, 26 curated, 451 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=da0c1291b04d1b3b">
+    <img src="assets/almanac/masthead.svg?v=bcb9b1119a2bab07" alt="Taste Your Taste: 482 tracked projects, 26 curated, 456 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-30T08:49:54Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52714873374)
+Last completed scan: [`2026-12-30T09:17:21Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52718758194)
 
 `2026-12-30` UTC
 
-- `HKUDS/AI-Trader` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hkuds/ai-trader)
-- `OpenGithubs/weekly` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/opengithubs/weekly)
-- `HeyPuter/everything` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heyputer/everything)
-- `infiniflow/ragflow` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/infiniflow/ragflow)
-- `shinyobjectz/raea` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shinyobjectz/raea)
+- `glanderness/BeefTV` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/glanderness/beeftv)
+- `metadist/synaplan` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metadist/synaplan)
+- `Sagargupta16/awesome-mcp-servers` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sagargupta16/awesome-mcp-servers)
+- `Flagsmith/flagsmith` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/flagsmith/flagsmith)
+- `gamedev-skills/awesome-gamedev-agent-skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gamedev-skills/awesome-gamedev-agent-skills)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

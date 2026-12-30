@@ -14,12 +14,25 @@
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "frontend/AGENTS.md",
+    "frontend/CLAUDE.md",
+    "skills/nvidia-ontology-management/SKILL.md",
+    "skills/nvidia-ontology-query/SKILL.md",
+    "skills/nvidia-ontology-setup/SKILL.md"
   ],
   "file_shas": {
     "AGENTS.md": "5b148439259097d6e3a308e801bb4f083db801a7",
-    "CLAUDE.md": "7fe8772c6675eb84b98dbde35cce5bfaf8080857"
+    "CLAUDE.md": "3889c8e94e374cbdb3a10d7d192292f6d9cd9de1",
+    "frontend/AGENTS.md": "4f671ff054e9603296cc6f09866869f855ddbda1",
+    "frontend/CLAUDE.md": "778bd73a25c7543ef35f508f16c65e13bbbd7de0",
+    "skills/nvidia-ontology-management/SKILL.md": "8afcc5a14f5a994edbf6b6ae11699efd9c8defa0",
+    "skills/nvidia-ontology-query/SKILL.md": "84da9e1fa0a34e3c092a71f08c390c63ea77f317",
+    "skills/nvidia-ontology-setup/SKILL.md": "92c342398a0a66ea2428482346ad79905db2668a"
   },
   "discovered_at": "2026-11-05T08:42:14.274368+00:00",
-  "repo": "NVIDIA/auto-ontology"
+  "repo": "NVIDIA/auto-ontology",
+  "source_commit": "7e2ab2a8694b70efad25011e1f9ecca5d098d15c",
+  "references": {},
+  "context_paths": []
 }

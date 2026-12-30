@@ -1,0 +1,31 @@
+{
+  "stars": 1137,
+  "language": "Python",
+  "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats a README like production infrastructure: every gate, cron, and column width is a contract that must not silently break.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:16:51.623981+00:00",
+  "files": [
+    "CLAUDE.md",
+    "skills/find-mcp-server/SKILL.md"
+  ],
+  "file_shas": {
+    "CLAUDE.md": "049b8264ca7246a6d2a6a5279a7ffefd5a6207f0",
+    "skills/find-mcp-server/SKILL.md": "df5ca46c337c9d9e2274068a0db0a33b4852ed6a"
+  },
+  "source_commit": "0511b2335bd0adeaf4c17a2b2f32a4da221144fc",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+  "highlights": [
+    "Fixed-width table padding is frozen in validate.COLUMN_WIDTHS so a re-pad never dirties every open PR at once",
+    "Documented rules and the enforcing gate must change in the same commit — a bar the gate doesn't enforce is named as the repo's recurring defect",
+    "Link checking is split by event: PRs only fail on newly introduced links, while push/schedule/dispatch verify the whole file",
+    "Security posture is explicit: no pull_request_target workflow checks out or runs anything from the PR",
+    "The daily lint schedule is the only thing holding main to the full bar, since PR checks judge only the diff and auto-merge runs nothing after"
+  ],
+  "assessment": "This is unusually mature taste for a curated-list repo: it recognizes that the real product is a pipeline of invariants, and it documents the invisible ones — rulesets, Actions policies, token limitations, cron drift — that code cannot show. The insistence that docs and gates move together, plus the awareness that a green PR is not a green main, shows a maintainer who has been burned by silent divergence and encoded the lesson. The tone is terse and operational, listing failure modes and their exact remedies rather than aspirational principles.",
+  "repo": "Sagargupta16/awesome-mcp-servers"
+}

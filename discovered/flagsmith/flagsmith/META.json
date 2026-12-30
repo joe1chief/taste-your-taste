@@ -1,0 +1,35 @@
+{
+  "stars": 10558,
+  "language": "Python",
+  "description": "Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo router, not a lecture: point agents at the right README and get out of the way.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:16:40.607651+00:00",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "frontend/AGENTS.md",
+    "frontend/CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "37aa348348b091ddf9b16edd5f5a84ce96e83277",
+    "CLAUDE.md": "23562a5fe3bc691bfb23f730863e58fff4b3f9ad",
+    "frontend/AGENTS.md": "a43d3624f4e84840ee76dc3a6936ce49a76afced",
+    "frontend/CLAUDE.md": "a98739996f32c1647bf42576847e60c83ff15df7"
+  },
+  "source_commit": "331444af4dc90f7317a07b5f54fed9e1e340aae2",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/Flagsmith/flagsmith",
+  "highlights": [
+    "Delegated context architecture: the root file is a thin index that routes agents to api/, frontend/, docs/, and mcp/ READMEs instead of duplicating guidance.",
+    "Local override precedence: '@AGENTS.local.md' takes priority, letting individual developers layer personal or machine-specific rules without polluting the shared file.",
+    "Explicit tooling bootstrap: 'make install-hooks' is called out as a task, so agents set up Git hooks before contributing rather than discovering lint failures later.",
+    "Locale convention as a hard rule: British English is mandated, eliminating a whole class of trivial review churn in a UK-origin codebase.",
+    "Zero ceremony: no persona preamble, no motivational framing, no redundant style essays — every line is an actionable pointer."
+  ],
+  "assessment": "This is a mature monorepo's instruction file written by someone who has watched context files rot. By keeping the root file to a handful of routing lines, it avoids the classic failure mode where a giant AGENTS.md drifts out of sync with four different subsystems. The '@AGENTS.local.md' precedence rule is a genuinely thoughtful touch — it gives contributors a sanctioned escape hatch for local overrides instead of tempting them to edit the shared file. The trade-off is that the file carries almost no engineering taste of its own; its quality depends entirely on the discipline of the linked READMEs.",
+  "repo": "Flagsmith/flagsmith"
+}
