@@ -27,6 +27,24 @@ SAFE_BLOCKING_ERROR_CODES = {
 }
 
 
+def _denial_hint(text: str) -> str:
+    if text.lstrip().startswith("<"):
+        return "html"
+    for hint, pattern in (
+        ("network_policy", r"\bip\b|allowlist|whitelist|unsupported_country|blocked region"),
+        ("quota", r"quota|balance|billing|credit|payment required"),
+        ("credentials", r"invalid[ _-]?(?:api[ _-]?)?key|expired|invalid[ _-]?token|authentication_error"),
+        ("model_access", r"access to (?:the )?model|model.{0,60}(?:permission|denied|not found|not allowed|not available)|model_not_found"),
+        ("client_policy", r"client.{0,30}(?:not allowed|unsupported)|coding[ _-]?plan|user.agent"),
+        ("content_policy", r"content[_ ](?:policy|filter)|moderation"),
+    ):
+        if re.search(pattern, text, re.IGNORECASE):
+            return hint
+    if text.lstrip().startswith(("{", "[")):
+        return "unclassified_json"
+    return "unclassified_text" if text.strip() else "empty"
+
+
 def _post_json_with_retry(url: str, payload: Dict[str, Any], headers: Dict[str, str], retries: int = 3) -> Dict[str, Any]:
     """Send HTTPS JSON POST with OpenSSL 3 unexpected-EOF tolerance and exponential backoff."""
     ctx = ssl.create_default_context()
@@ -207,6 +225,7 @@ class LLMTasteClient:
         self._provider_failures = 0
         self._blocked_http_status: Optional[int] = None
         self._blocked_error_code: Optional[str] = None
+        self.denial_hint: Optional[str] = None
 
     @property
     def is_enabled(self) -> bool:
@@ -232,7 +251,10 @@ class LLMTasteClient:
                 # Never print or persist the response text, endpoint, headers or key.
                 # A proxy may return HTML or arbitrary JSON; those remain unknown.
                 try:
-                    body = json.loads(exc.read(65536))
+                    raw = exc.read(65536).decode("utf-8", errors="replace")
+                    if status == 403:
+                        self.denial_hint = _denial_hint(raw)
+                    body = json.loads(raw)
                     code = body.get("error", {}).get("code")
                     if isinstance(code, str) and code in SAFE_BLOCKING_ERROR_CODES:
                         self._blocked_error_code = code

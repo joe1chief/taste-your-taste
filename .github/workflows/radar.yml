@@ -21,6 +21,11 @@ on:
         required: false
         default: false
         type: boolean
+      check_model:
+        description: 'Check one sample with the configured model only. Skip scanning and publishing.'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -30,9 +35,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check-model:
+    name: Verify model analysis
+    if: github.ref == 'refs/heads/main' && inputs.check_model == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Require a valid model analysis
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL || 'https://api.openai.com/v1' }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL || 'gpt-4o-mini' }}
+        run: python3 -m scripts.check_model
+
   radar:
     name: Scan Trending & Discover Tastes
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && inputs.check_model != true
     runs-on: ubuntu-latest
     outputs:
       published_sha: ${{ steps.commit.outputs.sha }}
@@ -102,7 +128,7 @@ jobs:
   publish:
     name: Publish Updated Gallery
     needs: radar
-    if: ${{ inputs.dry_run != true }}
+    if: ${{ inputs.dry_run != true && inputs.check_model != true }}
     permissions:
       contents: read
       pages: write

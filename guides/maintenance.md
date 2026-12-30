@@ -29,6 +29,12 @@ node scripts/generate_editorial_previews.js --check
 
 Reserve `--record-scan --run-url <workflow-run-url>` for a completed Radar run. The workflow calls [Publish Gallery](../.github/workflows/pages.yml) after committing its catalog. GitHub Pages must be configured to publish from Actions.
 
+## Verify model access
+
+Select `check_model` when running Taste Radar on `main` to check the configured model without scanning, committing, or publishing. For a local check, run `python3 -m scripts.check_model` with `OPENAI_API_KEY`, `OPENAI_BASE_URL` and `LLM_MODEL` set in the environment. The check sends one sample through the normal analysis client. It exits 0 only when the response passes the same validation as a new discovery.
+
+After HTTP 403, the check also reads `/models` on the configured service. A listed model may still deny generation. Treat `denial_hint` as a clue from the error response. Neither the provider response nor the model list is printed. Regular scans continue archiving on model failure and report `degraded` in `data/radar_status.json`.
+
 ## Visual assets and tests
 
 The masthead and badges are generated from [the almanac template](../scripts/almanac_assets.py), [shared tokens](../src/almanac-tokens.json), and the catalog. Planche VI is from Lavoisier’s `Traité élémentaire de chimie` (1789). The scan is credited to Internet Archive Book Images and the Countway Library of Medicine. It has no known copyright restrictions, as documented in the [Wikimedia record](https://commons.wikimedia.org/wiki/Special:PermanentLink/900301104).

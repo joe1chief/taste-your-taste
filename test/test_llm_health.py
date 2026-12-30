@@ -11,6 +11,7 @@ from urllib.error import HTTPError
 from unittest.mock import Mock, patch
 
 from scripts.build_catalog import validate_analysis_receipt, generate, GITHUB, START, END
+from scripts.check_model import main as check_model
 from scripts.llm_client import LLMTasteClient, _post_json_with_retry
 from scripts.radar import TasteRadar, write_archive
 
@@ -89,6 +90,49 @@ class ModelHealthTest(unittest.TestCase):
                 _post_json_with_retry("https://example.invalid/v1/chat/completions", {}, {})
             opened.assert_called_once()
             sleep.assert_not_called()
+
+    def test_check_requires_a_valid_analysis_and_keeps_the_result_private(self):
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "PRIVATE-KEY"}), \
+                patch("scripts.llm_client._post_json_with_retry", side_effect=[response(VALID_TASTE), response({})]), \
+                patch("urllib.request.urlopen") as catalog:
+            self.assertEqual(check_model(), 0)
+            self.assertEqual(check_model(), 1)
+            catalog.assert_not_called()
+        self.assertEqual(check_model(), 1)
+        output = self.stdout.getvalue()
+        self.assertIn('"model_completed": 1', output)
+        self.assertNotIn(VALID_TASTE["one_line_vibe"], output)
+        self.assertNotIn("PRIVATE", output)
+
+    def test_check_distinguishes_denial_from_missing_model_without_leaking_details(self):
+        for body, hint in [
+            (b'{"error":{"message":"No access to model PRIVATE"}}', "model_access"),
+            (b'{"message":"IP address not allowed PRIVATE"}', "network_policy"),
+            (b'{"error":{"type":"insufficient_quota","message":"PRIVATE"}}', "quota"),
+            (b'{"error":{"code":"PRIVATE","message":"PRIVATE"}}', "unclassified_json"),
+            (b'<html>PRIVATE</html>', "html"),
+        ]:
+            exc = HTTPError("https://example.invalid/PRIVATE", 403, "PRIVATE", {}, io.BytesIO(body))
+            with self.subTest(hint=hint), patch.dict(os.environ, {
+                "OPENAI_API_KEY": "PRIVATE-KEY", "LLM_MODEL": "PRIVATE-MODEL",
+                "OPENAI_BASE_URL": "https://example.invalid/PRIVATE",
+            }), patch("scripts.llm_client._post_json_with_retry", side_effect=exc), \
+                    patch("urllib.request.urlopen", return_value=io.BytesIO(b'{"data":[{"id":"PRIVATE-OTHER"}]}')):
+                self.assertEqual(check_model(), 1)
+                self.assertIn("denial_hint=" + hint, self.stdout.getvalue())
+                self.assertIn("catalog=not_listed", self.stdout.getvalue())
+                self.assertNotIn("PRIVATE", self.stdout.getvalue())
+
+    def test_check_reports_only_membership_or_status_of_the_configured_catalog(self):
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "PRIVATE", "LLM_MODEL": "PRIVATE-MODEL"}), \
+                patch("scripts.llm_client._post_json_with_retry", side_effect=[denied(), denied()]), \
+                patch("urllib.request.urlopen", side_effect=[io.BytesIO(b'{"data":[{"id":"PRIVATE-MODEL"}]}'), denied()]):
+            self.assertEqual(check_model(), 1)
+            self.assertEqual(check_model(), 1)
+        output = self.stdout.getvalue()
+        self.assertIn("catalog=listed", output)
+        self.assertIn("catalog=http_403", output)
+        self.assertNotIn("PRIVATE", output)
 
     def test_actual_http_retry_policy_retains_transient_retries(self):
         for code in (429, 500):
