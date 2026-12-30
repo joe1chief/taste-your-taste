@@ -31,6 +31,18 @@ node scripts/generate_editorial_previews.js --check
 
 Reserve `--record-scan --run-url <workflow-run-url>` for a completed Radar run. The workflow calls [Publish Gallery](../.github/workflows/pages.yml) after committing its catalog. GitHub Pages must be configured to publish from Actions.
 
+## Retry failed analyses
+
+Each scheduled run takes a list of previous failures before scanning. After the scan, Radar retries up to 12 records, one at a time, using the same model and access checks. New failures wait for the next run. Radar stops starting retries after five minutes or a provider denial. It saves successful results in the existing discovery or revision, then rebuilds and publishes the gallery with the daily update.
+
+Only records with `llm_powered: false` and a recorded HTTP 4xx or 5xx error, `request_error`, `output_truncated` or `provider_blocked` qualify. Radar skips successful or unmarked records, file additions and deletions, formatting changes, identical prompt samples and scans run without a configured model.
+
+New failed discoveries store the original rule path and blob ID in `retry_source`. Older discoveries require a verifiable archive. Revision retries use the recorded old and new blob IDs. If the first 6,000 characters match on a failed revision, Radar samples around the first difference and keeps the full-file diff. Missing inputs and failed attempts keep the previous analysis and move behind older pending records using `last_retry_at`.
+
+To inspect the queue in Actions, run **Taste Radar** with `retry_only` and `dry_run` selected. Clear `dry_run` to process one batch and publish without advancing the last scan time. Leave `check_model` off. The **Historical analysis retries** summary reports the starting queue, attempts, recoveries, deterministic changes, failures, unavailable inputs and remaining queue.
+
+To preview the same batch locally, run `python3 scripts/radar.py --limit 0 --retry-failed 12 --dry-run`. Remove `--dry-run` to process it, then rebuild the catalog. Local and ordinary manual scans default to zero retries.
+
 ## Verify model access
 
 Select `check_model` when running Taste Radar on `main` to check the configured model without scanning, committing, or publishing. For a local check, run `python3 -m scripts.check_model` with `OPENAI_API_KEY`, `OPENAI_BASE_URL` and `LLM_MODEL` set in the environment. The check sends one sample through the normal analysis client. It exits 0 only when the response passes the same validation as a new discovery.

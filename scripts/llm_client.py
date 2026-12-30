@@ -421,6 +421,8 @@ class LLMTasteClient:
         filename: str,
         old_content: str,
         new_content: str,
+        *,
+        retry_failed: bool = False,
     ) -> Dict[str, Any]:
         """Analyze how developer taste and agent instructions evolved between two revisions."""
         deterministic = analyze_evolution_deterministic(filename, old_content, new_content)
@@ -429,6 +431,11 @@ class LLMTasteClient:
         # The full-file diff is authoritative. Equal prompt slices cannot reveal
         # a change outside the sampling boundary; do not ask the model to guess.
         old_sample, new_sample = old_content[:6000], new_content[:6000]
+        if retry_failed and old_sample == new_sample:
+            first_change = len(os.path.commonprefix([old_content, new_content]))
+            start = max(0, first_change - 800)
+            old_sample = old_content[start:start + 6000]
+            new_sample = new_content[start:start + 6000]
         if old_sample == new_sample:
             return self._finish(deterministic, "identical_prompt_slices")
         unavailable = self._unavailable_reason()

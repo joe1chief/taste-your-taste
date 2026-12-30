@@ -58,6 +58,7 @@ INTERESTING_DIRS = {
 MAX_TREE_REQUESTS = 64
 MAX_BLOBS = 256
 MAX_BLOB_BYTES = 1024 * 1024
+MAX_RETRIES_PER_SCAN = 12
 IGNORE_DIRS = {".git", "node_modules", ".venv", "__pycache__"}
 CONTEXT_DIRS = {"example", "examples", "fixtures", "__fixtures__", "vendor", "third_party", "mirror", "mirrors"}
 
@@ -83,6 +84,14 @@ def git_id(value: str) -> str:
     if not isinstance(value, str) or not re.fullmatch(r"[a-f0-9]{40}", value):
         raise ValueError("Missing or invalid Git object ID")
     return value
+
+
+def failed_analysis(record: Dict[str, Any]) -> bool:
+    reason = record.get("analysis_reason")
+    return record.get("llm_powered") is False and isinstance(reason, str) and (
+        reason in {"request_error", "output_truncated", "provider_blocked"}
+        or re.fullmatch(r"http_[45][0-9]{2}", reason) is not None
+    )
 
 
 # GitHub Code Search Queries to poll
@@ -372,6 +381,7 @@ class TasteRadar:
         self.source_commits: Dict[str, str] = {}
         self.visited: Optional[Set[str]] = None
         self.failed: Set[str] = set()
+        self.retry_stats: Dict[str, int] = {}
 
     def _load_db(self) -> Dict[str, Any]:
         if not self.db_path.exists():
@@ -758,6 +768,8 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
             **existing, **common, "source": source, "pr_url": None,
             "status": "curated" if existing.get("status") == "curated" else "discovered",
         }
+        if failed_analysis(row):
+            row["retry_source"] = {"file": primary_file, "sha": file_shas[primary_file]}
         meta = {**common, **snapshot, "url": repo_url, "highlights": highlights, "assessment": assessment}
         self._store_snapshot(full_name, row, file_contents, meta)
         if self.create_pr and self.target_repo and self.save_tastes:
@@ -765,9 +777,141 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
             self._save_db()
         return True
 
+    def _retry_targets(self) -> List[tuple[str, Optional[int]]]:
+        pending = []
+        for name, row in self.db.items():
+            if row.get("status") == "discovered" and failed_analysis(row):
+                pending.append((row.get("last_retry_at", row["discovered_at"]), name, None))
+            for index, event in enumerate(row.get("evolution_history", [])):
+                if (event.get("change", "modified") == "modified" and failed_analysis(event)
+                        and event.get("old_sha") and event.get("new_sha") and event["old_sha"] != event["new_sha"]):
+                    pending.append((event.get("last_retry_at", event["timestamp"]), name, index))
+        return [(name, index) for _, name, index in sorted(pending, key=lambda item: item[0])]
+
+    def _retry_blob(self, name: str, directory: Path, path: str, sha: str, *, local_only: bool = False) -> str:
+        git_id(sha)
+        if not isinstance(path, str) or not is_rule(path):
+            raise ValueError("Invalid rule path")
+        local = archive_file(directory, path)
+        if local.is_file() and local.stat().st_size <= MAX_BLOB_BYTES:
+            data = local.read_bytes()
+            if blob_sha(data) == sha:
+                return data.decode("utf-8")
+        if Path(".git").exists():
+            obj = subprocess.run(["git", "cat-file", "blob", sha], capture_output=True, timeout=10)
+            if obj.returncode == 0 and len(obj.stdout) <= MAX_BLOB_BYTES and blob_sha(obj.stdout) == sha:
+                return obj.stdout.decode("utf-8")
+        if local_only:
+            raise ValueError("Missing archived blob")
+        return self.api.get_file_content(name, path, sha)
+
+    def _discovery_input(
+        self, name: str, directory: Path, row: Dict[str, Any], meta: Dict[str, Any]
+    ) -> tuple[str, str]:
+        if not failed_analysis(meta) or meta["analysis_reason"] != row["analysis_reason"]:
+            raise ValueError("Discovery metadata conflict")
+        if "retry_source" in row:
+            if meta.get("discovered_at") != row["discovered_at"]:
+                raise ValueError("Discovery timestamp mismatch")
+            source = row["retry_source"]
+            return source["file"], self._retry_blob(name, directory, source["file"], source["sha"])
+        if row.get("evolution_history"):
+            if not Path(".git").exists():
+                raise ValueError("Discovery history unavailable")
+            filename = (directory / "META.json").as_posix()
+            commit = subprocess.check_output(
+                ["git", "log", "-1", "--format=%H", "--diff-filter=A", "--", filename], timeout=10, text=True
+            ).strip()
+            original = json.loads(subprocess.check_output(["git", "show", f"{git_id(commit)}:{filename}"], timeout=10))
+            if (original["repo"] != name or original["discovered_at"] != meta["discovered_at"]
+                    or not failed_analysis(original)):
+                raise ValueError("Original discovery mismatch")
+            meta = original
+        elif row["file_shas"] != meta["file_shas"] or row["files"] != meta["files"]:
+            raise ValueError("Discovery manifest mismatch")
+        for path in sorted(meta["files"], key=lambda p: p in meta.get("context_paths", []))[:MAX_BLOBS]:
+            content = self._retry_blob(name, directory, path, meta["file_shas"][path], local_only=True)
+            if len(content.strip()) >= 50:
+                return path, content
+        raise ValueError("Missing discovery rule")
+
+    def _retry_one(self, name: str, index: Optional[int]) -> str:
+        row = self.db[name].copy()
+        record = row if index is None else row["evolution_history"][index].copy()
+        meta = None
+        try:
+            directory = resolve_archive_dir(name)
+            if index is None:
+                meta = read_archive_metadata(directory, name)
+                path, content = self._discovery_input(name, directory, row, meta)
+                stars, description = row["stars"], row["description"]
+            else:
+                path = record["file"]
+                old = self._retry_blob(name, directory, path, record["old_sha"])
+                new = self._retry_blob(name, directory, path, record["new_sha"])
+        except (OSError, KeyError, ValueError, TypeError, http.client.HTTPException, subprocess.SubprocessError) as exc:
+            print(f"[Radar] Backfill deferred for {name} ({type(exc).__name__}): original input unavailable", file=sys.stderr)
+            outcome = "unavailable"
+        else:
+            if index is None:
+                result = self.llm.analyze_taste(name, stars, description, path, content)
+            else:
+                old = old.replace("\r\n", "\n").replace("\r", "\n")
+                result = self.llm.analyze_evolution(name, path, old, new, retry_failed=True)
+            if result.get("llm_powered") is True and result.get("analysis_reason") == "model":
+                outcome = "recovered"
+                record.pop("last_retry_at", None)
+                if meta is not None:
+                    profile = {"archetype": result["archetype"], "vibe": result["one_line_vibe"],
+                               "llm_powered": True, "analysis_reason": "model"}
+                    row.pop("retry_source", None)
+                    row.update(profile)
+                    meta.update(profile, highlights=result["highlights"], assessment=result["engineering_assessment"])
+                else:
+                    record.update(llm_powered=True, analysis_reason="model",
+                                  summary=result["evolution_summary"], vibe_shift=result["vibe_shift"],
+                                  key_changes=result["key_changes"])
+            elif index is not None and result.get("analysis_reason") in ("trivial", "identical_prompt_slices"):
+                outcome = "deterministic"
+                record.pop("last_retry_at", None)
+                record.update(analysis_reason=result["analysis_reason"], summary=result["evolution_summary"],
+                              vibe_shift=result["vibe_shift"], key_changes=result["key_changes"])
+            else:
+                outcome = "failed"
+        if outcome in ("failed", "unavailable"):
+            record["last_retry_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        if index is not None:
+            row["evolution_history"] = list(row["evolution_history"])
+            row["evolution_history"][index] = record
+        update_meta = meta is not None and outcome == "recovered"
+        with archive_update(name, {}, meta) if update_meta else nullcontext():
+            self._save_db({**self.db, name: row})
+            self.db[name] = row
+        return outcome
+
+    def _retry_batch(self, targets: List[tuple[str, Optional[int]]], limit: int) -> None:
+        stats = {"eligible": len(targets), "attempted": 0, "recovered": 0, "failed": 0,
+                 "unavailable": 0, "deterministic": 0}
+        deadline = time.monotonic() + 300
+        for name, index in targets[:limit]:
+            if self.dry_run or not self.save_tastes or not self.llm.is_enabled or time.monotonic() >= deadline:
+                break
+            if self.llm.analysis_receipt()["blocked_http_status"] is not None:
+                break
+            outcome = self._retry_one(name, index)
+            stats["attempted"] += 1
+            stats[outcome] += 1
+        stats["remaining"] = len(self._retry_targets())
+        self.retry_stats = stats
+        print(f"[Radar] Backfill: {json.dumps(stats, sort_keys=True)}")
+
     def run(
-        self, max_new: int = 5, refresh: Optional[List[str]] = None, recheck: int = 0
+        self, max_new: int = 5, refresh: Optional[List[str]] = None, recheck: int = 0, retry_failed: int = 0
     ) -> Dict[str, Any]:
+        if not 0 <= retry_failed <= MAX_RETRIES_PER_SCAN or (refresh and retry_failed):
+            raise ValueError("Invalid backfill limit or incompatible targeted refresh")
+        self.retry_stats = {}
+        targets = self._retry_targets() if retry_failed else []
         print("=" * 60)
         print(" Taste Your Taste - LLM Radar Engine v2.0 Launching ")
         print(f" Time: {datetime.datetime.now(datetime.timezone.utc).isoformat()}")
@@ -808,6 +952,8 @@ All raw rule files and metadata have been staged under `{target_dir.as_posix()}/
             if self.process_candidate(candidate):
                 processed_count += 1
 
+        if retry_failed:
+            self._retry_batch(targets, retry_failed)
         print("\n" + "=" * 60)
         print(f"[Radar] Run completed! Processed {processed_count} new tastes.")
         receipt = self.llm.analysis_receipt()
@@ -829,14 +975,16 @@ def main():
     parser.add_argument("--limit", type=int, default=5, help="Maximum number of items to process in one run")
     parser.add_argument("--refresh", action="append", metavar="OWNER/REPO", help="Inspect only these repositories (repeatable)")
     parser.add_argument("--recheck", type=int, default=0, help="Rotate through this many known repositories before discovery")
+    parser.add_argument("--retry-failed", type=int, default=0, choices=range(MAX_RETRIES_PER_SCAN + 1),
+                        help="Retry up to this many previous analysis failures after scanning (default: 0)")
     parser.add_argument("--dry-run", action="store_true", help="Print candidates without modifying state or opening PRs")
     parser.add_argument("--no-save", action="store_true", help="Do not save raw files into discovered/")
     parser.add_argument("--create-pr", action="store_true", help="Automatically create git branch and PR for discovered tastes")
     parser.add_argument("--analysis-receipt", type=Path, help="Write safe per-scan analysis counts to this path")
 
     args = parser.parse_args()
-    if args.recheck < 0 or args.limit < 0 or (args.refresh and args.recheck):
-        parser.error("Use non-negative limits and choose either --refresh or --recheck")
+    if args.recheck < 0 or args.limit < 0 or (args.refresh and (args.recheck or args.retry_failed)):
+        parser.error("Use non-negative limits and keep --refresh separate from --recheck and --retry-failed")
 
     api = GitHubAPI(token=args.token)
     radar = TasteRadar(
@@ -848,7 +996,7 @@ def main():
         save_tastes=not args.no_save,
         create_pr=args.create_pr,
     )
-    receipt = radar.run(max_new=args.limit, refresh=args.refresh, recheck=args.recheck)
+    receipt = radar.run(max_new=args.limit, refresh=args.refresh, recheck=args.recheck, retry_failed=args.retry_failed)
     if radar.failed:
         print(f"[Radar] Incomplete repositories: {', '.join(sorted(radar.failed))}", file=sys.stderr)
         if os.environ.get("GITHUB_ACTIONS") == "true":
@@ -868,6 +1016,10 @@ def main():
                 summary.write(f"- Provider error code: `{receipt['blocked_error_code']}`\n")
             for reason, count in receipt["reasons"].items():
                 summary.write(f"- `{reason}`: {count}\n")
+            if radar.retry_stats:
+                summary.write("\n### Historical analysis retries\n\n")
+                for key, count in radar.retry_stats.items():
+                    summary.write(f"- {key.capitalize()}: {count}\n")
     if args.refresh and radar.failed:
         raise SystemExit(1)
 

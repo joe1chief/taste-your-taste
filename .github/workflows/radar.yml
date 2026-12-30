@@ -26,6 +26,11 @@ on:
         required: false
         default: false
         type: boolean
+      retry_only:
+        description: 'Retry up to 12 past failures without scanning. Dry run only counts pending records.'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -61,6 +66,7 @@ jobs:
     name: Scan Trending & Discover Tastes
     if: github.ref == 'refs/heads/main' && inputs.check_model != true
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     outputs:
       published_sha: ${{ steps.commit.outputs.sha }}
 
@@ -68,6 +74,7 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Set up Python
@@ -80,6 +87,10 @@ jobs:
 
       - name: Run Taste Radar Engine
         env:
+          LIMIT: ${{ inputs.limit || '5' }}
+          MIN_STARS: ${{ inputs.min_stars || '1000' }}
+          RETRY_ONLY: ${{ inputs.retry_only }}
+          DRY_RUN: ${{ inputs.dry_run }}
           RADAR_MODEL: ${{ secrets.RADAR_MODEL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -87,29 +98,39 @@ jobs:
           OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL || 'https://api.openai.com/v1' }}
           LLM_MODEL: ${{ secrets.LLM_MODEL || 'gpt-4o-mini' }}
         run: |
-          EXTRA_ARGS=""
-          if [ "${{ inputs.dry_run }}" = "true" ]; then
-            EXTRA_ARGS="--dry-run"
+          args=()
+          recheck=5
+          if [[ "$DRY_RUN" == true ]]; then
+            args+=(--dry-run)
           fi
-          
-          LIMIT="${{ inputs.limit || '5' }}"
-          MIN_STARS="${{ inputs.min_stars || '1000' }}"
-          
+          if [[ "$RETRY_ONLY" == true ]]; then
+            LIMIT=0
+            recheck=0
+          fi
+          if [[ "$GITHUB_EVENT_NAME" == schedule || "$RETRY_ONLY" == true ]]; then
+            args+=(--retry-failed 12)
+          fi
+
           python3 scripts/radar.py \
-            --token "$GITHUB_TOKEN" \
             --repo "$GITHUB_REPOSITORY" \
             --limit "$LIMIT" \
-            --recheck 5 \
+            --recheck "$recheck" \
             --min-stars "$MIN_STARS" \
             --analysis-receipt "$RUNNER_TEMP/radar-analysis.json" \
-            $EXTRA_ARGS
+            "${args[@]}"
 
       - name: Refresh README and Gallery Catalog
         if: ${{ inputs.dry_run != true }}
+        env:
+          RETRY_ONLY: ${{ inputs.retry_only }}
         run: |
-          python3 scripts/build_catalog.py --record-scan \
-            --analysis-receipt "$RUNNER_TEMP/radar-analysis.json" \
-            --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [[ "$RETRY_ONLY" == true ]]; then
+            python3 scripts/build_catalog.py
+          else
+            python3 scripts/build_catalog.py --record-scan \
+              --analysis-receipt "$RUNNER_TEMP/radar-analysis.json" \
+              --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
           python3 scripts/build_catalog.py --check
 
       - name: Commit & Push Daily Updates
