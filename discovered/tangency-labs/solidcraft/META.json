@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
   "url": "https://github.com/tangency-labs/solidcraft",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Every rule has a cargo xtask that will catch you, and every crash is a bug you personally owe the world.",
   "highlights": [
-    "SolidCraft: instructions for agents",
-    "SolidCraft is a clean-room, pure-Rust parametric 3D CAD app (sketch solver, feature timeline, B-rep kernel, an egui UI that agents drive). This file is a router: the hard rules, then the skill to read for your task. Humans: CONTRIBUTING.md.",
-    "Start here",
-    "Work: ROADMAP.md, \"Where help is wanted most\" in CONTRIBUTING.md, issues labelled `help wanted`, `good first issue`, `needs-triage`; architecture in `docs/architecture.md`."
+    "Clean-room discipline enforced by tooling: no GPL/LGPL/AGPL code may even be read, and every asset needs an ATTRIBUTION.md row checked by `cargo xtask assets`.",
+    "Zero-crash mandate: no unwrap/expect/panic/unsafe in non-test code, errors are Result, and input is treated as hostile with a dedicated `hostile_params_never_panic` test.",
+    "Exact geometry for all modeling decisions; meshes are display-only, with a ratchet file (`xtask/mesh-decisions.txt`) that can only shrink.",
+    "Architecture seams are machine-checked: layering, solidcore boundaries, UI containers, wasm builds, sorted lists, and format changes each have their own xtask gate.",
+    "Process hygiene: claim work with a draft PR (lowest number wins), one topic per PR, regression tests go in existing test files, and observable changes require self-captured screenshots."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file where nearly every constraint is paired with an executable enforcement mechanism, turning taste into CI rather than prose. The ratchet-file pattern (lists that only shrink) is a particularly elegant way to prevent architectural debt from growing without blocking incremental progress. The clean-room and crash-safety rules are unusually strict, but appropriate for a CAD kernel where silent corruption or legal contamination would be catastrophic.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "de94a199008955c4d56ea58d0e5f90728cec8b3d"
   },
   "discovered_at": "2026-11-13T08:53:27.692838+00:00",
-  "repo": "tangency-labs/solidcraft"
+  "repo": "tangency-labs/solidcraft",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

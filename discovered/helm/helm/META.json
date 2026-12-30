@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "The Kubernetes Package Manager",
   "url": "https://github.com/helm/helm",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the package manager, not the package manager's opinions — backward compatibility is the contract.",
   "highlights": [
-    "Helm is a package manager for Kubernetes written in Go. It enables users to define, install, and upgrade complex Kubernetes applications using charts.",
-    "This document provides an overview of the codebase structure, development guidelines, and key patterns for contributors.",
-    "The codebase supports both an SDK for advanced users, and a CLI for direct end user usage.",
-    "The project currently supports Helm v3 and Helm v4 versions, based on the `dev-v3` and `main` branches respectively."
+    "HIP-0004 backward-compatibility contract: public `pkg/` API signatures, CLI flags, and documented behavior are effectively frozen; breaking changes are only tolerated to patch security vulnerabilities.",
+    "Explicit dual-branch discipline: `main` is Helm v4, `dev-v3` receives backported bug and security fixes, with release branches cut per minor version.",
+    "Extensibility is pushed outward — plugins, custom template functions, and storage backends are preferred over growing Helm's core codebase.",
+    "Clear public/private boundary: stable chart format in `pkg/chart/v2`, next-gen format quarantined in `internal/chart/v3` until it earns promotion.",
+    "Testing conventions are concrete and boring on purpose: table-driven tests with testify, golden files in `testdata/`, mocked Kubernetes clients for action tests."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~954 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a mature-project instruction file that optimizes for the thing that actually matters in a 30k-star CLI: not breaking users. It states the compatibility contract up front, names the exact surfaces that are frozen, and carves out a single principled exception (security fixes) rather than leaving ambiguity. The architecture notes are terse but load-bearing — the `pkg/` vs `internal/` split and the 'prefer plugins over core' rule give contributors a decision procedure instead of a style lecture.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "a2e192f743992791de6a0d40ee7ef4814411bcc8"
   },
   "discovered_at": "2026-12-08T12:33:55.825161+00:00",
-  "repo": "helm/helm"
+  "repo": "helm/helm",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

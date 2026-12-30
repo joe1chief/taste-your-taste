@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "The open-source agent for CI/CD reliability.",
   "url": "https://github.com/Tracer-Cloud/opensre",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Guard the prompts like production secrets, keep modules thin, and let the agent—not regex—do the thinking.",
   "highlights": [
-    "OpenSRE agent instructions",
-    "Keep this file to repository-wide rules and task-specific reading directions.",
-    "Before editing, read applicable package `AGENTS.md` files; load linked references",
-    "only for the work they govern. Put explanations and incident history in references,"
+    "Human-owned files (SKILL.md, system prompt) are hard-locked; only literal Ctrl-H find-and-replace is permitted, with no 'while I'm here' edits.",
+    "Explicit anti-slop rule: no regex/keyword/fuzzy routing or deterministic bypasses for natural-language intent—the action agent owns it.",
+    "Architecture boundaries enforced: core/ and integrations/ never import surfaces/; break cycles with shared leaf modules, not lazy imports.",
+    "Protocol methods must have a docstring as their only body—no ..., pass, or NotImplementedError—and no mass-converting existing stubs.",
+    "Tests favor one high-signal test per failure class (security, concurrency, crash/shutdown, boundaries) over redundant mock-call tests."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent governance: it separates human-owned reasoning artifacts from machine-editable code and refuses to let agents 'helpfully' rewrite prompts. The rules are concrete and falsifiable—HTTPStatus constants, no numeric literals, no compatibility forwarding modules, no hiding failures behind toggles—which makes review and CI enforcement tractable. The emphasis on characterization tests before refactors and on hot-path performance hygiene shows a mature, systems-minded taste rather than generic style-guide boilerplate.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "01675dfa6dd7a8be12385c9be7a0cd00c8edaedc"
   },
   "discovered_at": "2026-11-20T09:23:31.790266+00:00",
-  "repo": "Tracer-Cloud/opensre"
+  "repo": "Tracer-Cloud/opensre",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -4,14 +4,15 @@
   "description": "Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.",
   "url": "https://github.com/langwatch/langwatch",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Every boundary is a contract, every contract is linted, and nothing gets to be a second copy.",
   "highlights": [
-    "LangWatch agent contract",
-    "This file is the short operating contract for repository work. Accepted ADRs",
-    "remain authoritative; do not copy them into local docs. Read the nearest",
-    "`AGENTS.md`, the owning feature ADR/spec, and the relevant source before editing."
+    "modules/catalogue.json is the single ownership authority; features are singular and never split per endpoint, table, or helper.",
+    "Feature contracts expose one callable <Feature>Api token; peers depend only on API tokens, never on services, repositories, or transport objects.",
+    "Authorization is declared once via .withPermission(...) at the door — no post-hoc permission checks in handlers, middleware facts, or apps.",
+    "Projections and process managers are deterministic and synchronous; all external effects live behind named idempotency/redelivery boundaries.",
+    "Migration is vertical-slice with parity: keep URLs, tRPC names, response shapes, auth, error mapping, ordering, and query semantics unless explicitly changed."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes architecture as enforceable law rather than aspiration: ownership, composition, eventing, and type boundaries each have a named authority (catalogue, ADR-133, architecture linter) and a concrete failure mode. The anti-slop rules are unusually sharp — banning callback bags, service locators, Pick/Omit views, typeof walls, and try*/require* naming — which closes the exact escape hatches that erode large TypeScript codebases. The parity and test-quality clauses (tests must be able to fail, no bare expect, no deleting suites before canonical coverage) show taste grounded in operational risk, not aesthetics.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "22efc8c0609ba97fce0ac3e022c50809c1010b5c"
   },
   "discovered_at": "2026-10-29T07:47:13.010745+00:00",
-  "repo": "langwatch/langwatch"
+  "repo": "langwatch/langwatch",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

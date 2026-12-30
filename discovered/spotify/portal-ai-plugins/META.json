@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "No description provided.",
   "url": "https://github.com/spotify/portal-ai-plugins",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "One canonical source of truth, four host manifests, zero cleverness.",
   "highlights": [
-    "Spotify Portal AI Plugin",
-    "This repository packages Spotify Portal workflows for Claude Code, Codex, Cursor, and pi.",
-    "Repository structure",
-    "`skills/` contains the canonical Portal workflow instructions. Fleetshift workflows live there as `fleetshift-<workflow>` because hosts only discover skills one level deep (`skills/<name>/SKILL.md`), so they can't be grouped in a subfolder."
+    "Single canonical workflow location in skills/ with a documented host constraint (one-level-deep discovery) explaining why fleetshift-* can't be nested.",
+    "Explicit namespace preservation: the plugin identifier stays `portal` so Claude Code skills resolve as `/portal:<workflow>`.",
+    "Read-only `doctor` and preserved JSON output plus dry-run safeguards for all CLI documentation.",
+    "Deliberate anti-scope-creep rules: no standalone skill packages, no release automation without a planned distribution channel.",
+    "Manifest parity discipline across .claude-plugin, .codex-plugin, .cursor-plugin, and the root package.json `pi` key."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a tightly scoped multi-host packaging spec that treats distribution surface as a first-class architectural concern rather than an afterthought. The rules are unusually concrete — naming exact files, exact keys, and exact failure modes (skills hidden from pi, namespace breakage) — which makes them enforceable in review instead of aspirational. The refusal to add release automation or standalone packages until a channel is actually planned is a strong signal of restraint over premature infrastructure.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-04T08:17:35.812258+00:00",
-  "repo": "spotify/portal-ai-plugins"
+  "repo": "spotify/portal-ai-plugins",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

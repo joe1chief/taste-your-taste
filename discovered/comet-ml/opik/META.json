@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
   "url": "https://github.com/comet-ml/opik",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo conductor that keeps every module in tune without repeating the sheet music.",
   "highlights": [
-    "Repository Guidelines",
-    "Scope & Inheritance",
-    "This is the canonical monorepo guide for shared contribution policy.",
-    "Module-level `AGENTS.md` files should keep only module-specific guidance and reference this file for shared rules."
+    "Single canonical root AGENTS.md with module-level files inheriting shared policy instead of duplicating it",
+    "Explicit command map per module (opik.sh, dev-runner.sh, mvn, npm, pytest, playwright) so agents never guess tooling",
+    "Test-first guidance with clear framework and naming conventions per language (JUnit, Vitest, pytest, Playwright)",
+    "Generated artifacts are fenced off and must be updated via automation, not hand-edited",
+    "Agent workflow discipline: read CONTRIBUTING.md and PR template, use draft PRs, worktrees, and semantic ticket-prefixed commits"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file demonstrates strong monorepo hygiene: it centralizes shared policy, delegates module specifics, and avoids the common failure mode of copy-pasted instructions drifting out of sync. The explicit command inventory and generated-file guardrails reduce agent hallucination and accidental edits, while the PR/commit conventions keep automated contributions reviewable. It is less opinionated about code-level taste than a style guide, but that is a deliberate and effective separation of concerns.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "bc11eff2cfc3f9f4ee1b676554e3592bbaf607a5"
   },
   "discovered_at": "2026-11-04T08:17:45.210531+00:00",
-  "repo": "comet-ml/opik"
+  "repo": "comet-ml/opik",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

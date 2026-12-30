@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Agent skill that turns a topic into a narrated explainer video.",
   "url": "https://github.com/Agents365-ai/video-podcast-maker",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship one sharp pipeline, keep the script clean, and let the pronunciation layer do the dirty work.",
   "highlights": [
-    "Repository Guidelines",
-    "Project Structure & Module Organization",
-    "This repository ships one skill, `skills/video-podcast-maker-lite/`: a personal narrated-explainer pipeline (script → Azure TTS → Remotion → MP4).",
-    "`SKILL.md`: the workflow, the composition contract, and the iteration rules."
+    "Single-responsibility skill layout: SKILL.md as contract, references loaded on demand, one CLI-friendly tts.py with stdlib + Azure SDK only.",
+    "Canonical-source discipline: edit references first, then mirror the distilled copy in SKILL.md.",
+    "Hard-won TTS lessons encoded as rules, including the abandoned SSML <sub alias> approach and why it corrupted subtitles.",
+    "Separation of concerns between authored script (Arabic digits, clean text) and derived spoken forms via pronounce() + PRONUNCIATION_ALIASES.",
+    "Pure-function tests with no network or Azure calls, plus a --check lint mode for fast feedback without synthesis."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~822 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This file reads like a postmortem distilled into policy: every constraint traces to a real failure (subtitle corruption, misread model names, numeral drift), which makes the rules credible rather than ceremonial. The insistence on a single-file CLI, pure-function tests, and a pronunciation layer that derives spoken forms instead of polluting source text shows strong separation of authored content from rendering concerns. It is notably disciplined about scope—explicitly recording removed skills and their git-history location—which keeps the repo honest about what it actually ships.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "0ab01a2f4ad552cd2913f41b4861e03518263839"
   },
   "discovered_at": "2026-12-06T09:39:24.826445+00:00",
-  "repo": "Agents365-ai/video-podcast-maker"
+  "repo": "Agents365-ai/video-podcast-maker",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

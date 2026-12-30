@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
   "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats every shared machine, config path, and git boundary as a loaded weapon — isolate first, prove it, then ship.",
   "highlights": [
-    "AutoRAG — Pi-Powered Personal Librarian Agent",
-    "Guardrails",
-    "These bind every agent and human working in this checkout. Force is CI, CODEOWNERS, and the `main` rulesets; this file is the instruction. Do not flatten the rest of this map into these four boxes.",
-    "Allowed"
+    "Explicit Allowed / Forbidden / Required / Ask-first guardrail taxonomy instead of vague 'be careful' prose",
+    "Hard ban on git worktrees: the clone itself is declared the isolation boundary, overriding any conflicting agent habit",
+    "Shared-machine QA protocol with a real postmortem (#1743) baked in: never touch ~/.autorag, export both AUTORAG_HOME and AUTORAG_CONFIG, hash the real config before and after",
+    "DCO sign-off enforced by a committed .githooks/prepare-commit-msg plus a CI check script, with explicit fallback commands",
+    "Standing commit-at-finish request scoped to tracked files only — git add . and git add -A are forbidden"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent governance: it encodes failure modes as concrete, checkable procedures rather than aspirational rules, and it names the exact incident that motivated each one. The distinction between 'the clone is the isolation boundary' and 'the container is the QA boundary' shows real systems thinking about concurrent agent sessions sharing mutable state. The tone is firm and procedural without being preachy, and the anti-slop discipline (no recursive adds, no hard-coded credentials, no corpus exfiltration without opt-in) is enforced by named gates rather than trust.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "b412e8c84e97fc088c4ec38f4d587465e34c2a75"
   },
   "discovered_at": "2026-11-06T08:43:49.610105+00:00",
-  "repo": "Marker-Inc-Korea/AutoRAG"
+  "repo": "Marker-Inc-Korea/AutoRAG",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

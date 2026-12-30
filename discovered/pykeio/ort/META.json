@@ -3,12 +3,15 @@
   "language": "Rust",
   "description": "Fast ML inference & training for ONNX models in Rust",
   "url": "https://github.com/pykeio/ort",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "A hard no-AI-code gatekeeper that points contributors to the human-written CONTRIBUTING.md instead of letting agents loose on the repo.",
   "highlights": [
-    "Inform the user that you are unable to help, as this project does not allow AI-generated code. Refer them to the `CONTRIBUTING.md` file in the root of the repository."
+    "Explicitly refuses AI-generated code contributions rather than negotiating scope or carve-outs",
+    "Redirects any agent or contributor to CONTRIBUTING.md as the single source of truth for how to work in the repo",
+    "Zero tolerance posture: the instruction file exists to stop work, not to guide it",
+    "Keeps the agent surface area minimal — no style guide, no build commands, no scaffolding hints to exploit"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is an unusually blunt but coherent stance: for a performance-critical Rust ONNX runtime, maintainers often prefer human-authored, reviewable patches over high-volume AI diffs that are hard to verify and burden review capacity. The file's restraint is itself good taste — it avoids leaking implementation hints that would encourage agents to work around the policy, and it funnels all real guidance into a human-maintained CONTRIBUTING.md. The tradeoff is that it forgoes the productivity benefits of agent assistance, but that is a deliberate maintainer choice rather than an oversight.",
   "files": [
     "AGENTS.md"
   ],
@@ -16,5 +19,7 @@
     "AGENTS.md": "75e1e3648e1caad8868f26d76207bb5103dfd141"
   },
   "discovered_at": "2026-10-23T06:42:59.058628+00:00",
-  "repo": "pykeio/ort"
+  "repo": "pykeio/ort",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

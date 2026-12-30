@@ -4,14 +4,15 @@
   "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
   "url": "https://github.com/dsx-ai-factory/nvke",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Regenerate, never hand-edit; wrap errors, never weaken linters, and never let a secret or an agent footer near the history.",
   "highlights": [
-    "Agent guide — NVIDIA Kubernetes Engine (NVKE)",
-    "Guidance for AI coding agents (Claude Code, Codex, Copilot Workspace, Cursor)",
-    "working in this repository. Humans should read [CONTRIBUTING.md](CONTRIBUTING.md);",
-    "this file adds the constraints an agent needs before it starts editing."
+    "AGENTS.md is canonical with content-free CLAUDE.md import shims so no harness sees divergent instructions.",
+    "Generated artifacts (oapi-codegen, controller-gen, protoc, go-licenses) are strictly off-limits to hand edits — change the source and regenerate.",
+    "Hard stop on credential leakage: no secrets in fixtures or manifests, and report rather than push if one is found in history.",
+    "Build failures must be reported, not papered over — no local replace directives or stubbed dependencies to force a green build.",
+    "Explicit ban on agent attribution trailers and 'Generated with' footers; AI disclosure is a human-written note, not a bot signature."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, trust-calibrated agent guide: it draws a sharp line between what agents may touch and what must be regenerated, and it closes the classic failure modes (stubbing deps, weakening linters, bulk relicensing, secret commits) with explicit stop-and-report instructions rather than vague warnings. The per-module AGENTS.md hierarchy respects the monorepo's heterogeneous toolchains, and the naming table for the NVKE controller shows unusually careful attention to disambiguating a generic word from a specific service. The tone is firm and procedural without being hostile, which is exactly what keeps autonomous agents from drifting into plausible-looking damage.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-08T08:16:30.535808+00:00",
-  "repo": "dsx-ai-factory/nvke"
+  "repo": "dsx-ai-factory/nvke",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

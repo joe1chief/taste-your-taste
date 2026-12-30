@@ -4,14 +4,15 @@
   "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
   "url": "https://github.com/NVIDIA/auto-ontology",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Skills encode workflow, not a second API catalog — every fact has exactly one owner.",
   "highlights": [
-    "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES.",
-    "All rights reserved.",
-    "SPDX-License-Identifier: Apache-2.0",
-    "AGENTS.md — Auto-Ontology agent entry point"
+    "Explicit source-of-truth table: install commands live in DEPLOYMENT.md, live read tools in mcp/auto_ontology_mcp/tools.py, REST shapes in the OpenAPI JSON — skills only invoke and link, never duplicate.",
+    "Workflow ownership table assigns each user action to exactly one owning skill, with a composed lifecycle (install → inspect/model → staged apply → query validation → governed publication → fresh readback).",
+    "Honest-gap rule: a step lacking product support must return an explicit gap or receipt rather than inventing an operation.",
+    "Read/write boundary is stated up front: MCP is read-only by design; writes go through the Next.js /api/... surface.",
+    "Generated artifacts (BENCHMARK.md, skill.oms.sig) are CI-owned and must never be hand-edited or fabricated; CI must be rerun after any later skill change in the same PR."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent-instruction design: instead of piling up API documentation, it defines ownership boundaries and forbids duplication, which keeps skills from rotting as the codebase drifts. The explicit 'return a gap rather than invent an operation' rule and the handshake tool list as tiebreaker are strong anti-hallucination controls. The public-catalog hygiene rule (no hostnames, cluster names, Vault paths, or credentials) shows mature awareness that agent-facing docs are a leak surface.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -34,5 +35,7 @@
   "repo": "NVIDIA/auto-ontology",
   "source_commit": "7e2ab2a8694b70efad25011e1f9ecca5d098d15c",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

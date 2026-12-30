@@ -4,14 +4,15 @@
   "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
   "url": "https://github.com/anomalyco/opencode-rune",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "No tests, no implicit state, no excuses — the app itself is the truth and the guardrails are the spec.",
   "highlights": [
-    "OpenCode (Rune) (`opencode-rune`)",
-    "`anomalyco/opencode-rune` houses OpenCode (Rune) (`apps/desktop`, `apps/web`, `apps/installer`) and the shared Rust crates (`crates/*`) that any Rune app can embed by git dependenc",
-    "Layout (Progressive Disclosure)",
-    "Start at the top and go deeper only when a feature needs lower-level control. See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the complete crate inventory, dependency graph, and \"Whic"
+    "Explicitly bans all automated tests, mocks, snapshots, and CI test steps — verification is building and running the app via --fixture, stories, or live use.",
+    "Enforces explicit state machines: one enum State carrying only valid data, one step(&mut State, Event) -> Effects transition, with I/O and timers returned as effects rather than performed inline.",
+    "Progressive-disclosure architecture with four tiers (Luau plugins → Rust feature crates → kernel/UI crates → apps) and zero cross-feature dependencies.",
+    "Mechanical guardrail scripts enforce hard structural limits: ≤800-line files, ≤94 App fields, ≤10 root .rs files, forbid(unsafe_code), no wildcard imports, and a cursor-allowlist tied to official app source lines.",
+    "The official OpenCode desktop app is the behavioral reference — match it and cite the source file, but don't copy obvious bugs."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2441 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is an unusually opinionated, mechanically enforced architecture document: instead of trusting reviewers, it encodes taste into shell scripts that fail the build on file size, folder breadth, state shape, and even cursor styling. The explicit-state-machine rule and the 'no tests, application code is truth' stance are coherent with a UI-heavy desktop client where visual fidelity to a reference app matters more than unit-level isolation. The result is a codebase that resists entropy through structural constraints rather than convention alone.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-30T10:47:10.129557+00:00",
-  "repo": "anomalyco/opencode-rune"
+  "repo": "anomalyco/opencode-rune",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

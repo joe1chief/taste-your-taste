@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Apache-2.0 SDK.",
   "url": "https://github.com/maziyarpanahi/openmed",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ships healthcare AI like a compliance officer with a compiler: local-first, PHI-paranoid, and allergic to unverified release gates.",
   "highlights": [
-    "Repository Guidelines",
-    "Project Structure & Module Organization",
-    "Core Python package code lives in `openmed/`. Keep existing privacy and registry code in `openmed/core/`; add genuinely new capability in top-level packages already present or planned: `clinical/`, `eval/`, `multimodal/`, `structured/`, `risk/`, and `interop/`. Backend adapters live in `mlx/`, `coreml/`, and `torch/`; the REST surface is in `service/`; Swift code and demos are in `swift/`. Tests are under `tests/unit`, `tests/integration`, and `tests/fixtures`; docs are in `docs/`; examples are in `examples/`; release and maintenance scripts are in `scripts/`.",
-    "Build, Test, and Development Commands"
+    "Hard local-first privacy invariants: no mandatory network calls post-download, no telemetry by default, and no raw PHI in logs, caches, temp files, or audit artifacts—audit reports use offsets, hashes, provenance, and risk scores instead of plaintext identifiers.",
+    "License hygiene as an architectural boundary: GPL, source-available, proprietary, DUA-gated data, UMLS, SNOMED CT, CPT, MIMIC, i2b2, and n2c2 assets must never be bundled; restricted integrations go behind optional user-supplied keys or out-of-process bridges.",
+    "Privacy testing goes beyond aggregate F1: requires direct-identifier recall, critical leakage, span integrity, deterministic safety sweeps, date shifting, surrogate consistency, multilingual IDs, and quantized-model recall deltas.",
+    "Release pipeline treated as a safety-critical system: documents the exact PyPI trusted-publishing failure mode (`invalid-publisher`), forbids removing `environment: pypi`, and separates best-effort provenance from mandatory build/twine/publish gates.",
+    "Strict git and metadata hygiene: no untracked files staged without explicit approval, no assistant/tool/vendor names or co-author trailers in commits, branches, PRs, or labels, and no broad formatting on stale branches."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance for a regulated-domain codebase: it encodes invariants (PHI handling, license compatibility, on-device-only inference) rather than vague style preferences, and it anticipates real failure modes like stale-branch formatting churn and Trusted Publishing misconfiguration. The explicit anti-slop rules around commit attribution and tracked-file safety prevent the most common agent-induced repository damage. The tone is procedural and unambiguous, which is exactly right for a project where a single leaked identifier or bundled restricted dataset is a legal incident.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "82c583b89a3c02db5cda6be8d3a589201feb4d95"
   },
   "discovered_at": "2026-10-30T07:53:09.429689+00:00",
-  "repo": "maziyarpanahi/openmed"
+  "repo": "maziyarpanahi/openmed",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
   "url": "https://github.com/Tencent/LoopForge",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "One domain, one repo, one handler — and migrations are a human's job, not the server's.",
   "highlights": [
-    "LoopForge platform",
-    "Preserve the platform architecture; keep deployment-specific adapters isolated. Detailed source synchronization records are maintained locally and are not required for community changes. The original local workflow runtime lives in `local/`; follow `local/AGENTS.md` there. Never copy private deployment files, credentials, staff data, or internal infrastructure into this repository.",
-    "AGENTS.md",
-    "本文件面向所有在仓库内工作的 AI agent 与人类贡献者，约定 repo 层与 handler 层的结构规则。"
+    "Strict domain ownership: every entity maps to exactly one XxxRepo and one XxxHandlers struct, assembled by explicit pointer injection in newStore/server.go with no circular dependencies.",
+    "Store is reduced to composition plus connection lifecycle; no new domain methods may be added to it, and merged views are pushed down into the owning repo with documented ordering contracts.",
+    "Code never migrates or seeds: Open() only connects and runs gorm AutoMigrate for incremental DDL, while baseline schema, data migrations, and seeds live as manually executed NNN_description.sql scripts.",
+    "Bans startup self-healing helpers (ensureXxx/migrateXxx/seedXxx) in production paths; test-only defaults are quarantined in internal/repo/opentest.go.",
+    "File-level hygiene: a file may hold multiple files' worth of methods for one domain, but defining methods for another domain's receiver is explicitly called out as a code smell."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined architecture documentation: it names the exact failure modes it is preventing (god-object Store, cross-domain method sprawl, implicit startup migrations) and gives concrete, checkable rules rather than aspirational principles. The explicit ordering contracts for merged views and the historical remediation log show a team that treats structural drift as a real defect to be corrected before new work proceeds. The tradeoff is rigidity — every new entity forces a new repo and handler — but for a self-hosted platform with human approval gates, that predictability is worth the ceremony.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "acf0e3fc889a6949d239a2ef4b752d438d170b57"
   },
   "discovered_at": "2026-11-15T08:37:16.876268+00:00",
-  "repo": "Tencent/LoopForge"
+  "repo": "Tencent/LoopForge",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

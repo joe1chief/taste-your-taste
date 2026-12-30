@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Official front-end implementation of ComfyUI",
   "url": "https://github.com/Comfy-Org/ComfyUI_frontend",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "No comments, no mutable state, no excuses — the code and its tests must speak for themselves.",
   "highlights": [
-    "Repository Guidelines",
-    "See @docs/guidance/\\*.md for file-type-specific conventions (auto-loaded by glob):",
-    "`docs/guidance/engineering.md` — general engineering guidelines, project philosophy, code-review checklist, external resource links",
-    "`docs/guidance/vue-components.md` — Vue 3 Composition API best practices"
+    "Comments are banned except curt JSDoc on exported APIs; naming, extracted functions, types, and tests must carry the intent.",
+    "Failure is modeled as data — return outcomes instead of throwing, convert at the untrusted call, validate before mutation, report once at the ownership boundary.",
+    "State modeling is prescriptive: one discriminated union, named events, a pure transition function, effects reserved for synchronizing outward.",
+    "Agents are told not to run repo-wide checks (lint, typecheck, knip, build) because hooks and CI already own that; run only the tests and lint for what changed.",
+    "Playwright agents have hard guardrails: use the comfyPage fixture, never add waitForTimeout(), never weaken assertions, escalate regressions instead of skipping."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes an actual philosophy rather than a checklist: pure functions, immutability, discriminated unions, and failure-as-data are stated as defaults, and the 'no comments' rule forces the architecture to be self-documenting. The workflow guidance is equally sharp — scoping verification to the diff instead of burning minutes on repo-wide gates shows real respect for agent latency and CI's role. The explicit anti-bypass stance (no --no-verify, no weakened assertions, no auto-skipping) makes it a strong anti-slop document.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "dd7ecd712c71efcf4a754b2405181f256955d0b9"
   },
   "discovered_at": "2026-10-22T06:49:04.153248+00:00",
-  "repo": "Comfy-Org/ComfyUI_frontend"
+  "repo": "Comfy-Org/ComfyUI_frontend",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

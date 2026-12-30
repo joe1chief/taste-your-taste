@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
   "url": "https://github.com/yetone/magpie",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Read the design doc, read the lessons, then touch nothing you can't prove is still running.",
   "highlights": [
-    "Notes for coding agents",
-    "Subsystem design and review",
-    "Before changing a documented subsystem, read its",
-    "[design reference](docs/subsystems/README.md) and verify the linked source."
+    "Mandatory pre-flight reading: subsystem design reference, code standards, LESSONS.md, and contributor rules before any change or review.",
+    "A LESSONS.md file that records what recent merged work got wrong and the rule that would have caught it — institutional memory as a hard gate.",
+    "Explicit legal/ToS boundary: retired built-in subscriptions were moved to community plugins specifically so the project itself doesn't get banned.",
+    "A single source of truth (`movers` map in `internal/provider/migrate*.go`) enforced by a failing test (`TestMovedBuiltinsSayTheirPlugin`) when a mover lacks its notice.",
+    "Parity tests (`internal/gateway/plugin_*_test.go`) hold each external plugin to the exact behavior its removed built-in had."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent guidance: instead of generic style rules, it encodes the project's actual failure modes — stale docs, silent regressions, and legal exposure — as required reading and test-enforced invariants. The long, precise section on which code actually runs (moved / not moved / retired) is the kind of state-machine clarity that prevents agents from 'fixing' dead code or misattributing plugin bugs to the host. It trades brevity for correctness, which is the right trade for a repo where a wrong assumption can break users' accounts or the vendor relationship.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "abed7dc1c45eb8842bedc3262321c9d1ef55e72d"
   },
   "discovered_at": "2026-10-24T06:40:17.586990+00:00",
-  "repo": "yetone/magpie"
+  "repo": "yetone/magpie",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

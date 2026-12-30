@@ -3,15 +3,16 @@
   "language": "Ruby",
   "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
   "url": "https://github.com/Homebrew/homebrew-cask",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "One cask, one intent, zero fluff — ship the minimal diff or don't ship at all.",
   "highlights": [
-    "Agent Instructions for homebrew-cask",
-    "This document helps coding agents produce high-quality PRs for Homebrew Cask contributions.",
-    "Before Any PR",
-    "1. **Check for existing PRs** for the same cask: [open PRs](https://github.com/Homebrew/homebrew-cask/pulls)"
+    "Strict one-cask-per-PR and one-intent-per-PR rule with explicit bans on drive-by formatting and stanza churn",
+    "Notability gatekeeping: rejects obscure apps, walled builds, SIP-disabled requirements, and unmaintained software before a PR is even opened",
+    "Mandatory local validation chain (audit --online, style --fix, install, uninstall) that must pass before submission",
+    "Anti-AI-slop governance: human author or Co-authored-by required, AI checkbox disclosure, and a hard ban on AI drafting maintainer responses",
+    "Livecheck guidance that resists cargo-culting strategy :github_latest and explains the rate-limit and correctness reasoning"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare example of an agent instruction file written for a high-volume, low-tolerance maintainer community, and it reads like a triage policy rather than a tutorial. The constraints are unusually concrete — exact commit message formats, exact validation commands, explicit rejection criteria — which removes the ambiguity that usually lets agents hallucinate process. The AI disclosure and 'humans answer review comments themselves' rules show mature awareness of where automation degrades trust in open-source collaboration.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-23T09:59:13.322189+00:00",
-  "repo": "Homebrew/homebrew-cask"
+  "repo": "Homebrew/homebrew-cask",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

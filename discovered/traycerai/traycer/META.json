@@ -4,14 +4,15 @@
   "description": "Traycer: Nerve Center for Agentic Coding",
   "url": "https://github.com/traycerai/traycer",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Never run the whole build, never retry a test, and never write a comment that restates the code.",
   "highlights": [
-    "Default branch: `main`. Bun 1.4.4 workspaces + Nx.",
-    "Open-source clients, CLI, and protocol. The Traycer Host and cloud backends",
-    "are not here — the CLI provisions a signed host from GitHub Releases; see",
-    "[`clients/traycer-cli/README.md`](clients/traycer-cli/README.md). Setup,"
+    "Explicitly forbids full compile/lint/test/build by hand — agents must lint only changed files and run single test files, because gui-app's lint needs ~9 GB and two concurrent runs have stalled a 24 GB Mac.",
+    "CI is a designed gate, not a convenience: four named rules (workflow change runs in full, root config change runs everything, change-detection failure runs everything, skipped suites inherit last-green SHA) prevent path filtering from becoming a hole.",
+    "A 25-row 'Slop the sweep keeps finding' table bans test-double assertions, sleep-as-completion, unreachable branches, unused exports, and review-round markers in source.",
+    "Type-safety rules are concrete and non-negotiable: no `as any`/`as unknown`, no optional params (`x?: T` → `x: T | undefined`), no `ReturnType<typeof fn>`, no rest-tuple optionals.",
+    "User-facing copy has a hard editorial test: 'does the reader need it to decide or to act?' — cut the claim before adding words, and licence text belongs in a notices file, not the UI."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3177 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is one of the more disciplined agent instruction files in the wild: it treats the agent as a resource-constrained collaborator rather than a build machine, and it encodes institutional memory (the 24 GB Mac stall, the owner ruling on no-retry tests, the internal release gate that refuses a commit whose push started no run) as enforceable rules instead of folklore. The slop table is unusually specific — it names failure modes like 'let a fixture bypass the mechanism its test names' and 'assert only that a required field exists' — which makes review feedback mechanical rather than a matter of taste. The result is a file that optimizes for durable invariants over velocity, and it earns that tradeoff by making every constraint traceable to a real incident.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-12-20T07:21:34.721474+00:00",
-  "repo": "traycerai/traycer"
+  "repo": "traycerai/traycer",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

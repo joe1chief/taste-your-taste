@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.",
   "url": "https://github.com/skypilot-org/skypilot",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship across 25 clouds without breaking the API, the import time, or the formatting script.",
   "highlights": [
-    "CLAUDE.md - SkyPilot Development Guide",
-    "This document provides guidance for AI assistants working with the SkyPilot codebase.",
-    "Project Overview",
-    "SkyPilot is a system to run, manage, and scale AI workloads on any AI infrastructure. It provides a unified interface across 25+ cloud providers (AWS, GCP, Azure, Kubernetes, Slurm, and many others), enabling users to launch compute resources, run jobs, and serve models without vendor lock-in."
+    "Pinned toolchain versions (yapf 0.32.0, pylint 2.14.5, mypy 1.19.1, isort 5.12.0) enforced via a single format.sh gate",
+    "Explicit backward-compatibility contract: bump API_VERSION, use @versions.minimal_api_version(N), handle remote version skew",
+    "Import hygiene as a performance rule: top-level imports by default, LazyImport for >100ms modules, measured with python -X importtime",
+    "Cloud objects must be lightweight and stateless; cache cloud-specific queries in sky/clouds/utils/",
+    "Exceptions for real errors, assert only for proof-checking; TODOs require author attribution"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, systems-level instruction file that treats developer ergonomics and production safety as the same problem. It converts vague style preferences into enforceable mechanics — pinned linters, a single format script, import-time budgets, and versioned API decorators — which is exactly what a 25-cloud orchestration layer needs. The insistence on a manual test plan plus unit and smoke tests shows a healthy distrust of 'it compiles, therefore it works'.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-10-28T07:42:59.083134+00:00",
-  "repo": "skypilot-org/skypilot"
+  "repo": "skypilot-org/skypilot",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

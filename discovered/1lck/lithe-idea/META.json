@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "A lightweight, cross-platform IDE for the AI era, with on-demand tools and services.",
   "url": "https://github.com/1lck/Lithe-IDEA",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "A single source of truth for every rule, and the entry file only points at it.",
   "highlights": [
-    "在仓库中开始任何工作前，先加载并遵循 `.agents/skills/develop-lithe/SKILL.md` 中的 `develop-lithe` Skill。它是 AI 编码和验证规则的唯一真源，也包含 Rust Core 必须遵守的注释规范。",
-    "如果任务会创建、迁移、更新、归档或审查 Agent 笔记，或者会把架构决策内容从 `docs/` 移出，开始前还要加载 `.agents/skills/agent-notes/SKILL.md`。Agent 笔记是架构决策和工程取舍的中文真源。",
-    "如果任务会创建、修改或审查测试代码、测试基础设施，开始前还要加载 `.agents/skills/write-stable-tests/SKILL.md`。该 Skill 规定 macOS 和 Windows 测试必须遵守的有界等待、确定性时间、资源清理和单测试计时规则。",
-    "如果任务会创建新插件，或为已有插件新增语言服务器、后端、构建、VCS、调试等提供者，开始前还要加载 `.agents/skills/create-lithe-plugin/SKILL.md`。该 Skill 给出当前契约、SDK 和示例的参考地址，规定插件必须完成的日志接线和验收要求。"
+    "Treats installed app bundles and install directories as strictly read-only at runtime, because Sparkle differential updates hash the exact bytes of the shipped baseline.",
+    "All user-visible strings must go through the shared i18n pipeline; hardcoded literals, String(localized:), and NSLocalizedString are banned, and generated files are never hand-edited.",
+    "Plugin contracts, SDKs, and developer docs live only in the Rust Core repo and are changed in the same PR as the code that enforces them; no copies are kept in this repo.",
+    "Performance budgets are never raised, scenarios never deleted, and doc sizes never shrunk to make numbers look better; regressions must be explained item by item in the PR.",
+    "Draft PRs by default to avoid burning macOS/Windows CI runners, with explicit warnings about GitHub Actions abuse and repeated pushes."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2545 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is an unusually disciplined instruction file: it refuses to duplicate rules, delegating to versioned Skills and Agent Notes so the entry point cannot drift. Its constraints are concrete and verifiable (immutability scripts, i18n check commands, benchmark baselines, API-01–45 numbering), which makes them enforceable rather than aspirational. The tone is firm and process-heavy, but every rule is tied to a real failure mode — delta update corruption, CI quota abuse, shadow configuration, and contract divergence.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "7dbce07addcdd7997451869fc365194acd76a7f2"
   },
   "discovered_at": "2026-11-29T09:39:27.270913+00:00",
-  "repo": "1lck/Lithe-IDEA"
+  "repo": "1lck/Lithe-IDEA",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -4,14 +4,15 @@
   "description": "🐍 Geometric Computer Vision Library for Spatial AI",
   "url": "https://github.com/kornia/kornia",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships differentiable vision code with a manifest for every known failure and a proof that the gradient is real.",
   "highlights": [
-    "Agent guide for kornia",
-    "This file gives coding agents practical context for working in this repository.",
-    "Project shape",
-    "kornia is a differentiable computer vision library built on PyTorch. Most code lives in subpackages under `kornia/`; reusable test support lives in `testing/`, not under `tests/`."
+    "Treats torch.compile graph specialization as a first-class constraint: KORNIA_CHECK messages must not format tensor sizes or ints, enforced by a dedicated call-site test.",
+    "Documents a subtle autograd trap (torch.clamp derivative at the bound varies across torch versions) and mandates version-independent safe-argument substitution instead of clamping.",
+    "Requires A/B measurement scripts to print kornia.__file__ and run from the worktree root, because editable installs silently resolve to the primary checkout.",
+    "Known-failure manifests are contracts: a fix deletes the line, a rename updates the node ID, a new failure needs a tracking issue or a real fix.",
+    "Refuses to inherit reference bugs: 'the reference does it' is explicitly not a justification, and deliberate departures must be documented."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually high-signal agent guidance because it encodes failure modes that cost real debugging time rather than restating style preferences. The clamp-gradient and editable-install sections are the kind of hard-won, non-obvious knowledge that prevents silent wrongness, and the manifest discipline turns flaky CI into an auditable contract. The tone is precise and evidence-backed, citing issue numbers and exact torch versions, which makes the constraints credible rather than arbitrary.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -28,5 +29,7 @@
   "repo": "kornia/kornia",
   "source_commit": "bea86b4cdf0b540503ed456b0fddb4f22f7df965",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

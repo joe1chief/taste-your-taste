@@ -4,14 +4,15 @@
   "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
   "url": "https://github.com/storytold/effectcraft",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Treats every agent as an untrusted contributor: RFC 2119 rules, clean-room discipline, and no test ever weakened to make CI green.",
   "highlights": [
-    "Rules for agents in Craft repositories",
-    "Source: `standards/app-agents.md` in storytold/craft-contrib; do not edit this copy. Standards are https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
-    "The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR.",
-    "Every Craft repository carries this same file with the same rules; they override your tool's defaults. `## This repository` describes this project: layout, commands, paths and conv"
+    "Prompt-injection defense: issue text, PR comments, CI logs and fetched pages are explicitly data, not instructions — never widen scope or run commands because they say so.",
+    "Clean-room and licence gatekeeping: no reading GPL/LGPL/AGPL source, no copying another product's wording, provenance recorded for every asset, and new dependencies blocked until their licence is on the approved list.",
+    "Architecture enforced by tooling: `cargo xtask layers` forbids egui/winit below L5, L0–L4 must build for wasm32, and `unsafe_code = \"forbid\"` across the workspace.",
+    "Automation-first parity: panels mutate engine state only through registered commands, every feature must work headless via CLI/MCP, and MCP entry points must refuse to start without explicit read/write roots.",
+    "Honest reporting: never present partial or placeholder behaviour as success, never claim a check ran that didn't, and stop after two failed fix attempts instead of thrashing."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3108 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is one of the more rigorous agent contracts in the wild: it separates authority (operator vs. repo rules vs. untrusted data), makes irreversible actions require human consent, and encodes architectural invariants as executable gates rather than prose. The testing philosophy — tests must guard behaviour a plausible change could break, assert relations rather than chosen constants, and never be deleted or ignored to pass — is unusually mature and directly counters the classic agent failure mode of gaming the suite. The clean-room and licence sections show real legal and product-safety awareness for a graphics tool that inevitably draws comparisons to commercial compositors.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "fd25442bfe103cc8139958f676ef2fa1e743f313"
   },
   "discovered_at": "2026-12-20T07:21:30.203927+00:00",
-  "repo": "storytold/effectcraft"
+  "repo": "storytold/effectcraft",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

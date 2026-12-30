@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Local support for Tuya devices in Home Assistant",
   "url": "https://github.com/make-all/tuya-local",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship device configs like data, not code — reuse, dedupe, and let the schema do the arguing.",
   "highlights": [
-    "Instructions for autonomous agents",
-    "Development environment",
-    "This project is a Home Assistant integration.",
-    "The source languages are Python, YAML and JSON"
+    "Config-as-data discipline: device YAMLs live in one folder, validated by a JSON schema, yamllint, and a dedicated pytest suite.",
+    "Reuse-first workflow: search for an existing config, run `best_match` on the LOCAL DPS log, and prefer adding a `products` entry over creating a duplicate file.",
+    "Optionality as a compatibility contract: any DP absent from the LOCAL DPS warning must be marked `optional: true` so older hardware variants still match.",
+    "Generic naming enforced at the top level — branding belongs only under `products`, and translation keys must be generic, not device-specific.",
+    "Explicit entity-modeling rules: climate/water_heater/humidifier/fan preferences, child_lock as lock, faults as binary_sensor problem with bitfield mapping."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2516 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is a mature, domain-hardened instruction file that treats device support as a data curation problem rather than a coding one. The constraints are unusually specific and operational — LOCAL DPS logs, Tuya Cloud API endpoints, filename derivation formulas, duplicate detection — which removes ambiguity for autonomous agents and prevents the classic slop of one-off configs with branded names and required-but-absent DPs. The tone is procedural and terse, with just enough rationale (e.g., why translations should be a separate PR) to keep contributors aligned without lecturing.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "c8c8bbc474482110adf06271d9eeccc97f0fe916"
   },
   "discovered_at": "2026-11-28T09:36:22.386389+00:00",
-  "repo": "make-all/tuya-local"
+  "repo": "make-all/tuya-local",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

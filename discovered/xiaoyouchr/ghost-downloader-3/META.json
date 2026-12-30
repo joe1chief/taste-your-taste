@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "The only downloader you need. 下载器的集大成者。",
   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Engineering Craft",
+  "vibe": "A Zen constitution for naming, verbs, and seams — if you can't name it with one verb, the design is wrong.",
   "highlights": [
-    "CLAUDE.md",
-    "这是宪法：下面的规则未覆盖的场景，以此判断。",
-    "Simple is better than complex.** (Zen)",
-    "Flat is better than nested.** (Zen)：函数优于类、内联优于跳转、三行重复优于过早抽象"
+    "A controlled verb table where each verb encodes side effects (network vs disk vs memory), so readers know what a call does without reading the implementation.",
+    "Bans vague actor names (manager, controller, coordinator, provider, repository, facade, pipeline, context) and forces actors to be named after the business concept they own.",
+    "Signal-driven actors: services own private state and communicate only via signals; services never hold View references.",
+    "YAGNI enforced at the boundary: no hypothetical defenses, delete over comment-out, no backward-compat aliases, one fact in one place.",
+    "A four-phase __init__ convention (_initWidget / _initLayout / _bind) that makes Qt widget construction predictable and signal wiring last."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined taste: instead of generic 'write clean code' platitudes, it operationalizes readability through a shared verb vocabulary and naming rules that make side effects legible at the call site. The rule that a function needing two verbs (saveAndNotify) or a vague verb (handle, process, resolve) signals a misplaced seam is a genuinely sharp design heuristic. The anti-pattern list is concrete and actionable, and the explicit rejection of manager/controller naming pushes toward domain-modeled actors rather than layered boilerplate.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "934c19473e033ee032326c4a19b45b4692864622"
   },
   "discovered_at": "2026-11-20T09:23:33.698645+00:00",
-  "repo": "XiaoYouChR/Ghost-Downloader-3"
+  "repo": "XiaoYouChR/Ghost-Downloader-3",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

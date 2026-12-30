@@ -4,14 +4,15 @@
   "description": "The Open Source Trading Ecosystem for Everyone.",
   "url": "https://github.com/marketcalls/openalgo",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships trading infrastructure where every race condition is a real loss, so the rules are written in blood.",
   "highlights": [
-    "CLAUDE.md",
-    "Guidance for Claude Code working in this repository. This file carries what is",
-    "not discoverable by reading the code**: product context, invariants, runtime",
-    "constraints, and conventions. Structure, commands, and config are discoverable —"
+    "Explicitly separates discoverable facts (structure, commands, config) from non-discoverable invariants, runtime constraints, and product context — the file only carries what reading the code cannot tell you.",
+    "Documents a dual-worker production reality (eventlet default vs. opt-in gthread) with a hard rule that every change must be behaviour-neutral under eventlet because ~475,000 installs run that way.",
+    "Bans asyncio in request code under eventlet and names the exact failure mode: 'the single most common way a change passes locally and fails on deploy.'",
+    "Mandates shared concurrency helpers (LockedTTLCache, stream_registry, keyed_locks, runtime.gthread_active) and enforces some with failing tests rather than prose alone.",
+    "Treats flaky tests as bugs: 'A flaky test is fixed, never re-run into green' — with a worked post-mortem of a SIGKILL race that broke main."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually high-signal agent guidance because it encodes the failure modes that actually cost this team production incidents — eventlet/asyncio incompatibility, cross-worker SocketIO state, thread-leak false positives, and races that live between the last check and the write. The tone is terse and evidence-backed, citing specific PRs, test files, and CI jobs rather than generic best practices. It also respects the reader's time by refusing to restate what is already discoverable in the repo, which is the single most common failure of instruction files.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "1e934ac4e3bb31c7a825bbbd6a94cc9e44c137d6"
   },
   "discovered_at": "2026-11-22T09:02:20.937027+00:00",
-  "repo": "marketcalls/openalgo"
+  "repo": "marketcalls/openalgo",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

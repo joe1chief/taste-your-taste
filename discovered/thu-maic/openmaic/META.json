@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
   "url": "https://github.com/THU-MAIC/OpenMAIC",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "Reviews like a security auditor with a severity ladder: if it can't break production, it doesn't get a comment.",
   "highlights": [
-    "Agent Guidance",
-    "Guidance for coding agents working in this repository, including the automated Codex review that runs on every non-draft pull request. The contribution workflow is in [CONTRIBUTING.md](CONTRIBUTING.md).",
-    "Code Review Rules",
-    "Severity"
+    "P1 is reserved strictly for runtime breakage — user-visible failure, data loss, cross-owner data exposure, auth bypass, broken migrations, broken published packages, or leaked secrets.",
+    "Documentation, comment, and skill-text inaccuracies are capped at P2; pure style, naming, and readability preferences are explicitly out of scope.",
+    "Reviewers must read the PR description first and must not re-raise issues already answered in a thread or deliberately traded off with a stated reason.",
+    "New commits are reviewed only for problems introduced or exposed by the changed code — no drive-by edge cases on untouched code.",
+    "Cross-cutting invariants are named explicitly: owner scoping, backward-compatible storage migrations, version bumps for published packages, provider neutrality, and a URL guard for user-supplied URLs."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare example of review guidance that constrains the reviewer rather than the author, which is exactly what keeps automated review from becoming noise. The severity ladder is anchored to observable runtime consequences instead of subjective quality, and the scope rules (read the description, don't re-litigate answered threads, don't touch unchanged code) directly attack the failure modes that make AI review annoying. The focus areas read like a distilled threat model of the actual system — multi-tenant ownership, schema evolution, package publishing, vendor isolation, and SSRF — which signals real architectural awareness rather than generic boilerplate.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "408b399b8db1b524f77100daf0ed6047584e4375"
   },
   "discovered_at": "2026-11-01T08:22:32.101004+00:00",
-  "repo": "THU-MAIC/OpenMAIC"
+  "repo": "THU-MAIC/OpenMAIC",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

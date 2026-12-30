@@ -4,14 +4,15 @@
   "description": "Chrome DevTools for coding agents",
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Type-safe, mock-first, edge-case-obsessed engineering where every failure mode is pre-empted before it ships.",
   "highlights": [
-    "This repository contains an MCP server and CLI for Chrome DevTools.",
-    "Instructions",
-    "Use only scripts from `package.json` to run commands.",
-    "Use `npm run build` to compile the project and tests with GN and Ninja."
+    "Zero-tolerance TypeScript strictness: no `any`, no `as` casts, no `!` assertions, no ts-ignore/nocheck/expect-error.",
+    "Mock-first testing doctrine: prefer sinon.createStubInstance over real browsers, centralize mocks in tests/mocks.ts, and never reimplement business logic inside mocks.",
+    "Layered ownership rules: page logic in McpPage, context logic in McpContext, formatting in formatters, and Puppeteer internals imported only via src/third_party/index.ts.",
+    "Exhaustive correctness checklist covering stale state on failed calls, race-tolerant filesystem ops, grapheme-aware truncation, secret redaction, and bounded-timeout event waits.",
+    "PR hygiene discipline: one change per PR, commit type must match the change, and PR descriptions must match shipped behavior with no phantom fixes."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that reads like a senior reviewer's mental model externalized: it encodes not just style but failure-mode reasoning (stale state, abandoned timeouts, dedup key collapse, non-Error throws) that prevents whole classes of production bugs. The insistence on exact-argument assertions, branch-coverage tests, and 'fix upstream first' shows a team that treats tests as specifications rather than coverage metrics. The tone is terse and imperative, which suits a high-traffic MCP server where agents and humans both consume the codebase.",
   "files": [
     "AGENTS.md",
     "skills/a11y-debugging/SKILL.md",
@@ -38,5 +39,7 @@
   "repo": "ChromeDevTools/chrome-devtools-mcp",
   "source_commit": "215b06ab431d59ec046c34c5e87122c9d4ed71fb",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

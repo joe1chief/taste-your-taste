@@ -4,14 +4,15 @@
   "description": "A hive mind communication platform",
   "url": "https://github.com/block/buzz",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships nothing until the vision, the schema, and a human have all signed off.",
   "highlights": [
-    "AGENTS.md — AI Agent Contributor Guide",
-    "This guide is for AI agents contributing to the Buzz codebase. It covers",
-    "agent-specific context and conventions. For general contributor info (setup,",
-    "code style, PR process, architecture), see [CONTRIBUTING.md](CONTRIBUTING.md)."
+    "Product-contract gate: agents must read VISION.md and surface-specific VISION_*.md before planning any non-trivial change, and flag intentional tension with product direction.",
+    "Database discipline: no new triggers, functions, or foreign keys; no data backfills in migrations; every migration must stay compatible with the currently deployed relay and never refuse a populated table.",
+    "Human-in-the-loop PR readiness: agent review plus agent-exercised behavior plus explicit human confirmation, attested by a `buzz-review-completed` marker that must be removed if behavior changes.",
+    "Open-source boundary enforced as a blocking finding: no Block-internal hosts, orgs, IAM roles, ticket keys, or employee names — features must be generic and distributor-specific values live in release config.",
+    "Review calibration: block only for concrete correctness, security, or agreed-contract defects with a realistic failure scenario; everything else is explicitly optional, and agents comment rather than Request Changes."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that governs judgment rather than formatting: it forces agents to reconcile local correctness against a stated product vision and a live-deployment compatibility constraint, which is exactly where AI contributors fail. The separation of agent testing from human testing, the explicit 'never mark this step done yourself' rule, and the demand that blockers name a realistic failure scenario keep automation from either rubber-stamping or over-blocking. The open-source boundary section is unusually strong because it covers functionality and purpose, not just leaked strings.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-14T08:17:19.884624+00:00",
-  "repo": "block/buzz"
+  "repo": "block/buzz",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -4,14 +4,15 @@
   "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
   "url": "https://github.com/zed-industries/zed",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Correctness first, panics never, and every error must be seen by a human.",
   "highlights": [
-    "Rust coding guidelines",
-    "Prioritize code correctness and clarity. Speed and efficiency are secondary priorities unless otherwise specified.",
-    "Do not write organizational or comments that summarize the code. Comments should only be written in order to explain \"why\" the code is written in some way in the case there is a reason that is tricky / non-obvious.",
-    "Prefer implementing functionality in existing files unless it is a new logical component. Avoid creating many small files."
+    "Correctness and clarity outrank speed unless explicitly told otherwise, with a blanket ban on panic-prone constructs like unwrap() and unchecked indexing.",
+    "Errors are never silently swallowed: propagate with ?, surface via .log_err(), or handle explicitly — and async failures must reach the UI layer.",
+    "A hard, non-negotiable PR-review sentinel: agents prepend a README.md reminder line and are forbidden from removing it themselves.",
+    "Deep, concrete GPUI architecture guidance — Context/Entity/WeakEntity semantics, single-threaded foreground model, Task cancellation rules, and borrow-safety inside update closures.",
+    "Meta-hygiene for the rules themselves: a three-criteria bar (non-obvious, repeatedly encountered, actionable) for adding new agent rules, with proposals routed through PR descriptions instead of inline edits."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats agent guidance as production engineering: it encodes the framework's actual concurrency and ownership model rather than generic platitudes, so an agent can write code that compiles and behaves correctly in GPUI's single-threaded entity world. The anti-slop rules are unusually sharp — banning comment narration, creative additions, abbreviations, and mod.rs — which keeps diffs small and reviewable. The README sentinel and the rules-hygiene section show a team that has thought hard about how autonomous agents degrade a large codebase over time.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "8a63b64bdb0afcda986ba715cb39849ac574e096"
   },
   "discovered_at": "2026-11-07T07:58:27.097717+00:00",
-  "repo": "zed-industries/zed"
+  "repo": "zed-industries/zed",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

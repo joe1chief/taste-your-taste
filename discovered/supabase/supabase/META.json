@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
   "url": "https://github.com/supabase/supabase",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo map that treats conventions as load-bearing infrastructure and skills as the source of truth.",
   "highlights": [
-    "Supabase Monorepo",
-    "pnpm 11 + Turborepo monorepo. Requires Node >= 22.13.",
-    "Structure",
-    "| Directory                | Purpose                                                                                                            |"
+    "Skills in `.agents/skills/` are declared the source of truth — load the relevant one before working, don't guess.",
+    "Explicit never-hand-edit list of generated artifacts (api-types, routeTree.gen.ts, __generated__, database-types.ts) with the regeneration command for each.",
+    "Lint ratchet: ESLint warning count must not increase on Studio changes, turning soft conventions into a monotonic quality floor.",
+    "Public-surface hygiene rule: no absolute production metrics, internal vendor/legal/pricing detail, or competitor names in PRs, issues, or comments — link the Linear issue instead.",
+    "Named-exports-only convention with a documented framework carve-out list, enforced via a shared eslint preset."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file is unusually disciplined about the difference between documentation and enforcement: every convention either points at a lint rule, a ratchet, a skill, or a generation command, so nothing is merely aspirational. The public-surface section shows rare awareness that a monorepo's AGENTS.md is itself a public artifact, and the per-app AGENTS.md delegation keeps the root file a routing table rather than a dumping ground. The result is a low-ambiguity onboarding surface for both humans and agents in a very large codebase.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -22,5 +23,7 @@
     ".github/copilot-instructions.md": "07b74ef7115c15d299b454b433611f1c1a08bc79"
   },
   "discovered_at": "2026-10-22T06:48:50.841242+00:00",
-  "repo": "supabase/supabase"
+  "repo": "supabase/supabase",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps& household devices. It includes predictive models for electricity prices (planned), load forecasting& dynamic optimization to maximize energy efficiency & minimize costs. Founder Dr. Andreas Schmitz (YouTube @akkudoktor)",
   "url": "https://github.com/Akkudoktor-EOS/EOS",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Reliable local energy optimization, written with typed, tested, convention-respecting discipline.",
   "highlights": [
-    "AGENTS.md — Akkudoktor-EOS",
-    "Akkudoktor-EOS is a Python-based energy management and optimization system. It",
-    "provides energy forecasts, optimization, energy management plans, and",
-    "integrations with local energy devices and controllers."
+    "Explicitly bans production `assert` for validation or runtime errors, requiring explicit exceptions instead.",
+    "Modular skill system in `ai/skills/` loads domain-specific rules (energy domain, REST API, config, testing) only when relevant.",
+    "Strict environment hygiene: never use the workspace `.venv`; run `uv`, `make`, and Python tools in an external virtual environment.",
+    "Completion checklist enforces filename linting, pytest, Ruff, Mypy, and documentation updates before a change is considered done.",
+    "Preserves established interfaces, behavior, and integrations unless a change explicitly requires otherwise."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This instruction file reflects mature engineering taste: it prioritizes small, focused changes, type safety, and interface stability over cleverness, which is exactly right for an energy optimization system where correctness and local reliability matter. The skill-based routing keeps context lean while still enforcing domain-specific rigor, and the explicit ban on `assert` for runtime validation shows real production experience. The completion checklist turns good intentions into verifiable gates, reducing slop and regression risk.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "e74f31eb91da2ae48aefd407486dc65429022e33"
   },
   "discovered_at": "2026-11-11T08:37:30.800103+00:00",
-  "repo": "Akkudoktor-EOS/EOS"
+  "repo": "Akkudoktor-EOS/EOS",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

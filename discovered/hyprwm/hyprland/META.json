@@ -3,15 +3,16 @@
   "language": "C++",
   "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
   "url": "https://github.com/hyprwm/Hyprland",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "A disciplined C++ craftsman who guards API stability, bans C-style slop, and treats AI as a junior contributor under strict human oversight.",
   "highlights": [
-    "AGENTS.md",
-    "Review guidelines",
-    "Prioritize correctness, lack of regressions, performance, API stability, and code clarity and readability.",
-    "For performance-sensitive paths, flag obvious algorithmic regressions or slow paths."
+    "Hard ban on silent config breakage: changing an existing option's behavior is explicitly not allowed.",
+    "Strict C++ hygiene: no `using namespace std;`, no uninitialized primitives, prefer STL over C stdlib, and hyprutils smart pointers/casts over raw pointers and C-style casts.",
+    "Style rules tuned for readability and diff-friendliness: trailing commas in brace lists, `;` in empty bodies, brace-less single-line if/else, forward declarations over includes.",
+    "Architectural taste: SRP, observer pattern via hyprutils Signals, classic OOP patterns, and a namespaced `UP<CClass>& myClass();` singleton idiom.",
+    "Explicit AI governance: agents are forbidden from touching GitHub issues/PRs directly, with escalating consequences and a required validation discussion for PRs."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a senior maintainer's code review checklist distilled into enforceable rules rather than vague aspirations. The combination of concrete mechanical constraints (clang-format, clang-tidy, naming prefixes, pointer/cast wrappers) with architectural guidance (SRP, signals, forward declarations) gives agents both guardrails and direction. The AI policy section is unusually blunt and specific, reflecting a mature project that has already been burned by low-effort automated contributions and is protecting maintainer bandwidth.",
   "files": [
     "AGENTS.md",
     "CLAUDE.MD"
@@ -21,5 +22,7 @@
     "CLAUDE.MD": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-03T08:49:14.915070+00:00",
-  "repo": "hyprwm/Hyprland"
+  "repo": "hyprwm/Hyprland",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

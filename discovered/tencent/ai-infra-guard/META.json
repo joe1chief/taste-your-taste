@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
   "url": "https://github.com/Tencent/AI-Infra-Guard",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the smallest safe change, validate it with the same tools CI uses, and never leak a secret.",
   "highlights": [
-    "AGENTS.md",
-    "AI-Infra-Guard 是一个混合技术栈的 AI 安全扫描平台，核心由以下部分组成：",
-    "Go 主应用（Web 服务、CLI、任务管理、规则引擎）",
-    "Python 子模块（`mcp-scan`、`agent-scan`、`AIG-PromptSecurity`）"
+    "Mandatory yamlcheck validation for any change under data/ rules, mirroring the CI yaml-lint workflow",
+    "API/task structure changes must be synchronized across api.md, api_zh.md, and docs/swagger.yaml",
+    "Explicit security posture: the web platform has no full auth, so binding webserver beyond 127.0.0.1 requires isolated environments",
+    "Minimal necessary diffs only — no unrelated refactoring, and never delete or overwrite existing rule libraries",
+    "Bilingual (Chinese/English) comment and doc style must match surrounding files"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a disciplined, operations-aware instruction file for a polyglot security platform: it maps the Go/Python/data/Docker topology, then pins down exactly which validators must run per change surface. The strongest taste signal is the coupling of local checks to CI workflows and the explicit acknowledgment of the platform's own security weaknesses, which prevents contributors from accidentally exposing an unauthenticated scanner. It trades stylistic flourish for reproducibility and blast-radius control, which is the right call for a red-teaming tool with a large rule corpus.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "94f32668e8a81e230fcc6670798226cc5a85239a"
   },
   "discovered_at": "2026-11-11T08:37:26.584391+00:00",
-  "repo": "Tencent/AI-Infra-Guard"
+  "repo": "Tencent/AI-Infra-Guard",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

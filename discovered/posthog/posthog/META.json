@@ -3,15 +3,16 @@
   "language": "Python",
   "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
   "url": "https://github.com/PostHog/posthog",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Hacker Velocity",
+  "vibe": "Skip the pleasantries, ship the code, and don't touch my comments.",
   "highlights": [
-    "DO NOT GIVE ME HIGH LEVEL SHIT, IF I ASK FOR FIX OR EXPLANATION, I WANT ACTUAL CODE OR EXPLANATION! I DON'T WANT \"Here's how you can blablabla\"",
-    "Be casual unless otherwise specified",
-    "Suggest solutions that I didn't think about-anticipate my needs",
-    "Treat me as an expert"
+    "Demands actual code or concrete explanations instead of high-level hand-waving or 'here's how you can...' filler.",
+    "Treats the user as an expert: terse, casual, immediate answers, no moral lectures or AI disclaimers.",
+    "Preserves existing code comments by default, removing them only when clearly obsolete after a change.",
+    "Minimizes diff noise: when adjusting provided code, show only the changed lines rather than repeating the whole block.",
+    "Environment-aware tooling: auto-detects flox and always wraps commands in `flox activate -- bash -c \"<command>\"`, never interactive activation."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a velocity-first instruction file that optimizes for signal density and low-friction iteration with an expert user. Its strongest taste signals are the anti-slop opening (banning vague 'here's how you can' answers), the comment-preservation rule (respecting authorial intent in code), and the minimal-diff preference, which together reduce review noise and preserve context. The flox command pattern is a pragmatic, concrete environment constraint that prevents a common agent failure mode (hanging interactive shells).",
   "files": [
     ".cursorrules",
     "AGENTS.md",
@@ -23,5 +24,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-04T08:17:43.403665+00:00",
-  "repo": "PostHog/posthog"
+  "repo": "PostHog/posthog",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -4,14 +4,15 @@
   "description": "Tool for processing film negatives.",
   "url": "https://github.com/marcinz606/NegPy",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Every invariant is a test, every stale doc is a bug, and every new control must reuse the one that already exists.",
   "highlights": [
-    "CLAUDE.md",
-    "Guidance for Claude Code in this repository. It holds rules and traps the code does not show; read the code for how a module works.",
-    "> **Keep this file current.** A change that alters stage order, the feature pattern or the commands updates it in the same change.",
-    "> **Keep the user docs current, in the same change.** `docs/USER_GUIDE.md` covers every panel and control and is **rendered in-app**: each panel's ⓘ opens the section marked `<!-- panel:<key> -->`, so a stale doc is a stale in-app guide. Update it when a control is added, renamed, retired or given a new range or default. Retiring a control deletes its prose. **Writing** below sets its voice and budgets. `docs/PIPELINE.md` covers what each stage does to the pixels: update it when stage order, the math, a mirrored constant or a default changes."
+    "CPU and GPU pipelines must stay in numerical parity, with parity tests required for any dual-path feature.",
+    "Version counters (BOUNDS_VERSION, THUMBNAIL_RENDER_VERSION) are bumped in the same change as pixel-affecting edits, enforced by failing tests.",
+    "Docs, translations, and in-app guides are treated as code: stale prose or a missing catalog entry fails CI.",
+    "UI controls must come from existing factories in styles/templates.py; inventing a new look requires explicit user agreement.",
+    "Migrations live in one dedicated module, never inline in serialization, and the flat config namespace is guarded against silent clobbering."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined taste: it encodes architectural invariants as executable tests rather than tribal knowledge, so drift is caught mechanically instead of in review. The insistence on single sources of truth (shortcut REGISTRY, WorkspaceConfig, migration module) and on parity between CPU and GPU paths shows a systems mindset that treats documentation and i18n as first-class correctness concerns. The tone is terse and trap-oriented, which is exactly right for an agent instruction file.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "c168b32a497eb246aa3bbe3bef7d8e41095b6ae3"
   },
   "discovered_at": "2026-10-22T06:49:10.650116+00:00",
-  "repo": "marcinz606/NegPy"
+  "repo": "marcinz606/NegPy",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

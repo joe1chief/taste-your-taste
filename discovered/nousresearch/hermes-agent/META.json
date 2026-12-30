@@ -4,14 +4,15 @@
   "description": "The agent that grows with you",
   "url": "https://github.com/NousResearch/hermes-agent",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Guard the prompt cache, keep the core a narrow waist, and let the edges grow.",
   "highlights": [
-    "Hermes Agent - Development Guide",
-    "For AI coding assistants and developers working on hermes-agent. This root file is a hub: what",
-    "applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work",
-    "in that directory; read it before editing there. `python scripts/check` caps this file at 12k chars"
+    "Per-conversation prompt caching is treated as sacred: no mid-conversation mutation of context, toolsets, memories, or system prompt except context compression.",
+    "The core is a narrow waist; new capability must arrive via CLI command + skill, service-gated tool, plugin, or MCP server before any new core tool.",
+    "Facade + siblings layout with per-unit ratchets (CC ≤ 20, ≤ 300 lines, nesting ≤ 6, files ≤ 2,000 lines) and no re-export shims for internal moves.",
+    "Explicit footprint ladder and contribution rubric that reject well-built but unwanted changes (hooks with no consumer, new HERMES_* env vars for non-secret config, change-detector tests).",
+    "Profile-scope discipline: one process serves many profiles, so unbound reads of os.environ or module globals are treated as silent default-profile leaks."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent-instruction architecture: it encodes cost invariants (prompt caching), surface-area economics (narrow waist, footprint ladder), and mechanical enforcement (ratchets, routing table, per-area AGENTS.md) rather than vague style advice. The anti-slop rules are concrete and falsifiable — 'verify the claim AND the intent with git log -p -S', 'a fix that cannot point to the line where the bug manifests has an unverified premise' — which sharply reduces speculative PRs. The tone is firm but principled, distinguishing taste-based closes from objective ones and deferring judgment calls to maintainers.",
   "files": [
     "AGENTS.md",
     "agent/AGENTS.md",
@@ -428,5 +429,7 @@
   "repo": "NousResearch/hermes-agent",
   "source_commit": "26a7c69311b978abcd241068b46a056f932822ca",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

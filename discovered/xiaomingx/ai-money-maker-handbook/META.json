@@ -3,15 +3,16 @@
   "language": "CSS",
   "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Turns technical thinking into business thinking with numbers, SOPs, and zero motivational fluff.",
   "highlights": [
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Repository Overview",
-    "This is AI Money Maker Handbook (兼职赚钱方案博物馆) - a Chinese-language content repository focused on AI-powered side hustles and entrepreneurship guidance for programmers and early-stage",
-    "Content Structure"
+    "Financial specificity is mandatory: pricing in ¥, CAC, LTV, ROI, profit margins, and payback periods.",
+    "Chinese market focus with named platforms (WeChat, Douyin, Xiaohongshu, Xianyu) and local compliance awareness.",
+    "Actionable SOP format modeled on code documentation, explicitly banning vague advice like 'improve yourself'.",
+    "Five-skill content framework in .prompt/skill.md covering business ledgers, MVP strategy, traffic hacking, risk assessment, and case studies.",
+    "Compliance guardrails: only legal side hustles, flag gray-area activities, highlight regulatory red lines."
   ],
-  "assessment": "Structured `CLAUDE.md` specification (~1136 est. tokens) codifying hacker velocity guardrails and repository conventions.",
+  "assessment": "This instruction file treats content generation like a structured engineering pipeline, with a persona, reusable skills, and measurable output criteria. The insistence on concrete financial metrics and Chinese platform specifics prevents generic AI slop, while the explicit ban on motivational language keeps the tone disciplined. It is a strong example of applying systems thinking to non-code deliverables.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "ccdab6311523af239be87b1cd0d1bbc88ac0f9e2"
   },
   "discovered_at": "2026-12-09T13:55:00.079979+00:00",
-  "repo": "XiaomingX/ai-money-maker-handbook"
+  "repo": "XiaomingX/ai-money-maker-handbook",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

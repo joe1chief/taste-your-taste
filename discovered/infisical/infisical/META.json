@@ -4,14 +4,15 @@
   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
   "url": "https://github.com/Infisical/infisical",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships secrets infrastructure with a checklist for every way an upgrade can quietly break someone's production.",
   "highlights": [
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Essential Commands",
-    "`make reviewable-api` / `make reviewable-ui` — lint:fix + type:check (run before PRs). Neither checks [`backend/CODE_QUALITY.md`](backend/CODE_QUALITY.md); review backend changes a",
-    "`cd backend && npm run migration:new` — create new DB migration"
+    "Mandatory self-hosted upgrade-impact fragments: any change that alters behavior for a running instance must ship an operator-facing YAML note in the same PR, enforced by CI.",
+    "Explicit decision rule for impact ('would an instance that works today behave differently after the upgrade with nobody changing anything?') plus a counter-rule against fragment spam.",
+    "Backend CODE_QUALITY.md is a required read for every backend change, framed as a floor rather than a checklist to pattern-match against.",
+    "Aggressive anti-comment policy: comments must explain why, with an explicit ban list of narration, section headers, change history, and ticket references.",
+    "Supply-chain and deployment hardening baked into the workflow: 7-day npm release-age floor, FIPS compliance constraints, Dockerfile pin drift checks, and npm install-script approval."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~12566 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance because it encodes judgment, not just commands. The upgrade-impact section is the standout: it defines a falsifiable test for when documentation is required, names the exact file types that trigger review, and closes the loophole of silent omission by requiring an explicit 'no fragment needed, here's why' statement. The comment policy and CODE_QUALITY floor show the same instinct — constrain the agent's default behavior while leaving room for justified exceptions, which is exactly what prevents slop in a large monorepo.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "971dda2e08ed9187a2323940bdfa33fb300c99f4"
   },
   "discovered_at": "2026-12-05T09:57:15.205338+00:00",
-  "repo": "Infisical/infisical"
+  "repo": "Infisical/infisical",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

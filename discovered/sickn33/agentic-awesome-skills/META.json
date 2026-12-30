@@ -4,14 +4,15 @@
   "description": "AAS Core is the local, agent-first control plane for complete catalog discovery, agent-owned selection, stack validation, and planning, backed by 2,600+ agentic skills. Includes CLI, local MCP, catalog, plugins, and Workbench.",
   "url": "https://github.com/sickn33/agentic-awesome-skills",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Trust nothing inherited, gate everything, and never let a heuristic pretend to be authority.",
   "highlights": [
-    "Repository Guidelines",
-    "Project Structure & Module Organization",
-    "This repository publishes an installable library of agent skills and plugin bundles. Canonical skill sources live in `skills/<skill-id>/SKILL.md`; use lowercase, hyphenated skill IDs. Mirrored plugin distributions live under `plugins/`. Contributor and user docs live in `docs/`; localized docs live in `docs_zh-CN/` and `docs/vietnamese/`. Maintenance scripts and tests are in `tools/scripts/` and `tools/scripts/tests/`. The hosted catalog app is in `apps/web-app/`. Registry outputs such as `CATALOG.md`, `skills_index.json`, and `data/catalog.json` are generated artifacts. Editorial inputs in `data/` remain source files; use `tools/scripts/generated_files.js` for the exact generated-file classification.",
-    "Build, Test, and Development Commands"
+    "Current-base instruction guard: mandatory commands must exist on the exact task base; never recover a missing gate from another branch, stash, or historical commit.",
+    "Hard-gated maintainer workflow: every sweep, merge batch, or release must invoke the canonical `antigravity-maintainer-batch-release` skill before any triage or mutation.",
+    "Explicit source-vs-generated contract: community PRs must not touch generated registry artifacts; CI enforces the source-only boundary.",
+    "Authority separation: only a truthful Tessl review or exact-head maintainer attestation is merge authority; heuristic scores and inferred risk labels are advisory.",
+    "Protected-base ledger for fork exceptions, bound to a complete reviewed skill tree and still requiring exact-current-head attestation and strict protection."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent governance: it treats instruction drift, stale gates, and self-certifying automation as the primary failure modes rather than afterthoughts. The separation of advisory tooling (Jev hints, local scores) from merge authority, plus the requirement to attest to an exact head SHA, closes the classic loopholes where agents merge on vibes or resurrect retired procedures. The cost is heavy ceremony, but for a 2,600-skill catalog with mirrored plugin distributions, that ceremony is the product's integrity.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "3240e8100c24ff592f75d044ed9fe4efeb661a49"
   },
   "discovered_at": "2026-10-21T06:45:57.643340+00:00",
-  "repo": "sickn33/agentic-awesome-skills"
+  "repo": "sickn33/agentic-awesome-skills",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

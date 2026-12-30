@@ -4,14 +4,15 @@
   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
   "url": "https://github.com/mvanhorn/last30days-skill",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a slash command, not a script — and locks every contract with a test so it can't erode twice.",
   "highlights": [
-    "last30days Skill",
-    "Agent Skills package for researching any topic across Reddit, X, YouTube, and web. Installable across Claude Code (most common host), Codex, Cursor, GitHub Copilot, Gemini CLI, Grok (xAI), and 50+ other [Agent Skills](https://agentskills.io) hosts. Python scripts with multi-source search aggregation.",
-    "Structure",
-    "`skills/last30days/SKILL.md` — canonical skill definition / runtime spec the model reads when the slash command fires; its reference-routing table gates the stage and mode instructions in `skills/last30days/references/`"
+    "Product-first framing: the skill UX is the product, the Python engine is implementation; a flag with no SKILL.md integration is incomplete.",
+    "Contract tests as institutional memory — onboarding, source-log visibility, version lockstep, and changelog workflow are each pinned by a named test.",
+    "Explicit anti-erosion notes ('do NOT collapse the modal flow back into a bare silent setup call') documenting features that already regressed once.",
+    "Coverage floor is a ratchet, not a knob: lowering fail_under requires a written justification in the PR.",
+    "Silent-failure hunting: tty_only=False mandated because the default silently drops all logs in non-TTY agent hosts."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent-facing documentation: it encodes not just how to build, but how the system fails invisibly and how past regressions happened, then converts each lesson into an enforced test. The taste is defensive without being bureaucratic — constraints are tied to concrete failure modes (frozen install copies, off-PATH binaries, buried welcome messages) rather than abstract style preferences. The main risk is documentation density, but the structure (Orientation, Commands, Changelog, Rules) keeps it navigable.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -22,5 +23,7 @@
     ".github/copilot-instructions.md": "4f34898ff22c32c541cc1b4d929a83fe439d2f0e"
   },
   "discovered_at": "2026-11-17T09:53:21.651893+00:00",
-  "repo": "mvanhorn/last30days-skill"
+  "repo": "mvanhorn/last30days-skill",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

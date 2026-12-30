@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
   "url": "https://github.com/HKUDS/DeepTutor",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Every turn is a durable, replayable transaction — plugins plug into a registry, never into the core.",
   "highlights": [
-    "DeepTutor — Agent-Native Architecture",
-    "Overview",
-    "DeepTutor is an **agent-native** intelligent learning companion organized",
-    "around a two-layer plugin model — single-shot **Tools** invoked by the"
+    "Two-layer plugin model: single-shot Tools (LLM-invoked) vs. multi-stage Capabilities (turn-owning), each with an explicit registry and protocol.",
+    "All three entry points (CLI, WebSocket, SDK) funnel through one TurnApplicationService so persistence, coordination, and replay are never duplicated.",
+    "Per-turn StreamBus with event emission, runtime persistence, and adapter replay — streaming is a first-class, decoupled concern.",
+    "Single convergence point emit_capability_result() guarantees every capability emits an identical envelope with cost_summary.",
+    "Explicit dependency layering via pyproject extras (cli/server/partners/matrix/math-animator) keeps install surfaces honest."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a genuinely well-factored agent architecture: the instruction file documents invariants (one service, one envelope, one registry per layer) rather than narrating code, which is exactly what an agent needs to avoid inventing parallel paths. The distinction between user-toggleable, context-gated, and capability-owned tools is a subtle, hard-won boundary that most agent frameworks blur. The main weakness is that it reads more like an architecture reference than a set of behavioral constraints — there are few explicit 'do not' rules, so an agent could still drift on style or testing.",
   "files": [
     "AGENTS.md",
     "SKILL.md"
@@ -21,5 +22,7 @@
     "SKILL.md": "51ee9fe1fd3c6c252c2f2755c4e0abe7749d2e0c"
   },
   "discovered_at": "2026-10-28T07:42:46.236620+00:00",
-  "repo": "HKUDS/DeepTutor"
+  "repo": "HKUDS/DeepTutor",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Kotlin",
   "description": "DroidDeck brings the SteamOS experience to Android",
   "url": "https://github.com/Droid-Deck/DroidDeck",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ships fast, verifies like CI, and never blames the runner before reading the log.",
   "highlights": [
-    "Comments should be rare, factual, and explain only non-obvious external constraints or business invariants.",
-    "Building and testing",
-    "For an install-and-look iteration, use `tools/quick_deploy.sh` (build without lint, sign, install, about 30 s). Run `tools/build_local.sh` once to prepare the runtime and again onl",
-    "`tools/build_local.sh` reuses the components a main CI run prepared when every recipe identity matches the local tree (it prints `components: … reusing`). It builds them locally wh"
+    "Tiered build loop: 30-second quick_deploy for iteration, build_local only when runtime inputs change or before a PR.",
+    "Explicit flake allowlist — only named failures may be rerun; everything else is treated as a real bug.",
+    "Device-driving is the agent's job via droiddeckctl, with real uinput gamepad input instead of adb keyevents that mask d-pad bugs.",
+    "Shared-machine etiquette: never kill Gradle daemons you didn't start; isolate with GRADLE_USER_HOME instead.",
+    "Anti-bot-trailer authorship enforcement and a pre-PR script that mirrors CI's merge-onto-main build."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1738 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This file reads like hard-won operational knowledge rather than generic style advice: it encodes the exact failure modes (stale incremental state, truncated gh logs, submodule pointers, CI merge drift) that waste agent cycles. The discipline of distinguishing known flakes from real failures, and of verifying state before acting, is unusually mature. It also respects the human's time by making the agent self-sufficient on device control while bounding blast radius on shared machines.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "7f610425c0488aaa57acf51a8dc4267e7874ef98"
   },
   "discovered_at": "2026-11-27T10:20:25.765099+00:00",
-  "repo": "Droid-Deck/DroidDeck"
+  "repo": "Droid-Deck/DroidDeck",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

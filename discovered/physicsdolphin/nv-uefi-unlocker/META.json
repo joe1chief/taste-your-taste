@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats every register write as a potential brick and every status code as a lie until read-back proves otherwise.",
   "highlights": [
-    "UEFI 预驱动 GPU 解锁器——开发代理任务书（v1，2026-10-25）",
-    "> Deployment agents: use [AGENTS.deploy.md](AGENTS.deploy.md) for the installation workflow and current documentation index. This file remains the development task brief.",
-    "> 用法：把本文整篇作为新项目开发代理的首条指令（或放入其 AGENTS.md）。任务书自包含；所有外部仓库给公开 URL，需自行 clone 到本地 `reference/` 目录。本任务书源于 NVOC 项目的生态考察与规划（docs/reverse-engineering/uefi/windows-uefi-pre-driver-unlocker-de",
-    "你是一个 GPU 固件安全研究项目的全栈开发代理。目标：在 Windows 机器上开发一个 UEFI 应用（BOOTX64.EFI），在 NVIDIA 驱动加载之前执行预驱动事务——从只读冷态侦察到（门控后的）固件事务复刻——完成后链式交回 Windows Boot Manager。用户拥有全部目标硬件（自有研究，授权明确）。"
+    "Read-back is the sole success criterion; status codes, return values, and self-test output never constitute proof of execution.",
+    "Never retry in the same session after STOP or exception — firmware may still be running and DMA buffers may still be occupied; power-cycle and recover via normal Windows boot.",
+    "Per-card identity pinning: PCI vendor:device plus ROM/PROM hash must verify before any transaction; swapping card or ROM means refusal, and changing ID constants is not a validated port.",
+    "Write operations are tier-gated: zero writes before M1, explicit user confirmation before M3 firmware ignition, and M4/M5 payload hijacking requires separate project approval.",
+    "Mock-first discipline: any transaction code must pass a behavioral simulator fully green before touching real hardware."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3511 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is an unusually rigorous safety constitution for firmware-level reverse engineering, where a single wrong write can brick hardware. The document's strength is that it encodes failure modes as first-class rules — badf poison-value bucketing, WPR2 guards, signature restoration before FLR, and the distinction between 'status=0' and actual execution — rather than leaving them as tribal knowledge. It also enforces reproducibility through pinned SHA-256 assets, evidence-as-commits, and byte-exact gitattributes, which is exactly the discipline needed when results are volatile and hardware-specific.",
   "files": [
     "AGENTS.md"
   ],
@@ -22,5 +23,7 @@
   "repo": "physicsdolphin/nv-uefi-unlocker",
   "source_commit": "a1dbb0ef817007892efbb014d5f2009fedfbe3f9",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

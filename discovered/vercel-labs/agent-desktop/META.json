@@ -4,14 +4,15 @@
   "description": "Computer use CLI for AI agents",
   "url": "https://github.com/vercel-labs/agent-desktop",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "A Rust systems engineer who treats architecture as a CI-enforced contract and defers nothing without a probe.",
   "highlights": [
-    "AGENTS.md",
-    "Guidance for AI coding agents working in this repository.",
-    "agent-desktop is a tool that AI agents invoke, not an agent. It is a Rust CLI and C library that reads native",
-    "accessibility trees and returns structured JSON with ref-based element ids. The observe-act loop lives in the"
+    "Dependency inversion is non-negotiable: core defines PlatformAdapter, platform crates never import each other, and CI fails if cargo tree shows a platform crate in core.",
+    "Architecture rules are self-verifying: check-architecture.sh plants a violation of every rule before scanning, so a rule that stops detecting fails the gate.",
+    "Hard 400-line cap per hand-written .rs file, with generated files exempt only via an @generated marker and fixes required in the generator.",
+    "Truth hierarchy is explicit: shipped behavior is code and tests, docs that contradict code are defects fixed in the same change, and untracked planning docs must never be cited from committed files.",
+    "Deferral discipline: 'harder than expected' and 'the PR is already large' are not reasons to defer; only platform impossibility, missing infrastructure, or breaking an invariant qualifies, and it must be named."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually rigorous agent guidance because it converts architectural intent into executable gates rather than prose aspirations. The grounding rule that plants violations before scanning, the exhaustive-match command registration checklist, and the explicit truth hierarchy eliminate the common failure mode where agents silently drift from design. The deferral policy is especially notable: it forces evidence over assumption and makes scope reduction an owner decision, which is exactly the discipline that keeps large agent-driven PRs honest.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "21b6223d1f03c1e9d0987a6b2e2a01abcbe4bd8d"
   },
   "discovered_at": "2026-11-03T08:49:07.338034+00:00",
-  "repo": "vercel-labs/agent-desktop"
+  "repo": "vercel-labs/agent-desktop",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

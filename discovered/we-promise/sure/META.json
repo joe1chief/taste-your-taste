@@ -3,15 +3,16 @@
   "language": "Ruby",
   "description": "The personal finance app for everyone (by everyone)",
   "url": "https://github.com/we-promise/sure",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Thin controllers, functional design tokens, and a pre-PR checklist that leaves no room for slop.",
   "highlights": [
-    "Repository guidance",
-    "Working in the repository",
-    "Read [architecture and conventions](docs/llm-guides/architecture.md) before changing code, and the relevant [task guides](docs/llm-guides/README.md).",
-    "Rails code lives in `app/`; keep business logic in models, concerns and POROs, with thin controllers. JavaScript is in `app/javascript/`, components in `app/components/`, assets in `app/assets/`, and configuration in `config/`."
+    "Enforces family tenancy via `Current.user`/`Current.family` and forbids `current_user`/`current_family`.",
+    "Design system discipline: functional Tailwind tokens only, no raw palette classes or hex literals, and a rule to promote repeated hand-built shapes into `DS::*` primitives before the second copy lands.",
+    "Explicit guardrails against agent overreach: no starting servers, touching `tmp/restart.txt`, running credentials, or auto-running migrations.",
+    "Separates behavioral tests (Minitest + fixtures) from documentation-only rswag specs, with a post-commit API consistency checklist.",
+    "Comments must capture non-obvious intent and current behavior, never implementation diaries or PR history."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, opinionated guide that treats agent instructions as a contract rather than a suggestion list. It pairs architectural boundaries (thin controllers, POROs, tenancy) with concrete, reviewable enforcement rules—token violations are request-changes, DS duplication escalates to rewrite—which makes quality mechanically checkable. The explicit 'do not do this' list for environment-mutating commands shows real operational scar tissue and keeps autonomous agents from breaking local state.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-11T08:37:22.105861+00:00",
-  "repo": "we-promise/sure"
+  "repo": "we-promise/sure",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

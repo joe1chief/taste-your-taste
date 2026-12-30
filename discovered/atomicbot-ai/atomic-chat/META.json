@@ -4,14 +4,15 @@
   "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V",
   "url": "https://github.com/AtomicBot-ai/Atomic-Chat",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Know exactly which backend you're touching, never rename what installers depend on, and prove it with make verify.",
   "highlights": [
-    "AGENTS.md — Atomic Chat",
-    "Operating instructions for AI coding agents in this repository.",
-    "Everything here applies to **every** task. Anything that applies only sometimes",
-    "lives behind a link — follow the link when the task needs it."
+    "Provider-identity gating instead of OS checks: fork-only flags like -ctk/-ctv turbo* must never leak into llamacpp-upstream.",
+    "Explicit 'do not rename' table protecting legacy jan* identifiers that are load-bearing for installer migrations and Windows APPDATA paths.",
+    "Hardware facts and backend recommendations come from the core API, never from in-app probing; Rust decision commands are deprecated.",
+    "OpenAI-compat at localhost:1337/v1 is treated as a contract — additive fields allowed, breaking standard ones forbidden.",
+    "Anti-fabrication rule: read the actual upstream repo docs before asserting a flag or capability exists."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent guidance for a multi-backend inference app where the failure modes are subtle and cross-platform. It front-loads the exact traps (provider vs. OS gating, legacy naming, hardware probing) rather than generic style advice, and it ties correctness to a concrete verification gate. The tone is terse and authoritative without being preachy, which is the right register for instructions an agent must actually obey.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "12641030d5f56f2d8179edaf24281badcfadcfc8"
   },
   "discovered_at": "2026-11-10T08:56:30.906165+00:00",
-  "repo": "AtomicBot-ai/Atomic-Chat"
+  "repo": "AtomicBot-ai/Atomic-Chat",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

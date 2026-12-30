@@ -3,15 +3,16 @@
   "language": "HTML",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "url": "https://github.com/cathrynlavery/diagram-design",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "Every count, manifest, and thumbnail is a contract — the suite fails until the paperwork matches the pixels.",
   "highlights": [
-    "Notes for coding agents",
-    "Read [CONTRIBUTING.md](CONTRIBUTING.md) before changing anything. It has the gate suite and the rules for each kind of change. This file covers the parts of adding a diagram that agents keep missing.",
-    "Adding a diagram type or variant",
-    "Follow \"Adding a new diagram type\" in CONTRIBUTING.md. The suite fails until these are done:"
+    "Single source of truth is enforced by scripts: VISUAL_TYPE_COUNT and hardcoded counts must be raised in four verifier/render scripts before docs are fixed.",
+    "Explicitly separates machine-checked rules from 'nothing checks these' obligations, listing the manual PR chores so agents don't silently skip them.",
+    "Cross-surface consistency is a hard rule: plugin manifests must keep description and keywords identical across .claude-plugin, .codex-plugin, .factory-plugin and .qoder-plugin.",
+    "Versioning is deliberately deferred to the maintainer — 'Leave version alone; main bumps it after merge' — preventing agent-induced release churn.",
+    "Acknowledges out-of-repo drift (GitHub About, profile README, diagramdesign.dev) and routes it to a human instead of pretending the gate suite covers everything."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent guidance: it treats documentation, manifests, and gallery metadata as first-class build artifacts with verifiable invariants rather than afterthoughts. The explicit split between enforced gates and unenforced human tasks is the standout move — it prevents the classic failure mode where an agent assumes green CI means the change is complete. The tone is terse and procedural, with zero motivational filler, which is exactly right for a file whose only job is to stop repeated mistakes.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-20T09:23:27.933564+00:00",
-  "repo": "cathrynlavery/diagram-design"
+  "repo": "cathrynlavery/diagram-design",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

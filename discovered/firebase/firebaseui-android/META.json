@@ -4,15 +4,21 @@
   "description": "Optimized UI components for Firebase",
   "url": "https://github.com/firebase/FirebaseUI-Android",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "vibe": "A one-line pointer that refuses to duplicate truth — the repo's real rules live in AGENTS.md, and this file knows it.",
   "highlights": [
-    "Read [AGENTS.md](AGENTS.md) first. Follow it for this repository."
+    "Delegates all guidance to AGENTS.md instead of maintaining a second, drifting copy of the rules",
+    "Zero redundancy: no restated build commands, style rules, or architecture notes to fall out of sync",
+    "Explicit read-first ordering so an agent loads the canonical instructions before touching code",
+    "Minimal surface area means no ambiguity about which document is authoritative",
+    "Treats instruction files as a single source of truth rather than a pile of overlapping prompts"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a deliberately thin shim, and that restraint is the point: duplicating agent instructions across CLAUDE.md and AGENTS.md is a classic source of contradictory guidance, so a single pointer eliminates drift entirely. It's a small but telling signal of a team that values canonical sources over convenience copies, and it keeps the agent's context budget free for the actual codebase.",
   "files": [
     "CLAUDE.md"
   ],
   "file_shas": {},
   "discovered_at": "2026-11-25T10:42:11.606719+00:00",
-  "repo": "firebase/FirebaseUI-Android"
+  "repo": "firebase/FirebaseUI-Android",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

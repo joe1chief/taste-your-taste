@@ -4,14 +4,15 @@
   "description": "无线麦（SayAll.app）：支持小米蓝牙遥控器 2 和 2 Pro，变成 Mac 语音输入设备",
   "url": "https://github.com/HD838A/remote-mic-app",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "A governance-first gatekeeper that treats every rule as an executable contract, not a suggestion.",
   "highlights": [
-    "规范层级与文档边界",
-    "```governance-policy",
-    "G-DOC.entry=DOCUMENTATION.md",
-    "G-DOC.authority=chinese"
+    "Machine-readable governance-policy blocks (G-DOC, G-TOOL, G-EVIDENCE, G-SCOPE, G-BUG) turn prose rules into enforceable gates backed by scripts/verify-repository-governance.sh.",
+    "Strict public/private boundary: private platform code, XCFrameworks, and build logs may never enter the public repo, yet public builds must still compile without private access via a compatibility layer.",
+    "Hard real-time audio invariants: first-word latency, tail-word completeness, and a ban on flushing in-flight buffers — with explicit forced-completion accounting instead of silent loss.",
+    "Evidence discipline: screenshots and design drafts live outside version control, indexed by manifest.json with SHA-256, dimensions, and persistent URLs; local paths and tool previews do not count.",
+    "Explicit authority hierarchy that resolves doc conflicts by recency and scope, and demotes TODO.md, Bugs/, and dated notes to history rather than spec."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent governance: it separates authority from evidence, encodes rules as parseable policy blocks, and closes the classic loopholes (renaming a temp script, 'just a small refactor', 'the tests passed so it works'). The audio and hardware-consistency contracts are especially strong because they define failure modes — forced completion, silent capability substitution — that most teams only discover in production. The main cost is heavy process weight, but the file mitigates it with risk-based validation tiers and explicit scope boundaries.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "3cc3f8ac39fc7f95eed676b5536f7e3447d3a79f"
   },
   "discovered_at": "2026-11-21T09:00:26.700503+00:00",
-  "repo": "HD838A/remote-mic-app"
+  "repo": "HD838A/remote-mic-app",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

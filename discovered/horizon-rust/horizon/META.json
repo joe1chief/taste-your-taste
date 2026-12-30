@@ -4,14 +4,15 @@
   "description": "Minecraft 26.3 rewritten in Rust.",
   "url": "https://github.com/horizon-rust/horizon",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Vanilla is the spec, the oracle is the judge, and the agent is a well-behaved guest in someone else's machine.",
   "highlights": [
-    "Minecraft: Java Edition 26.3 in Rust (wgpu). Vanilla is the spec; internal perf changes stay vanilla-compatible ([CONTRIBUTING.md](CONTRIBUTING.md#when-it-doesnt-have-to-be-11)).",
-    "Crates, file map, `Game` layout, and server-thread details: [docs/architecture.md](docs/architecture.md).",
-    "Never commit Mojang files (game jars, assets, decompiled source, `.local/`). Checked by `tools/check_public_tree.py` (`git config core.hooksPath .githooks`).",
-    "Isolate all game/launcher runs. Never write to `~/.local/share/{applications,horizon,horizon-launcher}` or `~/.local/bin`. Put fresh `mktemp -d` dirs in `HORIZON_HOME`, `HORIZON_LA"
+    "Vanilla Java Edition is treated as the executable specification; parity is verified against independent oracles rather than re-derived from the code under test.",
+    "Strict crate layering (engine → platform → Horizon) is machine-enforced, with Horizon forbidden from touching engine internals.",
+    "Aggressive environment isolation: every run gets a fresh mktemp scratch home, offscreen rendering, and no writes to the user's real data directories.",
+    "Test discipline is unusually sharp — one test per changed behavior, no tests for refactors, no pinning implementation details, and never deleting parity harnesses.",
+    "Explicit agent etiquette: claim before starting, mark posts with 🤖 Agent:, no Co-Authored-By or 'Generated with' lines, and don't hijack the user's screen."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2429 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that treats an AI agent as a senior contributor with real operational constraints rather than a code generator. The combination of a machine-checked vanilla oracle, enforced crate boundaries, and a 'compile cheaply, verify once' workflow shows genuine systems-level taste — it optimizes for correctness against an external spec while keeping feedback loops fast. The isolation and screen-grab rules are the kind of defensive detail that only comes from having been burned by an agent before.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-12-14T16:35:16.772795+00:00",
-  "repo": "horizon-rust/horizon"
+  "repo": "horizon-rust/horizon",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

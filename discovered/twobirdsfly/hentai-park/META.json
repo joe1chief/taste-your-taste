@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
   "url": "https://github.com/twobirdsfly/Hentai-Park",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship the feature, but never at the cost of a user's library, session, or privacy.",
   "highlights": [
-    "工程结构、数据迁移、备份契约、检查命令及发布格式见[开发说明](docs/DEVELOPMENT.md)。Web 和 Windows 分别有[Web 工程说明](docs/web/DEVELOPMENT.md)与[Windows 工程说明](docs/windows/DEVELOPMENT.md)。",
-    "修改界面时，先读[公共设计准则](docs/DESIGN.md)及对应平台的 [Android](docs/design/ANDROID.md)、[iOS](docs/design/IOS.md)、[Web](docs/design/WEB.md) 或 [Windows](docs/design/WINDOWS.md) 准则。",
-    "插件字段、方法和权限见[插件协议](docs/SOURCE_API.md)。新增或大改插件使用[新增站点技能](.agents/skills/add-source/SKILL.md)，实测使用[验证技能](.agents/skills/verify-source/SKILL.md)，发布前使用[发布检查技能](.agents/skills/release-c",
-    "修改前检查工作区，保留已有改动。迁移应保全账号、站点会话、书库、进度、配置和下载；备份范围以开发说明为准。"
+    "Task-routed documentation: engineering contracts, per-platform design guidelines, plugin protocol, and agent skills are each pointed to by task type rather than dumped into one file.",
+    "Hard security invariants stated as non-negotiables: TLS validation, source isolation, cross-origin redirect limits, and cookie partitioning must be preserved.",
+    "Strict data-preservation contract for migrations — accounts, site sessions, library, progress, config, and downloads must survive, with backup scope defined in the dev docs.",
+    "Explicit secret hygiene: credentials, sessions, backups, and raw logs are banned from the repo and release artifacts; all test/repro/capture output goes to a git-ignored root `test/` directory.",
+    "Layered responsibility split: site-specific business rules live in `assets/sources/`, while generic networking, caching, image handling, and isolation stay in the framework."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~333 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is a mature, contract-first instruction file that treats the agent as a contributor with real blast radius rather than a code generator. Its strongest move is refusing to inline everything — it routes to authoritative docs and skills, which keeps the file short while making the real constraints discoverable and enforceable. The combination of security invariants, migration data-preservation rules, and explicit secret-handling boundaries shows taste shaped by shipping a privacy-sensitive client to real users.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "bd6619ea64d0baf579da93a326a64d0d55822265"
   },
   "discovered_at": "2026-12-12T16:15:30.433666+00:00",
-  "repo": "twobirdsfly/Hentai-Park"
+  "repo": "twobirdsfly/Hentai-Park",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

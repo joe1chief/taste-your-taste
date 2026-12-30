@@ -4,14 +4,15 @@
   "description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
   "url": "https://github.com/WordPress/gutenberg",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Know the layer boundaries, never trust the input, and never let a build silently lie about types.",
   "highlights": [
-    "AGENTS.md",
-    "Dev environment tips",
-    "nvm use                    # Use the required node version",
-    "npm install && composer install"
+    "Explicit three-layer package architecture (block-editor → editor → edit-post/edit-site) with a hard rule that lower layers must never depend on higher ones.",
+    "Site editor parity mandate: any feature added to v1 must land in the extensible v2 site editor in the same change, or be explicitly justified as excluded.",
+    "Anti-npx security rule: never invoke CLIs through npx because a bare bin name can resolve to a hijacked third-party package; use npm scripts or `npm exec --no`.",
+    "Progressive discovery: read only the docs a task needs, including per-directory AGENTS.md files, rather than front-loading the whole repo.",
+    "Treats block attributes and theme.json values as untrusted input, and documents that apiFetch rejections are not always Error instances."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, battle-scarred instruction file: nearly every rule encodes a real failure mode (silent type-check skips, npx supply-chain hijacks, drifted duplicate editors, `[object Object]` error strings, hard-wrapped diffs). It balances strictness with pragmatism by explaining the why behind each constraint and pointing to reference implementations instead of restating them. The tone is directive but non-dogmatic, and the soft-wrap accessibility rationale shows attention to contributors beyond the code itself.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-13T08:44:31.631167+00:00",
-  "repo": "WordPress/gutenberg"
+  "repo": "WordPress/gutenberg",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

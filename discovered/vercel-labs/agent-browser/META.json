@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Browser automation CLI for AI agents",
   "url": "https://github.com/vercel-labs/agent-browser",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship the feature, then update every surface that promises it exists.",
   "highlights": [
-    "AGENTS.md",
-    "Instructions for AI coding agents working with this codebase.",
-    "Package Manager",
-    "This project uses **pnpm**. Always use `pnpm` instead of `npm` or `yarn` for installing dependencies, running scripts, etc. (e.g., `pnpm install`, `pnpm run build`)."
+    "CLI/MCP parity is a hard invariant: any CLI change must land with a matching MCP tool or a documented reason, plus tests proving the two surfaces stay aligned.",
+    "A five-location documentation checklist (help output, README, skill-data references, Geistdocs MDX, inline doc comments) with an explicit 'do not skip any of these locations'.",
+    "Skill files are treated as a routing layer with a strict size budget: SKILL.md loads on every use, so flags and edge cases are pushed into references.",
+    "Release mechanics are fully specified down to HTML comment markers that CI parses to extract the GitHub release body, with markers stripped from prior entries.",
+    "Verification honesty: ignored E2E tests are called out as 'not evidence of real Obscura verification', and frozen route fixtures may only change when the contract deliberately changes."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes invariants rather than preferences. The CLI/MCP parity rule and the multi-surface documentation checklist attack the two most common failure modes of agent-written code: a feature that exists in one entry point and silently diverges in another, and docs that rot because nobody enumerated where truth lives. The tone is procedural and unambiguous, which is exactly what an agent needs, and the explicit warnings about what does not count as verification show a maintainer who has been burned by false-green test runs.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "fe3e0f124b3dc65c9126d594499a1c9814c3dcbb"
   },
   "discovered_at": "2026-11-06T08:43:43.975177+00:00",
-  "repo": "vercel-labs/agent-browser"
+  "repo": "vercel-labs/agent-browser",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

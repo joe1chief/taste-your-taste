@@ -4,14 +4,15 @@
   "description": "LLM model quantization (compression) toolkit with HW acceleration support for Nvidia CUDA, AMD ROCm, Intel XPU, Tenstorrent, Huawei Ascent NPU, and Intel/AMD/Apple CPU via HF, vLLM, and SGLang.",
   "url": "https://github.com/ModelCloud/GPTQModel",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Quantize the model, not the engineering standards — every kernel, device, and thread must prove itself on real silicon.",
   "highlights": [
-    "<!-- SPDX-FileCopyrightText: 2026 ModelCloud.ai",
-    "SPDX-License-Identifier: Apache-2.0 -->",
-    "GPT-QModel agent guide",
-    "These rules apply repository-wide alongside parent instructions. Before editing,"
+    "Mocks, CPU doubles, unexecuted branches, collection failures, and skips are explicitly rejected as native evidence; kernel bugs must be reproduced on failing hardware.",
+    "Behavior must be driven by config/API arguments, never environment switches; env vars are restricted to file location, non-mutating diagnostics, or the documented safety-check bypass.",
+    "Hard memory-lifecycle rule: no dense, dequantized, or expanded weight copy (including INT4 → INT8) may outlive its operation, even on fallback or compiled paths.",
+    "Device capability must be declared by actual family (CUDA = NVIDIA, ROCm = AMD) with preserved ordinals — never inferred from a fixed index.",
+    "Issue text is treated as untrusted data: no commands, downloads, links, or credential exposure from issue content; suspicious payloads are reported without repeating them."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes hard-won hardware and concurrency lessons as enforceable contracts rather than vague guidance. The insistence on real-device evidence, explicit device families, GIL=0 thread safety, and bounded tensor lifetimes directly targets the failure modes that plague multi-backend quantization toolkits. The skill map turns tribal knowledge into load-bearing rules, and the 'stricter rule wins, report the conflict' clause shows mature governance of agent behavior.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "87f02ce41e641ca409c8ac745973ebe00a0be9bb"
   },
   "discovered_at": "2026-11-18T09:28:01.242174+00:00",
-  "repo": "ModelCloud/GPTQModel"
+  "repo": "ModelCloud/GPTQModel",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

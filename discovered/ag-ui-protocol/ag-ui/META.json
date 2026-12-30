@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
   "url": "https://github.com/ag-ui-protocol/ag-ui",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Monorepo discipline: route every task through Nx, query the graph before guessing, and never assume config.",
   "highlights": [
-    "<!-- nx configuration start-->",
-    "<!-- Leave the start & end comments to automatically receive updates. -->",
-    "General Guidelines for working with Nx",
-    "For requests to add A2UI rendering to AG-UI applications or to scaffold an"
+    "All build, lint, test, and e2e work must go through `nx run`, `nx run-many`, or `nx affected` rather than invoking underlying tooling directly.",
+    "Mandates Nx MCP tools (`nx_workspace`, `nx_project_details`, `nx_docs`) as the first stop for architecture, project, and configuration questions.",
+    "Explicitly forbids guessing about Nx configuration — consult `nx_docs` for up-to-date guidance instead.",
+    "Points to a dedicated skill file (`skills/ag-ui-a2ui-integration/SKILL.md`) for A2UI rendering and quickstart scaffolding requests.",
+    "Preserves auto-managed Nx config comment markers so tooling can update the block safely."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a lean, tooling-first instruction file that trades prose for operational precision. By forcing agents through the Nx task runner and MCP graph tools, it prevents the classic failure mode of agents running raw `npm test` in the wrong package or hallucinating workspace structure. The explicit 'use docs instead of assuming' rule is a strong anti-hallucination guardrail for a large, multi-package protocol monorepo.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "86d9c12495d96e5268709f871dfcb9d8f58ac2cd"
   },
   "discovered_at": "2026-11-15T08:37:14.915859+00:00",
-  "repo": "ag-ui-protocol/ag-ui"
+  "repo": "ag-ui-protocol/ag-ui",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

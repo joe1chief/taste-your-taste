@@ -4,14 +4,15 @@
   "description": "No description provided.",
   "url": "https://github.com/GoogleCloudPlatform/scion",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Every rule exists because something already blew up in CI, so read the gate before you touch the code.",
   "highlights": [
-    "Alpha: changing or removing behavior needs no deprecation path.",
-    "`scion` orchestrates concurrent LLM code agents in containers (Go/Cobra backend, Lit web frontend). Every agent runs through a Hub: locally the workstation server (`scion server st",
-    "| Go build, test or lint in a container; OOM, VCS-status or `fmt-check` failures | `docs-repo/agents/sandbox-go-toolchain.md` |",
-    "| Code compiled into `./cmd/scion`: `*_unix.go`, private-file writes, path containment, lock files, new commands | `docs-repo/agents/windows-platform-seams.md` (CI enforces it) |"
+    "A 'Read before' routing table maps each task area to the exact doc that encodes its CI-enforced constraints, so agents load context on demand instead of guessing.",
+    "Hard resource guardrails: never compile the whole pkg/hub test package (~12 GiB), shard it instead; scope golangci-lint to touched packages with GOGC=40.",
+    "Explicit anti-local-setup rule: don't bake this repo's workflow preferences into the product; only propose features that are generic across languages and tools, with maintainer sign-off on design first.",
+    "Downgrade-floor discipline for destructive DB migrations, including the exact nightly-YYYYMMDD tag semantics, the ~03:00 UTC cut, and a Downgrade-Floor trailer escape hatch.",
+    "Terminology hygiene enforced mechanically: 'project' never 'grove' in new code, legacy literals confined to compat adapters via pkg/projectkeys and checked by make compat-literals."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3304 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that treats agent behavior as a production system: it names the failure modes (OOM, VCS stamping, git config policy refusals, downgrade-floor drift) and prescribes the exact command or seam that avoids them. The separation-of-concerns rules (Hub manages state, Runtime Broker executes, LLM logic in pkg/harness, new subsystems in pkg/hub/<area> with a registered DAG) give an agent a real architectural spine rather than vague style advice. Its tone is terse and imperative, which is correct for a file whose readers are machines that will otherwise invent their own conventions.",
   "files": [
     "AGENTS.md",
     "docs-site/AGENTS.md",
@@ -75,5 +76,7 @@
   "context_paths": [
     "examples/adk_scion_agent/templates/adk/agents.md",
     "examples/amp/templates/amp/agents.md"
-  ]
+  ],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

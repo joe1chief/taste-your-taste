@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Fast Rust-based bundler for the web with a modernized webpack API 🦀",
   "url": "https://github.com/web-infra-dev/rspack",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "A bundler that treats its own test suite like a public API — no stray tests, no stray runners, no unread docs.",
   "highlights": [
-    "Rspack is a Rust-based JavaScript bundler with a webpack-compatible API.",
-    "Build and validation",
-    "Before testing changed code, build the artifacts those tests consume using the [development commands](.agents/DEVELOPMENT.md#build).",
-    "Adding tests"
+    "Bans new inline Rust unit tests in ordinary changes, forcing cases into dedicated test crates to keep the core crate lean.",
+    "Enforces test placement by convention: JS cases go under tests/rspack-test/{type}Cases/ with no new top-level or suite-level test.js runners.",
+    "Requires building the exact artifacts tests consume before running them, preventing stale-binary false confidence.",
+    "Maps risky subsystems (concurrency, cache, rspack_sources, Rust/JS binding, cloning, error handling) to mandatory pre-read documents.",
+    "Treats docs as part of the contract: public behavior or API changes must update both English and Chinese documentation."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, high-blast-radius codebase instruction file that optimizes for reviewability and architectural integrity rather than speed. By routing contributors to subsystem-specific documents before touching concurrency, caching, or FFI boundaries, it prevents the most expensive class of mistakes in a Rust/JS hybrid. The test-placement rules are unusually strict but well-justified: they keep the test harness from fragmenting as the project scales.",
   "files": [
     "AGENTS.md",
     ".agents/SKILLS.md"
@@ -21,5 +22,7 @@
     ".agents/SKILLS.md": "200e64d7121e142ea859fcf91be92d6f158dad0d"
   },
   "discovered_at": "2026-10-27T07:01:30.530601+00:00",
-  "repo": "web-infra-dev/rspack"
+  "repo": "web-infra-dev/rspack",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

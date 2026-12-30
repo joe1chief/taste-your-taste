@@ -4,14 +4,15 @@
   "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
   "url": "https://github.com/garrytan/gbrain",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Treats every agent as an untrusted operator and every error as a contract to be obeyed, not a suggestion.",
   "highlights": [
-    "Agents working on GBrain",
-    "This is your install + operating protocol. Claude Code reads `./CLAUDE.md` automatically.",
-    "Everyone else (Codex, Cursor, OpenClaw, Aider, Continue, or an LLM fetching via URL):",
-    "start here."
+    "Machine-readable error contract: every refusal carries `code`, `why`, and a `fix.next` action (`run` vs `ask_user`) that the agent must follow verbatim rather than improvise.",
+    "Explicit anti-silent-failure rule: never pipe stderr to /dev/null, always parse `--json`, and check exit codes so a refusal never masquerades as 'no results'.",
+    "Shared-checkout git discipline: one atomic commit-push command with a writer lock, and a hard ban on `git pull --rebase`, `git stash`, `git add -A`, `git reset --hard`, and `git push --force`.",
+    "Human-in-the-loop cost gate: a 200x cost spread across search modes forces the agent to STOP and relay the matrix instead of silently accepting a default.",
+    "Honest capability boundaries: distinguishes local tests from new-conversation tests, forbids promising physical erasure, and requires reading memory-boundaries docs before claiming portability or privacy."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file written for the failure modes of autonomous agents rather than for human onboarding: it names the exact commands that corrupt shared state, defines a machine contract for refusals, and forces escalation at irreversible or expensive decision points. The discipline of separating 'what the agent may decide' from 'what only the user may decide' — cost matrices, conflict resolution, migration wedges — is what makes multi-agent operation survivable. Its weakness is density: the protocol is long enough that compliance depends on the agent actually reading past the install section.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -643,5 +644,7 @@
     "test/fixtures/guards/check-skill-publication.ts/bad/skills/capture/SKILL.md",
     "test/fixtures/guards/check-skill-publication.ts/good/skills/capture/SKILL.md",
     "test/fixtures/guards/check-shared-tree-git.sh/bad-plugin/plugin/skills/demo/SKILL.md"
-  ]
+  ],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

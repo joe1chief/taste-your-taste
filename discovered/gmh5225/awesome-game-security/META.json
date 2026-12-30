@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "awesome game security [Welcome to PR]",
   "url": "https://github.com/gmh5225/awesome-game-security",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Load only what the task needs, verify before you claim, and never touch what you weren't asked to touch.",
   "highlights": [
-    "Awesome Game Security agent guide",
-    "Load only the repository layer needed by the task:",
-    "Use `README.md` as the canonical resource index and category taxonomy.",
-    "Use `.claude/skills/overview/SKILL.md` for repository discovery or collection maintenance, then load one matching domain skill."
+    "Progressive disclosure: load only the repository layer the task requires, and read only the reference needed for the current task.",
+    "Epistemic discipline: explicitly separates repository metadata, maintained summaries, primary-source evidence, inference, and recommendations.",
+    "Blast-radius control: networked discovery, archive updates, wiki agents, pushes, and workflows are gated behind explicit task authorization.",
+    "Narrowest-check-first validation loop: start with the smallest check covering the change, fix failures from the requested work, broaden only when shared automation is affected.",
+    "Anti-incidental-cleanup rule: preserve unrelated working-tree files, generated projections, archives, and descriptions."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This guide treats the agent's context window and the repository's working tree as scarce resources, which is exactly the right instinct for a large curated index with generated projections and automation. The explicit evidence-tiering rule is unusually mature for an agent instruction file — it prevents the classic failure mode of an LLM laundering a README blurb into a verified technical claim. The authorization boundary around external effects (pushes, workflows, networked discovery) is a clean, low-friction safety model that avoids blanket prohibitions while still preventing runaway side effects.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "2f0fab0db3eadc6305a3d4d3dfc0053c799a2d0b"
   },
   "discovered_at": "2026-11-18T09:27:57.069063+00:00",
-  "repo": "gmh5225/awesome-game-security"
+  "repo": "gmh5225/awesome-game-security",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

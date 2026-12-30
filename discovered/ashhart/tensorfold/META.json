@@ -4,14 +4,15 @@
   "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
   "url": "https://github.com/ashhart/TensorFold",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "vibe": "Ship the kernel, but claim the lane first — coordination is part of the code.",
   "highlights": [
-    "Working on TensorFold",
-    "TensorFold uses Agent Traffic Control to coordinate contributors and coding agents.",
-    "Before editing, read [CONTRIBUTING.md](CONTRIBUTING.md) and follow the [ATC contributor instructions](docs/atc/SKILL.md).",
-    "For native-engine work, also follow the [native contributor skill](docs/recipes/SKILL.md); read any additional AGENTS.md in the folders you change."
+    "Mandatory claim-before-work protocol via `atc board --json`, with explicit rules for free, taken, and already-owned issues.",
+    "Session lifecycle discipline: keep the returned session number, pulse only while actively working, and land when the session stops.",
+    "Overlap detection as a first-class pre-PR gate using `atc who <file> --json` and `atc overlap --json`.",
+    "Scoped instruction inheritance: read any additional AGENTS.md in folders you change, plus native-engine and PR pre-flight skills.",
+    "Privacy-conscious identity handling: `--github-name` only when the human explicitly opts in, `--local` for local reporting."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file treats multi-agent concurrency as an engineering problem rather than an afterthought, encoding claim semantics, session heartbeats, and overlap checks as hard preconditions. The layered skill references (contributor, native, PR) keep the root file lean while still enforcing domain-specific rigor for Metal/CUDA/Vulkan work. It is notably strong on failure modes — stale claims, duplicate work, and leaked identity — which are exactly where agent-driven repos usually rot.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "86907196faadafd37ee0d8c390aacf555dc3c02e"
   },
   "discovered_at": "2026-11-13T08:53:23.462028+00:00",
-  "repo": "ashhart/TensorFold"
+  "repo": "ashhart/TensorFold",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

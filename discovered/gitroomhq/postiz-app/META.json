@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "📨 The ultimate agentic social media scheduling tool 🤖",
   "url": "https://github.com/gitroomhq/postiz-app",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship fast, but never break a paying customer's billing state or a running Temporal workflow.",
   "highlights": [
-    "This project is Postiz, a tool to schedule social media and chat posts to 28+ channels.",
-    "You can add posts to the calendar, they will be added into a workflow and posted at the right time.",
-    "You can find things like:",
-    "Schedule posts"
+    "Strict layered backend architecture (DTO >> Controller >> Service >> Repository) with no shortcuts and business logic pushed into libs/server.",
+    "Temporal workflow immutability: never edit workflows or activity parameters already on origin/main — version them instead.",
+    "Provider-agnostic code enforced: no `if(facebookProvider)` branches in generic files; extend the provider interface instead.",
+    "Credential safety: never return raw Prisma rows for Integration/User; always use explicit `select` projections.",
+    "Webhook handlers (Stripe, RevenueCat) must never throw — catch and log so billing state is never half-applied."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature production codebase's instruction file written by someone who has been burned by real incidents. The rules are unusually specific and consequence-driven — workflow versioning, webhook exception safety, credential leakage, and shared-select blast radius — rather than generic style advice. The PR QA requirement with exact heading parsing and numbered checkboxes shows a team that treats reviewability and verification as first-class engineering artifacts, not paperwork.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "9c89fb7f7e623f6fc92f55560b7a99c4cd7d91b8"
   },
   "discovered_at": "2026-10-27T07:01:08.498062+00:00",
-  "repo": "gitroomhq/postiz-app"
+  "repo": "gitroomhq/postiz-app",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

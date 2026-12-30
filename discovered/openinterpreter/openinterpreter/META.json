@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "A coding agent for open models like Kimi K3 and GLM 5.3",
   "url": "https://github.com/openinterpreter/openinterpreter",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Rust discipline at scale: small crates, bounded context, exhaustive matches, and no clever shortcuts.",
   "highlights": [
-    "Rust/codex-rs",
-    "In the codex-rs folder where the rust code lives:",
-    "Crate names are prefixed with `codex-`. For example, the `core` folder's crate is named `codex-core`",
-    "When using format! and you can inline variables into {}, always do that."
+    "Hard architectural guardrails against codex-core bloat: resist adding code there and introduce new crates instead.",
+    "Model-visible context is treated as a strict contract: no history rewrites, bounded sizes, 10K token caps, and typed ContextualUserFragment structs.",
+    "Explicit Rust API taste: no bool/Option positional literals, exhaustive matches, native RPITIT futures over async_trait, and no single-use helper methods.",
+    "Module size discipline: target under 500 LoC, split at ~800 LoC, and keep orchestration files like chatwidget.rs thin.",
+    "Change-size budgeting (800 lines max, 500 for complex logic) with staged landing guidance and mandatory integration tests for agent logic."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This instruction file reads like a senior Rust maintainer's playbook: it encodes hard-won lessons about compile-time ergonomics, cache-sensitive model context, and reviewable diffs rather than generic style advice. The constraints are unusually specific and enforceable (lint names, just targets, LoC thresholds, token caps), which makes them actionable for both humans and agents. Its defensive posture around codex-core and context injection directly addresses the two failure modes that most threaten large agent codebases: architectural sprawl and unbounded prompt growth.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "fd0b9ed9e781bdb29bb11a8f62b777ad773fec81"
   },
   "discovered_at": "2026-11-01T08:22:54.462042+00:00",
-  "repo": "openinterpreter/openinterpreter"
+  "repo": "openinterpreter/openinterpreter",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

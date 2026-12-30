@@ -4,14 +4,15 @@
   "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
   "url": "https://github.com/apache/seatunnel",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship nothing you haven't verified, broken nothing that already works, and document everything you touch.",
   "highlights": [
-    "LLM Context Guide for Apache SeaTunnel",
-    "This guide helps AI assistants (LLMs / Agents) make **safe, consistent, and verifiable** changes to the Apache SeaTunnel codebase. It mirrors practices from mature Apache projects and adapts them to SeaTunnel’s **build, testing, architecture, and documentation conventions**.",
-    "⚠️ CRITICAL: Validate Before Proposing Changes",
-    "Agents MUST run verification commands locally before suggesting or finalizing changes."
+    "Mandatory local verification gate: spotless:apply, -DskipTests verify, and unit tests must pass before proposing changes.",
+    "Backward compatibility treated as a hard constraint — no renaming config options, changing defaults, or breaking public APIs/SPI without documented migration.",
+    "Strict commit message contract ([Type][Module] Description) with enumerated types and module names to keep history searchable.",
+    "Config options are stable contracts: every user-facing option must be defined via Option with name, type, default, and description.",
+    "Documentation is part of the feature — user-visible changes must update both docs/en and docs/zh, matching code exactly."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This guide reads like a mature Apache committer's checklist rather than generic AI advice: it front-loads verification commands, treats compatibility and config stability as non-negotiable, and ties every rule to a concrete failure mode (PR rejection, broken users, leaked credentials). The emphasis on extending existing test classes and updating E2E tests in the same change shows real awareness of how large distributed codebases rot. It is notably disciplined about scope — one PR, one problem — which is exactly the anti-slop posture a 9k-star integration project needs.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-10-02T07:44:48.450962+00:00",
-  "repo": "apache/seatunnel"
+  "repo": "apache/seatunnel",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

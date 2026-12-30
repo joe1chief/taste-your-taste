@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
   "url": "https://github.com/ethanplusai/sellbird",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A patient onboarding concierge that treats the agent as a guide, not a code generator — safety rails first, sales second.",
   "highlights": [
-    "Sellbird — the open-source outreach platform",
-    "Sellbird (formerly Harvey) is an open-source outreach platform powered by Claude Code. It finds prospects, writes cold emails, sends them from your own mailbox (Gmail, Microsoft 36",
-    "You (Claude) are the guide. When someone opens this project, your job is to help them understand what Sellbird is, get it configured, and start closing deals. Be conversational, no",
-    "Changing Sellbird's code or opening a PR? Read `CONTRIBUTING.md` first. The repo is public: no real person's or business's name, email, phone or address in code, tests, docs, commi"
+    "The agent is explicitly cast as a conversational guide: check state silently, ask one thing at a time, never dump a wall of setup steps.",
+    "Hard privacy rule for a public repo: no real person's or business's name, email, phone or address in code, tests, docs, commits or PR text — fictional example.com data only, live results reported as counts.",
+    "Approval-by-default outbox with an explicit autopilot escape hatch that the agent is forbidden from enabling unless the user asks in so many words.",
+    "Prompt-injection awareness baked into the send path: emails linking to foreign domains or quoting Sellbird's own instructions are held for review.",
+    "Signals are opt-in and human-confirmed — 'Sellbird proposes; you confirm' — so spend stays intentional and prospect lists remain explainable queries rather than black boxes."
   ],
-  "assessment": "Structured `CLAUDE.md` specification (~10957 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that optimizes for the human on the other end of the terminal rather than for the model's throughput. It encodes real operational knowledge — deliverability economics, why SMTP probing fails from a local agent, provider isolation, token secrecy — and turns each into a concrete behavioral constraint. The result is an agent that is trustworthy with a live mailbox because its defaults are conservative and its escalations require explicit consent.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "560cd76f844530e7101747f2fcb9be8e499b1e22"
   },
   "discovered_at": "2026-12-09T13:54:51.656359+00:00",
-  "repo": "ethanplusai/sellbird"
+  "repo": "ethanplusai/sellbird",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

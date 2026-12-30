@@ -3,15 +3,16 @@
   "language": "Dart",
   "description": "The official repo for Blokada apps.",
   "url": "https://github.com/blokadaorg/blokada",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A build engineer's field manual: know the exact make target, never hand-edit generated code, and document why the code exists.",
   "highlights": [
-    "Agent Notes",
-    "This file is the single source of project context for AI agents. See also",
-    "`docs/domain/` for product-specific behavior rules and `common/docs/` for",
-    "business logic (account types, subscriptions, feature access)."
+    "AGENTS.md is explicitly a pointer file — durable product rules live in docs/domain/, not duplicated in agent instructions.",
+    "Hard rule that generated artifacts (translations, Pigeon bindings, build_runner outputs) are never hand-edited; regenerate via make targets instead.",
+    "Documentation is treated as a maintenance obligation: every new or touched component must explain why it exists, not just what it does.",
+    "Concrete, copy-pasteable workflow with real cost awareness (APFS copy-on-write submodule trick, per-worktree simulators, quick build variants).",
+    "Monotonic version-code warning prevents a subtle, irreversible release-pipeline footgun."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a high-signal operational document rather than a style manifesto: it encodes the actual failure modes of a Flutter-in-native-shell monorepo (stale generated bindings, submodule fetch cost, iOS debug launch limits, version code monotonicity) and gives exact commands to avoid them. The 'why, not what' documentation rule and the pointer-only AGENTS.md discipline show genuine architectural taste — it resists the common drift where agent files become stale duplicates of product docs. Its weakness is that it is almost entirely procedural, offering little guidance on code structure, naming, or review standards beyond documentation.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "97865faeeb5ac45ecfae21b814d233e0b557f9e7"
   },
   "discovered_at": "2026-10-12T08:16:01.297228+00:00",
-  "repo": "blokadaorg/blokada"
+  "repo": "blokadaorg/blokada",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

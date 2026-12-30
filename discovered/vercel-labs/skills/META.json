@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The open agent skills tool - npx skills",
   "url": "https://github.com/vercel-labs/skills",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A map-first CLI handbook: know every file, every command, and every lock-file byte before you touch a line.",
   "highlights": [
-    "AGENTS.md",
-    "This file provides guidance to AI coding agents working on the `skills` CLI codebase.",
-    "Project Overview",
-    "`skills` is the CLI for the open agent skills ecosystem."
+    "Full annotated src/ and tests/ tree so agents can navigate without grepping blindly",
+    "Explicit lock-file versioning contract: v3 format, skillFolderHash as the update signal, older versions wiped",
+    "Update-check pipeline documented step-by-step, including auth fallback order (anonymous → GITHUB_TOKEN → gh api → authenticated clone)",
+    "Reinstall invokes the CLI entrypoint directly to avoid nested npm exec/npx behavior",
+    "Dedicated tests called out for path traversal (sanitizeName), cross-platform paths, XDG config, and dist output"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a high-signal operational document rather than a style manifesto: it front-loads the command surface, the file map, and the exact mechanics of the trickiest subsystem (update checking and lock-file compatibility). The attention to auth fallback ordering, nested-exec avoidance, and security-relevant test files shows a systems-minded author who documents the failure modes agents actually trip over. Its weakness is that it prescribes process (run Prettier, run validate-agents) more than taste, leaving code-level conventions implicit.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "6f004bf1f696d8d83b2c1950c40cd8239d66a442"
   },
   "discovered_at": "2026-10-14T06:54:04.718871+00:00",
-  "repo": "vercel-labs/skills"
+  "repo": "vercel-labs/skills",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

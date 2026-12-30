@@ -3,15 +3,16 @@
   "language": "C",
   "description": "Official Git mirror of the SQLite source tree",
   "url": "https://github.com/sqlite/sqlite",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Public-domain C, zero surprises: no agentic code, no raw malloc, no hand-edited generated files.",
   "highlights": [
-    "AGENTS.md",
-    "Guidance for AI coding agents working in this repository.",
-    "Project nature",
-    "SQLite is a self-contained, serverless SQL database engine written in C. The"
+    "Explicitly rejects agentic code contributions while welcoming reproducible SQL bug reports and proof-of-concept patches.",
+    "Strict generated-file discipline: a table maps each derived artifact (sqlite3.h, parse.c, opcodes.h, sqlite3.c) to its regeneration script.",
+    "Hard C89/C99 constraints: no C++, no STL, no exceptions, no VLAs, and all allocation funneled through sqlite3Malloc/sqlite3_malloc64.",
+    "Error-handling contract is spelled out: SQLITE_OK on success, SQLITE_* codes on failure, with deferred OOM via db->mallocFailed.",
+    "Invariant assertions encouraged, including ALWAYS(x)/NEVER(x) for compiler-unprovable logical truths."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats the agent as a guest in a decades-old, hand-curated codebase rather than a collaborator with write access. Its strength is the combination of blunt contribution policy (no agentic code, public domain only) with concrete, verifiable mechanics: exact regeneration commands, the tokenizer-to-VFS pipeline, and memory/error conventions that prevent the most common C slop. The tone is terse and authoritative, which is exactly right for a project whose correctness bar is measured in billions of deployed devices.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "d8446ebeb52414363fed35abae12a5ae772a5dd6"
   },
   "discovered_at": "2026-10-31T07:43:02.648373+00:00",
-  "repo": "sqlite/sqlite"
+  "repo": "sqlite/sqlite",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

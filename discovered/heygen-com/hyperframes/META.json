@@ -4,15 +4,16 @@
   "language": "TypeScript",
   "description": "Write HTML. Render video. Built for agents.",
   "url": "https://github.com/heygen-com/hyperframes",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Write HTML, render video — but only after the linter, the browser gate, and determinism all say yes.",
   "highlights": [
-    "Hyperframes",
-    "Open-source video rendering framework: write HTML, render video.",
-    "This repo ships AI agent skills via [vercel-labs/skills](https://github.com/vercel-labs/skills). Install them before writing compositions — they encode framework-specific patterns that generic docs don't cover. **Default to the core set** — the `/hyperframes` router installs each creation workflow on demand; install everything only when the user explicitly asks for the full set.",
-    "npx hyperframes skills update           # default: installs/refreshes the core set — workflows install on demand"
+    "Skills-first onboarding: agents must install and read the /hyperframes router skill before writing any composition, because generic docs miss framework-specific patterns.",
+    "Two-stage validation gate for every composition: static `hyperframes lint` plus a headless-Chrome `hyperframes check` covering runtime errors, layout, motion, and WCAG contrast — both must pass before work is considered done.",
+    "Deterministic rendering is a hard rule: no `Date.now()`, no unseeded `Math.random()`, no render-time network fetches.",
+    "Explicit toolchain lock-in to avoid agent drift: bun (never pnpm/npm), oxlint + oxfmt (never eslint/prettier/biome), Conventional Commits.",
+    "Type discipline: avoid `any` and `as T` assertions in favor of type guards and narrowing."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file is unusually well-tuned for agent execution: it front-loads a routing skill so the model picks the right workflow instead of guessing, then closes the loop with machine-checkable gates (lint, browser check, pre-commit hooks) rather than prose exhortations. The determinism constraints and the paused-GSAP-timeline gotcha are exactly the kind of non-obvious, failure-causing details that generic documentation omits, and stating them as flat rules prevents silent render bugs. The negative toolchain constraints are blunt but effective — they eliminate the most common agent failure mode of inventing a parallel lockfile or linter config.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -102,5 +103,7 @@
   "references": {},
   "context_paths": [
     "scripts/fixtures/registry-pinned-command/SKILL.md"
-  ]
+  ],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

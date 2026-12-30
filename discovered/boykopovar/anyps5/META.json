@@ -3,15 +3,16 @@
   "language": "C++",
   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
   "url": "https://github.com/boykopovar/AnyPS5",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "No comments, no fake successes, no special-casing — implement the real thing or log the debt.",
   "highlights": [
-    "AGENTS.md",
-    "AnyPS5 relinks PS5 executables into native Linux or Windows programs that run against reimplemented system libraries; it is not an emulator. The rules are [CONTRIBUTING.md](CONTRIBUTING.md) and [CONVENTIONS](docs/dev/CONVENTIONS.md); these are the ones agents break.",
-    "No comments in code, except `#endif` and namespace ends.",
-    "An export you cannot implement calls `NotImplemented_nid_no_patch(__func__)`; never return a made-up success."
+    "Zero-comment policy: code must be self-documenting, with only `#endif` and namespace-end markers allowed.",
+    "Anti-fabrication rule: unimplemented exports must call `NotImplemented_nid_no_patch(__func__)` rather than returning invented success.",
+    "Generalization mandate: never special-case a value, ID, or path from a single title's trace; unknown behavior throws and gets recorded in `docs/dev/debt/<library>.md`.",
+    "Strict dependency hygiene: third-party code only as CMake-built submodules under `3rdparty/<name>`, never `find_package` or vendored copies.",
+    "Evidence-based performance and graphics claims: trace digests from the same machine/scene, plus Vulkan validation-layer log diffs that catch `VUID-` errors even when ctest reports Passed."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file is unusually disciplined about the failure modes that plague compatibility layers: silent stubs, per-title hacks, and unverified performance or rendering claims. By forcing unknown behavior into a tracked debt ledger and demanding reproducible, same-machine evidence for speed and Vulkan changes, it converts vague 'it works' assertions into auditable artifacts. The no-comments rule is aggressive, but paired with the debt-doc escape hatch it keeps code clean without hiding ignorance.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "262153866f09547d88559e055e52ecc5dd72fa90"
   },
   "discovered_at": "2026-10-20T06:50:31.585750+00:00",
-  "repo": "boykopovar/AnyPS5"
+  "repo": "boykopovar/AnyPS5",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

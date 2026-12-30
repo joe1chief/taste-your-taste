@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "Ethereum implementation on the efficiency frontier ",
   "url": "https://github.com/erigontech/erigon",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "Red-green-refactor or it didn't happen — and never silence a failing test to get CI green.",
   "highlights": [
-    "Erigon Agent Guidelines",
-    "Use B2-level English in code, code-comments, github. Use programming terminology freely and exactly",
-    "Ponytail",
-    "Use [Ponytail](https://github.com/DietrichGebert/ponytail) for coding tasks to keep changes simple."
+    "Strict TDD discipline: reproduce bugs as failing tests first, and treat a test that passes on first run as a red flag rather than a win.",
+    "Hard ban on test skips for automated agents — t.Skip, SkipLoad, build-tag exclusions, and env-gated bypasses are all off-limits except the canonical testing.Short() guard.",
+    "Comment minimalism: default to zero new comments, and only allow one for a non-obvious invariant, dependency workaround, or performance-sensitive choice.",
+    "Explicit pragmatism carve-outs (pure refactors, mechanical changes, feature removals) that must be declared in the PR description rather than silently applied.",
+    "Architectural invariants stated as hard rules: snapshots are immutable, and unwinding beyond snapshot data is not allowed."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance because it targets the failure modes LLMs actually exhibit — writing tests after the fact, muting failures to unblock CI, and padding code with explanatory comments. The skip policy is grounded in a concrete incident (#21153), which gives the rule teeth instead of reading as abstract policy. The TDD section also anticipates the subtle trap of a red test encoding the same wrong assumption as the fix, which is a level of rigor rarely seen in instruction files.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-29T07:47:06.527750+00:00",
-  "repo": "erigontech/erigon"
+  "repo": "erigontech/erigon",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

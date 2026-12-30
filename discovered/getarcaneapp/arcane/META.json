@@ -4,14 +4,15 @@
   "description": "Modern Docker Management, Designed for Everyone",
   "url": "https://github.com/getarcaneapp/arcane",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Domain-owned, zero-clutter Go and SvelteKit with hard architectural boundaries and no excuses for slop.",
   "highlights": [
-    "Arcane agent guide",
-    "Arcane is a Docker management platform.",
-    "Backend:** Go",
-    "Frontend:** SvelteKit"
+    "Strict domain ownership with recursive child-feature import rules: children never import their parent, and only the immediate parent may import a child.",
+    "Explicit anti-clutter bans: no stubs, compatibility shims, pass-through wrappers, duplicates, or god files; search existing helpers before adding anything.",
+    "Test discipline that rejects handler tests and regression tests, forcing business behavior to be tested at the service or owning logic layer.",
+    "Go style rules that eliminate defensive noise: no nil checks on injected deps, no nil-to-empty slice guards, no nested ternaries, one keyed literal per value.",
+    "Mandatory verification loop: run `just format all` then `just lint all` after every change, and never claim manual verification that did not happen."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This guide reads like a senior maintainer who has been burned by AI-generated sprawl and has encoded the antidote as hard rules. The recursive child-feature import boundary and the ban on handler/regression tests are unusually sharp architectural constraints that prevent the most common forms of drift. The tone is terse and enforcement-oriented, pairing each prohibition with the exact alternative, which makes it actionable rather than aspirational.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-17T09:53:19.335725+00:00",
-  "repo": "getarcaneapp/arcane"
+  "repo": "getarcaneapp/arcane",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

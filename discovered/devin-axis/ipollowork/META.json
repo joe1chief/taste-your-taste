@@ -4,14 +4,15 @@
   "description": "An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents, presentations, design, websites and video.",
   "url": "https://github.com/Devin-AXIS/iPolloWork",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Pin the upstream, never fork the runtime, and prove every claim with a check you actually ran.",
   "highlights": [
-    "iPolloWork",
-    "This repository owns iPolloWork plugins, services, clients and packaging. DSH is an",
-    "external, version-pinned dependency. Never edit `.upstream/dsh`, copy its Agent loop into this repository, or add product patches to the official runtime.",
-    "Run `npm run setup:build` for a fresh checkout. It verifies the official archive, installs its locked dependencies and creates ignored local resolution links. The exact revision and SHA-256 live in `integrations/runtime/upstream.json`. Upgrades change that pin deliberately, then run the product checks and real-client smoke before adoption."
+    "DSH is a version-pinned external dependency: never edit `.upstream/dsh`, copy its Agent loop, or patch the official runtime.",
+    "Upstream upgrades are deliberate events — change the pin in `integrations/runtime/upstream.json`, then run product checks and real-client smoke before adoption.",
+    "Extend via official plugins, configuration, or independent services; never create a second Agent runtime or duplicate the `dsh` profile launcher.",
+    "Security hygiene is explicit: credentials stay out of browser storage and logs, and generated files, caches, dependency folders, and secrets are never committed.",
+    "Verification is non-negotiable and honest: run `npm test`, `npm run check:upstream`, package checks, built-client smoke, both themes, narrow width, and `git diff --check`."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a contract rather than a suggestion list, which is exactly right for a repo that wraps a pinned upstream runtime. Its strongest move is making the boundary between owned code and external dependency explicit and mechanically checkable (`check:upstream`, SHA-256 pin), which prevents the classic slow-motion fork. The anti-slop rules are unusually concrete — no second runtime, no copied Agent loop, no unrun check claims, no unauthorized deploys — turning vague 'be careful' guidance into auditable constraints.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "b28727af0d79eba85bfa4565a2c295f6032d0b03"
   },
   "discovered_at": "2026-11-16T08:45:54.425005+00:00",
-  "repo": "Devin-AXIS/iPolloWork"
+  "repo": "Devin-AXIS/iPolloWork",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

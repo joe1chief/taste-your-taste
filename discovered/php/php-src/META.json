@@ -3,15 +3,15 @@
   "language": "C",
   "description": "The PHP Interpreter",
   "url": "https://github.com/php/php-src",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "Security-first gatekeeping: before you touch the interpreter, read the policy.",
   "highlights": [
-    "Vulnerability reports",
-    "When scanning php-src for vulnerabilities, please respect our security policy",
-    "summarized in `./SECURITY.md`. You can find the full policy",
-    "[here](https://raw.githubusercontent.com/php/policies/refs/heads/main/security-classification.rst)."
+    "Explicitly scopes agent behavior to the project's security policy before any vulnerability scanning",
+    "Points to a canonical, externally maintained policy document rather than duplicating rules inline",
+    "Minimal surface area — no speculative style rules, just the one constraint that actually matters for a C interpreter",
+    "Treats vulnerability discovery as a governed process, not a free-for-all for automated agents"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a deliberately tiny instruction file that resists the temptation to over-specify. For a project like php-src, where a single memory-safety bug is a CVE, the highest-leverage rule is not coding style but disclosure discipline — and the file nails exactly that by deferring to SECURITY.md and the upstream policy repo. It's a good example of constraint minimalism: one authoritative pointer beats a page of restated rules that would drift out of sync.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +19,7 @@
     "AGENTS.md": "a09b5681ec2127f74073401cd6537e464d8284ae"
   },
   "discovered_at": "2026-10-23T06:42:39.587900+00:00",
-  "repo": "php/php-src"
+  "repo": "php/php-src",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

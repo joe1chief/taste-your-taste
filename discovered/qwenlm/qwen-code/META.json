@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "An open-source AI coding agent that lives in your terminal.",
   "url": "https://github.com/QwenLM/qwen-code",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Write the 50 lines, not the 200 — and if you can't name every downstream consumer, escalate instead of approving.",
   "highlights": [
-    "AGENTS.md",
-    "Working Principles",
-    "Simplicity First",
-    "Minimum code that solves the problem. Nothing speculative."
+    "Simplicity is declared the top-priority principle: no speculative features, no single-use abstractions, no unrequested configurability, and a hard rewrite trigger at 200 lines that could be 50.",
+    "A two-tier triage gate makes core infrastructure maintainer-only: 500+ production logic lines of core refactor is a hard block, and small-scope changes require 100% confidence with every downstream consumer named.",
+    "Explicit escalation bias — 'Better to wrongly escalate than to wrongly approve' — with 'the direction looks correct' explicitly rejected as confidence.",
+    "Self-audit protocol that presumes its own evidence wrong: read the full diff in open-ended passes, re-verify green tests, stop only after two consecutive clean passes, and admit non-convergence after five.",
+    "Legacy debt is allowlisted rather than tolerated: ESLint allowlists for camelCase filenames and core barrel imports are shrink-only ('drop an entry when you move its file off the root, never add one')."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file is unusually disciplined about the failure mode of AI-assisted repositories: unbounded, speculative code growth in the modules that everything else depends on. It pairs a blunt minimalism rule with a concrete, countable enforcement mechanism (production-logic line thresholds, allowlist shrinkage, named-consumer confidence bar) so the principle is auditable rather than aspirational. The self-audit section is the standout — treating a passing test as a claim to be falsified, and requiring convergence rather than a single green pass, is a genuinely mature stance on verification.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "0b19a1ea3f3c3515dca743a4338264574e167d8b"
   },
   "discovered_at": "2026-11-13T08:53:21.683540+00:00",
-  "repo": "QwenLM/qwen-code"
+  "repo": "QwenLM/qwen-code",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

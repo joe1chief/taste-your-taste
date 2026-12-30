@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
   "url": "https://github.com/The-PR-Agent/pr-agent",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "A meticulous systems engineer who treats prompts, configs, and CI contracts as load-bearing infrastructure.",
   "highlights": [
-    "Repository Guidelines",
-    "This file is the shared source of repository guidance for coding agents. Tool-specific instruction files should import it instead of repeating repository-wide rules.",
-    "Dos and Don’ts",
-    "Do** match the interpreter requirement declared in `pyproject.toml` (Python ≥ 3.12) and install dependencies with `uv sync` (runtime + dev, from `uv.lock`) before running tools."
+    "Single-source-of-truth guidance: tool-specific agent files must import AGENTS.md rather than duplicate repository rules.",
+    "Prompt safety via Jinja2 StrictUndefined: every template variable must be explicitly defined in the vars dictionary, with optional sections guarded by conditionals.",
+    "Capability-based provider abstraction: use provider.is_supported('feature') instead of concrete provider-type checks.",
+    "Generated docs are verified, not hand-edited: configuration_reference.md is regenerated and diffed, with a hard-coded active-key count asserted in tests.",
+    "Mechanical-only lint fixes: ruff cleanup must not alter program logic; behavioral changes must be surfaced rather than silently applied."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file demonstrates unusually strong engineering taste by encoding invariants rather than vague advice: it names the exact failure modes (unregistered prompt files, StrictUndefined crashes, hand-edited generated docs, provider-type branching) and prescribes the correct mechanism for each. The explicit separation of mechanical lint fixes from logic changes, plus the insistence on matching existing formatting instead of adopting a formatter, shows a mature respect for diff hygiene and reviewability. It reads like documentation written by someone who has been burned by every one of these issues in production.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "dec3e43568b8f119af999a67cbd62667a2f1ffb9"
   },
   "discovered_at": "2026-11-05T08:42:18.129060+00:00",
-  "repo": "The-PR-Agent/pr-agent"
+  "repo": "The-PR-Agent/pr-agent",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

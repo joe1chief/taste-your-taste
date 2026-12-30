@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "⚡ AcePanel - Enterprise server operation and maintenance management panel",
   "url": "https://github.com/acepanel/panel",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the real fix, skip the ceremony, and let the maintainer click the buttons.",
   "highlights": [
-    "AGENTS.md",
-    "本文件为在此仓库工作的编码代理提供指引，`CLAUDE.md` 是指向它的软链接。",
-    "AcePanel 是 Go 写的 Linux 服务器运维面板，前后端分离。后端：Go + go-chi + GORM（SQLite）+ Wire。前端在 `web/`：Vue 3 + Vite + Naive UI + UnoCSS + Alova，构建产物经 `pkg/embed` 嵌进后端二进制。",
-    "注释、提交说明、回复一律用简体中文。"
+    "Explicit layered dependency direction (route → service → biz ← data) with Wire DI and a rule that new features must be placed layer by layer after reading a nearby existing implementation.",
+    "Anti-speculation rule: eliminate edge cases instead of adding conditionals, and never write code for hypothetical scenarios.",
+    "Deliberate security posture: injection and upload hardening is explicitly out of scope because every panel user is already a server admin — a rare, honest threat-model statement.",
+    "Concrete, non-obvious gotchas documented (migration append-only in v1.go, strict required validator semantics, mock compile-time interface assertions, GOOS=linux build tags).",
+    "Documentation minimalism: code only, no README/GUIDE/design docs, replies limited to conclusions, no manual test instructions."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, opinionated guide written by someone who has been burned by the exact failure modes it warns about — append-only migrations, mock regeneration breaking builds, strict validator zero-value traps, and Linux-only build tags. The threat-model carve-out for injection is refreshingly pragmatic rather than cargo-culted, and the 'fix semantic bugs, don't preserve wrong behavior for compatibility' rule signals real engineering confidence. The main trade-off is that the terse 'only conclusions' tone and the absence of tests on the frontend push verification burden onto maintainers, which works for a small trusted team but scales poorly.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-16T08:45:52.847033+00:00",
-  "repo": "acepanel/panel"
+  "repo": "acepanel/panel",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

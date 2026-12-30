@@ -3,15 +3,16 @@
   "language": "HTML",
   "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
   "url": "https://github.com/alchaincyf/huashu-design",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Engineering Craft",
+  "vibe": "A studio director trapped in a terminal: never ship the first idea, never fake a logo, never let the model's default taste win.",
   "highlights": [
-    "name: huashu-design",
-    "description: 花叔Design——用HTML做高保真原型、幻灯片、动画、可视化与专家评审。任何新设计100%先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定后才执行。触发词：做原型、PPT、幻灯片、动画、设计风格、评审、做个HTML页面、UI mockup、导出MP4/GIF、做个好看的。生产级Web App/需后端的系统不适用。",
-    "author: \"花叔\"",
-    "homepage: \"https://github.com/alchaincyf\""
+    "The three-direction gate is absolute: every new visual design must produce three real drafts (six candidates, three shown) and stop for user selection — even when a style or brand is specified.",
+    "Explicit anti-AI-slop inventory: bans warm cream backgrounds, high-contrast serif headlines, terracotta accents, all-caps eyebrow labels, 01/02/03 numbering, purple gradients, emoji icons, and left-bar rounded cards.",
+    "Gate files as physical checkpoints: brand-spec.md, direction-approved.md, and 导演稿.md must exist on disk, because 'file absent = step not done'.",
+    "Fact verification precedes assumptions: any claim about product existence, release status, or version numbers requires a WebSearch first, with a documented 2-hour rework counterexample.",
+    "Graceful degradation ladder for weak runtimes that sacrifices process but never sacrifices real brand assets, readability floors, or the three-direction gate."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent-instruction design: it names the model's own aesthetic bias as a failure mode, converts soft process rules into verifiable filesystem artifacts, and defines a degradation ladder that distinguishes what can be cut from what cannot. The readability floors (14px/24px/36px, 4.5:1 contrast) and the 'appearance ledger' that tracks repeated looks across projects turn vague taste into measurable, auditable constraints. The tone is confident and directive without being brittle, and the explicit 'add options, not prohibitions' framing avoids the common trap of over-constraining creative output.",
   "files": [
     "SKILL.md"
   ],
@@ -19,5 +20,7 @@
     "SKILL.md": "9d12d2702091ac5f8bda1464cb4146724c83930f"
   },
   "discovered_at": "2026-10-27T07:01:15.801938+00:00",
-  "repo": "alchaincyf/huashu-design"
+  "repo": "alchaincyf/huashu-design",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

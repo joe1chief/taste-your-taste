@@ -3,15 +3,16 @@
   "language": "Zig",
   "description": "Lightpanda: the headless browser designed for AI and automation",
   "url": "https://github.com/lightpanda-io/browser",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A headless browser built by people who treat memory leaks as test failures and V8 compile time as a personal enemy.",
   "highlights": [
-    "AGENTS.md",
-    "See [CONTRIBUTING.md](CONTRIBUTING.md) for how to open a pull request (CLA, dev setup, pre-PR checks).",
-    "Build and tests",
-    "Run `make download-v8` once first: it fetches the prebuilt V8 archive into `.lp-cache/`, which `build.zig` picks up automatically. Without it every build compiles V8 from source (10+ minutes)."
+    "Leak detection is enforced by the test runner itself: allocating without freeing fails the test, not just a lint.",
+    "Tests are parallel and order-independent by design — no shared state, tmpDir for writes, ephemeral ports with libcurl routing to fixed fixture addresses.",
+    "Build ergonomics are treated as engineering: prebuilt V8 cache, shared fast-optimized C/Rust deps, and a -Ddebug_deps escape hatch for stepping into dependencies.",
+    "Formatting is non-negotiable and wired into the build graph, so drift is caught locally before CI.",
+    "Conventions are 'mirror your neighbors' — import alias casing follows the file basename, struct-init inference preferred."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes hard-won operational knowledge rather than generic advice: the V8 download step, the shared-dependency optimization tradeoff, and the parallel test harness semantics are exactly the things that waste hours if undocumented. Making leak detection a test failure and forbidding fixed-path writes turns correctness into a structural property of the suite. The tone is terse and factual, trusting the reader to infer intent from concrete commands and constraints.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-31T07:42:52.326786+00:00",
-  "repo": "lightpanda-io/browser"
+  "repo": "lightpanda-io/browser",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

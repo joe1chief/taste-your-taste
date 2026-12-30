@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The open alternative to Salesforce, designed for AI.",
   "url": "https://github.com/twentyhq/twenty",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Terse comments, canonical helpers, and zero tolerance for AI slop in a 59k-star monorepo.",
   "highlights": [
-    "CLAUDE.md",
-    "Twenty is an open-source CRM — an Nx / Yarn 4 monorepo. Main packages: `twenty-front` (React 18, Jotai, Linaria, Vite), `twenty-server` (NestJS, TypeORM, PostgreSQL, Redis, GraphQL), `twenty-shared` (isomorphic types/utils), `twenty-ui`, `twenty-sdk` (application SDK + CLI), `twenty-e2e-testing` (Playwright).",
-    "Match the surrounding code — the adjacent files in the directory you are editing beat any written rule, including for file naming, which varies by area.",
-    "House rules"
+    "Hard five-line ceiling on comments, with an explicit override of 'match the surrounding file' when the file is verbose legacy code.",
+    "Explicit anti-reimplementation rule: reuse `isDefined`, `isNonEmptyArray`, `isNonEmptyString` from twenty-shared/@sniptt/guards — called out as the most common AI-authored defect.",
+    "Concrete, non-obvious gotchas: per-branch `twenty-shared/dist` staleness, Nx cache serving stale passes, and upgrade-command timestamp ordering enforced by CI.",
+    "Strict style discipline: types over interfaces, string literals over enums, no `any`, descriptive generics, named exports, no abbreviations.",
+    "Behavior-first testing guidance (query by user-visible text/roles, user-event) plus a ban on AI attribution in commit messages."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that reads like a senior maintainer's hard-won institutional memory rather than generic style advice. It wins by naming the exact failure modes AI agents produce here — reimplemented utils, comment bloat, stale build artifacts, translation-catalog churn — and pairing each with a concrete command or guard. The 'adjacent files beat any written rule, except for comment density' clause is a sophisticated resolution of the tension between local consistency and repo-wide standards.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "bd7c18b90461806e78a834c5c5f4dccbdc1af3b0"
   },
   "discovered_at": "2026-10-22T06:48:57.368205+00:00",
-  "repo": "twentyhq/twenty"
+  "repo": "twentyhq/twenty",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

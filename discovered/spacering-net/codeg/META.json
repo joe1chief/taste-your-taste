@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.",
   "url": "https://github.com/spacering-net/codeg",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "One shared core, three binaries, zero duplicated business logic — ship desktop, server, and MCP from the same Rust brain.",
   "highlights": [
-    "AGENTS.md",
-    "This file provides guidance to Code Agent when working with code in this repository.",
-    "Codeg（Code Generation）是一个多智能体编码工作台，它将多个智能体（Claude Code、Codex CLI、OpenCode、Gemini CLI、OpenClaw、Cline 等）统一到一个工作区中，支持会话聚合和多智能体协作，支持桌面安装，服务器/Docker 部署。",
-    "桌面运行时**: Tauri 2（Rust 后端 + webview 前端）"
+    "Cargo feature flags carve one codebase into three binaries (codeg desktop, codeg-server, codeg-mcp), with opt-in features so Tauri CLI never bundles unwanted binaries into the installer.",
+    "The `_core` suffix convention forces business logic into plain-reference functions shared by both Tauri commands and Axum handlers, eliminating desktop/web drift.",
+    "Static-export-only Next.js is treated as a hard architectural constraint: no dynamic routes, query params instead.",
+    "Clippy runs with `-D warnings` across every feature combination, and insta snapshot review is a named workflow for parser output changes.",
+    "Transport abstraction auto-detects Tauri vs Web and swaps `invoke()` for `fetch()` behind one interface."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a disciplined multi-target architecture doc that treats build configuration as a first-class design decision rather than an afterthought. The feature-flag strategy and `_core` function convention are genuinely elegant: they make the desktop and server modes structurally incapable of diverging, which is rare in Tauri-plus-server projects. The tone is terse and operational — exact commands per feature set, no motivational filler — which is exactly what an agent needs to avoid breaking a dual-runtime build.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-28T07:43:10.698422+00:00",
-  "repo": "spacering-net/codeg"
+  "repo": "spacering-net/codeg",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

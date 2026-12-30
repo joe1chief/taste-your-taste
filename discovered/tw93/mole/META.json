@@ -4,14 +4,15 @@
   "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
   "url": "https://github.com/tw93/Mole",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a cleaner that treats every deletion as a contract, every feature as a liability, and every claim as unverified until a receipt proves it.",
   "highlights": [
-    "Mole Agent Guide",
-    "This file is the shared source of truth for any AI agent working on this repo (Claude Code, Codex, etc.). Claude Code reads it directly, so there is no `CLAUDE.md`; do not add one ",
-    "Layout: this file is always loaded and holds the cross-cutting contract. Area rules live in `.claude/rules/<area>.md`; each starts with `paths:` frontmatter, and Claude Code inject",
-    "| File | Scope |"
+    "Explicit product boundary: a terminal-first maintenance toolkit, not a control center, package manager, or GUI mirror — with a written 'What Mole Should Not Do' list.",
+    "A five-question Product Decision Filter that forces declining, narrowing, or parking features whose value doesn't beat the added surface area.",
+    "Anti-knob doctrine: a new flag, env var, or config key carries the same weight as a new setting and must first reject the fix-by-default alternative.",
+    "Evidence discipline for sync: only a verified package/feed proves 'Released'; pushed source, CI, and dev installs do not, and missing evidence stays explicitly unverified.",
+    "Magnitude claims require a read-only probe on real users' disks with a pre-written reversal threshold, because the maintainer's disk can be wrong by orders of magnitude."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~9591 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent governance: it separates cross-cutting invariants from path-scoped area rules, encodes the failure mechanism and rejected alternatives alongside each rule, and explicitly warns agents not to split hotspot files or add knobs to close issues. The product-direction section functions as a real architectural constitution, making scope creep a reviewable violation rather than a taste debate. The insistence on measured probes and dated maintainer decisions turns safety-critical cleanup work into something auditable.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "cfa609eb8593fd166c26282f2f109b85f1533944"
   },
   "discovered_at": "2026-11-27T10:20:19.603427+00:00",
-  "repo": "tw93/Mole"
+  "repo": "tw93/Mole",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

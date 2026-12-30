@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers at large organizations.",
   "url": "https://github.com/webiny/webiny-js",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Monorepo discipline with a paranoid streak: verify the wiring, don't trust the green checkmark.",
   "highlights": [
-    "Exploration",
-    "DO NOT read code in `dist` folders.",
-    "Persist Learnings",
-    "When new backend features are discovered, update `ai-context/core-features-reference.md` with the new feature reference. DO NOT update this file with React features."
+    "Code-style rules are externalized into ai-context/code-style/ as one ESLint-style do/don't file per rule, with a mandatory read-before-write step and an index to keep them discoverable.",
+    "Explicit distrust of false-positive CI signals: storage-backed suites silently skip and exit 0, and CI only runs suites for changed packages, so cross-package changes require a manual /vitest trigger.",
+    "Composition-root testing rule: a unit test that registers its own subject cannot prove production wiring, citing two real shipped-but-unwired transports as evidence.",
+    "Entry data factories are injectable DI tokens (Cms/Entry/<FactoryName> singletons), never direct imports — enforcing the framework's dependency-injection architecture over convenience.",
+    "Workflow YAML is generated from .wac.ts TypeScript sources, keeping CI logic typed and reviewable rather than hand-edited."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like it was written by someone burned by real incidents rather than copied from a template — the silent-skip test warning, the changed-package CI blind spot, and the unwired-transport postmortem are all specific, falsifiable lessons. It balances velocity (stage and commit after every change, run the checklist automatically) with genuine rigor (composition-root assertions, DI over imports, generated CI). The tone is terse and imperative, which suits an agent audience, though the blanket 'git add .' and auto-commit directives trade some human review safety for momentum.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -23,5 +24,7 @@
     ".claude/CLAUDE.md": "5eaaf23dc16b28ba83029706e10f99c008a46ad3"
   },
   "discovered_at": "2026-10-09T08:09:28.341026+00:00",
-  "repo": "webiny/webiny-js"
+  "repo": "webiny/webiny-js",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

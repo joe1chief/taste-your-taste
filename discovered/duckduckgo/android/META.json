@@ -4,14 +4,15 @@
   "description": "DuckDuckGo Android App",
   "url": "https://github.com/duckduckgo/Android",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Privacy is a compile-time invariant, and every comment must justify its existence two years from now.",
   "highlights": [
-    "AGENTS.md — DuckDuckGo Android Browser",
-    "DuckDuckGo Android is a privacy-focused browser built as a large multi-module Gradle project,",
-    "providing built-in search, tracker blocking, HTTPS enforcement and other privacy features.",
-    "Versions** (SDK levels, Kotlin, Gradle, libraries) live in the build files — don't restate them here:"
+    "Hard privacy invariants for all outbound data: no PII, no URLs/domains/titles, no correlation IDs, bucketed numerics, bounded enums.",
+    "A routing table of on-demand docs so agents read the right architecture/design-system/pixel rules before touching code, instead of bloating context.",
+    "Anti-narration comment policy that explicitly bans trivial narration, temporal residue, and plan/task references, with concrete bad examples.",
+    "Enforced taste via tooling: Spotless/ktlint ratcheted from origin/develop, lint-blocked raw Material widgets, and a single canonical URL classifier.",
+    "Explicit refusal to restate versions in docs — single source of truth lives in build files and versions.properties."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, high-signal instruction file that treats privacy as an architectural constraint rather than a checklist, and it encodes that into concrete, testable rules (bucketing, bounded enums, consent-gated exceptions). The progressive-disclosure doc table is a strong pattern for large multi-module repos: it keeps the always-loaded context lean while forcing agents to read authoritative guidance before acting. The comment policy is unusually sharp — it names the exact failure modes (narration, temporal residue, plan references) that make AI-written diffs rot, which is rare and genuinely useful.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-24T11:47:46.114588+00:00",
-  "repo": "duckduckgo/Android"
+  "repo": "duckduckgo/Android",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "Application Kernel for Containers",
   "url": "https://github.com/google/gvisor",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "A kernel engineer who treats every syscall as a security boundary and every comment as a contract with future readers.",
   "highlights": [
-    "What is gVisor?",
-    "gVisor is a userspace kernel used for sandboxing untrusted programs. It is",
-    "Linux-like kernel implementation in Go.",
-    "NOTE: The project uses [Bazel](https://bazel.build/) as a build system, so paths"
+    "Security-first review posture: any Sentry change is treated as a potential escalation vector and must be reviewed carefully.",
+    "Explicit compatibility priority ladder from real-world regressions down to synthetic syscall-test-only gaps, so effort follows actual user impact.",
+    "Performance is a first-class constraint: changes touching syscall hot paths, platform code, serialization, netstack, or file I/O require benchmark measurements.",
+    "Comment discipline: comments describe the code as it is for future readers, never PR history or caller relationships.",
+    "Strict package/Bazel layout convention: package name equals parent directory name, with wrapper rules from //tools:defs.bzl and testutil.FindFile for external test data."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This instruction file is unusually strong because it encodes judgment, not just mechanics. The compatibility pecking order and the enumerated performance-sensitive paths turn vague 'be careful' advice into actionable triage rules, while the comment guidelines attack a real long-term maintenance cost. The tone is terse and authoritative, matching a project where a single mistake in the Sentry is a sandbox escape.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "f2c18d15180352e4b5d7c48f0fb694f3f4938623"
   },
   "discovered_at": "2026-10-24T06:40:23.465983+00:00",
-  "repo": "google/gvisor"
+  "repo": "google/gvisor",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

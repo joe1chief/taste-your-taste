@@ -4,14 +4,15 @@
   "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
   "url": "https://github.com/longbridge/nsh",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Rust owns the runtime, JS does as little as possible, and nothing crosses a thread per item.",
   "highlights": [
-    "Working on Native Shell",
-    "NSH embeds dynamically delivered native UI in apps and also supports standalone apps.",
-    "Rust owns the runtime, reactive graph, layout and renderer; QuickJS runs app code",
-    "(the browser's JavaScript engine on web). The toolchain is Rust, without Node.js."
+    "Strict layered dependency graph (core → base → js/engine → platforms → hosts) with no global singletons and one engine per surface.",
+    "Generated artifacts only: declarations, props, events and protocol constants derive from Rust specs — never hand-copied .d.ts or opcodes.",
+    "Released API compatibility is sacred: rename via deprecated alias to the same implementation, never by removing the old path.",
+    "Performance is the stated first priority, with explicit batching rules (one JS turn → one commit → one mount batch) and mandatory before/after trace timings.",
+    "Verification is target-aware: platform crates can compile as empty crates on the wrong target, so real-target clippy and screenshots are required."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined systems-level taste: it treats the JS/native boundary as the primary performance and correctness hazard, and encodes that as concrete batching, allocation and mount-item rules rather than vague advice. The compatibility policy and generated-protocol mandate show a team that has been burned by drift and silent breakage, and the anti-slop clause — no retries, swallowed errors or guards without establishing why they are valid — is a genuinely strong root-cause rule. The instruction file also practices what it preaches by keeping auto-loaded context small and pushing detail into referenced pages.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-24T11:48:02.834648+00:00",
-  "repo": "longbridge/nsh"
+  "repo": "longbridge/nsh",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship the smallest correct change, prove it across every surface, and never let a patch pile up.",
   "highlights": [
-    "AGENTS.md",
-    "本文件用于约束本仓库的默认开发流程，目标是减少重复沟通、减少返工，并让改动和当前项目结构保持一致。",
-    "如果本文件与仓库中的脚本、工作流、代码现状不一致，以实际可执行内容为准，并在相关改动中顺手修正文档，避免规则继续漂移。",
-    "遵循现有目录边界："
+    "Single source of truth for AI collaboration rules: AGENTS.md is canonical, CLAUDE.md must be a symlink, and mirrors are validated by scripts/check_ai_assets.py.",
+    "Explicit anti-slop contribution gate: rejects diff-padding, patch-stacking after review, mocked-out risk layers, and PR bodies that contradict the actual diff.",
+    "Stability over opportunistic refactoring: minimal task-scoped changes, no parallel implementations, and no hardcoded secrets, paths, ports, or model names.",
+    "Contract-aware change matrix: API/Schema/auth/report/notification changes must be checked across backend, Web, Desktop, docs, workflows, and tests.",
+    "Flat [Unreleased] changelog format deliberately chosen to reduce merge conflicts across concurrent PRs."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent governance: it treats AI assistance as a review and convergence problem rather than a code-generation problem. The rules are concrete, testable, and tied to real repository surfaces, with strong guardrails against the most common failure modes of agent-driven PRs. The emphasis on semantic convergence over local patching, plus explicit rollback and unverified-risk reporting, makes the workflow auditable and resistant to contribution farming.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -24,5 +25,7 @@
     ".github/copilot-instructions.md": "0c2922686eacd473caaf0b7bcf85213cb76938d5"
   },
   "discovered_at": "2026-11-10T08:56:26.525594+00:00",
-  "repo": "ZhuLinsen/daily_stock_analysis"
+  "repo": "ZhuLinsen/daily_stock_analysis",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

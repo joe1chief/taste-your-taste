@@ -4,14 +4,15 @@
   "description": "An open source design system that's fully customizable and agent ready",
   "url": "https://github.com/meta/astryx",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "A design system that treats agent instructions as versioned law, with receipts for every claim.",
   "highlights": [
-    "Astryx repository guidance",
-    "Astryx is a public design-system repository. Never commit internal links,",
-    "identifiers, service names, private operational instructions, or other",
-    "Meta-only context."
+    "Single canonical AGENTS.md as the tool-agnostic instruction surface, with nested files only for genuinely path-specific guidance.",
+    "Explicit authority model (draft/current/archived) where only 'current' records govern implementation and review — approval is never inferred from merged code or silence.",
+    "Machine-checkable knowledge contracts: `pnpm specs:for <path>` before editing and `--diff origin/main` before commit, with every matched record, claim, trigger, and match reason preserved in a review receipt.",
+    "Strict anti-catalog rule: every discoverable item owns a strongly typed same-stem `.doc.mjs`; root manifests locate directories and never enumerate items.",
+    "Source-comment discipline: comments explain only non-obvious reasons, constraints, invariants, or browser quirks — never narrate code, restate types, or cite PRs, issues, dates, or spec records."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually rigorous agent guidance: it converts vague 'follow the docs' advice into executable lookups, authority states, and receipt requirements, which makes agent behavior auditable rather than aspirational. The judgment boundary is well drawn — resolve checkable behavior from code, tests, and browser evidence, and escalate to humans only for stable public API, theme contract, ownership, compatibility, or subjective visual direction. The self-testing `/vibe-test` harness that measures whether AGENTS.md actually produces correct component code is a rare and genuinely effective feedback loop for instruction quality.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "65bc7681b0eaff166889df7319c75558e77e4961"
   },
   "discovered_at": "2026-11-08T08:16:21.900140+00:00",
-  "repo": "meta/astryx"
+  "repo": "meta/astryx",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

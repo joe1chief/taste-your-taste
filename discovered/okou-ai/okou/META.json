@@ -4,14 +4,15 @@
   "description": "Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.",
   "url": "https://github.com/okou-ai/okou",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship the smallest abstraction that survives version skew, permission checks, and a hostile browser.",
   "highlights": [
-    "Project Guidelines",
-    "`AGENTS.md` links to this file. Keep shared instructions here and load detailed",
-    "guidance only for the surface being changed.",
-    "Project Boundaries"
+    "Hard service boundaries: API handlers live only in turbo/apps/api; frontends may never add handlers or thin proxies, even for webhooks/OAuth.",
+    "Explicit cross-version compatibility contract: frontend, API, Runner, and persisted data can span versions, so old/new combinations must be covered.",
+    "Security invariant stated as a rule: unresolved references never grant access, and dependency failures must not be disguised as missing external entities.",
+    "Zero-tolerance type safety: no `any`, no lint/type suppression comments except CI-validated transaction waivers; fix violations at the source.",
+    "UI interaction contracts treat accessibility as architecture: semantic elements, owned focus/keyboard behavior, justified preventDefault/stopPropagation, IME-safe Enter handling."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature taste: it encodes failure modes rather than style preferences, distinguishing expected external misses from broken invariants and demanding compatibility matrices instead of assuming lockstep deploys. The verification section is equally disciplined—scoped checks, sequential heavy runs, no timeout inflation, and a three-strike rule against blind CI reruns—which signals a team that treats green builds as evidence, not ritual. The UI contract section is a standout, turning vague 'good accessibility' into enforceable rules about event ownership and focus handoffs.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "4a6b2d5be2bc6cf898c87535899f6d06287bf069"
   },
   "discovered_at": "2026-11-01T08:22:37.597241+00:00",
-  "repo": "okou-ai/okou"
+  "repo": "okou-ai/okou",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

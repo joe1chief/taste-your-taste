@@ -3,15 +3,16 @@
   "language": "Shell",
   "description": "Beautiful, Modern & Opinionated Linux",
   "url": "https://github.com/omacom/omarchy",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Opinionated Linux, opinionated rules: one canonical way to do everything, and the router is the source of truth.",
   "highlights": [
-    "Task Guides",
-    "Deeper instructions for specific kinds of work live in `agents/skills/`. Read the",
-    "matching guide before starting:",
-    "[`agents/skills/command-metadata.md`](agents/skills/command-metadata.md) - adding or changing commands in `bin/`"
+    "Single source of truth discipline: command groups live in GROUP_DESCRIPTIONS, platform names are a closed vocabulary, and the doc explicitly forbids maintaining a second list that could drift.",
+    "Anti-defensive-coding stance: commands in the default package set are runtime invariants, so wrapping them in omarchy-cmd-present checks is treated as noise rather than safety.",
+    "Platform honesty over workarounds: fix it upstream and leave the gap visible; hiding a menu entry or swapping packages is a last resort that must be justified in a comment next to the code.",
+    "Event-driven by default: polling with a timer is the last resort, and an idle shell spawning any process fails a test.",
+    "Task-scoped skill files under agents/skills/ keep the top-level guide short while pushing depth to the right place."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes taste as enforceable rules rather than aspirations: exact shebang policy, bash 5 conditional idioms, quoting conventions, and a named test that fails on idle process spawns. The refusal to paper over platform gaps and the ban on redundant presence checks show a maintainer optimizing for long-term legibility over local convenience. The explicit anti-drift clauses (don't duplicate the prefix list, don't add aliases to new menu entries) are the kind of constraint that keeps a 46k-star repo from rotting into folklore.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -46,5 +47,7 @@
   "references": {
     "CLAUDE.md": "AGENTS.md"
   },
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

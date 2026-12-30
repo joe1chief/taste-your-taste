@@ -4,14 +4,15 @@
   "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
   "url": "https://github.com/homeassistant-ai/ha-mcp",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship nothing you can't prove, defer nothing you can fix, and never let a bot or a stale check speak for you.",
   "highlights": [
-    "AGENTS.md",
-    "Canonical agent guidance for HA-MCP.",
-    "Instruction structure",
-    "`AGENTS.md` is the canonical source. `CLAUDE.md` is a symlink to it; edit `AGENTS.md` only."
+    "Canonical-source discipline: AGENTS.md is the single owner of repo-wide rules, CLAUDE.md is a symlink, and every rule has exactly one canonical owner with links instead of copies.",
+    "Hard budget on startup guidance: 16,000 characters and 200 lines, with topic detail pushed to the closest durable owner so the root file stays loadable on every task.",
+    "Evidence-gated claims: never state tests, lint, builds, CI, or review are clean without fresh output from the relevant command or the current PR head SHA.",
+    "Anti-deferral Boy Scout rule that explicitly bans 'out of scope', 'non-blocking', 'post-merge follow-up', and 'pre-existing' as cover for legitimate current findings.",
+    "Explicit human-authorization boundaries: no pushes, PRs, merges, releases, or issue writes without permission for that exact action, and every PR opens as a draft."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent governance: it treats the instruction file as a versioned contract with size limits, ownership rules, and drift checks rather than a dumping ground for tips. The strongest move is epistemic — it forces verification against current source and head SHA, demotes bot reviews to hypotheses, and requires a failing regression test before a fix. The anti-deferral language is rare and effective because it names the exact euphemisms engineers use to avoid work, while still preserving user control over scope.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-10T08:56:28.880073+00:00",
-  "repo": "homeassistant-ai/ha-mcp"
+  "repo": "homeassistant-ai/ha-mcp",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

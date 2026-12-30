@@ -4,14 +4,15 @@
   "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
   "url": "https://github.com/floci-io/floci",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Wire-protocol purist who treats every AWS literal as a latent bug and every convenience shortcut as a compatibility debt.",
   "highlights": [
-    "Guidance for AI coding agents working in the Floci repository.",
-    "This file defines repository-specific operating rules for autonomous or semi-autonomous coding agents. Follow these instructions unless a maintainer explicitly tells you otherwise.",
-    "Project Overview",
-    "Floci is a Java-based local AWS emulator built on Quarkus."
+    "Protocol fidelity is the top priority: real AWS wire protocols (Query, JSON 1.1, REST JSON/XML, raw TCP) with no custom endpoint shapes or convenience response formats.",
+    "Partition-awareness enforced mechanically: `make partition-check` inventories `arn:aws:` literals, `amazonaws.com` hosts, and hand-rolled ARN parsing against an empty baseline, so any new hardcoded commercial-partition assumption fails CI.",
+    "Explicit ARN lifecycle API: mint with `AwsArnUtils.Arn.of`/`RegionResolver.buildArn`, recognize with `isArn`/`PARTITION_REGEX`, parse with `AwsArnUtils.parse`, and never compare partitions to the literal `\"aws\"`.",
+    "Layered architecture with thin controllers, `AwsException` domain errors, and storage always obtained through `StorageFactory` with lifecycle hooks.",
+    "A 13-step checklist for adding a service that ties together catalog registration, config in both YAMLs, reflection-safe return types, timestamp trait verification, partition smoke tests, and docs sync."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually rigorous agent guidance: instead of vague style preferences it encodes AWS compatibility as testable invariants, with CI-enforced baselines for partition literals and a concrete registration point (`ResolvedServiceCatalog`) that removes ambiguity about where new services plug in. The attention to subtle failure modes — `TimestampFormatTrait` mismatches invisible to botocore but fatal to strict Go/Java SDKs, `Arn.of(service, \"\", ...)` silently meaning `aws`, `looksLikeArn` vs `isArn` — shows taste earned from real cross-partition and cross-SDK breakage rather than aspirational rules. The tone is directive and narrow-scope, which is exactly right for an emulator whose entire value proposition is behavioral fidelity.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "7071571cfe1a3adffd8faa4aab771b1c95b64b13"
   },
   "discovered_at": "2026-11-04T08:17:38.111823+00:00",
-  "repo": "floci-io/floci"
+  "repo": "floci-io/floci",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

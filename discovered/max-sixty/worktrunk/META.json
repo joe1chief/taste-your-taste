@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
   "url": "https://github.com/max-sixty/worktrunk",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats user data like a loaded gun and every race condition like a live wire.",
   "highlights": [
-    "Worktrunk development guidelines",
-    "Quick start",
-    "Run cargo run -- hook pre-merge --yes for the project test and lint gate. Claude Code web first runs task setup-web; Codex Cloud uses .codex/cloud.sh. Test and coverage recipes live in tests/AGENTS.md.",
-    "Project Status"
+    "Data safety is paramount: prefer clear failure over losing untracked files or uncommitted changes, and never make cleanup a destructive side effect of an unrelated command.",
+    "Explicit race-condition discipline: use failing Git variants (reset --keep, checkout --merge) and be conservative across the gap between a safety check and the operation.",
+    "Structured output over error-message parsing: rely on exit codes and machine-readable formats like git status --porcelain=v2 -z rather than matching localized prose.",
+    "Immutable IDs over list positions: never carry stash@{n} or similar positions through a mutation window; capture an object ID or derive position immediately before use.",
+    "Network access only on explicit user request, with a single bounded detection exception and strict rules about synchronous shell-prompt hot paths never touching the network."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, battle-hardened set of guidelines from a CLI with real users and real data-loss risk. The emphasis on atomic writes, approval gating for arbitrary code execution, signal handling contracts, and explicit race-window conservatism shows genuine production scar tissue. The rules are specific enough to be actionable (naming conventions, exact helper functions, module specs) while remaining principled rather than prescriptive, which is the hallmark of effective engineering taste.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "2265f1717a49cd4a3501176deea66e5564f7d521"
   },
   "discovered_at": "2026-11-03T08:49:17.096181+00:00",
-  "repo": "max-sixty/worktrunk"
+  "repo": "max-sixty/worktrunk",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

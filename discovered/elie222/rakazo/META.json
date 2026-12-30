@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
   "url": "https://github.com/elie222/rakazo",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Every rule is a guardrail, every guardrail has a check, and every vendor hides behind an adapter.",
   "highlights": [
-    "This is a public repository: assume all tracked content and diffs are public. Never commit secrets, `.env` files, private URLs, personal/customer data, or real production data; use",
-    "Rakazo is one product across web, Electron desktop, and Expo mobile; Electron hosts the web UI. Put shared behavior, contracts, API logic, and reusable UI in packages. Keep only ge",
-    "Exact, the Rust version of Rakazo, is in alpha. Focus changes on the web app (including Electron) and the React Native app built with Expo, and update Exact only when explicitly re",
-    "No hosted vendor is required to run the core product. External services (LLMs, sandboxes, memory, voice, integrations) are welcome when they meet a general need other providers cou"
+    "Provider-neutral architecture: vendor SDKs, config, and translation live only in isolated adapter folders; shared code never branches on a provider id or hardcodes a vendor name.",
+    "Mechanical enforcement over prose: when a convention can be checked, it gets a script under scripts/checks/ and pnpm checks rejects new hand-rolled copies of shared primitives.",
+    "Explicit shared primitives for async, leases, JSON columns, message blocks, and UI saving, with named replacements for silent .catch(() => undefined) and raw setTimeout.",
+    "Strict runtime and import boundaries: web server, desktop main/preload/renderer, and Node-only core modules are physically separated and enforced by an import-boundaries check.",
+    "UI minimalism with accountability: treat every visible word as UI, start by asking what can be removed, and require PRs adding copy to quote it and justify its necessity."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~7550 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance: it encodes architectural invariants as enforceable checks rather than aspirational prose, which keeps AI contributors from drifting into vendor lock-in, silent error swallowing, or duplicated primitives. The provider-neutral adapter rule and the domain-error propagation contract are especially strong, turning common slop patterns into mechanically rejected ones. The tone is dense but precise, prioritizing correctness and maintainability over velocity.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-12-02T23:34:48.164716+00:00",
-  "repo": "elie222/rakazo"
+  "repo": "elie222/rakazo",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

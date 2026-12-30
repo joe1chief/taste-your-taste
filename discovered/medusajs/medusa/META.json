@@ -4,14 +4,15 @@
   "description": "The world's most flexible commerce platform for agents and developers",
   "url": "https://github.com/medusajs/medusa",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Never hand-write what a generator owns, never expose a field you didn't explicitly allow.",
   "highlights": [
-    "Medusa Core",
-    "Open-source commerce platform. TypeScript monorepo with 35+ modular commerce packages.",
-    "> When working on the API reference documentation (`www/apps/api-reference`), read [`www/apps/api-reference/CLAUDE.md`](www/apps/api-reference/CLAUDE.md) for its path structure and the OAS → public docs flow.",
-    "> When working on the resources documentation (`www/apps/resources`), read [`www/apps/resources/CLAUDE.md`](www/apps/resources/CLAUDE.md) for details on references and how they're generated and built"
+    "Migrations and i18n schemas are generated artifacts: run the script, never edit by hand, and re-run when models change.",
+    "Public store routes must declare an explicit `allowed` field list to prevent `?fields=` data leakage.",
+    "Workflow steps pair a main action with a compensation function for rollback, composed via `createStep`/`createWorkflow`.",
+    "Changesets are mandatory for published packages, with `patch`/`minor` only and a hard ban on `major`.",
+    "Branch prefixes (`feat/`, `fix/`, `chore/`, `docs/`) drive PR labels and must describe the change, not just a ticket number."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a contract rather than a suggestion list: it encodes the exact failure modes the team has hit (stale generated schemas, over-exposed store fields, hand-edited migrations) and closes them with imperative rules and reference files. The emphasis on pointing to canonical example files instead of prose descriptions is a strong pattern for agent-assisted work, since it gives the model a concrete target to imitate. The tone is terse and unambiguous, which is exactly what an instruction file needs to be effective.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "d7eb901b12716c0c040015508481cfd350b8f9d6"
   },
   "discovered_at": "2026-10-13T08:43:37.993562+00:00",
-  "repo": "medusajs/medusa"
+  "repo": "medusajs/medusa",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "Redis Go client",
   "url": "https://github.com/redis/go-redis",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the official Redis client like a protocol engineer: specs first, hooks on a leash, and no AI fingerprints in the git log.",
   "highlights": [
-    "AGENTS.md",
-    "Guidance for AI coding agents (and humans) working in this repository. This is",
-    "the shared, tool-agnostic source of truth: Claude Code loads it through",
-    "`CLAUDE.md` (which imports this file), and other agents (Codex, Cursor, Aider,"
+    "Multi-module workspace discipline: every go.mod builds and tests independently, so telemetry deps never leak into root consumers.",
+    "Explicit hook contract that assumes well-behaved hooks rather than defending every corner case — no Close, no panic, no state mutation.",
+    "Custom go vet analyzer (setval) enforces that every Cmder with Result() also implements SetVal, turning a convention into a compile-time gate.",
+    "Design specs in .claude/specs/ must be read before touching pool, cluster routing, or maintnotifications — invariants live in prose, not just code.",
+    "Hard ban on AI-attribution trailers in commits and PR bodies, paired with strict Conventional Commits and a 50-char subject cap."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance for a widely depended-on library: it front-loads the non-obvious invariants (hook reentrancy, typed-error preservation via SetErr, RESP3 push dispatch) that an agent would otherwise break silently. The tone is declarative and contract-oriented rather than prescriptive hand-holding, and it converts taste into enforcement through custom vet analyzers and CI formatters. The explicit 'behavior is undefined otherwise' framing is a confident, honest way to document a performance-critical mechanism without pretending to defend every misuse.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "7e9eb08c55dbec1e3ef16d4249ae90414b9c764c"
   },
   "discovered_at": "2026-11-24T11:47:42.091246+00:00",
-  "repo": "redis/go-redis"
+  "repo": "redis/go-redis",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

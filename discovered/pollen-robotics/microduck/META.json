@@ -4,14 +4,15 @@
   "description": "A Tiny biped duck robot 🦆",
   "url": "https://github.com/pollen-robotics/microduck",
   "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "vibe": "Docs are the source of truth, WebRTC is the default, and a fix isn't real until a robot gets it.",
   "highlights": [
-    "Working in this repository",
-    "`CONTRIBUTING.md` is the reference: building, testing, layout, conventions, releasing. This page",
-    "is the short list of things that are easy to get backwards, and where the answer lives when they",
-    "are not here."
+    "Single-owner documentation model: every mechanism has exactly one design doc, and any page that disagrees is the bug.",
+    "Explicitly warns against inferring architecture from code volume — the fallback path has the longest prose, not the preferred one.",
+    "Rejects version-skew workarounds: bump API_VERSION and name the install consequence instead of designing around old components.",
+    "Distinguishes 'fixed on main' from 'fixed on a robot', tying correctness to the release and updater pipeline.",
+    "Task-shaped entry points (docs/faq.md) for consumers versus contributors, keeping the front door audience-appropriate."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature documentation-as-architecture: it assigns ownership of facts, defines precedence when sources conflict, and pre-empts the most common misreading of the codebase. The refusal to design around version differences and the insistence that releases are the unit of delivery show a systems mindset focused on real deployed robots rather than mergeable diffs. It is short, opinionated, and every paragraph resolves a specific ambiguity rather than restating conventions.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-10-25T07:05:35.413573+00:00",
-  "repo": "pollen-robotics/microduck"
+  "repo": "pollen-robotics/microduck",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

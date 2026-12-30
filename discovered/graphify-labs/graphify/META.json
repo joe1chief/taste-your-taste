@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
   "url": "https://github.com/Graphify-Labs/graphify",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Dogfood your own knowledge graph, but never trust it to judge itself.",
   "highlights": [
-    "graphify",
-    "This project has a graphify knowledge graph at graphify-out/.",
-    "When working on Graphify itself, use the repository's existing Graphify guidance. For codebase questions, prefer scoped graph queries where available; use the report for broad orientation. Do not use the graph as evidence when the task concerns the graph's correctness itself.",
-    "If graphify-out/wiki/index.md exists, navigate it instead of reading raw files"
+    "Explicit epistemic boundary: the graph is a navigation aid, never evidence when the task is about the graph's own correctness.",
+    "Wiki-first navigation — if graphify-out/wiki/index.md exists, read that instead of raw files.",
+    "Mandatory post-edit loop: run `graphify update .` after touching code, justified by AST-only, zero API cost.",
+    "Scoped queries over broad dumps, with the report reserved for orientation rather than answers.",
+    "Zero ceremony: three rules, no preamble, no restating of what the tool does."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare example of an instruction file that encodes a failure mode rather than a workflow. The rule against using the graph as evidence for graph-correctness questions is a genuine self-reference guard — it prevents the classic circular-validation trap where a tool's own output becomes its test oracle. The rest is disciplined minimalism: every line is an action with a stated cost rationale (AST-only, no API cost), which is exactly what makes agents actually comply.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "38857bdc2d175525367110a814289f9b9bb90f7d"
   },
   "discovered_at": "2026-10-21T06:45:47.526903+00:00",
-  "repo": "Graphify-Labs/graphify"
+  "repo": "Graphify-Labs/graphify",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

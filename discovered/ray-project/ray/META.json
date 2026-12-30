@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
   "url": "https://github.com/ray-project/ray",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Gatekeeps the repo like a bouncer: no duplicate PRs, no busywork, no code-agent-only submissions.",
   "highlights": [
-    "Agent Instructions for Ray",
-    "> These instructions apply to **all** AI-assisted contributions to `ray-project/ray`.",
-    "> PRs that ignore this policy may be closed without review.",
-    "Ray is a high-traffic repository. Every PR notifies CODEOWNERS, triggers CI, and"
+    "Mandatory duplicate-work checks via gh issue/pr search before opening any PR",
+    "Explicit ban on pure code-agent PRs; a human must understand and defend every changed line",
+    "Fail-closed policy: refuse to open a PR for duplicates, trivial busywork, or untestable changes",
+    "AI-assisted PR descriptions must disclose AI use, justify non-duplication, and list test commands and results",
+    "Docs URL changes require redirect entries in doc/redirects/current.yaml validated with rtd-redirects"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare example of an agent instruction file written primarily as a social contract rather than a coding style guide. It correctly identifies that the dominant cost of AI contributions to a high-traffic OSS repo is maintainer attention, not code quality, and it enforces that with concrete, checkable preconditions (gh searches, DCO sign-off, pre-commit, redirect validation) plus an explicit fail-closed escape hatch. The accountability clause requiring a human to defend every line is the sharpest anti-slop rule here, and the instruction to link to existing contributor docs instead of duplicating them shows disciplined restraint.",
   "files": [
     "AGENTS.md",
     ".claude/CLAUDE.md"
@@ -21,5 +22,7 @@
     ".claude/CLAUDE.md": "dba71e970eb2c92987fc36ef572f04cbf9cee4c8"
   },
   "discovered_at": "2026-11-09T08:50:42.248931+00:00",
-  "repo": "ray-project/ray"
+  "repo": "ray-project/ray",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

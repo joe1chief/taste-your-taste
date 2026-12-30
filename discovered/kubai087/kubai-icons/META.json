@@ -3,15 +3,16 @@
   "language": "JavaScript",
   "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
   "url": "https://github.com/kubai087/kubai-icons",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Engineering Craft",
+  "vibe": "Draw the icon, then let a headless Chrome script measure every seam, stroke and frame until it earns its place.",
   "highlights": [
-    "这个 skill 自带三种风格的完整实现：每种都有规则、范例图标、自检脚本和导出脚本。你的工作是按规则写新图标，不是重写引擎。",
-    "| 风格 | 样子 | 交付 | 规则 | 适合 |",
-    "| --- | --- | --- | --- | --- |",
-    "| 分层动态（默认） | 文件夹式的后片、内容、前片分层，外描边，投影和内发光，悬停时形变 | 动态 SVG + JS，或静态 SVG | `PROMPT.md` | 网页、营销页、需要动效和质感的地方，常用 24–96px |"
+    "Three explicit styles with hard routing rules (layered animated, duotone 16-grid, line 24-grid) and a fallback instruction to ask the user when the style is ambiguous.",
+    "The engine is treated as immutable infrastructure: reuse src/engine.js directly, never rewrite it — the agent's job is authoring icons, not rebuilding the renderer.",
+    "Verification is automated and quantitative: scripts/measure.js checks frame skipping, settle behavior, centering, layering, stroke width, tiny details, hairline gaps, covered-stroke bleed, corner seams and unoutlined edges against PROMPT.md.",
+    "Every finding must be visually confirmed on a screenshot before fixing; intentional exceptions require an explicit allow: { rule: 'reason' } declaration and are reported separately rather than silently suppressed.",
+    "Workflow enforces reading the nearest existing exemplar icons before writing a new one, and inspecting rest/hover/mid-frame/24px/28px/palette renders before shipping."
   ],
-  "assessment": "Structured `SKILL.md` specification (~1228 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined agent instruction design: instead of vague aesthetic guidance, it converts taste into measurable rules and a closed feedback loop of render, measure, confirm, fix. The separation of engine, exemplars, rules and checkers means the agent cannot drift stylistically, and the explicit allow-list mechanism keeps exceptions auditable rather than hidden. It also respects licensing and scope boundaries by telling the agent exactly which files to copy and which to leave behind.",
   "files": [
     "SKILL.md",
     "site/AGENTS.md",
@@ -28,5 +29,7 @@
   "repo": "kubai087/kubai-icons",
   "source_commit": "a6df85dc6496d05bf876ba148beeac7c1f1d4c10",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

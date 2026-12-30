@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
   "url": "https://github.com/keploy/keploy",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Trust the disk, name the edition, and never let a goroutine or a log line run unsupervised.",
   "highlights": [
-    "AGENTS.md",
-    "Practical reference for agents working in `keploy/keploy`. Everything here is",
-    "grounded in the current state of the repo — if something below conflicts with",
-    "what you see on disk, trust the disk and update this file."
+    "Explicitly encodes platform capability as a predicate (`DefaultNativeCommandSupported` = `goos == \"linux\"`) and distinguishes 'this build cannot' from 'the product cannot' — a rare precision about OSS vs. enterprise boundaries.",
+    "Goroutine discipline: `errgroup.WithContext(ctx)` with per-phase errgroups and cancel funcs, banning bare `go func()` and `sync.WaitGroup`.",
+    "Logging as a contract: thread `*zap.Logger` explicitly, use `utils.LogError` to suppress `context.Canceled` shutdown noise, and require logs to tell the user the next step.",
+    "CI-faithful linting via `golangci-lint run --new-from-merge-base=origin/main`, acknowledging legacy debt without letting new lines add to it.",
+    "Self-correcting documentation: 'if something below conflicts with what you see on disk, trust the disk and update this file.'"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a genuinely operational instruction file rather than a style manifesto — it grounds every claim in a file path, a CI workflow, or a build tag, which makes it verifiable and hard to drift. The strongest taste signal is the insistence on distinguishing what *this* repository's build does from what the product does, plus the refusal to let agents invent context or swallow shutdown errors. It treats the agent as a contributor who must respect process (signed commits, Conventional Commits, docs updates in the same commit) rather than a code generator.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "451941ffb7e1b3c0e7459d3a6d5b25259cb33c34"
   },
   "discovered_at": "2026-11-21T09:00:29.042398+00:00",
-  "repo": "keploy/keploy"
+  "repo": "keploy/keploy",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

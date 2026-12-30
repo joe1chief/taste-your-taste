@@ -4,14 +4,15 @@
   "description": "AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.",
   "url": "https://github.com/Parcha-ai/agentrun",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Formally modeled, adapter-bounded, and allergic to heuristics that get patched twice.",
   "highlights": [
-    "Agent instructions",
-    "Guidance for coding agents working in this repository. [CONTRIBUTING.md](CONTRIBUTING.md) is the",
-    "authority where the two differ. To add AgentRun to another project, use",
-    "[docs/agent-instructions.md](docs/agent-instructions.md) instead."
+    "The engine is policy-agnostic: all outside-world access flows through exactly three adapters (runNode, runJudge, runEffect), keeping provider config, SOP text, budgets and policy in the host.",
+    "Behavioral changes must move the formal models in the same PR — Lean conformance cases for interpreter semantics, TLA+ Receipts.tla plus guard mutants for recovery — or the PR must justify why the model doesn't move.",
+    "Anti-gaming rule: never edit a fixture, check or threshold to make a changed implementation pass, and never let a candidate rewrite its own verifier.",
+    "Semantic judgment belongs in typed questions (Jev), structural checks in the validator; a heuristic patched a second time for new phrasing must become a question.",
+    "Generated artifacts (schema, author contract, references, dependency docs) are checked in CI, and stale output fails the build rather than being silently regenerated."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3309 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined taste for an agent framework: it separates meaning from mechanism, pins the host boundary to three adapters, and treats formal models as living contracts rather than documentation. The explicit anti-slop rules — no blind reruns of uncertain effects, no threshold tweaking, no paraphrasing policy into instructions — encode hard-won lessons about agent systems failing quietly. The cost is high ceremony (Lean, TLA+, generated-file gates), but it buys verifiable recovery semantics and a test suite that runs offline with no credentials.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-29T09:38:57.234985+00:00",
-  "repo": "Parcha-ai/agentrun"
+  "repo": "Parcha-ai/agentrun",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

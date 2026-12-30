@@ -4,14 +4,15 @@
   "description": "A high-performance inference engine for LLM, VLM, DiT and REC models, optimized for diverse AI accelerators. It is hosted in OpenAtom Foundation.",
   "url": "https://github.com/xLLM-AI/xllm",
   "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "vibe": "Validate once at the boundary, keep abstractions honest, and never let the agent invent complexity it can't justify.",
   "highlights": [
-    "xLLM Coding Agent Instructions",
-    "Code Style Guide",
-    "Before editing, creating, refactoring, or reviewing any file under `xllm/`, you **MUST** read the shared rules in [custom-code-style.md](.agents/skills/code-review/references/custom-code-style.md) and the guide for each language you touch: [C++](.agents/skills/code-review/references/custom-code-style-cpp.md) or [Python](.agents/skills/code-review/references/custom-code-style-python.md).",
-    "The files above are **required instruction files**, not optional references. Do not skip reading them."
+    "Mandatory layered style guides: shared rules plus per-language C++/Python guides take precedence over Google Style, and must be read before any edit or review.",
+    "Boundary-once validation: check unknown inputs at the responsible boundary, then pass typed values inward without re-validating what types already guarantee.",
+    "Anti-speculative-complexity gate: adding robustness for hypothetical races or security issues requires naming the concrete failure, its likelihood, and the cost, plus user agreement.",
+    "Extraction discipline: one-off logic stays at the call site; helpers are earned by reuse, complex boundaries, or naming a distinct concept.",
+    "Test quality over test quantity: exercise real implementations, mock sparingly, and skip tests for reversible low-impact changes or tests that merely restate the code."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a senior engineer's taste distilled into enforceable rules: it pushes validation to boundaries, resists speculative abstraction, and treats comments as explanations of surprising behavior rather than narration. The explicit precedence hierarchy for style guides and the requirement to justify any added robustness prevent both style drift and the classic agent failure mode of over-engineering. Its testing and working-style sections are notably pragmatic, demanding meaningful verification while explicitly banning unsolicited disclaimers and approval theater.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-30T07:53:02.318560+00:00",
-  "repo": "xLLM-AI/xllm"
+  "repo": "xLLM-AI/xllm",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "A modern remote terminal workspace",
   "url": "https://github.com/nyakang/nyaterm",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Every crate knows its place, and every dependency is a contract you have to earn.",
   "highlights": [
-    "Repository Guidelines",
-    "Project Overview",
-    "NyaTerm is a native GPUI desktop application written in Rust. It provides SSH,",
-    "local shell, Telnet, Serial, RDP, VNC, SFTP, tunnels, OTP, AI assistance, and"
+    "Strict crate-boundary enforcement: presentation crates may depend on core/ui/i18n but never on desktop, store, transport, gpui-kit, or each other — including in tests.",
+    "UI-independent domain logic is quarantined from GPUI; desktop owns orchestration, lifecycle, credentials, and scheduling while pure crates own models and policies.",
+    "Backward compatibility is a hard requirement: existing config, credentials, backups, cloud-sync data, known hosts, and sessions must be preserved, with explicit conversion logic and tests for any incompatible format change.",
+    "Default-off `test-support` features expose only fixtures and observations, preventing test scaffolding from leaking into production builds.",
+    "Time, permissions, and I/O are injected by callers (e.g., auto-sync schedules receive time; desktop injects platform permissions), keeping core crates deterministic and testable."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~7157 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is a rare example of dependency hygiene treated as architecture rather than convention: the file enumerates allowed edges per crate, forbids transitive leaks even in dev-dependencies, and assigns ownership of state, scheduling, and credentials to a single layer. The insistence on data-format compatibility with explicit migration tests signals a mature product mindset where users' existing sessions and backups outrank refactoring convenience. The tone is declarative and exhaustive rather than preachy, which makes the constraints enforceable in code review.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-28T09:36:27.950798+00:00",
-  "repo": "nyakang/nyaterm"
+  "repo": "nyakang/nyaterm",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

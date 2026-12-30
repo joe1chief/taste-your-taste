@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Open-source framework for the research and development of foundation models.",
   "url": "https://github.com/marin-community/marin",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship explicit, typed, boring code — and never let an agent invent a compatibility shim or a silent default.",
   "highlights": [
-    "Agent Guidelines for Marin",
-    "Start with the shared practices below. Consult subproject manuals for directory-specific guidance:",
-    "`lib/levanter/AGENTS.md` — Levanter (JAX training library)",
-    "`lib/marin/AGENTS.md` — Marin (pipeline framework)"
+    "Hard ban on backward compatibility: update every call site instead of adding shims, and no `hasattr`-style ad-hoc compat hacks.",
+    "Structural type hygiene: no `TYPE_CHECKING` guards, no local imports, no `X | str` unions requiring isinstance checks — fix cycles with protocols.",
+    "Anti-LLM-slop checklist explicitly names over-protective try/except, tautological tests, boolean dispatch, and env-var config as patterns to delete.",
+    "Operational guardrails with real cost teeth: never bounce an Iris cluster, never disable vLLM CUDA graphs, never move data across GCS regions.",
+    "Attribution and communication discipline: no self-crediting, no 'You're absolutely right!', `agent-generated` label, 🤖 only on comments."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats agent output as a code-review liability rather than a productivity multiplier. The rules are unusually concrete and falsifiable — naming exact anti-patterns (`*_utils.py`, `default_*` wrappers, `-m \"not slow\"` marker overrides) instead of vague exhortations to write clean code. The combination of strict API-design taste (no boolean flags, no silent defaults, composition over inheritance) with hard operational and cost constraints makes it effective for a research-infrastructure repo where a careless agent can burn real money or break a live cluster.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "eef4bd20cf972fc2f3c7405fdae3fdcff80e59d4"
   },
   "discovered_at": "2026-11-10T08:56:33.073547+00:00",
-  "repo": "marin-community/marin"
+  "repo": "marin-community/marin",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

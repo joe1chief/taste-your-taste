@@ -4,14 +4,15 @@
   "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
   "url": "https://github.com/makecindy/cindy",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "A rulebook with a tripwire on every door: read the contract before you touch the code.",
   "highlights": [
-    "Cindy 客户端仓：Agent 工作入口",
-    "> 本文件是 Codex 与 Claude Code 共用的项目指令正本。`CLAUDE.md` 只保留",
-    "> `@AGENTS.md`，不要在两处重复维护规则。",
-    "本仓库只负责 desktop、mobile 及其共享 packages。"
+    "Single source of truth for agent instructions: AGENTS.md is canonical, CLAUDE.md only contains @AGENTS.md, and module-specific rules live in nested AGENTS.md files.",
+    "Trigger-based rule routing: a long index maps each change surface (credentials, media, plugins, prompts, wire protocol, design tokens) to a mandatory pre-read document before editing.",
+    "Explicit red lines with named invariants: plugin backward compatibility (no reinstall/re-approve), Pi native capability non-degradation, deny-by-default log redaction, and record-boundary escaping.",
+    "Test hygiene as a hard gate: new tests must prove a new observable outcome, run under 5s, avoid vi.resetModules(), and pass pnpm check:test-hygiene with a baseline that can only shrink.",
+    "Honest verification reporting: dual-mode UI must be implemented, but if only one mode was visually inspected, the agent must say so rather than claim 'themed styles' equals verified."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, high-stakes monorepo instruction file that treats agent behavior as an engineering surface: it encodes architectural invariants, privacy boundaries, and compatibility contracts as explicit preconditions rather than tribal knowledge. The discipline around test value thresholds, migration requirements, and 'don't unify intentional differences' shows real production scar tissue. Its main cost is length and cognitive load, but the trigger-index structure keeps it navigable and prevents agents from guessing at cross-cutting behavior.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -118,5 +119,7 @@
   },
   "context_paths": [
     "docs/examples/cindy-buddy-workflow/SKILL.md"
-  ]
+  ],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

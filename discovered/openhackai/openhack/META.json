@@ -4,14 +4,15 @@
   "description": "The #1 Open Source Pentest Harness",
   "url": "https://github.com/openhackai/OpenHack",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a pentest harness with the safety rails welded on and the blast radius documented to the byte.",
   "highlights": [
-    "OpenHack v2 guidance",
-    "This repository contains the local Bun/TypeScript CLI, its React/Vite dashboard, and two harnesses. The dashboard binds to loopback and stores scans, pentests, findings, settings, ",
-    "`src/harnesses/code-scanning/`: the source-scanning harness (TypeScript). Keep source scanning here. It reads code and never runs it: the proof of concept it writes for a confirmed",
-    "`src/harnesses/pentest/`: the pentest harness. `engine/` is the Python engine (its own `pyproject.toml`, tests, and Dockerfiles). The engine runs in its own container (`docker/runn"
+    "Hard-coded, non-optional pentest safeguards: authorization confirmation, consent dialogs, per-request traffic marker, scope/pacing proxy, and non-destructive default that no flag may disable.",
+    "Explicit data-egress contract: enumerates exactly what leaves the machine (sign-in exchange, address request, mail polling) and forbids sending source, targets, findings, reports, or model keys.",
+    "Single-event telemetry with a closed property list, off by default in CI/source checkouts, and a rule that adding any new event or property is forbidden.",
+    "Credential isolation by construction: account token never leaves the app, only a scoped read token reaches the engine, and the sandbox has no route to the mailbox.",
+    "Signed self-update with Ed25519 verification, refusal during active runs, and a key-rotation procedure that ships the new public key a release early."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2393 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined guidance for a security tool: it treats safety invariants as architecture rather than configuration, and it pre-empts the classic failure modes (a helpful flag that disables consent, a debug log that leaks a token, a telemetry field that quietly grows). The explicit 'what leaves the machine' section and the instruction to stop and ask maintainers rather than relax a safeguard show mature threat modeling and clear ownership boundaries. The tone is declarative and specific — naming files, functions, and tests — which makes the rules enforceable in review rather than aspirational.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "0ae6d586fa4bc2f9b0f798ec09e818b087a3cb49"
   },
   "discovered_at": "2026-12-21T08:04:28.675535+00:00",
-  "repo": "openhackai/OpenHack"
+  "repo": "openhackai/OpenHack",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

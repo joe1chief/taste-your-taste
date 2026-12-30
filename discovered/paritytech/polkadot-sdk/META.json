@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "The Parity Polkadot Blockchain SDK",
   "url": "https://github.com/paritytech/polkadot-sdk",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo veteran who tames a million-line blockchain SDK with scoped AGENTS.md hierarchy, qed-proofed panics, and zero tolerance for stray prdocs.",
   "highlights": [
-    "Repository guidance",
-    "Before editing or creating a file, read every `AGENTS.md` along its directory path, starting at the",
-    "repository root. Follow each file's instructions within its directory and descendants. More specific",
-    "instructions take precedence within their scope. Do this even when the session starts at the"
+    "Hierarchical AGENTS.md discovery: every file along a directory path must be read before editing, with more specific instructions taking precedence in scope.",
+    "Panic discipline: avoid unwrap(), and any unavoidable use must carry a proof comment ending in `; qed` — a lightweight formal-verification habit baked into style.",
+    "Toolchain pragmatism: stable Rust by default, nightly only for fmt, CI pinned to `.github/env`, with explicit SKIP_WASM_BUILD escape hatches for fast workspace checks.",
+    "Strict PR hygiene: one prdoc per branch, never touch another PR's prdoc, and labels like R0-no-crate-publish-required explicitly do not waive the prdoc requirement.",
+    "Clear runtime-vs-node architectural boundary: runtime code must be no_std and WASM-compiled, node/client code lives separately."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, battle-tested instruction file for a massive Rust monorepo, and its taste reflects that scale: it prioritizes discoverability (scoped AGENTS.md), reproducibility (pinned CI toolchain, explicit build/test commands), and safety (qed-proofed unwraps, unsafe justifications). The prdoc rules are unusually precise about branch-level ownership, showing hard-won lessons from contributor friction. It is less opinionated about design philosophy than about process and hygiene, which is exactly right for a shared infrastructure repo.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-17T09:53:26.997603+00:00",
-  "repo": "paritytech/polkadot-sdk"
+  "repo": "paritytech/polkadot-sdk",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

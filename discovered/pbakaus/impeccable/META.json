@@ -3,15 +3,16 @@
   "language": "JavaScript",
   "description": "The design language that makes your AI harness better at design.",
   "url": "https://github.com/pbakaus/impeccable",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Source-first, golden-guarded, and allergic to generated churn — ship the rule, not the release artifacts.",
   "highlights": [
-    "Repository Guidelines",
-    "Project Structure & Module Organization",
-    "`skill/` is the source of truth for the Impeccable skill: `SKILL.src.md`, `reference/`, `scripts/`, and `agents/`. `skill/scripts/` holds the launcher (`impeccable`, `impeccable.cmd`), the pinned engine `VERSION`, `command-metadata.json`, and the in-page live-mode JS. Every skill verb (`{{scripts_path}}/impeccable <verb>`) runs in the engine binary, built from this repo's Cargo workspace under `crates/`; the root `ENGINE_VERSION` pins the released binary used by installs. Read `docs/ENGINE.md` before changing runtime code. Build logic lives in `scripts/`, with provider configs in `scripts/lib/transformers/`. `cli/` is the npm shim that runs the same binary, the browser extension lives in `extension/`, and regression coverage lives in the Rust crates and `tests/`, including fixtures under `tests/fixtures/` and behavior goldens under `tests/oracle/`. The website and service live in the separate private `impeccable-site` repo. `dist/` and `build/` are generated and gitignored. The root harness folders (`.agents/`, `.claude/`, `.cursor/`, etc.) and `plugin/` are generated distribution artifacts that are tracked for direct repo installs, not hand-authored source.",
-    "Build, Test, and Development Commands"
+    "Strict source-first policy: generated harness folders and plugin/ are tracked but treated as release artifacts, kept out of feature PRs unless they are the point.",
+    "Fixture-first rule development: add should-flag/should-pass fixtures with at least four flag cases and five false-positive shapes before writing failing Rust coverage.",
+    "Golden discipline: never overwrite oracle goldens to make a regression pass, and frozen function-level vectors under tests/oracle/vectors/calls/ must not be regenerated.",
+    "Explicit area-to-suite obligation mapping (ENGINE_VERSION bumps, live-mode JS, Setup section changes) with opt-in, provider-billed suites kept out of CI.",
+    "Release hygiene: no manifest version bumps or changelog entries in feature PRs, since version bumps conflict across every open branch."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance: it encodes the difference between source and generated output, names the exact validation suite owed by each kind of change, and forbids the two classic AI shortcuts — regenerating goldens and bumping versions to make things pass. The sandbox gotchas and provider-billing notes show real operational scar tissue rather than aspirational rules, which makes the constraints trustworthy and actionable.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -76,5 +77,7 @@
   "repo": "pbakaus/impeccable",
   "source_commit": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

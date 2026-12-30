@@ -3,15 +3,16 @@
   "language": "JavaScript",
   "description": "A fancy self-hosted monitoring tool",
   "url": "https://github.com/louislam/uptime-kuma",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "AI writes the boilerplate, you write the understanding — or you get publicly shamed on your GitHub profile.",
   "highlights": [
-    "Consequences of AI Slop",
-    "In your GitHub profile, there will be a pull request with title \"[🚨⚠️AI Slop⚠️🚨] WARNING: THIS GUY CREATED AI SLOP, DO NOT TRUST! \", and you will not able to remove it!",
-    "BANNED to access our GitHUB repos",
-    "If you don't want to, please read the following instructions carefully."
+    "Explicitly defines AI slop as unreviewed, untested, or un-understood generated code, including LLM-written PR descriptions and AI-drafted review replies.",
+    "Hard-scopes code agents to tiny tasks (1–10 lines), grammar fixes, and codebase explanation — anything else must be reverted.",
+    "Enforces a self-reverting agent protocol: if the task is out of scope, undo all Git changes and warn the user instead of proceeding.",
+    "Uses reputational deterrence (a public 'AI Slop' PR, a Wall of Shame, and a ban) as the enforcement mechanism rather than soft guidance.",
+    "Gates maintainer-only instructions behind a git identity check against a named maintainer list, preventing privilege escalation by prompt."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare example of an instruction file that treats agent behavior as a security and reputational boundary rather than a style guide. By defining slop behaviorally (you must understand and manually test what you submit) instead of banning AI outright, it preserves legitimate assistant use while making the human accountable. The maintainer identity gate is a genuinely clever anti-prompt-injection measure, and the blunt, consequence-driven tone is calibrated to actually change agent behavior where polite 'please review carefully' notes fail.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-14T08:17:17.693083+00:00",
-  "repo": "louislam/uptime-kuma"
+  "repo": "louislam/uptime-kuma",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

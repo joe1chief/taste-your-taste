@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "A Language Server for Postgres",
   "url": "https://github.com/supabase-community/postgres-language-server",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A Rust systems engineer who treats Postgres' own parser as the spec and the build environment as part of the code.",
   "highlights": [
-    "CLAUDE.md",
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Project Overview",
-    "This is a Postgres Language Server implementation providing LSP features for SQL development, including autocompletion, syntax error highlighting, type-checking, and linting. The project is built in Rust using a modular crate architecture and includes TypeScript packages for editor integrations."
+    "Type rules are ported from Postgres' parser with a pinned source link next to each port, and only certain rejections are reported — anything unmodelled stays unknown.",
+    "A regression harness fails on any finding against a statement Postgres accepted, across versions 15–18, keeping the analyzer honest against the real engine.",
+    "Agent-specific operational lore: wrap commands in `nix develop -c`, pre-install bun before `just gen-lint`, and never share `CARGO_TARGET_DIR` across worktrees.",
+    "Generated code is treated as a first-class artifact with explicit regeneration commands (`just gen-lint`, `cargo sqlx prepare`, `just record-regress`).",
+    "Hard rule that commits and PRs must never carry AI attribution — the human is the author."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually high-signal documentation: it encodes the exact failure modes an agent will hit (libclang, missing oxfmt, 6 GB target dirs, sqlx offline data) rather than generic advice. The type-checking section is the standout — it defines a falsifiable correctness contract against upstream Postgres and forbids speculative diagnostics, which is precisely the discipline that keeps a language server trustworthy. The tone is terse and operational, with no filler and no hand-waving about 'best practices'.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "ec1e25056a9fa2abbba4c6aff6116d7f73020a08"
   },
   "discovered_at": "2026-10-26T07:13:34.749122+00:00",
-  "repo": "supabase-community/postgres-language-server"
+  "repo": "supabase-community/postgres-language-server",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

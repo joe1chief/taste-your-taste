@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
   "url": "https://github.com/rddmwmddr/android-ad-cleaner",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Defensive Architect",
+  "vibe": "Automate the phone, never the user's consent — every switch is reversible, every failure is named.",
   "highlights": [
-    "AGENTS.md —— 给用户侧执行 agent 的操作手册（产品契约）",
-    "读者：能在用户电脑上执行命令的 AI 智能体（WorkBuddy、Claude Code、Codex、Trae、Cursor 等）。",
-    "任务：通过 adb 关掉用户安卓手机里的广告、热搜、资讯推荐和营销推送。",
-    "沟通语言：跟用户的语言一致。"
+    "Hard rule: every adb command must carry `-s <serial>` because multiple devices may be attached.",
+    "Package changes are limited to `pm suspend` with explicit user consent; `pm uninstall` and `pm disable-user` are forbidden, and a NEVER list protects search, negative-one-screen, and app stores.",
+    "Polarity guard: switches starting with 限制/防止/阻止/禁止/关闭/减少 are protective and must be turned ON, not off.",
+    "The agent never agrees to user agreements or privacy prompts, never bypasses the lock screen, and never screenshots account pages.",
+    "A long, honest 'known pitfalls' table documents real ROM quirks and requires reporting partial results instead of claiming success."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually strong agent-facing engineering taste: it treats the AI as an untrusted operator and encodes safety as explicit, testable product contracts rather than vague guidance. The polarity rule, the NEVER-suspend list, and the insistence on read-back verification show real systems thinking about destructive automation. The pitfalls table is exceptional because it preserves failure modes and remediation steps instead of hiding them, which makes the agent's behavior auditable and recoverable.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "8e46fb73abe45e54d4f03aabc5ccfd7ba2546577"
   },
   "discovered_at": "2026-11-15T08:37:19.275092+00:00",
-  "repo": "rddmwmddr/android-ad-cleaner"
+  "repo": "rddmwmddr/android-ad-cleaner",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

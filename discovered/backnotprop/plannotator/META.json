@@ -3,15 +3,17 @@
   "language": "TypeScript",
   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
   "url": "https://github.com/backnotprop/plannotator",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship magic, not friction — but never let a feature work on only one machine.",
   "highlights": [
-    "Plannotator agent guidance",
-    "Plannotator is a plan review UI for Claude Code that intercepts `ExitPlanMode` via hooks, letting users approve or request changes with annotated feedback. It also provides code review for git diffs and annotation of arbitrary Markdown files.",
-    "This file is a map. The full guidance lives in focused guides under [`docs/agent-guides/`](docs/agent-guides/). Read the hard rules below, then the guide for the code or behavior you are changing. `CLAUDE.md` is a symlink to this file; `packages/ui/AGENTS.md` adds guidance scoped to `packages/ui/`.",
-    "Hard rules (read before touching anything)"
+    "UX is the top constraint: explicitly bans defensive gates, confirmations, owner-only checks, and warnings that add friction, and requires asking the owner when safety costs UX.",
+    "Cross-device parity is a hard invariant: every Inbox feature must behave identically on linked machines, with the only allowed gap being an offline/older machine that hasn't updated yet.",
+    "Dual-runtime discipline: endpoint changes must land in both the Bun server and the Pi server, with shared logic extracted to packages/shared.",
+    "Anti-slop testing rules: no prose copy snapshots, no round-trip prop tests, no implementation echo; tests must sandbox PLANNOTATOR_DATA_DIR, never open a browser, and never touch real ~/.plannotator.",
+    "Agent-facing instructions are validated clean-room: a fresh agent in a scratch folder outside the repo is given a real task and judged on behavior, not wording.",
+    "The instruction file is deliberately a map with a size budget enforced by tests/agents-md-size.test.ts, pushing detail into topic guides."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance because it encodes product judgment, not just mechanics: it names the failure modes that actually happened (a reverted from-scratch UI rebuild, stale HTML from out-of-order builds, shortcuts added without approval) and converts each into a durable rule. The testing section is the standout — it bans the exact low-value test patterns agents default to and replaces them with behavioral, sandboxed, clean-room verification. Keeping AGENTS.md as a test-enforced map with scoped sub-guides is a scalable pattern that prevents instruction rot.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +23,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-14T08:17:15.732251+00:00",
-  "repo": "backnotprop/plannotator"
+  "repo": "backnotprop/plannotator",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

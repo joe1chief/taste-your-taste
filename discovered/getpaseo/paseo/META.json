@@ -4,14 +4,15 @@
   "description": "Orchestrate multiple coding agents from desktop and mobile",
   "url": "https://github.com/getpaseo/paseo",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Docs are the source of truth, and every gotcha gets its own file before it bites twice.",
   "highlights": [
-    "Paseo is a mobile app for monitoring and controlling your local AI coding agents from anywhere. Your dev environment, in your pocket. Connects directly to your actual development e",
-    "Supported agents: Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity, and Muse Code.",
-    "This is an npm workspace monorepo:",
-    "`packages/server` — Daemon: agent lifecycle, WebSocket API, MCP server"
+    "Treats docs/ as the authoritative knowledge base — explicitly overrides web search for system and process knowledge",
+    "Enforces a strict 'integrate, don't append' rule for documentation, targeting the common failure of stale appended notes",
+    "Maintains a granular, topic-per-file doc index covering everything from hover patterns to relay E2EE and terminal backpressure",
+    "Requires skimming relevant docs at the start of non-trivial work, making context loading a first-class engineering step",
+    "Documents agent failure modes explicitly (e.g., 'the three ways agents break hover') rather than assuming correct behavior"
   ],
-  "assessment": "Structured `AGENTS.md` specification (~6357 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This instruction file demonstrates unusually mature context engineering: instead of dumping rules inline, it builds a navigable knowledge graph where each subsystem owns its gotchas, invariants, and forbidden patterns. The explicit anti-patterns ('useUnistyles() is forbidden', 'no synonyms', 'integrate, don't append') show hard-won lessons encoded as constraints, which is exactly what prevents agent slop at scale. The breadth of docs — from protocol validation to native text selection — signals a team that treats documentation as executable architecture.",
   "files": [
     "CLAUDE.md",
     "skills/paseo-advisor/SKILL.md",
@@ -40,5 +41,7 @@
   "repo": "getpaseo/paseo",
   "source_commit": "bf01b21c070e99abb66838605a2e14ebed87c155",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

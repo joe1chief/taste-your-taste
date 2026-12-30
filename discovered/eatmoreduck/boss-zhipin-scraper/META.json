@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Boss直聘爬虫 / BOSS直聘职位数据抓取工具，基于 Chrome CDP 协议复用真实登录态，绕过字体反爬，输出明文薪资 JSON/CSV + 薪资技能分析。A Chrome-CDP-based BOSS Zhipin job scraper/crawler.",
   "url": "https://github.com/eatmoreduck/boss-zhipin-scraper",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Single-file scraper, zero cleverness, real-browser truth over green mocks.",
   "highlights": [
-    "AGENTS.md",
-    "指引给未来的 ZCode agent。先读这份，再动代码。",
-    "`boss-zhipin-scraper` —— 通过 Chrome CDP（远程调试端口）连接**用户本人已登录的 Chrome**，抓取 BOSS直聘的公开职位数据（列表 + 详情），并可生成求职分析摘要。仅用于个人求职分析，非大规模爬虫（见 `CONTRIBUTING.md` 的合规一节）。",
-    "scripts/boss_cdp_raw.py   # 核心：抓取 + CLI 主入口（长单文件，行数以实际为准）"
+    "Single-file principle: all core logic stays in scripts/boss_cdp_raw.py; only data/city_codes.json is allowed to be externalized.",
+    "Hard compliance red line: passive CDP Network capture and rate control only — no fingerprint spoofing, captcha bypass, or proxy rotation.",
+    "Real-machine verification is mandatory for any scraping-path change (--check → --smoke → --pages 2 --no-detail), because 96 green mock tests once hid a silent pagination failure.",
+    "Version number must stay consistent in four places plus uv.lock, since CI installs with uv sync --locked and local .venv cannot catch drift.",
+    "Documented browser-behavior facts (infinite scroll, POST form bodies, 15 jobs/page, _security_check) are written down before coding to prevent re-discovery."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance for a scraper: it encodes hard-won empirical facts about the target site and CDP quirks rather than generic style advice, and it explicitly names the failure modes that mocks cannot catch. The constraints are concrete and testable (four-place version sync, no bare except, focus-emulation invariant), and the compliance boundary is stated as a non-negotiable rather than a suggestion. The tone is terse, evidence-backed, and issue-referenced, which makes it genuinely useful for a future agent instead of decorative.",
   "files": [
     "AGENTS.md",
     "SKILL.md"
@@ -21,5 +22,7 @@
     "SKILL.md": "bc2bbc7df6abc358cc1de27b54645d616f7e6f2a"
   },
   "discovered_at": "2026-11-03T08:49:21.531980+00:00",
-  "repo": "eatmoreduck/boss-zhipin-scraper"
+  "repo": "eatmoreduck/boss-zhipin-scraper",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

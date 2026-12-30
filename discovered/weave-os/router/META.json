@@ -4,14 +4,15 @@
   "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
   "url": "https://github.com/weave-os/router",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Rules live in checks, not prose — and the checks name the fix.",
   "highlights": [
-    "> Mirror notice. Generated from [CLAUDE.md](CLAUDE.md). Edit CLAUDE.md, then run `make generate-agent-guides`; CI rejects drift.",
-    "Rules live in checks: `golangci-lint`, `make arch-ratchet`, `make inference-boundary`, `go test ./internal/architecture/...` and the golden scenarios in `internal/proxy`. Their fai",
-    "The approved router architecture (serving and router layers, atom owners, strategy contract, enforcing checks) is [docs/ROUTER_ARCHITECTURE.md](docs/ROUTER_ARCHITECTURE.md).",
-    "Production incident entrypoint"
+    "Explicitly delegates enforcement to tooling (golangci-lint, arch-ratchet, inference-boundary, architecture tests, golden scenarios) and keeps the guide to only what no check can enforce.",
+    "Incident playbook demands a synthetic failing regression written before the fix and run unchanged against it, plus incident-time revision/config identification before assuming current source.",
+    "Hard layering law: imports flow inward only, adapters never import each other, and only cmd/router wires concrete adapters — with a named escape hatch (declare a port in the inner ring).",
+    "Credential and billing invariants are pinned by a byte-identical golden test, making 'never widen a credential' and 'exactly-once accounting' mechanically verifiable.",
+    "Public-repo hygiene rule: no customer/org names or private identifiers anywhere committed, with generic phrasing prescribed instead."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1215 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance because it refuses to duplicate what CI already enforces, instead spending its word budget on the two things machines can't check: incident discipline and blast-radius safety. The symptom-to-owning-code table turns vague bug reports into a concrete regression boundary, and the 'never' list is written as falsifiable invariants backed by named tests rather than aspirational advice. The mirror notice and drift-rejecting CI also prevent the classic failure mode of agent guides silently rotting out of sync with the real rules.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "b99e72f49cb8de820ae5e111eec937297211ae9f"
   },
   "discovered_at": "2026-12-11T17:21:32.644358+00:00",
-  "repo": "weave-os/router"
+  "repo": "weave-os/router",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

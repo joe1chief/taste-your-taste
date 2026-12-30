@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.",
   "url": "https://github.com/Nano-Collective/nanocoder",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A terminal-first TypeScript codebase that treats lint, types, and dead code as non-negotiable and keeps the agent's map short and honest.",
   "highlights": [
-    "AGENTS.md",
-    "Instructions for AI coding agents working on **@nanocollective/nanocoder**. `CLAUDE.md` has the full architecture map; this file is the short version.",
-    "Project Overview",
-    "Nanocoder is a local-first CLI coding agent written in TypeScript. The terminal UI is React 19 rendered with Ink. It talks to many LLM providers (Ollama, OpenRouter, Anthropic, Gemini and any OpenAI-compatible API) through the Vercel AI SDK. It is not a web application."
+    "Explicitly scopes the project as a local-first CLI, not a web app, and bans web DOM APIs in the Ink UI layer.",
+    "Fast-path subcommands are parsed before Ink loads, showing deliberate attention to startup latency in a terminal tool.",
+    "Enforces dead-code hygiene with knip, including a production pass that flags files only specs import.",
+    "Requires a spec alongside every behaviour change and prefers focused spec runs over the slow full suite.",
+    "Calls out a subtle release trap: the changeset frontmatter must use the scoped package name or PR checks pass while releases break."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like it was written by someone who has been burned by real CI and release failures, not by someone copying a template. The combination of strict TypeScript, Biome, knip with a production-only pass, and serial AVA tests sets a high but mechanically enforceable bar. The architecture map is dense and accurate, giving agents enough orientation to make changes without encouraging them to wander.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "4c636fdbf9d49c2a6c479a5f1514b96b786c7f39"
   },
   "discovered_at": "2026-11-23T09:59:20.122943+00:00",
-  "repo": "Nano-Collective/nanocoder"
+  "repo": "Nano-Collective/nanocoder",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Complete open-source monitoring and observability platform.",
   "url": "https://github.com/OneUptime/oneuptime",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship simple UX, but treat every megabyte of untrusted text as a production incident waiting to happen.",
   "highlights": [
-    "This is a local development server hosted at HOST env variable (please read config.env file). This project is hosted on docker compose for local development. When you make any changes to the codebase the container hot-reloads. Please make sure you wait for it to restart to test. If you need access to the database during development, credentials are in config.env file.",
-    "Things to keep in mind while developing:",
-    "Do not worry about circular dependencies. All the import should be on the top of the file.",
-    "Keep OneUptime simple to use"
+    "UX is governed by a written rulebook (Docs/ux/README.md) where every rule must be paired with an enforcing guard test, and new guards must cite their section.",
+    "Migrations are never hand-written for Postgres; they are generated, registered in a central index, and CI enforces zero schema drift plus online DDL for indexes and foreign keys on existing tables.",
+    "Markdown from people is never string-concatenated: mdText/FeedMarkdown helpers escape per-context and a guard test enforces it across every feed and chat sink.",
+    "Pathological input is a first-class concern: bounded regex quantifiers, hold-back of over-long lines, slow-Markdown measurement, and per-channel size budgets with explicit truncation notes.",
+    "Emails must load nothing from outside the installation — no CDNs, web fonts, or tracking pixels — enforced by tests that scan every template and every string that writes email markup."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature taste: instead of vague style advice, it encodes hard-won production failures (stack overflows on 3 MB base64, quadratic Markdown parsers, 600 MB of duplicated link references, remote-image privacy leaks) as named utilities, numeric budgets, and CI guard tests. The discipline of pairing every rule with an enforcing test, plus explicit instructions to lint and test only what changed, keeps the guidance actionable rather than aspirational. It reads like documentation written by someone who has been paged at 3 a.m. and decided it would not happen twice.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "b90041e3ef5c2c4013fc00ff538e6ca7db78e2b1"
   },
   "discovered_at": "2026-11-12T08:57:26.202600+00:00",
-  "repo": "OneUptime/oneuptime"
+  "repo": "OneUptime/oneuptime",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

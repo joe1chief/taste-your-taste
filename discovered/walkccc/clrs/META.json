@@ -3,19 +3,22 @@
   "language": "Markdown",
   "description": "📚 Solutions to Introduction to Algorithms Third Edition",
   "url": "https://github.com/walkccc/CLRS",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "A meticulous textbook maintainer who treats Markdown, math escaping, and git timestamps as first-class correctness constraints.",
   "highlights": [
-    "Solutions to _Introduction to Algorithms_, Third Edition, published at https://walkccc.me/CLRS with MkDocs and Material for MkDocs. Math is rendered client-side by KaTeX (`docs/js/",
-    "`docs/ChapXX/XX.Y.md`: exercises of section XX.Y, one `## XX.Y-Z` heading per exercise.",
-    "`docs/ChapXX/Problems/XX-Z.md`: end-of-chapter problems.",
-    "`mkdocs.yml`: the `nav` lists every page. A new page must be added there."
+    "Documents the exact Markdown-before-KaTeX pipeline and the escaping rules it forces (\\\\, \\{, \\_, \\*) so math renders identically on MkDocs and GitHub.",
+    "Enforces a strict commit protocol: `Update <files>` subject only, no body, and preserved author/committer timestamps with backup refs and verification.",
+    "Rejects GitHub squash/rebase merges because they rewrite committer timestamps; requires fast-forward landing or `--committer-date-is-author-date`.",
+    "Specifies structural conventions for solutions: blockquoted exercise, `(Omit!)` placeholder replacement, CLRS-style pseudocode in cpp fences with 4-space indentation.",
+    "Provides a concrete verification ladder (format, check_math.py, mkdocs build --strict) mirrored by CI."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~829 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This file is unusually strong because it encodes the non-obvious failure modes of the actual toolchain rather than generic style advice: the Markdown/KaTeX interaction, MkDocs list-continuation indentation, and GitHub's `$$` limitation inside list items are all real, hard-won constraints. The commit-history section is equally notable for treating contributor metadata as immutable data, with explicit verification steps and a ban on squash merges. The tone is terse and imperative, which suits a repository where correctness is verifiable by scripts rather than opinion.",
   "files": [
     "AGENTS.md"
   ],
   "file_shas": {},
   "discovered_at": "2026-12-04T02:41:33.717463+00:00",
-  "repo": "walkccc/CLRS"
+  "repo": "walkccc/CLRS",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

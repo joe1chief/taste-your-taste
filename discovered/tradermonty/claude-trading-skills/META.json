@@ -4,14 +4,15 @@
   "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
   "url": "https://github.com/tradermonty/claude-trading-skills",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships trading skills behind a wall of drift gates, ownership markers, and verification metadata — trust nothing, verify everything.",
   "highlights": [
-    "CLAUDE.md",
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Repository Purpose",
-    "This repository contains Claude Skills for equity investors and traders. Each skill packages domain-specific prompts, knowledge bases, and helper scripts to assist with market analysis, technical charting, economic calendar monitoring, and trading strategy development. Skills are designed to work in both Claude's web app and Claude Code environments."
+    "Single source of truth in skills-index.yaml with auto-generated catalog tables and explicit 'do not edit by hand' markers",
+    "Doc ownership model: generated: true pages are generator-owned and content-compared; hand-maintained pages are protected from --overwrite, with --force explicitly forbidden in CI",
+    "Pre-commit enforcement of docs-completeness, skill frontmatter, CLI error conventions (stderr, exit 2, requirements.txt hint, network timeouts), and no-absolute-paths",
+    "Explicit distinction between lifecycle labels and correctness: status: production is not proof of trading correctness and requires an eight-axis verification block",
+    "TDD-first workflow mandated for any code generation or modification, with pre-push running the full skill test suite"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent-instruction design: it treats documentation drift, secret leaks, and silent provider field renames as first-class failure modes rather than afterthoughts. The ownership/drift-gate pattern — where generated artifacts are content-compared and hand-written ones are protected — is a genuinely elegant solution to the classic 'regenerate clobbers my docs' problem. The insistence that a 'production' label is not evidence of correctness, backed by a named failure class (Issue #328), shows real operational scar tissue translated into process.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "0bd112e2c50025b24b0bc7fefac139b9bd9e6a0c"
   },
   "discovered_at": "2026-11-14T08:17:21.649437+00:00",
-  "repo": "tradermonty/claude-trading-skills"
+  "repo": "tradermonty/claude-trading-skills",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

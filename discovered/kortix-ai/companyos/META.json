@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your company as code, sovereign on your infrastructure or ours.",
   "url": "https://github.com/kortix-ai/CompanyOS",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Own it end to end or don't touch it — ship it, prove it in prod, and write it down in Simplified Technical English.",
   "highlights": [
-    "Kortix project",
-    "What \"ownership\" means",
-    "The words \"can you own this?\", \"are you on it?\", and \"can you take care of this?\"",
-    "all mean the same thing: you are 100% responsible. The person who handed it to"
+    "Defines 'ownership' as a full lifecycle contract: problem framing, edge-case pressure-testing, implementation, production verification, and closing the loop with team, customers, and future self.",
+    "Hard, mechanically enforced PII/customer-data ban with an encrypted blocked-terms list checked by pre-commit, commit-msg, and pre-push hooks — and an explicit 'never use --no-verify' rule.",
+    "Rejects a docs/ tree entirely; knowledge must live in the skill that owns the surface, an append-only incident 'learnings' ledger, or the PR body — enforced by a unit test and pre-commit hook.",
+    "Mandates ASD-STE100-style communication: one idea per sentence, active voice, quantified claims, cited evidence, and explicit separation of verified fact from assumption.",
+    "Requires planning before non-trivial changes and explicitly overrides built-in instructions to act first or limit clarifying questions."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually strong taste because it treats process rules as enforceable code rather than aspirational prose — the PII ban, the no-docs-tree rule, and the incident ledger all have hooks or tests behind them. The ownership framing pushes past 'tests pass' to production verification and stakeholder closure, which is exactly where most agent-assisted work silently fails. The communication standard is the rare case of a style guide that improves correctness, since demanding named files, SHAs, and status codes makes hallucination harder to hide.",
   "files": [
     "AGENTS.md",
     ".deepsec/AGENTS.md",
@@ -264,5 +265,7 @@
   "repo": "kortix-ai/CompanyOS",
   "source_commit": "b149583ec56161d8126500ad6ac02b3f4c763f95",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

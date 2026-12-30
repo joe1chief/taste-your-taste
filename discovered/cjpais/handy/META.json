@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
   "url": "https://github.com/cjpais/Handy",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "One canonical path for every cross-cutting concern, enforced by the compiler and the build script.",
   "highlights": [
-    "AGENTS.md",
-    "This file provides guidance to AI coding assistants working with code in this repository.",
-    "Development Commands",
-    "Prerequisites:"
+    "Error reporting is funneled through a single `notices::raise` API with typed `NoticeCode` enums — Rust sends codes, never display strings, and adding a new error requires no new UI.",
+    "The notice pipeline is compiler-enforced end to end: `NOTICE_DISPLAY` mapping in TypeScript won't compile until every code is handled, and `build.rs` derives tray strings from the `Title` key suffix.",
+    "i18n is non-negotiable and lint-enforced — no hardcoded strings in JSX, and `bun run check:translations` fails if a new key isn't propagated to every locale.",
+    "Explicit lifecycle semantics for stateful UI: one notice per `NoticeSource`, newer replaces older, and `notices::clear` must be called before raising or it wipes the session's own notice.",
+    "CLI flags are documented as runtime-only overrides that never mutate persisted settings, with a single shared `send_transcription_input()` path for signals and CLI."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file demonstrates unusually strong architectural taste: instead of listing conventions, it collapses each cross-cutting concern (errors, toasts, i18n, CLI) into exactly one blessed path and then wires the type system and build scripts to make deviation a compile error. The notice system in particular is a model of pragmatic design — a small enum, a single raise function, and a TypeScript map that refuses to build until the frontend catches up, so new errors cost a few lines and zero new UI. The tone is directive without being preachy, and the mandatory PR-template section shows a healthy respect for human contribution boundaries rather than letting agents fabricate contributor voice.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -24,5 +25,7 @@
   "repo": "cjpais/Handy",
   "source_commit": "cbde284ecdd9c157a9fea81ee7459b4967f9d840",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

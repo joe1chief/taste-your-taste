@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "No description provided.",
   "url": "https://github.com/Euro-Office/DocumentServer",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Defensive Architect",
+  "vibe": "Orchestrates a ten-submodule monorepo like a bomb-disposal expert: verify the chain, never touch the refs, and let a human press the button.",
   "highlights": [
-    "What this repo is",
-    "DocumentServer is the master orchestrator for the Euro-Office ecosystem. It manages all submodules, docker orchestration, and workspace-level build configurations.",
-    "This repo holds the workspace configuration for the submodules:",
-    "`core`, `core-fonts`, `sdkjs`, `sdkjs-forms`, `server`, `web-apps`, `dictionaries`, `document-formats`, `document-server-integration`, `document-server-package`, `document-templates`."
+    "Explicit one-way dependency chain (core-fonts → core/AllFontsGen → sdkjs → web-apps → server → Docker image) that must be re-verified for any orchestration change.",
+    "Hard prohibitions: never edit submodule contents without reading that submodule's own AGENTS.md, never bump submodule refs by PR (automated Action owns it), never break the 'no root package.json' rule.",
+    "Testing discipline that distrusts HTTP 200 — requires Playwright browser verification of actual document rendering plus console error checks.",
+    "AI governance baked in: mandatory Assisted-by trailers, PR-level disclosure, no autonomous PRs/issues/reviews, no Signed-off-by on the human's behalf.",
+    "Anti-slop PR hygiene: one concern per PR, warn when a PR approaches thousands of lines, verify every dependency against real registries, strip dead code before submission."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats agent behavior as a governance problem rather than a productivity problem. It pairs concrete, reproducible operational recipes (compose exec targets, eo.sh worktree isolation, GlitchTip DSN wiring) with explicit escalation rules — telling the agent to flag policy violations out loud instead of silently proceeding. The result is an agent that is fast inside a well-defined sandbox and deliberately slow at the boundaries where a mistake would propagate across two products.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-18T09:27:59.230247+00:00",
-  "repo": "Euro-Office/DocumentServer"
+  "repo": "Euro-Office/DocumentServer",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "PHP",
   "description": "The easy PHP Library for calculating holidays",
   "url": "https://github.com/azuyalabs/yasumi",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Legislation-grade holiday math, enforced by strict types, PHPStan level 9, and tests that span decades.",
   "highlights": [
-    "Yasumi — Agent Instructions",
-    "Yasumi is a PHP library for calculating public holidays across countries and regions.",
-    "It is calculation-driven (no database), provider-based (one class per country/region),",
-    "and PSR-12/PSR-4 compliant."
+    "Holiday type taxonomy is defined by legal semantics, not cultural intuition: TYPE_OFFICIAL requires statutory designation, TYPE_OBSERVANCE covers culturally significant but non-legislated days, TYPE_BANK is sector-specific.",
+    "Explicit anti-guesswork rule: 'Do not classify a day as TYPE_OFFICIAL solely because it always falls on a rest day or is culturally expected.'",
+    "Provider architecture is rigidly prescribed: extend AbstractProvider, implement initialize() and getSources(), add translations, mirror tests, register a phpunit testsuite.",
+    "Tests must iterate over multiple years and respect establishment/abolition years of holidays — temporal correctness is a first-class requirement.",
+    "Static analysis at PHPStan level 9 with a guardrail against silently expanding the ignore list."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This instruction file treats domain correctness as an engineering constraint rather than a documentation nicety. By pinning holiday classification to actual legislation and demanding multi-year test coverage that honors establishment and abolition dates, it prevents the most common failure mode in calendar libraries: plausible-looking but legally wrong output. The combination of strict types, PSR-12, and level-9 static analysis signals a maintainer who expects contributors to match the library's precision rather than negotiate with it.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "1a51ff5aba43abd1be30bbb383c9176b4332dbba"
   },
   "discovered_at": "2026-11-21T08:59:54.642113+00:00",
-  "repo": "azuyalabs/yasumi"
+  "repo": "azuyalabs/yasumi",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

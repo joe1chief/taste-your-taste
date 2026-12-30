@@ -3,15 +3,16 @@
   "language": "Swift",
   "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
   "url": "https://github.com/JosssphZhou/poki",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "A cautious operator who treats every install step like a live deployment and every secret like a loaded gun.",
   "highlights": [
-    "Install Poki for your client",
-    "To install or update the Poki app on the user's iPhone (the standalone app with Poki Setup), follow the skill [skills/install-poki/SKILL.md](skills/install-poki/SKILL.md) instead. That skill has separate first-install and update branches, including checks for preserving the existing signing identity and data. This file installs Poki MCP for an MCP client.",
-    "Choose the installation path first:",
-    "MCP only.** If the user already uses Claude Code, Codex, or another MCP client and only asks to install this repository, connect Poki MCP to that client. Use the user's existing subscription and model. No extra model account or Poki login is needed. Follow steps 1–5 and the MCP checks in step 7, then end the installation. Skip step 6, including model login and the optional unlock question."
+    "Explicit STOP gates force user confirmation before any device command, Developer Mode, UI Automation, or model login.",
+    "Secret hygiene is enforced structurally: passcodes stay on the Mac, travel over stdin, and never enter model inputs, logs, or chat.",
+    "Idempotent, non-destructive updates via fast-forward-only merges that preserve local and ignored files instead of resetting or stashing.",
+    "Honest reporting rules: never describe a stopped installation as complete, and verify actual output rather than trusting tool counts.",
+    "Privacy-conscious telemetry: anonymous update checks with 1.5s timeouts, 24h caching, silent failures, and a documented opt-out."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This instruction file reads like a runbook written by someone who has been burned by half-finished installs and leaked credentials. Its strength is that safety is encoded as procedural structure—STOP gates, exact questions, and explicit disclosure requirements—rather than vague warnings, which makes the agent's behavior auditable and predictable. The insistence on preserving existing configuration, verifying real output, and reporting untested paths shows mature operational taste that prioritizes trustworthiness over speed.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "ed4cf3b008c71039b9d94c2eba61e8c7915dbcba"
   },
   "discovered_at": "2026-11-22T09:02:16.034163+00:00",
-  "repo": "JosssphZhou/poki"
+  "repo": "JosssphZhou/poki",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

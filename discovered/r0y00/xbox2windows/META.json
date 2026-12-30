@@ -4,14 +4,15 @@
   "description": "GTA VI static recompilation research for x64 Windows. Source-built EXEs run on Windows, and two translated pixel shaders match reference outputs on hardware and WARP. Full-game startup is unverified.",
   "url": "https://github.com/R0Y00/Xbox2Windows",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Reproducible evidence over hype: no game files, no unverified claims, no stubbed platforms.",
   "highlights": [
-    "AGENTS.md",
-    "This file is for coding agents working in Xbox2Windows. Read `CONTRIBUTING.md` and",
-    "`docs/experiments.md` before changing behavior. If this file conflicts with those",
-    "documents, they take precedence."
+    "Strict legal and provenance hygiene: no game files, dumps, DLLs, EXEs, torrents, or credentials anywhere in the repo, issues, or PRs; only source-built fixtures, synthetic inputs, or licensed public samples.",
+    "Epistemic honesty as a hard rule: explicitly forbids claiming the game runs, requires separating capability skips from passes/failures, and demands stating what is measured versus hypothesized.",
+    "Platform integrity: refuses to stub D3D12, MASM, or cl to make CMake configure succeed on unsupported platforms, keeping the build honest about its Windows x64 requirements.",
+    "Evidence-driven readiness: a change is only ready when another contributor can reproduce it with commit, exact command, observed vs expected result, environment, first mismatch, and a negative control for new fixtures.",
+    "Review discipline: one PR per reviewable behavior, no weakening or deleting tests to pass, and mandatory updates to README or docs/experiments.md when public capability or reproduction commands change."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This instruction file is unusually disciplined for a research repository touching legally sensitive game software. It treats reproducibility, provenance, and honest reporting of unverified state as first-class engineering constraints rather than afterthoughts, which is exactly what a static-recompilation research project needs to stay credible. The explicit anti-stub rule and the requirement for negative controls show a mature understanding that green tests are meaningless without honest failure modes.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "f6aa6c02628c3cda86119f8555a85c0e4040bad2"
   },
   "discovered_at": "2026-11-22T09:02:55.183988+00:00",
-  "repo": "R0Y00/Xbox2Windows"
+  "repo": "R0Y00/Xbox2Windows",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

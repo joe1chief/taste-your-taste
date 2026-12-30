@@ -4,14 +4,15 @@
   "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
   "url": "https://github.com/NVIDIA-NeMo/Gym",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "One concept, one name, one owner — and every line you ship is yours to defend.",
   "highlights": [
-    "Unified root instructions for AI coding assistants (Cursor, Claude, Codex, OpenCode, Copilot, and similar).",
-    "`CLAUDE.md` is a symlink to this file so Claude Code and other tools share one source of truth.",
-    "Humans: see [Development Setup → Use of AI and LLM Tools](https://docs.nvidia.com/nemo/gym/latest/contribute/development-setup#use-of-ai-and-llm-tools) (maintainer response policy)",
-    "Prefer focused changes. Do not make unrelated \"drive-by\" edits. If a drive-by fix is worth keeping, open a separate issue or PR."
+    "Enforced layered package architecture with an import-linter contract whose ignore list may only shrink, never grow.",
+    "Strict single-source terminology glossary: one concept gets one name across identifiers, config keys, CLI flags, logs, tests, docs, and PR text.",
+    "Explicit ownership boundaries — environment server owns episode order, resources server owns tools/state/verification, agent server owns the model loop, model server owns inference.",
+    "Human accountability rule: model output is untrusted until reviewed, and the human author owns every submitted line.",
+    "Behavior-changing work requires real smoke rollouts with a model; green unit tests alone are declared insufficient."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~7645 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined agent guidance: instead of vague style preferences it encodes enforceable invariants — import-linter contracts, a boundary test for orchestration, a glossary with a rejected-terms column, and deprecation shims with a sunset version. The emphasis on naming consistency and explicit resource ownership directly attacks the failure modes of AI-assisted codebases, where duplicated concepts and leaked dependencies accumulate silently. Requiring real rollout evidence over passing unit tests shows a mature understanding that agentic systems fail in ways mocks cannot catch.",
   "files": [
     "AGENTS.md",
     "skills/nemo-gym-analyzing-results/SKILL.md",
@@ -62,5 +63,7 @@
   "repo": "NVIDIA-NeMo/Gym",
   "source_commit": "93e413606b4d4e1a20faabf13b533068295e943b",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

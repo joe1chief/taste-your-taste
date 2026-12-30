@@ -4,14 +4,15 @@
   "description": "💫 Toolkit to help you get started with SDD or any other process!",
   "url": "https://github.com/github/spec-kit",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Read the design doc before you touch the code, and prove it works on Windows 5.1.",
   "highlights": [
-    "AGENTS.md",
-    "About Spec Kit and Specify",
-    "GitHub Spec Kit** is a comprehensive toolkit for implementing Spec-Driven Development (SDD) - a methodology that emphasizes creating clear specifications before implementation. The toolkit includes templates, scripts, and workflows that guide development teams through a structured approach to building software.",
-    "Specify CLI** is the command-line interface that bootstraps projects with the Spec Kit framework. It sets up the necessary directory structures, templates, and AI agent integrations to support the Spec-Driven Development workflow."
+    "Mandatory pre-read design docs (design/shared.md, cli.md, mcp.md, integration.md, workflow-step.md) gated by the exact area you are changing",
+    "Explicit shared operation boundary between CLI and MCP, with typed contracts, side-effect metadata, and mirrored tests",
+    "Hard compatibility constraint: all PowerShell must target Windows PowerShell 5.1 with behavioral parity to Bash and Python",
+    "Deterministic-behavior testing rule: positive and negative coverage for changes, before-and-after regression evidence for bug fixes",
+    "Disclosure hygiene: agent-authored commits, AI PRs, and AI review comments each need their own disclosure"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file is unusually disciplined for a 147k-star repo: instead of generic style advice, it routes every change type to a specific architecture document and names the exact invariants (shared operation boundary, mirrored tests, side-effect metadata) that keep CLI and MCP surfaces from drifting. The PowerShell 5.1 mandate and the worktree-virtualenv pitfall show real operational scar tissue rather than aspirational rules. Its main weakness is that it is almost entirely pointer-based, so the actual taste lives in the linked docs rather than here.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "1ab4e0aa5437537bb2e53da614d6eeef87c67e30"
   },
   "discovered_at": "2026-11-05T08:42:16.123565+00:00",
-  "repo": "github/spec-kit"
+  "repo": "github/spec-kit",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

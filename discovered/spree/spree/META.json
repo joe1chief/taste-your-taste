@@ -3,15 +3,16 @@
   "language": "Ruby",
   "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
   "url": "https://github.com/spree/spree",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship stable contracts, hostile-input paranoia, and zero cleverness — fewer lines, prefixed IDs, and never a float.",
   "highlights": [
-    "Spree Commerce — Development Rules",
-    "Area rules live next to the code and load when you work there: `spree/AGENTS.md` (Ruby gems, APIs, RSpec), `packages/AGENTS.md` (TypeScript packages, dashboards, Playwright) and `docs/AGENTS.md` (documentation site). Anything not covered follows standard Ruby on Rails 8.1 and React / TanStack / Vite practice — these files only record what this codebase does differently or what has bitten us before.",
-    "Feature plans live in `docs/plans/`, written from `docs/plans/_template.md` — never anywhere else. Before a significant architectural change, check existing plans for conflicts, including their \"Constraints on Current Work\" sections, which apply even when you aren't implementing that plan. Use `/create-plan`, `/update-plan`, and `/implement-plan <plan>` to deliver one end to end.",
-    "Monorepo structure"
+    "API contract discipline: prefixed string IDs everywhere, no Ruby class names on the wire, read/write field names must match, and deprecate-never-remove with explicit removal release schedules.",
+    "Hostile-input posture: validate everything, scope every lookup to the tenant, never trust client-supplied types or ids.",
+    "Anti-slop minimalism: reuse before you add, comment only non-obvious code, no comments on removed code or framework-native calls, docs explain what and why but never internal how.",
+    "Process guardrails enforced by hooks: no bare parallel_rspec, no bare gh pr create, no commits to main, plans only in docs/plans/.",
+    "Reviewer findings are non-negotiable: fix every real finding in the same PR, including pre-existing bugs; 'it predates this change' is not an excuse."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, opinionated rulebook that encodes hard-won lessons rather than generic best practices — it explicitly says it only records what the codebase does differently or what has bitten the team before. The API contract section is unusually rigorous for an open-source commerce platform, treating wire format, deprecation windows, and money correctness as first-class invariants. The tone is terse and directive, with mechanical enforcement (hooks, scripts, slash commands) backing the prose, which is what makes it credible rather than aspirational.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "4febac740e58574d79743c98fb347b20d6d6f000"
   },
   "discovered_at": "2026-11-25T10:41:38.365045+00:00",
-  "repo": "spree/spree"
+  "repo": "spree/spree",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

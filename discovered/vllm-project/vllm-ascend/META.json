@@ -4,14 +4,15 @@
   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
   "url": "https://github.com/vllm-project/vllm-ascend",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "No new env vars, no redundant tests, no excuses — prove every config channel and every assertion earns its place.",
   "highlights": [
-    "vLLM Ascend Development Guidelines",
-    "This document provides instructions for contributors to the vLLM Ascend project. Please read and follow these guidelines to ensure code quality, maintainability, and consistency.",
-    "Read linked documentation when it applies to the current task, using the relevant sections. Continue authorized local implementation and validation while preparing the evidence nee",
-    "Before opening a PR — do these in order, they are not optional:"
+    "Environment variables are banned by default; new configuration must go through typed keys under --additional-config, with env vars allowed only for pre-config bootstrap cases and requiring a strong written justification.",
+    "Test-suite anti-slop rules explicitly reject volume-without-information tests: no self-restating assertions, no duplicate coverage, merge copy-paste into table-driven tests, and match test scale to change size.",
+    "CI metadata is treated as part of the change: new e2e test files must register estimated_times.yaml entries and A5-only tests need runner_mapping plus curated_tests entries in the same PR.",
+    "Repository-specific lint rules encode hard-won operational lessons, e.g. init_logger(__name__) is forbidden because vllm_ascend log records are silently dropped.",
+    "PR process is prescriptive and ordered: format.sh ci, test registration, explicit release-note decision, PR template, and change-type title tag before opening."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~6825 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature contributor guidance for a hardware plugin: it converts tribal knowledge (log records dropped, A5 scheduling defaults, comment-driven CI) into enforceable rules rather than vague advice. The configuration governance section is particularly strong, forcing a typed, documented, generalized channel and demanding justification for exceptions instead of accepting 'it is simpler'. The testing section is a rare, concrete anti-slop manifesto that names the exact failure modes of AI-generated test bloat and prescribes the fix.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -25,5 +26,7 @@
     ".github/copilot-instructions.md": "7e76b71d6e03d0f4ff750370f6eacdd3f5f5122e"
   },
   "discovered_at": "2026-12-16T12:58:59.436415+00:00",
-  "repo": "vllm-project/vllm-ascend"
+  "repo": "vllm-project/vllm-ascend",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

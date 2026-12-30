@@ -4,14 +4,15 @@
   "description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
   "url": "https://github.com/woocommerce/woocommerce",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships nothing without a changelog, a lint pass, and a backward-compatibility confession.",
   "highlights": [
-    "WooCommerce Monorepo - AI Agents Documentation",
-    "Project Overview",
-    "WooCommerce is a WordPress e-commerce plugin organized as a monorepo with:",
-    "Backend**: PHP in `plugins/woocommerce/` (PSR-4, WordPress standards)"
+    "PHPStan baseline may only shrink — new errors must be fixed in code, never baselined.",
+    "The `Internal` namespace is explicitly not a safety guarantee; externally implemented contracts must be treated as public API.",
+    "Adding a required method to an externally implemented interface is flagged as a fatal-on-load breaking change, with a real incident (WooCommerce 10.9.0 revert) cited as justification.",
+    "Changelog entries are treated as a product surface: merchant-facing body under ~120 chars, internal-only changes confined to `Comment:` so they never leak into public release notes.",
+    "AI reviews are explicitly disqualified from satisfying human review requirements; High-Impact PRs must recommend an independent human reviewer."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance because it encodes institutional scar tissue rather than generic style advice — the interface-method rule is anchored to a specific production revert, and the PHPStan baseline policy prevents the classic ratchet of 'just add it to the ignore list.' The changelog section is a standout piece of taste: it distinguishes audience (merchant vs. reviewer), enforces length discipline, and gives concrete negative examples, which is far more effective than abstract 'write good commit messages' instructions. The BC section correctly widens the compatibility surface beyond PHP signatures to hooks, filters, and firing timing, which is the failure mode most agents miss.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-25T10:41:36.374590+00:00",
-  "repo": "woocommerce/woocommerce"
+  "repo": "woocommerce/woocommerce",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

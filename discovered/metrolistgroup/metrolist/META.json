@@ -4,14 +4,15 @@
   "description": "Material Design YouTube Music client for Android, iOS and desktop",
   "url": "https://github.com/MetrolistGroup/Metrolist",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships one surgical PR at a time, refuses to guess, and treats every hardcoded string as a bug.",
   "highlights": [
-    "Metrolist is a YouTube Music client for Android, desktop and iOS.",
-    "Keep each PR to one task or issue. Include all affected callers and platforms needed to complete it.",
-    "Include necessary strings and documentation, and tests only where [Tests](#tests) allows them. Leave unrelated features, refactors, formatting, dependency updates and opportunistic",
-    "Agree on separate changes for independent goals before implementing them. Ask about unclear behavior; do not invent requirements."
+    "Strict one-task-per-PR discipline with explicit bans on opportunistic refactors, formatting churn, and dependency bumps.",
+    "A curated 'Rejected features' list that forces maintainer sign-off before any work on unwanted additions.",
+    "Zero-tolerance localization rules: no hardcoded user-facing strings, no English/country fallbacks, no hardcoded language lists, and Weblate-owned locale catalogs.",
+    "Deliberately minimal test suite — tests only for data-loss or external-contract risks, with an explicit list of test anti-patterns to avoid.",
+    "Git safety rails: no commits, pushes, merges, or history rewrites without explicit human approval; never force push to main."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3639 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent governance for a large open-source app: it constrains scope, protects contributor work, and encodes product decisions as explicit rejections rather than tribal knowledge. The localization and testing sections are especially sharp — they name the exact failure modes (silent English fallback, coverage-padding tests, mirrored implementations) instead of offering vague advice. The result is a file that reads like a maintainer's hard-won scar tissue, which is exactly what an agent needs to avoid causing damage.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-12-01T18:18:08.763674+00:00",
-  "repo": "MetrolistGroup/Metrolist"
+  "repo": "MetrolistGroup/Metrolist",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

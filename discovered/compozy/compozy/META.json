@@ -4,14 +4,15 @@
   "description": "An operating system for AI agents. Plug in the agent CLIs you already use (Claude Code, Codex, Gemini CLI, Cursor) and they become a team: they split the work, hand tasks to each other, run automated on jobs and loops, and share one project memory. You steer everything from the browser.",
   "url": "https://github.com/compozy/compozy",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships like real users are watching, because they are — every surface gets a migration, a gate, and a named removal release.",
   "highlights": [
-    "CompozyOS",
-    "CompozyOS is a Go daemon managing ACP agents over JSON-RPC/stdio, SQLite state, HTTP/SSE, UDS, and a web UI. Capabilities must be extensible and manageable by agents through structured CLI/HTTP/UDS surfaces.",
-    "Compatibility Policy",
-    "Real users run every release. Preserve the three regimes from SD-013 and L-040:"
+    "Three-regime compatibility policy: user state upgrades losslessly with migrations, public surfaces get a one-release deprecation window, internal code deletes obsolete paths with zero aliases.",
+    "Compatibility shims are confined to boundary loaders/decoders/alias tables/migration SQL, each with one shim generation and a named removal release.",
+    "Production source files capped at 500 lines — extract before growing an oversized file.",
+    "Test changes require identifying the invariant, owning layer, and existing suite first; fix production regressions without weakening tests.",
+    "Verification is evidence-driven: `make gate` with affected-lane selection and cached evidence, no fallback full runs, and package-local frontend runs explicitly disqualified as delivery evidence."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature taste: it treats compatibility as a first-class architectural concern with explicit regimes rather than vague 'be careful' advice, and it pins down where shims may live so they cannot metastasize. The verification section is equally disciplined — cheapest check that exposes the behavior, cached gate evidence, and a refusal to accept package-local runs as proof — which prevents the classic drift between local green and CI reality. The UI reuse rule (compose primitive → domain variant → new generic primitive with same-change migration) is a rare, concrete anti-duplication constraint that most repos only gesture at.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "512cfcd3b77e125c813bf6ee919504b07219249c"
   },
   "discovered_at": "2026-10-20T06:50:37.183195+00:00",
-  "repo": "compozy/compozy"
+  "repo": "compozy/compozy",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

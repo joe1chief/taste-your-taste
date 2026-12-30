@@ -4,14 +4,15 @@
   "description": "web development for the rest of us",
   "url": "https://github.com/sveltejs/svelte",
   "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "vibe": "A disciplined maintainer who treats tests as portable, self-contained artifacts and refuses to let agents ship without running the suite.",
   "highlights": [
-    "Svelte Coding Agent Guide",
-    "This guide is for AI coding agents working in the Svelte monorepo.",
-    "Important:** Read and follow [`CONTRIBUTING.md`](./CONTRIBUTING.md) as well - it contains essential information about testing, code structure, and contribution guidelines that applies here.",
-    "When submitting a PR, you **MUST** read [`PULL_REQUEST_TEMPLATE.md`](./.github/PULL_REQUEST_TEMPLATE.md) and fill it out correctly. **DO NOT** submit a PR without running the full test suite."
+    "Mandates reading CONTRIBUTING.md and the PR template before any contribution, and forbids submitting a PR without running the full test suite.",
+    "Explicitly warns agents not to be 'beholden' to existing test conventions because 'a lot of mistakes were made while building the test suite' — rare honesty about legacy debt.",
+    "Prescribes concrete test ergonomics: single main.svelte file for portability, <script lang=\"ts\">, and driving state via buttons/inputs instead of component exports.",
+    "A clever TypeScript trick: querySelectorAll('output') destructuring to avoid non-null assertions, then assert.htmlEqual on innerHTML.",
+    "Points to a dedicated performance-investigation skill rather than letting agents improvise profiling."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This guide is notable for its specificity and its willingness to critique its own codebase's history rather than enshrine it. The test-writing rules are unusually actionable — they encode hard-won lessons about portability, TypeScript ergonomics, and avoiding brittle assertions — which is exactly what an agent needs to produce tests a maintainer would actually accept. The hard gates around PR templates and full test runs show a maintainer who values process discipline over agent velocity.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "112092596fd096ac5e723c85918469dc8128d007"
   },
   "discovered_at": "2026-11-17T09:53:23.290377+00:00",
-  "repo": "sveltejs/svelte"
+  "repo": "sveltejs/svelte",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

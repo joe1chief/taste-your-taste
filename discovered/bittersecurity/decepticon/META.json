@@ -4,14 +4,15 @@
   "description": "Autonomous Hacking Agent for Red Team",
   "url": "https://github.com/BitterSecurity/Decepticon",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships nothing until the worktree, changelog, CI evidence, and credential binding are all provably clean.",
   "highlights": [
-    "Versioned change tracking",
-    "The user reported GitHub Actions account billing/spending limits and requires",
-    "local verification. Run applicable checks locally and record actual results and",
-    "limitations. Inspect exact-head hosted checks when available; claim CI success"
+    "Single root CHAGELOG.md is mandatory for every PR, with proposed/merged/released states distinguished and no invented dates or version bumps.",
+    "Per-task branch/worktree isolation from freshly fetched remote main, with explicit protection of other dirty worktrees and cleanup only after merge verification.",
+    "CI truthfulness rule: claim success only when it actually ran; incomplete, unknown, or missing aggregation results fail.",
+    "Extension contract enforces separation of stable capability cores, SKILL.md knowledge, per-process WORKFLOW.md contracts, and trusted client adapters.",
+    "Credential binding invariant: a per-run proxy key must retain the model's transport/protocol config and never silently fall back to an environment key."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~937 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined agent governance for a security-sensitive repo: it treats CI claims, release identifiers, and credential routing as invariants with named enforcement tests rather than aspirations. The worktree and changelog rules prevent the classic multi-agent failure modes of clobbering dirty state and fabricating release history. The tone is terse and imperative, which suits an autonomous red-team agent where ambiguity is a liability.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -20,5 +21,7 @@
     "AGENTS.md": "6c9de464b2503253237cca7e84f119a86cfd5537"
   },
   "discovered_at": "2026-12-05T09:57:09.466449+00:00",
-  "repo": "BitterSecurity/Decepticon"
+  "repo": "BitterSecurity/Decepticon",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

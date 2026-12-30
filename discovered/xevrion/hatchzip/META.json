@@ -4,14 +4,15 @@
   "description": "HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.",
   "url": "https://github.com/xevrion/hatchzip",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Destroys your archive on purpose, so every byte of trust is earned before the first truncation.",
   "highlights": [
-    "Project coding standards",
-    "HatchZip extracts archives in place: it extracts an archive's units (ZIP entries, 7z solid blocks, tar entries) from the last to the first and truncates the archive behind itself, ",
-    "Be succinct. Prefer code over prose.",
-    "Do not summarise your changes afterwards unless asked."
+    "Absolute crash-safety invariant: the journal never claims a file before it is durable, and the archive is never truncated past an entry the journal doesn't claim.",
+    "Refuse-first design: anything that can be refused is refused before the archive is touched.",
+    "All OS-specific behavior is quarantined in crates/core/src/platform/ with no cfg(target_os) or cfg(windows) anywhere else.",
+    "A 'Traps already fallen into' section that encodes hard-won failure modes (zip backward scan, Windows byte-range locks, 7z solid blocks) as permanent rules.",
+    "No em dashes or unicode arrows anywhere, and every number in docs must be measured on real hardware, never estimated."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1555 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined taste for a destructive tool: the correctness section reads like a formal safety contract rather than a style guide, and the traps section turns past bugs into durable institutional memory. The platform abstraction rule and the insistence on real end-to-end verification (byte-for-byte comparison, crash tests) show a team that treats untested paths as broken paths. The communication rules—be succinct, state what you did not verify—are a rare and effective antidote to confident-sounding slop.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "8b7cbf4f6455fc2f4954fe839927252d6a4e6264"
   },
   "discovered_at": "2026-12-12T16:15:36.563058+00:00",
-  "repo": "xevrion/hatchzip"
+  "repo": "xevrion/hatchzip",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

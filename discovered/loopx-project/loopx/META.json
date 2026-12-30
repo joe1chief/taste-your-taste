@@ -4,14 +4,15 @@
   "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
   "url": "https://github.com/loopx-project/loopx",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "A control-plane engineer who treats agent work like regulated infrastructure: durable state, explicit authority, and evidence before merge.",
   "highlights": [
-    "Agent Instructions",
-    "What LoopX Does",
-    "LoopX is a local-first, runtime-neutral control plane for long-horizon agents",
-    "and personal agent teams. The Agent host supplies models and tools; LoopX keeps"
+    "Long-horizon effectiveness is defined as verifiable outcome value per budget, not activity or replan counts.",
+    "Every tracked change flows through a clean worktree, a codex/ branch, and a PR with exact-head review and DCO sign-off.",
+    "Merge authority is explicitly separated from green CI, small diffs, and published reviews; maintainer authorization is required for control-plane surfaces.",
+    "Staging is path-classified and credential-scanned, with explicit pathspecs only and no `git add .`.",
+    "Bilingual RFC pairs must change in the same PR, enforced by a blocking premerge check against the verified PR base."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This instruction file is unusually strong because it encodes process supervision as an engineering invariant rather than a suggestion: goals, evidence, authority, and validation are all named owners with explicit gates. It resists common agent failure modes—scope inflation, ceremonial follow-ups, premature merge, and prose-only fixes—by requiring observable outcomes and exact-head verification. The main trade-off is high ceremony, but the file mitigates it by scoping rules to triggers and keeping the root within host byte budgets.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-22T09:02:18.432551+00:00",
-  "repo": "loopx-project/loopx"
+  "repo": "loopx-project/loopx",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -4,14 +4,15 @@
   "description": "Make humans and AI agents work as one team — open-source and self-hostable.",
   "url": "https://github.com/multica-ai/multica",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship fast, but never let a lock order, a migration number, or an unvalidated JSON payload surprise you in production.",
   "highlights": [
-    "Repository Instructions",
-    "This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.",
-    "Multica is a task management platform where people and agents collaborate on issues. These instructions apply to all coding agents working in this repository.",
-    "Scope and Reading Order"
+    "Package boundaries are lint-enforced, not aspirational: core/ui stay independent, views cannot define stores, and mobile imports pure subpaths rather than barrels.",
+    "State ownership is explicit — TanStack Query for server data, Zustand for client state, with a hard rule that only auth/workspace stores may call api.* directly.",
+    "API compatibility is treated as a contract with already-installed desktop clients: zod schemas plus parseWithFallback, defaults for optional fields, fallbacks for unknown enums.",
+    "Database rules encode hard-won operational lessons: no foreign keys or cascades, every index built CONCURRENTLY in its own migration, registered for INVALID-index cleanup, and renumbered against latest main before merge.",
+    "Row lock ordering is documented down to the lock mode (FOR KEY SHARE vs FOR NO KEY UPDATE vs FOR UPDATE), with a named deadlock test as the required proof for any reverse-order path."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance because it converts architectural intent into mechanically checkable constraints — ESLint rules, migration-number scripts, deadlock tests — rather than prose exhortations. The tone is calm and specific, naming real files, real lock functions, and known unfixed debt instead of pretending the system is clean. It also anticipates the failure modes of AI contributors specifically: unmount-before-settle mutation callbacks, optimistic deletes, and stale CI green on migration numbering.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-23T09:59:18.033485+00:00",
-  "repo": "multica-ai/multica"
+  "repo": "multica-ai/multica",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

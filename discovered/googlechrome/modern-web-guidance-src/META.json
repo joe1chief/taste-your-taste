@@ -4,14 +4,15 @@
   "description": "No description provided.",
   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "vibe": "Treats agent guidance as a deterministic runtime artifact, not documentation — and enforces it with skills, evals, and provenance tags.",
   "highlights": [
-    "AGENTS.md",
-    "This repository authors **Modern Web Guidance** for web platform features (`guides/`), standalone skills (`skills-src/`), and the evaluation harness (`src/`). Because `guide.md` is the **only** file retrieved by external coding agents at runtime (`demo.html`, `expectations.md`, and `targets/` are used within this repo for validation and evaluation), all guidance must be self-contained, deterministic, and command-oriented.",
-    "Required Project Skills (Single Source of Truth)",
-    "Always read and follow `.agents/skills/<skill>/SKILL.md` before starting a task:"
+    "Recognizes that `guide.md` is the sole file external coding agents actually retrieve at runtime, so every guide must be self-contained, deterministic, and command-oriented.",
+    "Mandates reading a named `.agents/skills/<skill>/SKILL.md` before any task, mapping each workflow stage (features, use cases, guides, evals, validation) to a single source of truth.",
+    "Separates authoring artifacts from evaluation artifacts (`demo.html`, `expectations.md`, `targets/`) and keeps them repo-local, preventing eval scaffolding from leaking into runtime guidance.",
+    "Encodes human-involvement provenance directly into PR comments with `🤖` / `✨` / `🧠` prefixes, making agent autonomy auditable at a glance.",
+    "Requires verbatim suggestion acceptance to be committed with `Co-authored-by:` trailers and every review thread to be explicitly resolved with a SHA or rationale."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file shows unusually sharp systems thinking: it identifies the actual consumption surface (a single retrieved markdown file) and derives hard constraints — self-contained, deterministic, command-oriented — from that fact rather than from generic style preferences. The skill-per-stage decomposition plus a dedicated eval harness turns prompt/guidance quality into something testable and replayable, which is rare and genuinely effective for LLM-facing content. The provenance-tagging etiquette is a small but high-leverage mechanism for keeping human oversight legible in an agent-heavy review pipeline.",
   "files": [
     "AGENTS.md",
     "guides/modern-web-guidance/SKILL.md",
@@ -52,5 +53,7 @@
   "repo": "GoogleChrome/modern-web-guidance-src",
   "source_commit": "c51a67c728c91a5ae30a541af1c99cfc36ed8673",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The next open source file uploader for web browsers :dog: ",
   "url": "https://github.com/transloadit/uppy",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo map that tells agents exactly where the walls are and how to verify before committing.",
   "highlights": [
-    "Uppy Repository Guide",
-    "This file provides repository guidance for coding agents. Maintain shared instructions here.",
-    "Repository Overview",
-    "Uppy is a modular JavaScript file uploader that integrates seamlessly with any application. It's"
+    "Explicit plugin taxonomy (Acquirer, Modifier, Uploader, Presenter, Orchestrator, Logger) that encodes the architecture as a contract rather than prose.",
+    "Tooling is pinned and opinionated: Yarn workspaces + Turbo + Biome + Vitest, with CI-mode linting separated from write mode.",
+    "Test file naming convention (`.test.{ts,tsx}` vs `.browser.test.{ts,tsx}`) removes ambiguity about where a new test belongs.",
+    "A non-obvious gotcha is called out: new `@uppy/components` require `yarn migrate:components` from root, but edits to existing ones do not.",
+    "Security and verification gates are stated plainly: never commit secrets, always run `yarn check` and `yarn typecheck` before committing."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a disciplined, low-drama instruction file that treats the agent as a competent contributor who needs orientation, not hand-holding. Its strength is that it front-loads the structural facts that are expensive to rediscover — plugin categories, package boundaries, build ordering, and the exact commands for scoped work — while keeping the rule set short enough to actually be followed. The explicit verification commands and the `migrate:components` caveat show real operational experience with the repo rather than generic boilerplate.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "4af09388b64a1f2c50b9b905930f8f45e0875710"
   },
   "discovered_at": "2026-10-24T06:40:34.927924+00:00",
-  "repo": "transloadit/uppy"
+  "repo": "transloadit/uppy",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

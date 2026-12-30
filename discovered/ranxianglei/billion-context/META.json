@@ -4,14 +4,15 @@
   "description": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
   "url": "https://github.com/ranxianglei/billion-context",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Every invariant is a scar from a real production bricking, and the spec reads like a post-mortem that refuses to be forgotten.",
   "highlights": [
-    "billion-context Development Specification",
-    "> **This document is the highest-priority specification. All developers (including AI Agents) MUST comply.",
-    "> **How to read this:** the rules and invariants below are loaded every session and are the operative contract. Long procedures, file listings, and test/release/git mechanics live in [`reference/`](reference/) and are **not** auto-loaded — follow the inline `→ reference/…` pointers when you hit that task; don't guess at a procedure, open the file.",
-    "1. Project Overview"
+    "Thinking-family blocks (Anthropic thinking/redacted_thinking, Gemini thoughtSignature) are signature-verified and must stay byte-for-byte verbatim — any rewrite desynchronizes text from signature and bricks the session.",
+    "Message identity is a three-tier ladder (msgid > order > hash) where each rung fails soft: a mismatch voids only that cell's claim, never cascading into total unfold, and 'never fuzzy similarity' remains absolute.",
+    "Feature gates are evidence-permitlists, not wholesale toggles — a host only gets persona-fingerprint forking after traffic evidence proves shape and stability.",
+    "Vendored kernel determinism comes from git, not a registry pin: a commit IS the pin, and any kernel source change must bump kernel/package.json (CI-enforced).",
+    "Two compression modes with distinct summary carriers (tool call vs. acp_summary re-voiced as user) must both be reasoned about in every change."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually high-taste documentation: it encodes failure modes rather than aspirations, names the exact bug numbers that motivated each rule, and explicitly forbids the tempting shortcuts (percentage-based nudge scaling, wholesale feature flags, fuzzy matching). The discipline of separating the always-loaded contract from reference/ procedures, plus the insistence that stale maps be regenerated rather than trusted, shows a team that has been burned by drift and has institutionalized the antidote.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "c591ef80c93ee79aa121faad6604a56b708ac241"
   },
   "discovered_at": "2026-11-08T08:16:28.196658+00:00",
-  "repo": "ranxianglei/billion-context"
+  "repo": "ranxianglei/billion-context",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

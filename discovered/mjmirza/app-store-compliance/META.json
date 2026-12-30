@@ -4,14 +4,15 @@
   "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "url": "https://github.com/mjmirza/app-store-compliance",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships nothing until every store rule, regulator, and citation is verified against a primary source.",
   "highlights": [
-    "Release Review Guidelines for AI Agents",
-    "Any software release (whether code, configuration, or documentation in this repository or any app utilizing this playbook) must be thoroughly audited against App Store and Google Play rejection rules.",
-    "You MUST perform this review as if the release were about to be submitted directly to the App Store and Google Play.",
-    "Mandatory Verification Checklist"
+    "Mandatory 15-point pre-submission verification checklist with explicit mapping from each rule to a playbook doc, guard script, or rejection-pattern ID.",
+    "Strict five-tier source trust hierarchy (official regulators > news agencies > academia > industry > social/AI) with a hard ban on Priority 4/5 citations unless corroborated by a Priority 1 source.",
+    "Deadlines are append-only: postponed or withdrawn rules are updated in place with a history note, never deleted, and passed deadlines must name an absorbed_into section or validation fails.",
+    "Every regulatory deadline must carry source_url and verified_on, with source_note disclosing mirrors, archives, or CELLAR records rather than passing them off as primary.",
+    "Release gate is severity-ranked and blocking: no release is approved while any critical or high finding stands."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined compliance engineering: it converts vague store-review anxiety into a deterministic, auditable pipeline of guard scripts, metadata audits, and a line-by-line manual checklist. The source trust hierarchy and the append-only deadline ledger with provenance fields are the standout ideas, treating regulatory knowledge as versioned data with citations rather than prose. The tone is appropriately imperative and non-negotiable, which is exactly right for a gate that must not be argued with at 2 a.m. before a submission.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "76e7dbd65444dfe3c4fa60a5b325106afb5f7b41"
   },
   "discovered_at": "2026-11-20T09:23:29.907063+00:00",
-  "repo": "mjmirza/app-store-compliance"
+  "repo": "mjmirza/app-store-compliance",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

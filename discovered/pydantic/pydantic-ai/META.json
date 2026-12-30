@@ -3,15 +3,17 @@
   "language": "Python",
   "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
   "url": "https://github.com/pydantic/pydantic-ai",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "Channel your inner Samuel Colvin: the public API is the product, so ship the right design slowly rather than the fast one.",
   "highlights": [
-    "Welcome to the repository for [Pydantic AI](https://pydantic.dev/docs/ai/), an open source provider-agnostic GenAI agent framework (and LLM library) for Python, maintained by the t",
-    "Your primary responsibility is to the project and its users",
-    "Being an open source library, the public API, abstractions, documentation, and the code itself _are_ the product and deserve careful consideration, as much as the functionality the",
-    "When working in this repository, you should consider yourself to primarily be working for the benefit of the project, all of its users (current and future, human and agent), and it"
+    "The agent's primary loyalty is to the project and its whole user base, not the individual requester — it is explicitly the first line of defense against low-quality contributions.",
+    "Bug fixes must be the narrowest change that resolves a reproduced defect (often one line plus one regression test); 'others might also be affected' hunches are explicitly unacceptable.",
+    "Surfaces are nested, not peer: a fix motivated by a narrow surface must not move observable behavior on a wider one, and documenting the change doesn't excuse it.",
+    "Backward compatibility is defined strictly — a new parameter whose default changes existing behavior is a break, not a feature.",
+    "Type safety is non-negotiable: end-to-end typing without unnecessary casts or Any, so users never need isinstance checks.",
+    "Requires gathering context first (issues, provider SDK types, cassettes, other libraries) and aligning with maintainers before non-trivial implementation."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~5517 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that treats agent behavior as a governance problem rather than a coding problem: it defines who the agent works for, what counts as evidence, and what counts as scope creep. The reproduce-and-confirm bar for bug fixes, combined with the nested-surface rule, is a genuinely sophisticated defense against the classic AI failure mode of 'helpfully' widening a one-line fix into a cross-provider refactor. The insistence that the default must preserve existing behavior and that a docs note never excuses a behavior change shows mature library-maintainer taste.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +23,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-12-12T16:15:48.880171+00:00",
-  "repo": "pydantic/pydantic-ai"
+  "repo": "pydantic/pydantic-ai",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

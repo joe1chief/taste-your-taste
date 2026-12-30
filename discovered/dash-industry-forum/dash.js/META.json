@@ -3,15 +3,16 @@
   "language": "JavaScript",
   "description": "A reference client implementation for the playback of MPEG DASH via Javascript and compliant browsers.",
   "url": "https://github.com/Dash-Industry-Forum/dash.js",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Know the build pipeline, respect the DI container, and never let a deprecated v4 call slip into a v5 PR.",
   "highlights": [
-    "AGENTS.md",
-    "dash.js — DASH Industry Forum reference client. Pure JS (ES2020), ESM, Node >= 20.",
-    "Build & Test",
-    "`npm run build` skips tests/lint.** Use `npm run build-modern` for the full pipeline (clean + tsc + test + lint + webpack)."
+    "Context-as-DI-container: every MediaPlayer owns its own context, so all singletons are scoped per player and multiple independent players can coexist on one page.",
+    "Clear error taxonomy: runtime/media failures are emitted as DashJSError events over the EventBus, while API misuse (calling before initialize/attachSource, bad arguments) throws synchronously.",
+    "Dual entry points (index.js and index_mediaplayerOnly.js) plus index.d.ts mean public API changes must be mirrored across the full and lightweight builds.",
+    "Explicit v4-to-v5 migration table (getBitrateInfoListFor → getRepresentationsByType, setQualityFor → setRepresentationForTypeByIndex, etc.) prevents deprecated API drift.",
+    "A 'Where to look' lookup table maps every concern (lint, mocks, fixtures, webpack entries, CI) to its canonical file, eliminating guesswork."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a disciplined, systems-level instruction file that treats the repository's build and test topology as first-class knowledge rather than boilerplate. It distinguishes event-based runtime errors from synchronous API-misuse throws, documents the per-player DI context that enables multi-instance playback, and pins down the exact v5 API replacements so agents cannot regress to deprecated v4 calls. The lookup table and explicit gotchas (build skips tests, functional tests read dist/, --grep filtering) are the kind of hard-won operational detail that makes agent output actually mergeable.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "0c87f0e61e5d07bbcad07b284d1953c20565ea8c"
   },
   "discovered_at": "2026-10-13T08:43:06.004626+00:00",
-  "repo": "Dash-Industry-Forum/dash.js"
+  "repo": "Dash-Industry-Forum/dash.js",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

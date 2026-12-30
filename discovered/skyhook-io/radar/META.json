@@ -4,14 +4,15 @@
   "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
   "url": "https://github.com/skyhook-io/radar",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Read the spec before you touch the code, and never publish without a named, explicit yes.",
   "highlights": [
-    "CLAUDE.md",
-    "Project Overview",
-    "Radar is a modern Kubernetes visibility tool — local-first, no account required, no cloud dependency, fast. It provides topology visualization, event timeline, service traffic maps, resource browsing, Helm management, cluster audit (best-practices scanning), and Kubernetes upgrade impact analysis. Runs as a kubectl plugin (`kubectl-radar`) or standalone binary and opens a web UI in the browser. Open source, free forever. Built by Skyhook.",
-    "Code comments"
+    "A mandatory reference-doc routing table: every area of the codebase maps to a file you MUST read before editing, with an explicit 'do not guess or rely on memory' rule.",
+    "Comments are for WHY only — no WHAT narration, and ticket/PR/bug-number references are banned from code comments regardless of whether a human or an AI tool wrote them.",
+    "Release and publishing is a hard human-gated boundary: no tags, releases, workflow dispatches, or artifact publishing without approval naming the exact artifact, version, and action.",
+    "Cross-surface contracts are treated as load-bearing: certainty semantics (= ≥ ≤ ?, unavailable ≠ zero, partial ≠ exact), read-reason codes, and shared test vectors must be reused rather than reinvented.",
+    "Telemetry is framed as a public promise — 'a change that breaks it breaks the promise' — elevating a config file to a contract."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that scales with the codebase instead of bloating: it keeps cross-cutting rules in one place and delegates per-area depth to named docs, which is exactly the right shape for a large Go+TS monorepo with many integrations. The taste is unusually disciplined about epistemics — unknown vs. zero, partial vs. exact, denied vs. empty — and it enforces that vocabulary across REST, MCP, search, and UI rather than letting each surface invent its own. The publishing-authorization section is a genuinely mature guardrail, distinguishing 'approved to implement' from 'approved to ship', which is the failure mode most agent workflows get wrong.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "ad0e5e096139fd992f22601a14702f5b2f213b27"
   },
   "discovered_at": "2026-11-24T11:48:04.939834+00:00",
-  "repo": "skyhook-io/radar"
+  "repo": "skyhook-io/radar",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

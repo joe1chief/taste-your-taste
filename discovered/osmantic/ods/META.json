@@ -4,14 +4,15 @@
   "description": "ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.",
   "url": "https://github.com/Osmantic/ODS",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Let it crash, keep it pure, and never swallow an exception — a local AI stack built with zero-tolerance error handling.",
   "highlights": [
-    "CLAUDE.md",
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Project Overview",
-    "ODS is a fully local AI stack (LLM inference, chat, voice, agents, workflows, RAG, image generation, privacy tools) deployed on user hardware with a single command. It supports Linux (NVIDIA + AMD), Windows (WSL2), and macOS (Apple Silicon). The project is primarily Bash (installer/CLI), Python (dashboard-api, services), and React/Vite (dashboard UI)."
+    "Explicit priority order when principles conflict: Let It Crash > KISS > Pure Functions > SOLID",
+    "Zero-tolerance error handling: no broad/silent catches, no retry/backoff loops, no fallback chains; internal functions let exceptions propagate",
+    "Functional core / imperative shell split enforced structurally: installers/lib/ is pure, installers/phases/ is the imperative shell",
+    "Bash discipline: set -euo pipefail everywhere, trap handlers for context, and any new || true or 2>/dev/null requires a justifying comment",
+    "Pragmatic thresholds: functions > 30 lines, nesting > 3 levels, files > 500 lines trigger a split; no premature abstraction until 3+ use cases"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined taste for an installer-heavy project: it treats error swallowing as a defect class rather than a convenience, and backs that up with concrete, checkable rules (no except Exception: pass, no new || true without a comment, tests must fail visibly). The functional-core/imperative-shell mapping onto actual directories makes the architecture enforceable rather than aspirational, and the explicit principle priority order resolves the usual ambiguity between crash-fast and clean design. The only tension is the acknowledged legacy debt of existing || true and 2>/dev/null, which the file handles honestly by scoping the rule to new code.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "7a867a9a9e26bf738b5c50f782b9133927a269db"
   },
   "discovered_at": "2026-10-25T07:05:58.216536+00:00",
-  "repo": "Osmantic/ODS"
+  "repo": "Osmantic/ODS",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

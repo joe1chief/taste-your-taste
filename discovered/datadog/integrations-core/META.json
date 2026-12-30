@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Core integrations of the Datadog Agent",
   "url": "https://github.com/DataDog/integrations-core",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "A repo-wide constitution where every rule earns its place by naming the failure it prevents.",
   "highlights": [
-    "Development Guidelines",
-    "These are the binding conventions for any change made in this repository, whether by a human or an AI agent. When one of these rules conflicts with your own default instincts (for example, general Python style conventions you'd normally apply), follow the rule below instead — it exists because the default produced a problem here before. Where a rule doesn't cover your situation, prefer the narrowest, most focused change that accomplishes the task.",
-    "Some directories have their own `AGENTS.md`/`CLAUDE.md` with narrower, directory-specific guidance (for example `clickhouse/AGENTS.md`, which covers the ClickHouse `advanced_queries` pipeline, or `ddev/src/ddev/utils/github_async/AGENTS.md`). Those files *supplement* this one — read both. Where a nested file's guidance conflicts with this one, the narrower, more specific file takes precedence for the code it covers.",
-    "Contents"
+    "Explicit precedence hierarchy: nested AGENTS.md files supplement and override the root file for the code they govern, and rules that conflict with default instincts are followed anyway because the default already caused a problem here.",
+    "Meta-rules for the instruction file itself: state each rule once, justify non-obvious rules with the failure mode they prevent, keep verbosity low because agents read it on every task, and delete obsolete rules instead of letting them accumulate.",
+    "Generated-code discipline: never hand-edit config_models/*.py; change spec.yaml and regenerate via ddev validate, with validators.py as the single documented hand-edited exception.",
+    "Anti-arbitrary-test doctrine: tests must be justified by the code as it stands, ruling out history-only assertions and tests of language/framework mechanics in favor of observable behavior at the unit boundary.",
+    "Naming that communicates scope rather than performative privacy: no leading underscores on classes or module constants, underscores reserved for genuine module-internal helpers, and no renaming churn to enforce the guidance."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, self-aware instruction file that treats agent guidance as production code: it is scoped, deduplicated, and pruned when obsolete. The strongest signal is that nearly every constraint is paired with the concrete failure mode it prevents — wrong-worktree ddev runs, synthetic-merge SHA confusion, arbitrary tests — which makes the rules actionable rather than aspirational. It also resists over-engineering by explicitly forbidding abstractions for merely similar-looking code and forbidding unrelated annotation churn in refactors.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-05T08:42:22.505717+00:00",
-  "repo": "DataDog/integrations-core"
+  "repo": "DataDog/integrations-core",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

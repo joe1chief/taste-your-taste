@@ -3,15 +3,15 @@
   "language": "Python",
   "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
   "url": "https://github.com/mbillow/localthings",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "One file, one rule: CONTRIBUTING.md is law, and the human owns every commit.",
   "highlights": [
-    "AGENTS.md",
-    "Any AI coding agent working in this repository must follow `CONTRIBUTING.md`",
-    "in full — it is not optional guidance. In particular, its commit rules",
-    "(author and committer set to the accountable human, no AI co-author"
+    "Delegates all policy to CONTRIBUTING.md rather than duplicating rules in AGENTS.md",
+    "Explicit precedence clause: CONTRIBUTING.md wins any conflict",
+    "Commit authorship is forced to the accountable human, with AI co-author trailers banned",
+    "Frames CONTRIBUTING.md as mandatory, not advisory, for every agent action"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare example of restraint: instead of a sprawling agent manifesto, it establishes a single source of truth and a hard precedence rule, eliminating drift between instruction files. The commit-authorship constraint is a sharp, practical anti-slop measure that keeps accountability with a human and prevents AI attribution noise in history. Its brevity is the point — there is nothing to misinterpret and nothing to go stale.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +19,7 @@
     "AGENTS.md": "a40d29062996d06878f12b9f5a4ee0e98cfa1cda"
   },
   "discovered_at": "2026-11-08T08:16:26.024150+00:00",
-  "repo": "mbillow/localthings"
+  "repo": "mbillow/localthings",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

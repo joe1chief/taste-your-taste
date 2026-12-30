@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "The Open Source control plane for self-hosted, BYOC, and on-prem deployments. Everything you need to distribute applications to self-hosted customers out of the box. Supporting Docker Compose, Docker Swarm and Helm based applications.",
   "url": "https://github.com/distr-sh/distr",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "A naming-obsessed, performance-literate craftsman who treats every template binding and every API field as a contract.",
   "highlights": [
-    "CLAUDE.md",
-    "Guidance for Claude Code (claude.ai/code) and other agents working in this repository.",
-    "Distr distributes applications to self-managed customers. The Distr server runs in the cloud, controllers run in customer environments and an OCI-compatible registry serves the artifacts.",
-    "The component in customer environments is the Distr Controller, never the agent. The name holds for user-facing text, docs, identifiers, file and folder names. Keep the former agent name only where installed controllers or self-hosted configurations depend on it: the deprecated `/api/v1/agent*` routes and the `agent*` fields controllers send to them, the JWT audience `agent`, the Kubernetes label `agent.distr.sh/deployment`, the Helm secrets `sh.distr.agent.v1.*`, the field managers `distr-agent*`, the manifest revisions older than the current one, the resource names and compose service of targets with `LegacyControllerName` (the `controllerName` template variable) and the `AGENT_*` env var aliases of Distr itself. Never add an `agent*` alias to the user-facing API or the SDK."
+    "Enforces a strict vocabulary: the server is Distr (never Hub), the customer-side component is the Controller (never agent), and 'control plane' is a category, not a name — with an explicit allowlist of legacy exceptions.",
+    "Bans template method calls and I/O in pipes with concrete reasoning about Angular change detection and per-binding pipe instantiation, pointing to the correct caching pattern instead.",
+    "Locks down the API boundary: every endpoint gets its own struct in api/, conversions live in internal/mapping, and types.* models never leak into responses.",
+    "Security rules are stated as invariants, not suggestions: authenticate access tokens in the same statement that checks expiry and records use, never read-compare-write.",
+    "Tooling is centralized through mise — direct go build, go test, golangci-lint or pnpm invocations are forbidden."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually high-signal guidance because nearly every rule carries its rationale — the pipe I/O ban explains interceptor chains, the ReactiveList refresh rule explains stale cross-tab state, the token rule explains the revocation race. That makes the constraints teachable rather than arbitrary, and the explicit legacy-exception list shows mature handling of a codebase mid-rename without letting the old names creep back into new surface area. The result is a file that functions as an architectural contract rather than a style preference sheet.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "28048b8dc4f4717f0a486944a2f8d16ad6cba2ee"
   },
   "discovered_at": "2026-10-13T08:42:33.672014+00:00",
-  "repo": "distr-sh/distr"
+  "repo": "distr-sh/distr",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

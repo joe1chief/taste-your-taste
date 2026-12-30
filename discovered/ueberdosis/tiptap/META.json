@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The headless rich text editor framework for web artisans.",
   "url": "https://github.com/ueberdosis/tiptap",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "Small diffs, self-explaining code, and comments only when the reason isn't obvious.",
   "highlights": [
-    "Headless rich text editor toolkit built on ProseMirror. A monorepo of small packages: a framework-agnostic core and extensions, plus React and Vue bindings.",
-    "Published packages live in `packages/*`. `demos/` is a Vite app used as playground and as the target for e2e tests. All scripts are in the root `package.json`.",
-    "Small, single-purpose diffs. Ask the user to review.",
-    "Use the [autonomous-coding skill](.agents/skills/autonomous-coding/SKILL.md) for implementation requests, including bug fixes, features, and refactors, even when the user does not "
+    "Comments are a last resort: default to none, one-line intent fragments only, and never narrate control flow or restate code.",
+    "One reusable utility per file, named after its export (findDecorations.ts, not utils.ts); single-use helpers stay local.",
+    "Explicit consent boundaries: never commit or push unless asked, and commit permission never implies push permission.",
+    "Verify the issue is real and no existing PR covers it before writing any code; stop and report duplicates instead of implementing.",
+    "Naming discipline: no character-saving abbreviations — index and item, not idx and i — with concrete good/bad examples."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3254 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined taste for a 39k-star monorepo: it treats comment bloat and clever abstractions as the primary sources of decay, and enforces that with concrete before/after examples rather than vague exhortations. The agent workflow rules are equally sharp — gating implementation on issue validity and duplicate-PR checks, and separating commit from push authorization — which prevents the most common autonomous-agent failure modes. The emphasis on small, single-purpose diffs plus deterministic unit tests over e2e shows a maintainer who optimizes for reviewability and long-term readability.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -23,5 +24,7 @@
     ".github/copilot-instructions.md": "70eaf575d3031a9ba2106421cb5a6a67c4f06579"
   },
   "discovered_at": "2026-12-07T10:43:43.558086+00:00",
-  "repo": "ueberdosis/tiptap"
+  "repo": "ueberdosis/tiptap",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

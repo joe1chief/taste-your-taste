@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.",
   "url": "https://github.com/bytedance/flowgram.ai",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Monorepo discipline with a design-system conscience: commit small, measure nothing in the DOM, and never reinitialize the canvas.",
   "highlights": [
-    "Repository Guidelines",
-    "Project Structure & Module Organization",
-    "FlowGram is a Rush-managed monorepo. Production-ready libraries live under `packages/*` (canvas engine, node engine, runtime, plugins). Demo UIs and docs sit inside `apps/*` (for example `apps/demo-free-layout`, `apps/docs`). Shared tooling, config, and scripts live under `common/` and `config/`. End-to-end Playwright suites are isolated in `e2e/<scenario>` so they can be installed and run independently. New code should land in the closest existing package; create additional Rush projects only when a module needs its own version and publish cycle.",
-    "Build, Test, and Development Commands"
+    "Rush-managed monorepo with strict placement rules: new code lands in the closest existing package, and new Rush projects are created only when a module needs its own version and publish cycle.",
+    "Explicit anti-DOM-measurement rule: desktop workflow ports must use static port definitions and data-driven coordinates, with `useDynamicPort` and DOM scanning explicitly forbidden.",
+    "i18n boundary discipline: translate presentation fields only, never IDs, enum values, editor kinds, schemas, or user-authored content, and preserve drafts plus the mounted canvas across language switches.",
+    "Commit hygiene as a hard workflow: commit each completed feature immediately after checks pass, never start unrelated work with uncommitted features, and inspect staged diffs to exclude generated artifacts and credentials.",
+    "UI primitive governance: shared `ui/select` is mandatory, native `<select>`/`<option>` is banned, and canvas surfaces must consume theme tokens without reinitializing the editor."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a contract rather than a style guide, which is exactly what a large multi-package canvas framework needs. The strongest taste signals are the negative constraints — no DOM port discovery, no native selects, no panel-width animation during pointer drag, no project-scoped Services sidebar — because they encode hard-won architectural decisions that would otherwise be re-litigated in every PR. Tying commit granularity, i18n boundaries, and design tokens to concrete verification commands makes the rules enforceable rather than aspirational.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "17fdbaf49fadc60f394e308996dbbc9df4ce462b"
   },
   "discovered_at": "2026-10-21T06:46:09.144012+00:00",
-  "repo": "bytedance/flowgram.ai"
+  "repo": "bytedance/flowgram.ai",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

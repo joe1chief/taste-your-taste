@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Your Friendly Open-Source Gen-AI Platform",
   "url": "https://github.com/pollinations/pollinations",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Radical YAGNI in the code, paranoid ceremony around anything that touches production secrets or money.",
   "highlights": [
-    "Agent Guidelines for pollinations.ai",
-    "App Submission Handling",
-    "Two-phase review: AI evidence + human decision via `apps-review-submissions.yml`. Source of truth: `operations/app-management/app.json`.",
-    "Flow: user opens an `APP-SUBMISSION` issue → AI checks the live app and optional repository → `APP-NEEDS-INFO` or `APP-REVIEW` → maintainer adds `APP-APPROVED` → `apps-publish-submissions.yml` validates the issue again, prepends the app to `operations/app-management/app.json`, and opens an auto-merge PR that closes the issue via `Fixes #NNN`."
+    "Secret Mutation Safety gate: no credential may be created, rotated, or revoked without a separate, explicitly worded, single-use approval naming the exact secret and environments.",
+    "Production Cloudflare deploys are CI-only — local `wrangler deploy --env production` is flatly forbidden, with no OAuth bypass.",
+    "Billing integrity is treated as a contract: bill from provider-reported usage, reject responses lacking valid usage, and never reconstruct provider price formulas from request parameters.",
+    "Tinybird deploys must hit staging first, use the Forward CLI with explicit workspace-scoped tokens, and never `tb push` or accidental `deployment promote`.",
+    "Radical YAGNI: code is debt, no classes or inheritance, no legacy compatibility fallbacks for brief cutovers, and simplification must preserve auth/billing semantics."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that pairs aggressive minimalism with equally aggressive operational guardrails, and it understands that the two are complementary rather than contradictory: delete speculative code, but never delete the ceremony around irreversible actions. The secret-mutation protocol is unusually well-specified — exact approval phrasing, single-use scoping, add-verify-merge-deploy-revoke ordering — which converts a vague 'be careful' into an auditable checklist. The billing rules show genuine systems taste: deriving usage from provider-reported truth instead of reimplementing price math is the kind of decision that prevents silent revenue bugs.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-16T08:45:56.514993+00:00",
-  "repo": "pollinations/pollinations"
+  "repo": "pollinations/pollinations",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "C++",
   "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
   "url": "https://github.com/Niko1221/Strata",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the installer, measure the claim, and never let a default drift without numbers.",
   "highlights": [
-    "AGENTS.md",
-    "Version 0.2.15, engine 0.1.60. The public model families are",
-    "Qwen3.8-Flash-Next and Qwen3.6-35B-A3B. Read **[docs/AI_REFERENCE.md](docs/AI_REFERENCE.md)** for model availability, APIs, hardware limits and",
-    "source-backed claims. Articles and videos should use **[docs/MEDIA_KIT.md](docs/MEDIA_KIT.md)**."
+    "Explicit recommendation policy (ISTA-DASLab → Unsloth → Gyro) separated from executable defaults, with a mandate to inspect the plan and choose the family explicitly.",
+    "Default path must stay byte-identical to the last release; new features are opt-in and must state how that was verified.",
+    "Evidence discipline: no claim without a measurement, numbers must carry their hardware context, and code-reading findings must be labeled unconfirmed static analysis.",
+    "Cross-backend obligation: build every backend a file touches (CUDA, HIP, SYCL) before requesting review.",
+    "Audience-aware docs: plain words, short sentences, written for non-technical users first, and never tell an app user to hunt for a .bat file."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats honesty as an engineering constraint rather than a virtue: separating recommendation policy from defaults, forbidding unmeasured claims, and requiring byte-identical default paths are exactly the rules that keep a multi-backend inference engine trustworthy across hardware the maintainers cannot test. The tone is calm and procedural, with no hype and no vague 'write clean code' filler, and the explicit split between app users, terminal agents, and source developers prevents the most common failure mode of agent-written setup advice. It also enforces process mechanically (PR title area check, one problem per PR, scope agreed in an issue) rather than relying on goodwill.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "680cea4dd44b4d77f57efb44fa59fda3365b2181"
   },
   "discovered_at": "2026-11-16T08:45:50.903255+00:00",
-  "repo": "Niko1221/Strata"
+  "repo": "Niko1221/Strata",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

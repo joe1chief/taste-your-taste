@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "A batteries-included framework for building web apps",
   "url": "https://github.com/tokio-rs/topcoat",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "No unsafe, no drift, no excuses — keep the docs and the runtime honest.",
   "highlights": [
-    "Agent instructions",
-    "Read [`llms.txt`](llms.txt) for Topcoat's APIs and application conventions. Consult the relevant linked guide before changing a feature, and update `llms.txt` when its guidance is affected.",
-    "Unsafe code is not allowed.",
-    "Macro-body formatters live behind each grammar crate's `pretty` feature and are used by `topcoat fmt`."
+    "Hard ban on unsafe code across the entire workspace.",
+    "Documentation-as-contract: llms.txt is the canonical API guide and must be updated whenever behavior changes.",
+    "Cross-language parity is enforced mechanically via crates/topcoat-runtime/coherence rather than by convention.",
+    "Formatter logic is feature-gated behind each grammar crate's `pretty` feature, keeping core crates lean.",
+    "Consult the linked guide before touching a feature — read-first, change-second discipline."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a tight, high-signal instruction file that trades verbosity for enforceable invariants. The combination of a blanket unsafe ban, a living llms.txt contract, and a dedicated coherence crate for Rust/JavaScript runtime parity turns vague 'keep things consistent' advice into checkable rules. It reflects mature framework taste: minimal surface area, mechanical verification, and documentation that is treated as code.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "55bf822df991111924389294c8fd4c6583bd7449"
   },
   "discovered_at": "2026-11-11T08:37:24.342740+00:00",
-  "repo": "tokio-rs/topcoat"
+  "repo": "tokio-rs/topcoat",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

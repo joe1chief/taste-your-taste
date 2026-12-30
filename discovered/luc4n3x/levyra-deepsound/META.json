@@ -4,14 +4,15 @@
   "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
   "url": "https://github.com/LUC4N3X/Levyra-deepsound",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "A disciplined, evidence-gated engineering contract that treats context, scope, and verification as first-class citizens.",
   "highlights": [
-    "Levyra Engineering Instructions",
-    "This is Levyra's compact always-loaded engineering contract. Keep permanent",
-    "rules here and load detailed procedures only for the current task phase.",
-    "Instruction order:"
+    "Strict instruction precedence: repository evidence outranks memory, stale comments, and prior agent output.",
+    "Hard scope boundaries via phrases like 'only this' and 'solo questo', with explicit prohibition on unrelated refactors or dependency churn.",
+    "Context budget discipline: search-first reading, no rereading unchanged evidence, and a maximum of two active skill bodies per phase.",
+    "Evidence-gated completion with distinct delivery states from planned through released, and BLOCKED never counted as PASS.",
+    "Explicit authorization gates for commit, push, PR, merge, release, and any destructive or security-sensitive action."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file demonstrates unusually mature agent governance: it separates permanent rules from phase-specific procedures, enforces a two-skill context cap to prevent token bloat, and mandates truthful reporting of blocked checks. The emphasis on root-cause fixes with the smallest coherent change, combined with a clear delivery-state ladder, makes the workflow auditable and resistant to agent overreach.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "1ca3ded48e8881470d41a9668c4d0b9f875b9143"
   },
   "discovered_at": "2026-10-23T06:42:50.598982+00:00",
-  "repo": "LUC4N3X/Levyra-deepsound"
+  "repo": "LUC4N3X/Levyra-deepsound",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

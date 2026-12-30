@@ -4,14 +4,15 @@
   "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
   "url": "https://github.com/super-productivity/super-productivity",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Privacy-first, sync-correct, evidence-driven engineering where every guard must prove it earns its place.",
   "highlights": [
-    "Guidance for AI agents working in this repository. Super Productivity is a todo and time-tracking app on Angular + Electron + Capacitor.",
-    "Start with the [repository content map](docs/repository-map.md) (task keywords, code entry points, focused tests) and follow only the relevant links. Layer boundaries: [app map](sr",
-    "Read by section, not whole: the long sync docs open with a Sections index and `ARCHITECTURE-DECISIONS.md` with a Decisions index; for any long doc, `rg -n '^#{1,3} ' <file>` gives ",
-    "Product principles"
+    "Ranked product principles with privacy as an absolute veto and 'avoid feature creep' as the tiebreaker for scope decisions.",
+    "Sync correctness treated as a first-class invariant: one user intent equals one op, effects inject LOCAL_ACTIONS, and replay determinism is enforced via logical clocks.",
+    "Hardening requires evidence — grep for an observed instance before adding a guard; zero instances means record a gap instead.",
+    "Context-budget discipline for agents: read docs by section index, wrap test runs in `npm run quiet`, and use `test:affected` while iterating.",
+    "Explicit anti-slop rules: no `any`, no new NgModules, no side effects in constructors, no restyling shared Material components for one-offs, and service files capped at 1200 lines with caps only allowed to shrink."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~4027 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that encodes genuine architectural judgment rather than generic style preferences. It pairs hard, lint-enforced constraints (LOCAL_ACTIONS, max-lines, hydration guards) with epistemic discipline — reproduce first, verify a check can fail, question unreproducible hardening — which prevents the classic agent failure mode of adding defensive noise. The explicit ranking of product principles and the 'does it earn its place?' gate give reviewers a decision procedure instead of taste debates, and the meta-rules about keeping AGENTS.md skimmable show the authors treat agent context as a real engineering resource.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-12-01T18:18:35.660170+00:00",
-  "repo": "super-productivity/super-productivity"
+  "repo": "super-productivity/super-productivity",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

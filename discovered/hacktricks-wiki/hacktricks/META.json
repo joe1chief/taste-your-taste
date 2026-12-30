@@ -3,15 +3,16 @@
   "language": "JavaScript",
   "description": "Welcome to the page where you will find each trick/technique/whatever I have learnt in CTFs, real life apps, and reading researches and news.",
   "url": "https://github.com/HackTricks-wiki/hacktricks",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the search index from the cheap origin, keep localhost self-contained, and never touch a branch you didn't create.",
   "highlights": [
-    "Guidance for future agents working in this repository.",
-    "Repository Context",
-    "This is the main HackTricks mdBook repository. The related cloud book lives at:",
-    "`/Users/carlospolop/git/hacktricks-cloud`"
+    "Cost-aware origin policy: public hosts must load the search index only from the hacktricks-searchindex repo, never same-origin, because serving the large index from hacktricks.wiki is expensive.",
+    "Environment-split loading: localhost, .local/.internal, loopback, RFC1918, CGNAT, link-local, and private IPv6 load only same-origin mdBook output, with language-prefixed path first and root English fallback.",
+    "Lazy loader contract: no search worker or index download until the visitor actually opens or uses search; remote gzip responses cached 24h per origin with stale-cache fallback preserved.",
+    "Dual-copy awareness: theme/ht_searcher.js and generated book/theme/ht_searcher.js must both be updated or the book rebuilt when production deploys the built directory.",
+    "Explicit branch hygiene: one short-lived branch per change, delete only your own completed branch/worktree after a verified merge, never touch default, protected, shared, or unrelated branches."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1148 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a notably disciplined instruction file for a content-heavy docs repo: it encodes a real cost constraint (egress on the public origin) as an explicit, testable source policy rather than a vague preference, and it names the exact artifacts, workflows, and fallback paths involved. The lazy-loading and cache-staleness rules show genuine production scar tissue, and the branch-hygiene section treats git state as a shared resource with clear authorization boundaries. The only weakness is a hardcoded local path to a sibling repo, which is a portability smell but a minor one given the dual-repo workflow.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "06f4225bd930eb52895779d220005f42ef503464"
   },
   "discovered_at": "2026-12-02T23:35:15.588946+00:00",
-  "repo": "HackTricks-wiki/hacktricks"
+  "repo": "HackTricks-wiki/hacktricks",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

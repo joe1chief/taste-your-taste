@@ -4,14 +4,15 @@
   "description": "Share coding agents with your team on phone and desktop",
   "url": "https://github.com/LodyAI/Lody",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Every invariant has an owner, a doc, and a test that fails loudly when the boundary is crossed.",
   "highlights": [
-    "Repository rules",
-    "`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only.",
-    "Read the ancestor and scoped `AGENTS.md` files for the paths you change, then",
-    "the Specs, `.agents/docs/` pages, module READMEs, and the notes they link."
+    "Hierarchical AGENTS.md scoping: read ancestor and path-scoped rule files before touching code, with CLAUDE.md as a symlink so there is exactly one source of truth.",
+    "Explicit public/private boundary enforcement: no dependency on private backend packages, cloud protocol DTOs isolated in packages/cloud-api, and a pnpm check:public-boundary gate.",
+    "Documentation lifecycle discipline: Specs express intent, docs explain implementation, notes record decisions — and stale notes must be fixed in the same PR (maintenance on read).",
+    "Anti-slop test policy: delete source-string/regex assertions, mock-call-only checks, and duplicates; assert observable behavior at real boundaries including failures.",
+    "Deterministic testing mandate: injected clocks, fake timers, synthetic fixtures, no real sleeps, wall-clock races, network, or scheduler luck."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2810 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent governance: instead of a monolithic style guide, it routes readers to the nearest authoritative scope and makes documentation drift a same-PR defect. The rules are written as complete sentences with explicit rationale and ceilings rather than compressed fragments, which keeps them auditable and resistant to silent erosion. The strongest signal is the refusal to let tests or docs become theater — checks and translations establish neither correctness nor approval, and shallow tests are actively deleted.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -25,5 +26,7 @@
     ".agents/CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-29T09:39:20.054934+00:00",
-  "repo": "LodyAI/Lody"
+  "repo": "LodyAI/Lody",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

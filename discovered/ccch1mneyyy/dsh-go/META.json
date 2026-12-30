@@ -3,15 +3,16 @@
   "language": "Dart",
   "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
   "url": "https://github.com/ccch1mneyyy/dsh-Go",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship the shortest thing that works, but never let a silent failure or a stale branch slip past the gate.",
   "highlights": [
-    "AGENTS.md",
-    "dsh-Go 是 DeepSeek Harness 的手机应用：Flutter 原生界面 + 纯 Dart 客户端 + 打过补丁的 DSH 引擎运行时。Android 版在 PRoot 里运行 `dsh web`；鸿蒙版共用同一套 Dart，宿主是 ArkTS（`app/ohos/`），引擎跑在 App 进程内的 Node 里（`runtime/ohos/`，见 [docs/architecture.md §3B](docs/architecture.md)）。改动前先读 [CONTRIBUTING.md](CONTRIBUTING.md)（贡献与验证契约）与 [docs/architecture.md](docs/architecture.md)。",
-    "app/                         Flutter App：原生界面、Riverpod 状态、l10n、手机操控",
-    "app/lib/l10n/parts/          界面文案的中英文 ARB 输入"
+    "Hard policy layer: no external PRs, no force-pushing main, no committing or pushing without explicit request, and stage only explicit paths.",
+    "Generated artifacts are never hand-edited — ARB inputs, guide sources, and engine patches each have a named generator and a --check gate.",
+    "Anti-over-defense doctrine: a guard is only justified if you can name the trigger condition; otherwise delete the branch.",
+    "Cross-platform parity is enforced mechanically — HarmonyOS changes must not alter Android runtime bytes, verified by android-targets and android-version-tree gates.",
+    "Honest verification: CI green is explicitly declared insufficient; device-only features must be proven on real hardware or marked 'not run' with a reason."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance because it pairs strict safety rails with an explicit anti-slop counterweight, so the model is told both what to protect and what not to build. The 'over-defense is also a defect' section is the standout: it gives a falsifiable test (can you name the trigger?) instead of vague minimalism, and it carves out security boundaries that must stay strict while still requiring a recovery path. The git baseline discipline and the refusal to treat CI as proof of device correctness show a team that has been burned by real regressions and encoded the lessons.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-22T09:02:23.284877+00:00",
-  "repo": "ccch1mneyyy/dsh-Go"
+  "repo": "ccch1mneyyy/dsh-Go",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

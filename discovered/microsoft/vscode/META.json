@@ -4,13 +4,14 @@
   "description": "Visual Studio Code",
   "url": "https://github.com/microsoft/vscode",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "vibe": "A terse signpost that trusts the repo's own docs over agent hand-holding.",
   "highlights": [
-    "VS Code Agents Instructions",
-    "This file provides instructions for AI coding agents working with the VS Code codebase.",
-    "For detailed project overview, architecture, coding guidelines, and validation steps, see the [Copilot Instructions](.github/copilot-instructions.md)."
+    "Delegates all substantive guidance to .github/copilot-instructions.md instead of duplicating rules",
+    "Keeps the agent entry point minimal to avoid drift between instruction files",
+    "Points agents to architecture, coding guidelines, and validation steps in one place",
+    "Treats the repository's existing documentation as the single source of truth"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a deliberately thin instruction file that resists the common anti-pattern of sprawling, duplicated agent rules. By funneling agents to a canonical Copilot instructions document, it keeps guidance maintainable and consistent across tooling. The restraint signals mature engineering taste: one source of truth, minimal surface area for staleness.",
   "files": [
     "AGENTS.md"
   ],
@@ -18,5 +19,7 @@
     "AGENTS.md": "60e93c4cc64a5034f05693dffe83739d29e6f4ce"
   },
   "discovered_at": "2026-11-07T07:58:37.892400+00:00",
-  "repo": "microsoft/vscode"
+  "repo": "microsoft/vscode",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The JavaScript and API powered WordPress.com",
   "url": "https://github.com/Automattic/wp-calypso",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo map with a security guardrail, a deprecation radar, and zero tolerance for narrating comments.",
   "highlights": [
-    "AGENTS.md",
-    "Confidentiality",
-    "CRITICAL: This is a **public repository**. Never put an internal link or hostname in a PR description, review comment, commit message, code comment, or any other public-facing text: no wordpress.com URLs (internal sites and P2s), no Slack, Linear, HackerOne, private GitHub repository, or GitHub Enterprise URLs, and no other internal tool URLs. Use shortlinks instead: `PCYsg-hS-p2` for a P2 post, `p<message>-slack-<channel>` for a Slack message (`p<message>/<thread>-slack-<channel>` for a reply in a thread), and the bare issue key (`LIN-123`) for Linear.",
-    "Repository layout"
+    "Hard confidentiality rule: no internal URLs (P2, Slack, Linear, HackerOne, private GitHub) in any public-facing text — use shortlinks like `PCYsg-hS-p2` or bare issue keys instead.",
+    "Explicit deprecation warnings baked into the map: `packages/calypso-products` is marked 'Avoid' and frozen in favor of backend-driven data via `@automattic/api-queries`.",
+    "Client boundary discipline: Dashboard is self-contained (TanStack Query/Router) and must not reuse Calypso client code, while Jetpack Cloud and A8C for Agencies do.",
+    "Anti-slop comment rule: ban verbose change-narration comments; only keep non-obvious rationale, gotchas, or context links, matching surrounding density.",
+    "Type safety enforced at the source — `@ts-expect-error`, `@ts-ignore`, and `as any` require justification in the PR description."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a senior maintainer's orientation doc rather than a generic style guide: it maps the monorepo's real fault lines (legacy Redux Calypso vs. modern Dashboard, frozen packages, externally-published artifacts whose shape is a contract) so agents don't wander into dead ends. The confidentiality section is unusually sharp for a public repo, converting a leak risk into concrete shortlink syntax. Combined with the comment and type-error rules, it targets the exact failure modes of AI-generated code — narration, suppression, and cargo-culting deprecated APIs.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "ae6716cd4b629f2f0183eaea406b7e0a4eaac8c1"
   },
   "discovered_at": "2026-11-13T08:53:29.753471+00:00",
-  "repo": "Automattic/wp-calypso"
+  "repo": "Automattic/wp-calypso",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

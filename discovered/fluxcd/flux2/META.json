@@ -4,14 +4,15 @@
   "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
   "url": "https://github.com/fluxcd/flux2",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "GA-grade GitOps CLI discipline: no secrets, no panics, no shelling out, no hand-edited generated files.",
   "highlights": [
-    "Guidance for AI coding assistants working in `fluxcd/flux2`. Read this file before making changes.",
-    "Contribution workflow for AI agents",
-    "These rules come from [`fluxcd/flux2/CONTRIBUTING.md`](https://github.com/fluxcd/flux2/blob/main/CONTRIBUTING.md) and apply to every Flux repository.",
-    "Do not add `Signed-off-by` or `Co-authored-by` trailers with your agent name. Only a human can legally certify the DCO."
+    "Explicit AI-agent contribution protocol: no agent Signed-off-by, mandatory Assisted-by trailer, human DCO preserved via -s.",
+    "Security-first code quality checklist: no secrets in logs, no path traversal, no command injection via os/exec, TLS verification on by default.",
+    "Strict output discipline: machine-readable data to stdout via rootCmd.OutOrStdout(), human status to stderr via stderrLogger with defined Unicode symbols.",
+    "Backward compatibility is mandatory because Flux is GA — every new export in pkg/ is treated as a permanent commitment.",
+    "Generated artifacts (cmd/flux/manifests/*.yaml) are never hand-edited; the bundle.sh pipeline and sentinel file enforce provenance."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3574 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This file reads like a maintainer's contract rather than a generic style guide: it encodes legal (DCO), security, and API-stability constraints that are easy for agents to violate silently. The combination of concrete anti-patterns (no os/exec for git/helm/kustomize, no panic in runtime paths, no unchecked I/O) with exact remediation patterns (defer, %w wrapping, internal/utils.Apply) makes it unusually actionable. It also correctly scopes agent behavior around a GA product where a single leaked token or breaking flag change is a real incident.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "9fe1a1b669dc893d3afd84e2bcbfa8f910a38232"
   },
   "discovered_at": "2026-12-08T12:34:00.364661+00:00",
-  "repo": "fluxcd/flux2"
+  "repo": "fluxcd/flux2",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

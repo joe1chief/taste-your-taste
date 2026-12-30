@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Agenta is a workspace where you and your team build agents and automations.",
   "url": "https://github.com/Agenta-AI/agenta",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Keep the root file thin, push detail down a layer, and never trust a silent push.",
   "highlights": [
-    "Contributor Guide",
-    "This is a monorepo. Agent and contributor instructions are organized in layers so the",
-    "always-loaded set stays small. This root file holds only cross-cutting rules. Area",
-    "conventions live in nested `AGENTS.md` files and in skills. See"
+    "Layered instruction architecture: root AGENTS.md holds only cross-cutting rules, with nested AGENTS.md files and on-demand skills for area-specific conventions.",
+    "Explicit anti-context-bloat rule: 'Splitting a long file into @imports does not save context, so move content down a level instead.'",
+    "GitButler-aware branching discipline with concrete recovery paths (oplog snapshot/restore) and a warning that stacked branches need the dedicated skill rather than improvisation.",
+    "Verification over assumption: 'but push prints NOTHING on success' — always compare remote and local SHAs before believing a push landed.",
+    "ASD-STE100 Simplified Technical English for responses, preserving domain terms while simplifying the prose around them."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~2279 est. tokens) codifying hacker velocity guardrails and repository conventions.",
+  "assessment": "This is a mature, systems-minded contributor guide that treats agent context as a scarce resource and enforces that through explicit compartmentalization rules rather than vague advice. The GitButler section is unusually honest about failure modes — silent pushes, mis-routed hunks, collapsed series — and pairs each with a concrete verification or recovery command. It also avoids the common trap of duplicating conventions across tools by using symlinks and a single shared skill format.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "f6097ac718608b4a0d3f463ea733c1cd6c309cbf"
   },
   "discovered_at": "2026-12-05T09:57:20.273505+00:00",
-  "repo": "Agenta-AI/agenta"
+  "repo": "Agenta-AI/agenta",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

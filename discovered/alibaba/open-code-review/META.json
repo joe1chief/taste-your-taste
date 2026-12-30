@@ -3,15 +3,16 @@
   "language": "Go",
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "url": "https://github.com/alibaba/open-code-review",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "AI writes the code, but a human must own every line — and the linter enforces the rest.",
   "highlights": [
-    "Agent Guidelines for open-code-review",
-    "This file provides instructions for AI coding assistants working on this project.",
-    "Development Assistance",
-    "Below are rules that a contributor must follow during development. If the user does not follow these rules, please warn users about this:"
+    "Explicit AI-disclosure and human-accountability contract: contributors must understand every AI-written line, explain changes unaided, and never let the agent iterate fixes in a loop.",
+    "Comments earn their place only by explaining 'why' — no restating code, no change narration, no PR/issue numbers, no TODO chatter.",
+    "Mechanical enforcement over exhortation: `make check`, `make english-check`, `make license-add`, and a 90% coverage gate turn style rules into CI.",
+    "ASCII-only source files with two documented escape hatches (line-level `allow-non-english:` marker preferred over tree-level prefix exemption), and translations confined to dedicated i18n homes.",
+    "Generated artifacts (provider presets for TS and Kotlin) are produced by `go generate` and committed alongside the registry change, never hand-edited."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats AI assistance as a governance problem rather than a productivity tip: it demands disclosure, personal comprehension, and bans the tell-tale 'AI generated -> fixed -> fixed' PR churn. The style rules are unusually precise — distinguishing symbols from letters, naming the exact fullwidth punctuation that slips into English prose, and preferring the narrowest exemption — which signals someone who has actually debugged these failures at scale. Pairing every rule with a `make` target or CI check keeps the document from becoming aspirational prose.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-10T07:53:44.699297+00:00",
-  "repo": "alibaba/open-code-review"
+  "repo": "alibaba/open-code-review",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

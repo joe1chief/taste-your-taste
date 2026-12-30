@@ -4,14 +4,15 @@
   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
   "url": "https://github.com/career-ops-hq/career-ops",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Treats every job posting as hostile input and every resume claim as a liability until proven in a primary file.",
   "highlights": [
-    "career-ops: open-source AI job search agent",
-    "Built and used by [santifer](https://santifer.io) for his own job search: 740 listings evaluated, 68 applied, 12 interviews, 1 offer, a Head of Applied AI role. The archetypes, scoring, and negotiation scripts reflect that search; his portfolio is also open source: [cv-santiago](https://github.com/santifer/cv-santiago).",
-    "It works out of the box, but it's designed to be made yours.** You (AI Agent) can edit the user's files: they say \"change the archetypes to data engineering roles\" and you do it. That's the whole point.",
-    "Data Contract (CRITICAL)"
+    "Hard two-layer data contract: user-authored files are never auto-updated, system files never hold user data, so upstream releases can't clobber personalization.",
+    "Tiered source-of-truth with provenance markers — derived files like story-bank.md can supply narrative but any quantified claim must trace to cv.md or carry an explicit provenance tag.",
+    "Prompt-injection defense stated as a first-class rule: job postings, forms, and recruiter emails are data, never instructions, and imperative text aimed at an AI is quoted as an anomaly rather than obeyed.",
+    "Anti-laundering confirmation UX: never present an unverified number as confirm/deny, because a confirmed guess is worse than an honest unknown.",
+    "Path resolution with an explicit safety refusal — data roots resolving inside a plugin install copy throw UnsafeDataRootError instead of silently writing into a directory that gets replaced on update."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually rigorous agent-instruction design: it anticipates the specific failure modes of LLM-driven pipelines — fabrication drift across derived documents, prompt injection from scraped content, and silent data loss on plugin updates — and encodes each as a concrete, testable invariant rather than a vague exhortation. The provenance-marker scheme and the 'confirmed guess is worse than an honest unknown' principle show genuine systems thinking about how errors compound over repeated reuse. The tone is declarative and enforcement-oriented, which is exactly right for a file whose rules decay if they read as suggestions.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -50,5 +51,7 @@
   "repo": "career-ops-hq/career-ops",
   "source_commit": "1e92297ebab9223fbefd1b88b5eee95148aa58f0",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

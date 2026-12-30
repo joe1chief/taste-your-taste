@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",
   "url": "https://github.com/JetBrains/thinkrail",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Fractal module boundaries, zero comments, and a subtraction pass before every handoff.",
   "highlights": [
-    "ThinkRail",
-    "The agentic IDE that gets better every time you use it, built around the `pi` coding agent. The app is",
-    "a thin host that runs `pi` and bridges it to a rich UI; `pi` owns models, skills, compaction, cost, and",
-    "session state."
+    "Every package and meaningful sub-module owns a SPEC.md declaring responsibility, public surface, allowed dependencies, and forbidden reaches; siblings import only through index.ts barrels.",
+    "Comments are near-zero by policy — rationale, trade-offs, and post-mortems live in the owning spec, not in code.",
+    "Suppressions are treated as design signals: no biome-ignore, @ts-expect-error, or `as any` to make a gate pass without explicit user approval.",
+    "A mandatory subtraction pass removes avoidable abstractions, state owners, dependencies, and fallbacks before handoff, with material removals reported.",
+    "Analytics is classifier-only: errors report type, code, and ThinkRail stack frames to PostHog, never message text."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent guidance: it encodes architectural invariants as enforceable gates (check:deps, check:boundaries, check:seams, check:spec-surface, check:compiler) rather than aspirational prose, and it explicitly separates durable intent (specs) from ephemeral code. The proportional-context rule and the anti-suppression stance are the standout moves — they prevent the two most common failure modes of agentic coding, context bloat and gate-gaming. The subtraction pass and 'green gates are necessary but not sufficient' framing show genuine craft-level skepticism about passing CI as a proxy for good design.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-26T07:12:45.780190+00:00",
-  "repo": "JetBrains/thinkrail"
+  "repo": "JetBrains/thinkrail",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

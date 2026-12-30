@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
   "url": "https://github.com/nightly-labs/openbot",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats user data, wire contracts, and the Electron trust boundary as load-bearing walls, and writes every instruction like a spec.",
   "highlights": [
-    "Repository guidance",
-    "Communication",
-    "Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,",
-    "explanations, final answers, commit messages, PR descriptions, and review comments. Be as concise as"
+    "Non-negotiable rules are explicitly separated from defaults: migrations are irreversible with no backup, released Team API adapters are permanent, and the renderer-to-main trust boundary must never be weakened.",
+    "Effect 4.0.0 discipline is unusually precise: named Effect.fn/Effect.gen, Context.Service, explicit layers, Schema.TaggedError, decode at boundaries only, no paired Promise wrappers, no generic retry/fallback policies.",
+    "Local-first product invariants are stated as architecture, not marketing: SQLite is the source of truth, Cloudflare holds only accounts and memberships, and agents keep identity across provider switches and restarts.",
+    "Check policy is anti-slop in the literal sense: forbid broad local lint/typecheck/build runs, mandate narrowest relevant test file, one worker, one project at a time, and forbid bypassing the pre-commit hook.",
+    "Operational safety rules for processes and secrets: never pkill by pattern, never drive another worktree's app, never print tokens, never create new dotenv key pairs."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes real architectural judgment rather than generic style preferences. It distinguishes irreversible constraints from adjustable defaults, names the exact failure modes it is preventing (data loss on migration, protocol drift, trust-boundary erosion, secret leakage, machine overload), and gives concrete commands instead of vague exhortations. The Effect section in particular reads like a senior engineer's review checklist, forbidding the common anti-patterns (Promise-wrapping Effects, re-validating trusted internals, generic retry layers) that quietly rot codebases.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "6f86c8a48f39c77907c9d8daf155ee650eab7b4d"
   },
   "discovered_at": "2026-10-27T07:01:02.128128+00:00",
-  "repo": "nightly-labs/openbot"
+  "repo": "nightly-labs/openbot",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

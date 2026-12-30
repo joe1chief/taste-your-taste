@@ -4,14 +4,15 @@
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "url": "https://github.com/CopilotKit/OpenBot",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship nothing that breaks a live server, and prove every feature through the real product, not a mock.",
   "highlights": [
-    "**Before you change the API or the database, read",
-    "[docs/api-and-migrations.md](docs/api-and-migrations.md). Not optional.** That means anything under",
-    "`api/`, an app's requests (web app, OpenBot Desktop, OpenBot Mobile, the Recorder), a database change,",
-    "or `release-policy.json`. OpenBot is live: anything a released app uses keeps working for 12 months,"
+    "Server-first API evolution: spec PR, then server, then app code, with a required server compatibility gate.",
+    "12-month compatibility promise for released apps and migrations that never break a running server.",
+    "Functional and regression tests only; no mock-heavy tests, and assertions target state (role, aria, URL) rather than copy.",
+    "Parity rule: anything a built-in Bot can do must work for any AG-UI-connected Bot, proven with a stock agent.",
+    "Feature completion requires docs, a screen-guide entry, and an OpenBot tool, enforced by tests that fail on missing entries or 'not yet'."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1891 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined taste for an open-source AI product: it treats compatibility, observability, and agent parity as hard invariants rather than aspirations, and encodes them in CI-enforced tests instead of prose alone. The insistence on real-browser verification, screenshot diffs, and stock-agent end-to-end tests shows a bias toward proving behavior in production conditions. The anti-slop rules are concrete and falsifiable, which makes them enforceable rather than decorative.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "f0213712c40538b5080c3056dffe38e8e8b1b3dd"
   },
   "discovered_at": "2026-12-12T16:15:20.233260+00:00",
-  "repo": "CopilotKit/OpenBot"
+  "repo": "CopilotKit/OpenBot",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

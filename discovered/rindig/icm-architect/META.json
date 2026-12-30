@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
   "url": "https://github.com/RinDig/icm-architect",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "The folder is the architecture: numbered stages, tiny catalogs, and a check at every gate.",
   "highlights": [
-    "Build workspaces where the folder structure does the orchestration. One agent, reading the right files at the right moment, replaces a multi-agent framework: numbered folders carry",
-    "Method: Interpretable Context Methodology (Van Clief & McDermott, arXiv:2603.16021, MIT-licensed). It runs in any agent or model that can read files: nothing in a workspace depends",
-    "Every ICM starts from these ten. They are defaults: when you know what works and need a nuanced change, break one on purpose and write why in the nearest `CONTEXT.md` or `AGENTS.md",
-    "One folder, one job (Unix, Parnas). Each folder does a single step or holds a single kind of thing, and states its own purpose in a file inside itself. The structure is the documen"
+    "Ten explicit invariants with a stated escape hatch: break one on purpose and write down why in the nearest CONTEXT.md or AGENTS.md.",
+    "Routing files are catalogs, not content stores: AGENTS.md stays under ~60 lines and only points down; any fact has exactly one home and a link beats a copy.",
+    "Every stage ends at a check (person, script, or small model) writing check.md with pass/fail; a fail stops the run because a wrong turn caught here is not amplified downstream.",
+    "Restructure mode is paranoid in the right way: inventory first, find referrers including outside consumers, propose before moving, copy-verify-remove, and case-fold collision checks for Windows/macOS.",
+    "Anti-over-structure ladder: chat, then saved prompt, then folders and one agent; if the job fits in one saved prompt, say so and build nothing."
   ],
-  "assessment": "Structured `SKILL.md` specification (~3505 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined agent-architecture writing: it treats context as a filesystem design problem with explicit token budgets (~8,000 per step), verifiable state on disk, and a cold-start 'walk test' that turns documentation quality into a testable property. The guardrails are notable for naming where the method loses (real-time multi-agent, high concurrency, mid-pipeline branching) and for making the migration path safe against silent data loss rather than merely tidy. It reads like someone who has been burned by hand-edited indexes, duplicated facts, and speculative folder trees.",
   "files": [
     "SKILL.md"
   ],
@@ -19,5 +20,7 @@
     "SKILL.md": "32b876a5fa8da689bc86582ec1dbf022008f34c0"
   },
   "discovered_at": "2026-12-07T10:43:24.889673+00:00",
-  "repo": "RinDig/icm-architect"
+  "repo": "RinDig/icm-architect",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

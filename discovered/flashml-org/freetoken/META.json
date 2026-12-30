@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
   "url": "https://github.com/FlashML-org/FreeToken",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Engineering Craft",
+  "vibe": "Every line must be defensible by a human, every test must earn its place, and every comment must explain a why.",
   "highlights": [
-    "Instructions for AI coding agents",
-    "Read [CONTRIBUTING.md](CONTRIBUTING.md) first. It is binding for humans and agents alike; this file only summarises the parts that matter when an agent is doing the work.",
-    "AI policy",
-    "AI-assisted code is welcome. Submitting code the contributor does not understand is not. The human behind the PR owns every line, has run it on real hardware, and can explain it to a reviewer without AI help."
+    "AI-assisted code is welcome, but the human owns every line and must be able to explain it without AI help; fully autonomous agents are explicitly told not to contribute.",
+    "Tests must be justified by naming the future change that would turn them red; if the only answer is 'editing the test', the test is not written.",
+    "Agents are barred from running git push, gh pr create/comment, or issue creation on the user's behalf, and from reporting tests or benchmarks as run when they were not.",
+    "Comments are restricted to non-obvious 'why' in one or two lines, ASCII-only, with configuration files getting no comments at all.",
+    "Performance changes require A/B numbers against main, and verification means re-running the exact failing command, request, or checkpoint."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats the agent as a collaborator with a human owner rather than an autonomous code generator, which directly counters the most common failure mode of AI contributions: plausible-looking code nobody understands. The test policy is unusually sharp, replacing vague coverage goals with a falsifiability test ('name the future change that would turn it red'), and the comment and commit rules enforce a consistent, low-noise style. The explicit prohibition on autonomous contribution and on fabricated test reports shows a mature understanding of where agentic coding actually breaks trust.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "01a8e315aa0333e1836f98830c6455929c25b3e9"
   },
   "discovered_at": "2026-11-02T08:36:39.989151+00:00",
-  "repo": "FlashML-org/FreeToken"
+  "repo": "FlashML-org/FreeToken",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

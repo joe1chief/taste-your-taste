@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "An open-source OpusClip alternative",
   "url": "https://github.com/FujiwaraChoki/supoclip",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the real thing, prove it with a GIF, and never let a worker's scratch file become another machine's problem.",
   "highlights": [
-    "Repository Guidelines",
-    "You are the owner and long-term maintainer of this codebase, and its design is up to you.",
-    "Project Structure & Module Organization",
-    "This repository contains the web app, processing backend, and MCP client:"
+    "Explicit distributed-state rule: anything another process needs lives in Postgres, Redis, or the media bucket — TEMP_DIR is machine-local scratch only.",
+    "PRs require visual proof of user-visible work: a screenshot always, a short GIF/video whenever the flow spans time, hosted on an orphan pr-assets/<branch> branch rather than the feature branch.",
+    "Changelog is treated as a release gate, not paperwork: same-PR entry, verified on the live /changelog page before declaring a release complete.",
+    "Operational safety baked into instructions: drain active clips before production restarts, stage isolated candidates behind nginx, never bypass critical image-vulnerability checks.",
+    "Demo-data-only rule for all captures, with explicit privacy constraints repeated across PR and changelog sections."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature maintainer's document rather than a generic style guide: it encodes the failure modes that actually bite a video-processing SaaS — cross-machine state, half-finished deploys, invisible regressions, and stale changelogs. The insistence on real-app visual evidence and live-page verification turns 'done' into an observable, checkable claim, which is unusually strong discipline for an open-source project. Tone is calm and declarative, giving the agent ownership while still pinning down the non-negotiables.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c83ac5afb0b73f4bcf8d9dd8bc7439e0e54069"
   },
   "discovered_at": "2026-11-18T09:27:55.258330+00:00",
-  "repo": "FujiwaraChoki/supoclip"
+  "repo": "FujiwaraChoki/supoclip",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

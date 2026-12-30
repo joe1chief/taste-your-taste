@@ -4,14 +4,15 @@
   "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
   "url": "https://github.com/SimonSchubert/omalauncher",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships to real users, so every shortcut gets a migration, a test, and a comment baseline that only ratchets down.",
   "highlights": [
-    "Working on Omalauncher",
-    "This file is for coding agents (and people) changing this repository. Read",
-    "[README.md](README.md) for what the app is, then",
-    "[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), which also lists where to change"
+    "Four named update mechanisms (rootfs step id, Versioned migration, ManagedFiles policy, Compiler.LEVEL) are the only sanctioned ways to change persisted data — never delete an old reader.",
+    "CommentPolicyTest enforces a per-file comment baseline that can only decrease; comments are reserved for external facts, issue links, and tool directives.",
+    "Two-flavor discipline: restricted permissions live in the foss manifest and code branches on context.declares(...), never on flavor, with a checked play-permissions.txt.",
+    "Widget docs ship inside the app because on-device agents only know what's written there — a language change is incomplete without the matching docs page and SINCE entry.",
+    "HardcodedTextTest plus a 16-locale translation requirement (with German lowercase/casual rules) makes localization a build failure, not a review nit."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1814 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance: it encodes the non-obvious invariants that a diff can't reveal — Play-install compatibility, JVM 11/17 cross-module constraints, and the fact that the app's own agents read shipped docs. The comment policy is the standout: instead of pleading for fewer comments, it makes the baseline a monotonic ratchet and redirects the impulse into names, types, thread annotations, and failing tests. The 'fix what's asked' rule and the explicit separation of the two kinds of agent keep scope creep and confusion out of the loop.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-12-10T16:08:20.777374+00:00",
-  "repo": "SimonSchubert/omalauncher"
+  "repo": "SimonSchubert/omalauncher",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

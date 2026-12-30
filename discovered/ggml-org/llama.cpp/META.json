@@ -4,14 +4,15 @@
   "description": "LLM inference in C/C++",
   "url": "https://github.com/ggml-org/llama.cpp",
   "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "vibe": "AI may type, but a human must own every line, every comment, and every commit.",
   "highlights": [
-    "Instructions for llama.cpp",
-    "> [!IMPORTANT]",
-    "> AI-generated code is allowed. What is **not** allowed is submitting code you do not understand. You are 100% responsible for every line, however it was produced.",
-    "> Read more: [CONTRIBUTING.md](CONTRIBUTING.md)"
+    "AI-generated code is permitted only if the contributor fully understands, can debug, and can defend it without AI help; autonomous agents are explicitly told to exclude the repo.",
+    "Hard prohibition on AI-written PR descriptions, commit messages, reviewer replies, and any automated git push or PR creation, with a stated ban penalty.",
+    "Complexity is treated as a security and maintenance multiplier: a simpler change doing 90% of the job beats a complex one doing 100%.",
+    "Strict ASCII-only, caveman-simple comment style (ASD-STE100), no hard-wrapping, no comments that restate code, and write code before comments.",
+    "Agents must verify contributor comprehension, search existing issues/PRs first, and pause for confirmation before large or novel-pattern changes."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is one of the most disciplined agent instruction files in open source: it reframes the AI question from 'is the code good?' to 'is the human accountable for it?', which is the only durable defense against review-capacity collapse in a 130k-star C++ project. The concrete, example-driven comment and commit rules (good/bad pairs, ASCII-only, no column wrapping) are unusually actionable and directly encode the maintainers' real review pain. The explicit ban threat and the instruction to autonomous agents to blacklist the repo show a team that has already been burned and is willing to trade contributor volume for signal quality.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -20,5 +21,7 @@
     "AGENTS.md": "4bb0cf7f0df492f4afbdfc271ab92bc4fe7c32d3"
   },
   "discovered_at": "2026-10-20T06:50:50.788934+00:00",
-  "repo": "ggml-org/llama.cpp"
+  "repo": "ggml-org/llama.cpp",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

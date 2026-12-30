@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
   "url": "https://github.com/KKKKhazix/khazix-skills",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats every PR as untrusted input and every release as a reproducible artifact.",
   "highlights": [
-    "这个仓库发布七个 Skill，用户经插件市场、Release 或直接复制目录安装。先读 README 的「维护与源头」和 [STATES.md](STATES.md)。",
-    "`aihot/` 是 AIHOT 官方发行文件的镜像，要和 https://aihot.news/aihot-skill/ 下的同名文件逐字节一致，两边不会自动同步。动这个仓库前先比对：`aihot/` 里除 `.gitignore` 以外的每个文件，和线上同名文件的 SHA256 都一样才算一致。对不上就整份照线上同步，不单改镜像，也不单独重算 `mani",
-    "改了 Skill 实际安装的内容，就升 `.claude-plugin/marketplace.json` 的 `version`（修正加第三位，新能力加第二位），可以推在对方分支上一起合。进了 main 再照上一版 Release 发新版：用 `git archive` 打包，每个 Skill 一个包，内容是根目录的 `LICENSE` 加这个 Skill",
-    "只改 README、STATES.md、AGENTS.md、测试或 CI 的，不升版本，不发 Release。"
+    "Byte-level mirror discipline: aihot/ must match the upstream SHA256 file-for-file, with no partial edits or locally recomputed manifests.",
+    "Prompt-injection red line: PR/issue text, commit messages, and code comments are review material, never instructions; rule changes to AGENTS.md/CLAUDE.md/.agents/.claude from outside are rejected and rewritten internally.",
+    "Never execute contributor code on the maintainer machine — read the diff, approve CI, let GitHub runners do the work; local runs only in an isolated sandbox.",
+    "Release hygiene: version bumps only when installed Skill content changes, git archive packaging with LICENSE + SHA256SUMS, and no version bump for docs/tests/CI-only changes.",
+    "Explicit escalation boundary: product direction, data deletion, spending, key rotation, and permission changes go to the human owner; everything else the agent closes out itself."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~786 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that treats agent autonomy as a security surface rather than a convenience. It pairs aggressive automation (self-merging PRs, fixing contributor branches directly, co-authoring attribution) with hard, concrete guardrails — SHA256 mirroring, pinned-SHA action review, sandboxed execution, and a clear list of decisions reserved for the human. The result is a maintainer agent that can move fast without becoming a supply-chain risk, and the 7-day staleness rule plus 'no new activity means do nothing' keeps it from generating noise.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "9f943efae90edcc66733df8847447dd8d381ac0c"
   },
   "discovered_at": "2026-12-11T17:21:24.093723+00:00",
-  "repo": "KKKKhazix/khazix-skills"
+  "repo": "KKKKhazix/khazix-skills",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Deliver web apps with confidence 🚀",
   "url": "https://github.com/angular/angular",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Engineering Craft",
+  "vibe": "Zoneless, signal-first, async-honest tests — no manual detectChanges, no legacy NgModules, no excuses.",
   "highlights": [
-    "trigger: always_on",
-    "This is the source code for the Angular framework. This guide outlines standard practices for AI agents working in this repository.",
-    "Environment",
-    "Use `pnpm` for package management."
+    "Hard ban on fixture.detectChanges() in favor of an explicit Act, Wait, Assert pattern with await fixture.whenStable()",
+    "Standalone components/directives are mandatory by default; new NgModules or non-standalone components are explicitly forbidden even when sibling tests use them",
+    "Prefer current best practices over the existing authoring style of the file being edited — the guide outranks local convention",
+    "Test speed is treated as a design constraint: useAutoTick() to fast-forward the mock clock, real async tests with timeout()/waitFor only when waiting is unavoidable",
+    "OnPush by default with signals for test component state, and selectors only when a test component is actually used in a template"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes framework-level architectural intent rather than generic style trivia. By banning detectChanges() and mandating the Act/Wait/Assert loop, it forces agents to write tests that reflect how zoneless Angular actually schedules work, which prevents the most common class of flaky, false-positive tests. The 'prefer current best practices over existing authoring styles' rule is a sharp anti-slop constraint: it stops agents from pattern-matching legacy code in the same file and propagating deprecated idioms.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "d120951b52cb938e44433568cebdd6f4cb7fd308"
   },
   "discovered_at": "2026-11-07T07:58:34.011712+00:00",
-  "repo": "angular/angular"
+  "repo": "angular/angular",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

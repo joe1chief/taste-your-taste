@@ -4,14 +4,15 @@
   "description": "An extremely fast Python package and project manager, written in Rust.",
   "url": "https://github.com/astral-sh/uv",
   "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "vibe": "Snapshot-tested, panic-free Rust with zero tolerance for test bloat or hidden inputs.",
   "highlights": [
-    "Read CONTRIBUTING.md for guidelines on how to run tools",
-    "ALWAYS ensure that new tests use the same style as existing tests for all parts of the test",
-    "ALWAYS check whether the behavior of a new test is already covered by an existing test",
-    "DO NOT run integration test scenarios in loops or share their snapshots with"
+    "Explicit integration tests with insta snapshots over loops, allow_duplicates!, or substring assertions",
+    "No panic!, unreachable!, unwrap(), unsafe, or clippy ignores; prefer if-let, let chains, and exhaustive matches",
+    "Test discipline: check for existing coverage, avoid redundant flag/quiet-level variants, keep parsing tests at their owning layer",
+    "Security-conscious CI: privileged workflows only via automation dispatcher, never suppress dangerous-triggers lint",
+    "Reader-first prose: no conversation leakage, no past-facing comments, descriptive variable names, top-level imports"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a senior maintainer's hard-won playbook: it encodes failure modes (snapshot duplication, hidden test helpers, wildcard match arms, lockfile churn) as explicit prohibitions rather than vague preferences. The emphasis on exhaustive matching and panic-free fallibility shows a systems-level bias toward compile-time safety, while the snapshot and test-layering rules keep a 92k-star repo's test suite fast and legible. The security and prose rules extend the same craft mindset to CI and maintainer communication.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "f6994e01b21a4453bd08a210821cb063d4442b90"
   },
   "discovered_at": "2026-11-19T09:39:15.208492+00:00",
-  "repo": "astral-sh/uv"
+  "repo": "astral-sh/uv",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

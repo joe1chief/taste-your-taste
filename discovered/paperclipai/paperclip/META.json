@@ -4,14 +4,15 @@
   "description": "The open-source app everyone uses to manage agents at work",
   "url": "https://github.com/paperclipai/paperclip",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Every entity is company-scoped, every contract is synchronized, and every data path is named before it's touched.",
   "highlights": [
-    "AGENTS.md",
-    "Guidance for human and AI contributors working in this repository.",
-    "1. Purpose",
-    "Paperclip is a control plane for AI-agent companies."
+    "Company-scoping is the default invariant for every domain entity, with explicit, narrowly justified exceptions documented inline.",
+    "Schema/API changes must propagate through all four layers (db, shared, server, ui) in lockstep — no partial contract drift.",
+    "Three distinct data paths (Telemetry, Observability, Run log) are disambiguated by file path, not by keyword, each with its own review intensity.",
+    "Verification is tiered: cheapest relevant check first, full typecheck/test/build only for PR-ready handoffs, and unrun checks must be explicitly reported.",
+    "Scoped rules live in rules/*.mdc with glob frontmatter, keeping architectural boundaries close to the code they govern."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent guidance: it encodes architectural invariants as enforceable rules rather than tribal knowledge, and it explicitly guards against the most common AI failure modes — keyword-based misclassification, silent scope creep, and claiming work done without verification. The tiered review model tied to data-path risk (strict for outbound telemetry, light for gated observability, none for local run logs) shows genuine systems judgment about blast radius. The insistence on naming exceptions and reporting skipped checks makes the rules auditable rather than aspirational.",
   "files": [
     "AGENTS.md",
     "docs/api/agents.md",
@@ -247,5 +248,7 @@
   "context_paths": [
     "tests/runner-e2e/fixtures/git-streaming/AGENTS.md",
     "tests/runner-e2e/fixtures/warm-continuity/AGENTS.md"
-  ]
+  ],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

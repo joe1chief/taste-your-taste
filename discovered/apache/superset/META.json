@@ -4,14 +4,15 @@
   "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
   "url": "https://github.com/apache/superset",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship typed, tested, security-scoped code — and prove your finding against the threat model before you file it.",
   "highlights": [
-    "LLM Context Guide for Apache Superset",
-    "Apache Superset is a data visualization platform with Flask/Python backend and React/TypeScript frontend.",
-    "Run Pre-commit Before Pushing",
-    "Always run pre-commit against the files changed by the current branch before"
+    "Security findings must name the violated SECURITY.md capability-matrix row and the assumed attacker principal, or be filed as questions instead of vulnerabilities.",
+    "Explicit trust-boundary model: Admin is fully trusted, operator misconfiguration is a deployment defect, and the codebase owns enforcement at every entry point.",
+    "Ongoing-refactor guardrails ban `any` types, JavaScript files, direct antd imports, custom CSS, and auto-incrementing IDs for new models.",
+    "Testing pyramid is inverted by preference: unit > integration > E2E, with `test()` over `describe()` to avoid nesting.",
+    "Pre-commit is scoped to branch-changed files so unrelated master failures never block independent work."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats the agent as a potential source of noise rather than just a code generator: the security section defines falsifiable criteria for what counts as a vulnerability, which directly suppresses speculative LLM-scanner reports. The refactor guardrails are concrete and enforceable (specific decorators, specific import paths, specific test runners) rather than aspirational style advice, and the pre-commit scoping rule shows real operational empathy for contributors on a large monorepo. The tone is authoritative without being hostile, and every constraint maps to a CI check or a documented policy.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -23,5 +24,7 @@
     ".github/copilot-instructions.md": "be77ac83a1895cfa9e271961ba1e565c273c717c"
   },
   "discovered_at": "2026-11-21T09:01:01.140584+00:00",
-  "repo": "apache/superset"
+  "repo": "apache/superset",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

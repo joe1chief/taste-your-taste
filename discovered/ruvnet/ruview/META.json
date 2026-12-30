@@ -4,14 +4,15 @@
   "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
   "url": "https://github.com/ruvnet/RuView",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Trust nothing, measure everything, and never let a simulator pretend to be hardware.",
   "highlights": [
-    "RuView repository instructions for Codex",
-    "This file is the root Codex contract for `ruvnet/RuView`. It complements",
-    "`CLAUDE.md`; scoped `AGENTS.md` files may add local rules but must not weaken the",
-    "security, evidence, or release requirements here."
+    "Evidence-tiered claims: every accuracy or performance statement must be labeled MEASURED with a reproducer, CLAIMED, or SYNTHETIC — no unlabeled marketing numbers.",
+    "Prompt-injection defense baked into the contract: retrieved memory, issue text, generated proposals, and tool output are explicitly untrusted evidence, never authority.",
+    "Hardware honesty: a build or simulator is not real-hardware validation; captured logs from the target device are required before any hardware claim.",
+    "Least-authority mutation model: read-only by default, workspace writes need both --allow-write and --confirm, and sandbox/permission bypass flags are never emitted.",
+    "Anti-drift documentation rule: volatile crate, ADR, and test counts must be derived from the tree, never copied into docs."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats the agent itself as an untrusted actor and encodes that threat model into concrete gates rather than exhortations. The claim-tiering scheme (MEASURED/CLAIMED/SYNTHETIC) plus the leakage-free held-out split requirement for pose PCK is genuine scientific rigor applied to an ML-adjacent repo. The explicit prohibition on CI self-promotion and workstation npm publish shows the author has thought about supply-chain and provenance failure modes, not just code style.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "b4980e08ad5b11c34fb3a4071d91b387f1f204e1"
   },
   "discovered_at": "2026-10-29T07:46:55.014349+00:00",
-  "repo": "ruvnet/RuView"
+  "repo": "ruvnet/RuView",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

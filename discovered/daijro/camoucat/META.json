@@ -3,15 +3,16 @@
   "language": "C",
   "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
   "url": "https://github.com/daijro/camoucat",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship a finished public product: no band-aids, no silent fallbacks, no flakes, and no code you can't justify.",
   "highlights": [
-    "Instructions for any coding agent working in this repository or writing code",
-    "against Camoucat: Claude Code, Codex, Cursor, Copilot, Gemini or anything else.",
-    "`CLAUDE.md` and `GEMINI.md` only import this file, and `.aider.conf.yml` reads",
-    "it, so there is one set of rules. Edit them here."
+    "Duplicated logic is treated as a serious defect because drifting copies produce detectable fingerprints.",
+    "Fallbacks are explicitly discouraged: a silent wrong answer in an anti-detect browser is itself a fingerprint, so failures must be loud.",
+    "Every spoofed value must come from recorded real-device distributions, never from memory or invented constants.",
+    "Settled architectural decisions live in ci/tribal-rules.yml with citations and are enforced by tests, preventing relitigation.",
+    "Flake policy is unusually rigorous: fix the non-determinism, never retry or loosen thresholds, and validate guards by breaking the code they protect."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~5173 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a mature, opinionated instruction file that treats the repository as a public product and encodes hard-won lessons as enforceable rules rather than suggestions. Its strongest move is tying process rules to domain risk — duplication, fallbacks, and fabricated values are framed as fingerprint leaks, which makes the constraints feel principled rather than bureaucratic. The testing and tribal-rules sections show real operational scar tissue, especially around CI/local divergence and timing-based flakiness.",
   "files": [
     "AGENTS.md"
   ],
@@ -21,5 +22,7 @@
     "GEMINI.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-12-13T15:13:32.182312+00:00",
-  "repo": "daijro/camoucat"
+  "repo": "daijro/camoucat",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

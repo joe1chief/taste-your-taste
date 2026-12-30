@@ -4,14 +4,15 @@
   "description": "Get your documents ready for gen AI",
   "url": "https://github.com/docling-project/docling",
   "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "vibe": "Ship typed, structured, test-worthy code — and say it in plain, short sentences.",
   "highlights": [
-    "This file provides guidance to AI coding agents when working with code in this",
-    "repository.",
-    "Communication",
-    "Use ASD-STE100 Simplified Technical English when you communicate with the user."
+    "Mandates ASD-STE100 Simplified Technical English for all agent-to-user communication: short sentences, active voice, exact identifiers.",
+    "Bans attribute-probing patterns like hasattr/getattr as a smell that hides interface uncertainty, requiring narrow scoping and a comment if truly needed.",
+    "Requires structured models (Pydantic/dataclasses) over loose dicts whenever data crosses module boundaries, is serialized, or forms a stable contract.",
+    "Explicitly forbids trivial or self-validating tests and mock-heavy tests that only restate library behavior or validate the agent's own diff.",
+    "Splits contributor-facing development skills from package-shipped usage skills, with a skill router and a mandatory review skill before PR assessment."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file shows unusually mature taste: it targets the specific failure modes of AI-generated code — defensive attribute probing, dict-shaped schemas, and tests written to confirm the agent's own assumptions — rather than generic style rules. The communication constraint (Simplified Technical English) is a clever, low-cost way to keep agent output unambiguous and reviewable. The dual skill layout (dev skills vs. wheel-shipped usage skills) is a thoughtful architectural answer to keeping agent guidance in sync with a published library.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "dfd98d2dddb1205cf763a0063d20665f735530f1"
   },
   "discovered_at": "2026-11-18T09:28:03.089367+00:00",
-  "repo": "docling-project/docling"
+  "repo": "docling-project/docling",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

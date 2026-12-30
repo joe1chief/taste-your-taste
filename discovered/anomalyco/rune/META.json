@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Rune: Native UI framework",
   "url": "https://github.com/anomalyco/rune",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Engineering Craft",
+  "vibe": "A 120 Hz UI framework built with the discipline of a state machine and the paranoia of a public repo.",
   "highlights": [
-    "<!-- tallow -->",
-    "A Rust GPU UI framework (wgpu, winit) for apps that feel like SwiftUI on iOS at 120 Hz on Mac, Windows, Linux, web and iOS. Views are plain Rust. Apps pin `dev` revs.",
-    "`crates/rune`: layout, runtime, renderer, windows, overlays, dev tooling. `crates/rune-kit`: components. `crates/rune-mermaid`: Mermaid diagrams (flowcharts, sequence and state diagrams). `crates/rune-i18n`: message catalogs generated from JSON, CLDR plurals and numbers, the system's languages. `crates/rune-motion`: springs and transitions. `crates/rune-fx`, `crates/rune-light`: effects. `crates/rune-ref`: reference renderer. `crates/procwatch`: an app's own memory and CPU (footprint, counting allocator, gauges, warnings, loopback JSON); libc only, no Rune dependency.",
-    "`examples/`: apps and labs. `themes/`: themes. `site/`: the docs site (see `site/README.md`)."
+    "Explicit state machines: one enum whose variants carry only valid data, one pure step function returning effects, timers fed back as events.",
+    "Hard structural limits enforced by scripts: 800-line soft cap, 1,500 hard cap, folder-shape rules, and exception ceilings that only go down.",
+    "Public-repo hygiene gate: a pre-commit regex sweep for secrets, home paths, tailnet hosts, session IDs, and internal citations.",
+    "Performance rules tied to observable behavior: idle windows draw nothing, poll returns true only on visible change, caches bounded in bytes and decoded pixels.",
+    "API stability awareness: apps construct types as literals, so pub fields are frozen and builders are the only extension path."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature taste: it treats architecture as enforceable policy rather than suggestion, pairing mechanical checks (file size, folder shape, motion audit, secret grep) with clear rationale so contributors understand why. The state-machine and timer-as-event rules eliminate the classic boolean-and-timestamp soup that plagues UI runtimes, while the performance section grounds optimization in measured, paired benchmarks instead of vibes. The public-repo section is a rare and valuable acknowledgment that history is permanent and that internal context must be restated on its own terms.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-11T08:37:28.703205+00:00",
-  "repo": "anomalyco/rune"
+  "repo": "anomalyco/rune",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -4,14 +4,15 @@
   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
   "url": "https://github.com/fastrepl/anarlog",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Treats CI workflows as the contract and refuses to let a skipped job masquerade as green.",
   "highlights": [
-    "Anarlog is a pnpm and Rust workspace. Read the nearest `AGENTS.md` before changing a component.",
-    "`apps/desktop-gpui/`: Native Rust desktop app built on GPUI with its own Cargo workspace (`apps/desktop-gpui/Cargo.toml`), lockfile, `rust-toolchain.toml`, locales, and native pack",
-    "`apps/web/`: React with TanStack Start/Router, Vite, and Tailwind; deployed through Vercel.",
-    "`apps/mobile/` and `apps/watch/apple/`: Expo/React Native with a Rust UniFFI bridge, plus a native watchOS app. Use the versions in `apps/mobile/package.json` and the mobile instru"
+    "Declares `.github/workflows/` and composite actions the single source of truth for commands, features, targets, and exclusions — and requires re-reading them whenever the guide or CI changes.",
+    "Explicitly closes the 'skipped is not passing' loophole: a skipped workflow or job is not coverage, and shared-package consumers must be checked even when path filters miss them.",
+    "Draws a hard test-selection boundary: one regression test per fix, and no tests for CSS, copy, mock call counts, private state, or file layout — structural rules belong in lint, not tests.",
+    "Enforces license and workspace isolation: community packages must not depend on the separately-licensed `enterprise/` Cargo workspace, and root `cargo check` is called out as insufficient coverage.",
+    "Insists on inspecting SARIF findings rather than trusting a successful scan/upload, and forbids pointing hosted-database checks at a hosted database."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~6043 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually disciplined monorepo governance: instead of duplicating CI knowledge, it points at workflows as authoritative and then enumerates the exact traps that make local verification diverge from CI — path filters, separate Cargo workspaces, feature flags, and skipped jobs. The testing philosophy is notably mature, rejecting mock-count and layout assertions in favor of lint rules and one regression test per fix, which keeps suites meaningful as the codebase scales. The tone is terse and procedural, but every constraint is backed by a concrete failure mode it prevents.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "44bd4517889088b3e8fe7e9a0fd0de482f6b7ca1"
   },
   "discovered_at": "2026-12-19T07:12:05.199489+00:00",
-  "repo": "fastrepl/anarlog"
+  "repo": "fastrepl/anarlog",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

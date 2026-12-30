@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "PraisonAI 🦞 — Hire a 24/7 AI Workforce. Stop writing boilerplate and start shipping autonomous self-improving agents that research, plan, code, and execute tasks. Deployed in 5 lines of code with built-in memory, RAG, and support for 100+ LLMs.",
   "url": "https://github.com/MervinPraison/PraisonAI",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Nine packages, one protocol, zero new knobs — ship the smallest surface that survives backward compatibility.",
   "highlights": [
-    "Agent Instructions",
-    "You are working on the PraisonAI project.",
-    "Project Guidelines",
-    "Follow the existing code style and conventions"
+    "Protocol-driven design across nine Python PyPI packages plus a TypeScript SDK, with explicit tier boundaries and lazy `_*_bridge` modules for cross-tier access.",
+    "Hard anti-scope-creep rule: reject new params, modules, or exports that have no live consumer or duplicate existing Agent capabilities.",
+    "Backward compatibility enforced via import shims so old `praisonai.*` paths keep working when code moves between packages.",
+    "Explicit issue/PR routing table mapping each area to its canonical source, its own AGENTS.md, and its test command — including a read-only npm mirror.",
+    "Boundary manifests (C9–C14) act as machine-checkable contracts for package isolation."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined monorepo governance: instead of vague 'follow conventions' advice, it encodes architectural invariants (tier dependency rules, shim-based compatibility, manifest-checked boundaries) and a routing table that prevents contributors from patching the wrong repo. The 'lightweight and powerful' doctrine with an explicit rejection of unused knobs is a strong anti-slop stance that keeps a 100+ LLM integration surface from metastasizing. The main weakness is that the top-level file is mostly routing and policy — the real craft rules live in nested AGENTS.md files, so its value depends on contributors actually following the pointers.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "7deb3e7058ba87292a4b941d17d52fa7184a5d48"
   },
   "discovered_at": "2026-10-31T07:42:57.625462+00:00",
-  "repo": "MervinPraison/PraisonAI"
+  "repo": "MervinPraison/PraisonAI",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

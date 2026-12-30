@@ -3,15 +3,16 @@
   "language": "Swift",
   "description": "📦 A macOS utility to seamlessly migrate applications to external storage and reclaim local disk space.【一款 macOS 工具，无缝迁移应用到外部存储并自动建立链接，释放宝贵的本地空间】",
   "url": "https://github.com/wzh4869/AppPorts",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Clarity over cleverness, actors over threads, and never ship a line you haven't compiled.",
   "highlights": [
-    "AI Assistant Guide",
-    "This file provides guidance to AI coding assistants when working with code in this repository.",
-    "Guiding Principles (MUST FOLLOW)",
-    "Keep it clear**: Write Swift code that is easy to read, maintain, and explain. Prefer clarity over cleverness."
+    "Mandates a successful Release `xcodebuild clean build` before any coding task is considered complete, plus targeted test suites per touched module.",
+    "Enforces centralized logging through `AppLogger.shared` with an explicit ban on `print` in production code.",
+    "Requires proposing a plan and waiting for explicit user approval before making changes — a human-in-the-loop guardrail against autonomous drift.",
+    "Documents a precise test-suite-to-module mapping table so agents know exactly which tests to run for each file they touch.",
+    "Prescribes actor-based concurrency for all scanning, copying, migration, and signing services, with injectable dependencies (fake `diskutil`, injected Dock preference store) for testability."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a disciplined, craft-oriented guide that treats the AI as a junior engineer with a checklist rather than an oracle. Its strength is the tight coupling between architectural facts (actor isolation, dependency graph, build settings) and concrete verification commands, which makes 'done' objectively checkable. The explicit anti-slop rules — no `print`, no cleverness, match house style, search before assuming — are short, enforceable, and directly address the most common failure modes of AI-generated Swift code.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "96d06dc4ae422d28959ee4f86d19abf054ba9190"
   },
   "discovered_at": "2026-10-14T06:55:08.518221+00:00",
-  "repo": "wzh4869/AppPorts"
+  "repo": "wzh4869/AppPorts",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

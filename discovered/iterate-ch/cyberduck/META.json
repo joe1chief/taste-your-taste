@@ -3,15 +3,16 @@
   "language": "Java",
   "description": "Cyberduck is a libre FTP, SFTP, WebDAV, Amazon S3, Backblaze B2, Microsoft Azure & OneDrive and OpenStack Swift file transfer client for Mac and Windows.",
   "url": "https://github.com/iterate-ch/cyberduck",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A battle-scarred Maven reactor veteran who documents the map so agents don't wander off the road.",
   "highlights": [
-    "AGENTS.md",
-    "This file provides guidance to coding agents (Claude Code, Codex, Gemini CLI, …) when working with code in this",
-    "repository.",
-    "What this is"
+    "Capabilities are feature interfaces resolved via session.getFeature(Write.class), never methods bolted onto Session.",
+    "Reflection-by-convention and preference-driven Factory<T> wiring replace any DI container.",
+    "Integration tests are gated by JUnit 4 @Category(IntegrationTest.class) and excluded from default Surefire runs.",
+    "Explicit anti-attribution rule: no AI Co-Authored-By trailers; commits belong to the human author.",
+    "Formatting is pinned to .editorconfig with idiosyncratic rules like `if(` with no space before the paren."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, high-context instruction file that treats the agent as a new hire on a 20-module legacy reactor rather than a code generator. It front-loads the architectural invariants (feature interfaces, VaultRegistry wrapping, factory-by-reflection) that would otherwise be violated by well-meaning but naive edits, and it is honest about the messy realities of cross-platform builds, nightly credential-gated integration suites, and Transifex-managed i18n. The attribution clause is a notably clear-eyed stance on AI authorship that avoids both prohibition theater and credit inflation.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "5c1be96a4be1aaf0df8ca1c1a7d1b3e733cbd547"
   },
   "discovered_at": "2026-10-23T06:43:07.356321+00:00",
-  "repo": "iterate-ch/cyberduck"
+  "repo": "iterate-ch/cyberduck",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

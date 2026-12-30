@@ -4,14 +4,15 @@
   "description": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins",
   "url": "https://github.com/vastsa/PI-Desktop",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Treat every commit like a production incident: isolate the worktree, preserve the contract, and never let a refactor smuggle in a behavior change.",
   "highlights": [
-    "AGENTS.md",
-    "Policy-Sync: 2026-09-26.1",
-    "Mandatory rules for AI coding agents working in PI-Desktop.",
-    "`CLAUDE.md` is the Claude Code / Claude Cowork entry point and a condensed"
+    "Explicit priority ladder: correctness > user data safety > security > backward compatibility > architecture > testability > maintainability > delivery speed.",
+    "Frozen process model with hard ownership boundaries (SQLite only in Rust host-core, renderer never touches persistence, Electron Main stays a thin orchestrator).",
+    "Mandatory multi-agent isolation: one request = one branch + one dedicated worktree, with a fixed 14-step delivery order and a `pnpm check:pr-base` gate.",
+    "Behavior-preserving by default; breaking changes require a documented migration path, and architecture changes require an ADR.",
+    "Documentation drift is treated as a first-class defect: code, types, schemas, and scripts are the source of truth, and stale docs must be fixed in the same change."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent governance: it encodes the failure modes of AI-assisted development (silent behavior drift, concurrent-agent collisions, doc rot, unvalidated merges) as mechanical gates rather than exhortations. The precedence rules for conflicting documents and the explicit 'refactor when' triggers show real systems judgment, turning vague 'write clean code' advice into decidable criteria. The main cost is ceremony, but for a 7k-star released desktop product with a Rust/Electron/Node split, that ceremony is the point.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "f4d13738e3e6832ce76725b58bba32cd78fcbda4"
   },
   "discovered_at": "2026-10-24T06:40:29.470544+00:00",
-  "repo": "vastsa/PI-Desktop"
+  "repo": "vastsa/PI-Desktop",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

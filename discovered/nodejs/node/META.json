@@ -3,15 +3,16 @@
   "language": "JavaScript",
   "description": "Node.js JavaScript runtime ✨🐢🚀✨",
   "url": "https://github.com/nodejs/node",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "AI writes code, humans own the commit — no exceptions, no unsupervised bots.",
   "highlights": [
-    "Agents and Automated Tools",
-    "This document outlines rules and requirements for AI automation agents and automated",
-    "tooling that interact with the Node.js project.",
-    "Existing Node.js collaborators (as listed in the README.md) may use AI agents to"
+    "Hard human-in-the-loop requirement: agents cannot open PRs, issues, comments, or push commits without active human oversight.",
+    "Explicit provenance: every commit needs a human `Signed-off-by` (DCO) plus a single `Assisted-by: <agent name>` disclosure.",
+    "Anti-promotion rule: commit messages may not advertise for-profit AI tools; disclosure is permitted, marketing is not.",
+    "Trust boundary: new contributors are told to avoid AI agents entirely; only existing collaborators may use them responsibly.",
+    "Enforcement teeth: violations trigger PR closure, tool blocking, account blocking, and platform reports."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a governance document rather than a style guide, and it is unusually well-calibrated for a high-traffic OSS runtime: it separates accountability (human sign-off) from attribution (Assisted-by), which prevents both silent AI authorship and brand spam. The prohibitions are concrete and testable — no pushing, no unsupervised PRs, no unverified claims about code — and the consequences are stated plainly, which makes the policy enforceable rather than aspirational. The tone is firm but not hostile, protecting collaborator time and review bandwidth without banning AI assistance outright.",
   "files": [
     "AGENTS.md",
     "deps/v8/experimental/redline/AGENTS.md",
@@ -102,5 +103,7 @@
   "repo": "nodejs/node",
   "source_commit": "5e24b8d0a6a93948739678df1acdb27ea04625ee",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

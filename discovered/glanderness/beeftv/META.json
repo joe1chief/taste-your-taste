@@ -2,10 +2,10 @@
   "stars": 3107,
   "language": "TypeScript",
   "description": "High-performance · Lightweight · AI Native Video workspace. 面向 AI 时代的视频创作工作台。 在画布中，和Agent一起自由连接创意和素材。",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-  "llm_powered": false,
-  "analysis_reason": "request_error",
+  "archetype": "Defensive Architect",
+  "vibe": "Local-first, single-source-of-truth engineering with hard budgets and zero tolerance for duplicate rules.",
+  "llm_powered": true,
+  "analysis_reason": "model",
   "discovered_at": "2026-12-30T09:17:21.577720+00:00",
   "files": [
     "AGENTS.md",
@@ -122,11 +122,12 @@
   "context_paths": [],
   "url": "https://github.com/glanderness/BeefTV",
   "highlights": [
-    "本文件是 BeefTV 仓库中 AI、自动化工具与协作者的公开工程约定。当前用户指令优先于本文件；所有结论须回溯到代码、配置、测试或运行结果，不用历史印象替代现状。",
-    "BeefTV（`glanderness/BeefTV`）是面向 AI 影视与短剧创作的本地优先工作台，处于快速迭代期；除非任务明确要求，不为旧字段、旧接口或旧数据保留兼容层。主线不依赖 PostgreSQL、Redis、账号登录或多租户部署。",
-    "彻底本地优先，只认一份真数据：单机工作台以本地 SQLite 和本地磁盘文件为唯一事实源；不再为已退场的多租户云 SaaS、多端离线抢写或运行中切账号保留双写缓存、冲突停机弹窗、伪配额账本与防作弊硬拦截。",
-    "宿主轻量化 + 垂直功能/第三方协议插件化：宿主内核只管通用工作区与画布基础渲染/交互；垂直创作流、第三方或本地模型协议放 `plugin-packages/`；新业务不再塞进 `backend/internal/app/`。"
+    "Single source of truth enforced everywhere: SQLite + local disk as the only fact source, server-declared capability catalogs as the only UI truth, and task.outcome as the only retry authority.",
+    "Explicit anti-duplication and anti-hardcoding rules: no model-name branches like model.includes(...), no parallel state machines, no second entry points for the same config.",
+    "Hard structural budgets (structure-budget.mjs, deadcode-budget.mjs) that only ratchet down, plus a ban on source-string tests in favor of real behavior tests.",
+    "Fault tolerance over fail-fast: a single dirty media reference degrades to a node-level placeholder instead of rolling back the whole project.",
+    "Rigorous UI/design-system contracts: three-tier tokens, single style owner, contrast >= 4.5:1, no !important tail overrides, no transition: all."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3907 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "assessment": "This is an unusually disciplined instruction file that treats architecture as enforceable policy rather than suggestion. It pairs strong negative constraints (what not to build) with concrete verification gates and named files, which makes the rules auditable instead of aspirational. The emphasis on subtraction-first triage and separating structural rewrites from bug fixes shows mature judgment about scope control in a fast-iterating codebase.",
   "repo": "glanderness/BeefTV"
 }

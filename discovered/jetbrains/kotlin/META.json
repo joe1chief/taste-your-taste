@@ -3,15 +3,16 @@
   "language": "Kotlin",
   "description": "The Kotlin Programming Language. ",
   "url": "https://github.com/JetBrains/kotlin",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A thin pointer to the real rulebook — keep the entry point tiny, delegate authority to versioned guidelines.",
   "highlights": [
-    "project: Kotlin",
-    "languages: [Kotlin, Java]",
-    "build-system: Gradle",
-    "repository: monorepo"
+    "AGENTS.md is deliberately minimal: front-matter metadata plus a single critical include, avoiding duplicated or drifting instructions.",
+    "Delegates all substantive rules to .ai/guidelines.md, making the canonical policy a single source of truth for the monorepo.",
+    "Separates shared team guidelines from per-developer overrides via .ai/local.md, so personal preferences never pollute committed policy.",
+    "Explicit 'MUST be followed at all times' framing signals non-negotiable constraints rather than soft suggestions.",
+    "Front-matter declares project, languages, build system, and monorepo shape so tooling and agents can orient without reading prose."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a disciplined, low-noise approach to agent instructions: rather than stuffing a 500-line prompt into the repo root, it establishes a stable entry point and pushes the real content into a dedicated .ai/ directory. That structure scales well for a large monorepo like Kotlin, where guidelines evolve frequently and multiple agent tools need a consistent hook. The split between shared guidelines and local preferences is a notably mature touch, preventing per-developer tweaks from becoming merge conflicts or accidental team policy.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "4294d93020ed1cafd5b4b9fb4b3878a470c9da15"
   },
   "discovered_at": "2026-11-25T10:41:54.922297+00:00",
-  "repo": "JetBrains/kotlin"
+  "repo": "JetBrains/kotlin",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

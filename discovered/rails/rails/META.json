@@ -3,15 +3,16 @@
   "language": "Ruby",
   "description": "Ruby on Rails",
   "url": "https://github.com/rails/rails",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo map that treats loose coupling as law and tests as the contract.",
   "highlights": [
-    "Ruby on Rails Codebase Guide for AI Coding Agents",
-    "This is the code base of the Ruby on Rails web framework.",
-    "Architecture Overview",
-    "Rails is a **monorepo containing 10+ independent components** that can work standalone or together."
+    "Explicitly frames Rails as 10+ loosely coupled components where changes must not break siblings without an explicit dependency.",
+    "Prescribes Object#with for temporary configuration changes instead of manual set/restore, with a concrete before/after example.",
+    "Documents the full configuration-flag lifecycle: define cattr_accessor, guard behavior, then enable via load_defaults in railties.",
+    "Enforces Minitest conventions (test/ not spec/, assert_not over assert !, assert_dom_equal for HTML) and frozen_string_literal everywhere.",
+    "Gives grep-able discovery patterns for finding related helpers and configuration defaults across the monorepo."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This guide is unusually effective because it encodes the framework's actual architectural invariants rather than generic advice: loose coupling between components, the load_defaults deprecation cycle, and the three-location form helper structure. The Object#with pattern and the 'check ALL three locations for consistency' rule are the kind of hard-won constraints that prevent the most common Rails contribution mistakes. It reads like a maintainer's field manual, not a style guide.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "133c9c7ccac86527602a4eb8c8108b45eb941f5d"
   },
   "discovered_at": "2026-11-01T08:22:42.704558+00:00",
-  "repo": "rails/rails"
+  "repo": "rails/rails",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -4,14 +4,15 @@
   "description": "The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice.",
   "url": "https://github.com/nexu-io/openmotion",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "One source of truth, zero duplicated tokens, and every claim verified in the actual browser.",
   "highlights": [
-    "OpenMotion repository guidelines",
-    "OpenMotion is a standalone npm application at the repository root. Run commands here with the Node version pinned in `.github/workflows/ci.yml`. Preserve `package-lock.json` and `scripts/runtime-lock.json`; do not introduce workspace-only dependencies. Follow the [migration guide](docs/repository-migration.md), keep user data and credentials outside the checkout, and preserve third-party licenses.",
-    "Local validation",
-    "Before publishing a branch, select local checks for the changed boundary. Run `npm ci` when dependencies or lockfiles change, or installed dependencies are missing or stale; otherwise reuse the existing installation."
+    "Single maintained design-system source: tokens.json owns theme values, and feature modules must reference rather than duplicate palettes, fonts, or component recipes.",
+    "Boundary-aware validation: prose-only changes skip reinstall and Studio builds, while runtime, skill, and distribution changes run targeted deterministic and packaging checks.",
+    "Explicit separation of evidence types — CI, target-machine installation, model creation, and human visual acceptance are never conflated.",
+    "Anti-slop UI feedback contract: transient notices must be floating Toasts that never shift layout, steal focus, or spawn modals; no confirmation dialogs for routine filtering.",
+    "Documentation discipline: READMEs describe only OpenMotion's own capabilities, with all product comparisons and provenance quarantined to a final Acknowledgements section."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a contract written by someone who has been burned by drift: it names the single source of truth for every artifact (tokens, architecture docs, AGENTS.md as authoritative over CLAUDE.md) and forbids the shortcuts that cause silent divergence. The insistence that 'a component rendered in source is not evidence that it layers or behaves correctly in the browser' is a rare and valuable anti-slop rule that pushes verification to the real surface. The tone is procedural and slightly bureaucratic, but the constraints are concrete, testable, and scoped to actual failure modes rather than generic advice.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "381de074d63a982d936e3cdcb3f03634acf94ef5"
   },
   "discovered_at": "2026-11-15T08:37:21.718043+00:00",
-  "repo": "nexu-io/openmotion"
+  "repo": "nexu-io/openmotion",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

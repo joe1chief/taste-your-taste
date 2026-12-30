@@ -3,15 +3,16 @@
   "language": "C++",
   "description": "Telegram Desktop messaging app",
   "url": "https://github.com/telegramdesktop/tdesktop",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats the build tree, the task queue, and the line endings as load-bearing infrastructure — never guess, never clean, never take over someone else's claim.",
   "highlights": [
-    "Agent Guide for Telegram Desktop",
-    "This guide defines repository-wide instructions for coding agents working with the Telegram Desktop codebase.",
-    "AI Tasks",
-    "In this repository \"task\" is a specific term. It always means one work record in"
+    "Strict separation between the external `ai-tdesktop` task queue and ordinary conversational work: browsing is read-only, and a user request is implemented directly rather than routed through an hours-long planning campaign.",
+    "Explicit ownership and lifecycle semantics for tasks (statuses, `claimed_by`, `depends_on`, machine tags) with a hard rule that another checkout's claimed work is never taken over without human reassignment.",
+    "Catastrophic-failure guards written as prohibitions: never build Release, never run Xcode clean against `out/` (it deletes portable account folders), never fake the `CreatedByBuildSystem` xattr to make a clean succeed.",
+    "Platform-honest environment handling for Windows+WSL: match path styles to the shell, use WSL Git over UNC paths, keep LF/no-BOM, and verify whether `out/` holds ELF or PE binaries before assuming a toolchain.",
+    "Dependency backports must land on `master`, be pushed and verified reachable from `origin/master` before any tdesktop SHA bump — a local or topic-branch commit is explicitly 'not a finished update'."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent guidance because it encodes failure modes rather than aspirations: it names the exact commands that destroy user data, the exact ambiguity that causes wrong-task execution, and the exact verification step that distinguishes a real dependency update from a local illusion. The tone is procedural and non-negotiable without being hostile, and it repeatedly distinguishes 'do the thing' from 'perform the ceremony' — a distinction most agent files get wrong by over-prescribing process. The main trade-off is length and repo-specificity, but for a 33k-star cross-platform C++ codebase with a Docker/WSL/Xcode build matrix, that specificity is the value.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "f8564d18cef4b9c545767025995d31deb3fa7155"
   },
   "discovered_at": "2026-10-30T07:53:17.509757+00:00",
-  "repo": "telegramdesktop/tdesktop"
+  "repo": "telegramdesktop/tdesktop",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

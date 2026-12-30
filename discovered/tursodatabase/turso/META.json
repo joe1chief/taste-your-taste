@@ -4,14 +4,15 @@
   "description": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
   "url": "https://github.com/tursodatabase/turso",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "A database engineer who treats correctness as a physical law and jargon as a code smell.",
   "highlights": [
-    "Turso Agent Guidelines",
-    "SQLite rewrite in Rust. 40+ crate workspace.",
-    "Quick Reference",
-    "cargo build                    # build (debug; release builds are slow and double the target dir)"
+    "Correctness paramount: 'Crash > corrupt' — a production database, not a toy, with SQLite bytecode parity checked via EXPLAIN.",
+    "Test discipline is falsifiable: a fix only counts when a test fails without it and passes with it, and fuzzer failures must become permanent .sqltest regressions.",
+    "Assertions over defensive if-statements for impossible states — surface failures loudly instead of hiding them.",
+    "Architectural boundaries are explicit: dialect behavior lives on the Dialect trait, PostgreSQL code stays out of core/, and embedded/serverless driver APIs move in lockstep.",
+    "Anti-jargon mandate: 'OOGA BOOGA! Programming already complex! Use simple word!' — ban metaphors like load-bearing, pin, bite, guard, bless in favor of literal domain terms."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance for a systems-level database: it encodes hard-won invariants (backward compatibility of on-disk formats, root-cause fixes, hypothesis validation) rather than generic style advice. The testing philosophy is notably rigorous — demanding a failing-then-passing test and permanent regression artifacts from fuzzing — which directly counters the most common LLM failure mode of declaring unverified work done. The plain-language and top-down code-flow rules are a rare, tasteful attempt to keep a 40+ crate workspace readable by humans and agents alike.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-10-26T07:13:27.986443+00:00",
-  "repo": "tursodatabase/turso"
+  "repo": "tursodatabase/turso",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

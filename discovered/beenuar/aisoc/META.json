@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
   "url": "https://github.com/beenuar/AiSOC",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Trust the tree, gate every claim, and never let a passing test on dead code fool you.",
   "highlights": [
-    "Working in this repository",
-    "AiSOC is an open-source, AI-assisted Security Operations Center: telemetry comes",
-    "in from your own security tools, gets normalized, matched against a detection",
-    "corpus, correlated into alerts, triaged by an agent, and acted on through"
+    "Every number in prose must be re-derivable via a checked-in script; stale figures are treated as bugs.",
+    "The fix bar is a failing test through the real transport and real database, the fix, then a negative control that reverts it and watches it fail again.",
+    "Generated artifacts (detection YAML, llms.txt) are never hand-edited — change the generator, not the output.",
+    "Tenant identity is structurally unsettable by callers or models, enforced by three gates rather than convention.",
+    "Honesty rules: no fabricated data outside demo mode, unmeasured reads 'not measured' never 0, and every committed URL must return 200."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats documentation drift as a defect class and backs nearly every claim with an executable gate, which makes it unusually resistant to the rot that plagues large repos. The insistence on negative controls and real-transport tests directly targets the most common AI-agent failure mode — a green test on an unreachable function — and the explicit 'say what you could not verify' rule rewards calibrated uncertainty over confident noise. The tone is terse and authoritative without being hostile, and the 'if this file and the tree disagree, the tree is right' clause is the correct epistemic default for a living codebase.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "2cf1c7d655a48ca96db25f35189f85a13c40c952"
   },
   "discovered_at": "2026-11-02T08:36:22.399901+00:00",
-  "repo": "beenuar/AiSOC"
+  "repo": "beenuar/AiSOC",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

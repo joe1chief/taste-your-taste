@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, and Pi",
   "url": "https://github.com/wshobson/agents",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "One canonical source, seven harnesses, zero hand-edited artifacts — a map, not an encyclopedia.",
   "highlights": [
-    "Agents, skills, and commands for seven coding tools",
-    "<a id=\"claude-agents--multi-harness-agentic-plugin-marketplace\"></a>",
-    "The repository provides 94 plugins (92 local + 2 external), 202 agents, 185 skills, and 105 commands for seven coding tools: Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Google Antigravity CLI (`agy`), GitHub Copilot, and Pi. Shared source files use the Claude Code format, and adapters provide the formats used by other tools. External entries have their own tool support.",
-    "AGENTS.md is the canonical context file. Codex, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi read it directly. Claude Code reads it via `CLAUDE.md`, a symlink to this file."
+    "Single source of truth: all content lives under plugins/; every per-harness tree is generated and gitignored, with CI failing on drift.",
+    "Hard self-imposed size cap (~150 lines) on AGENTS.md, justified by harness-engineering practice — detail is pushed into docs/ and skills.",
+    "Explicit toolchain lock-in (uv, ruff, ty) with named prohibitions (no pip/mypy/black) to eliminate per-contributor variance.",
+    "Four mechanical quality gates (validate STRICT=1, garden, test, smoke-test) including real-CLI subprocess verification against generated artifacts.",
+    "Namespace hygiene: plugin names lowercase-hyphenated, `__` reserved as the adapter separator, and per-harness naming rules spelled out explicitly."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a disciplined adapter-framework instruction file: it treats documentation as a navigable index and enforces correctness mechanically rather than by prose. The combination of a source-of-truth invariant, drift detection, and live-CLI smoke tests is unusually rigorous for an agent marketplace, and the explicit line budget prevents the classic AGENTS.md rot. The tone is terse and operational — constraints stated as imperatives with the reasoning compressed into a single closing section.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-10-21T06:45:52.801143+00:00",
-  "repo": "wshobson/agents"
+  "repo": "wshobson/agents",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

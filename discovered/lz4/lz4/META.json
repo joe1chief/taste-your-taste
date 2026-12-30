@@ -3,15 +3,16 @@
   "language": "C",
   "description": "Extremely Fast Compression algorithm",
   "url": "https://github.com/lz4/lz4",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "C90-strict, benchmark-or-it-didn't-happen compression engineering where every byte of speed is measured and every test must survive a random seed.",
   "highlights": [
-    "Notes for coding agents",
-    "LZ4 is a lossless compression library (`lib/`, BSD-2) with a command line tool (`programs/`, GPLv2+).",
-    "Pull requests target the `dev` branch.",
-    "`lib/` : the library : `lz4.c` (block format, fast levels), `lz4hc.c` (high compression levels),"
+    "Hard language constraints: lib/ and programs/ must be C90 (block-top declarations, /* */ comments) and simultaneously compile as C++ under -Werror across C90–C11 and 32-bit.",
+    "Performance claims are forbidden without measurement: compression/decompression changes must be benchmarked with lz4 -b or tests/fullbench, never estimated.",
+    "Deterministic testing discipline: tests must pass for any random seed, so content-dependent assertions must use UT_fixedSample()/UT_fixedNoise() rather than UT_sample()/UT_noise().",
+    "Tiered test taxonomy with explicit cost awareness: fast unit tests, CLI essentials, 90-second fuzzers/frametest, and sanitizer builds (usan/ASan) as first-class commands.",
+    "News discipline: NEWS records only user-visible impact (corruption, API breaks, major speed/ratio shifts), never unreleased bugs or trivial fixes."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, low-drama systems codebase whose agent guidance optimizes for correctness under adversarial conditions rather than developer convenience. The insistence on C90+C++ dual compilation, -Werror CI, sanitizers, and seed-independent tests reflects decades of hard-won portability and memory-safety lessons in a library embedded everywhere. The 'measure, don't estimate' rule and the explicit NEWS triage policy show unusually sharp judgment about what actually matters to downstream users of a compression format.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "c5ac3ebd8fbc81a6a55fe771290637962f52a0db"
   },
   "discovered_at": "2026-11-06T08:43:42.404245+00:00",
-  "repo": "lz4/lz4"
+  "repo": "lz4/lz4",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

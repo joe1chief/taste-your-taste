@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
   "url": "https://github.com/luongnv89/claude-howto",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "A tutorial repo treated like production infrastructure: numbered curriculum, hard gates, zero ceremony.",
   "highlights": [
-    "CLAUDE.md",
-    "Tutorial repo. Output is markdown in numbered modules `01-` through `10-`, not an app. Scripts in `scripts/` exist only to validate docs and build the EPUB.",
-    "See also `.claude/CLAUDE.md` for stack/commands and `STYLE_GUIDE.md` for lesson structure.",
-    "Critical commands"
+    "Numbered module prefixes encode learning order and are explicitly protected from reorganization.",
+    "Five pre-commit doc checks (markdown-lint, cross-references, mermaid-syntax, link-check, markdown-rendering) make documentation quality a build gate, not a suggestion.",
+    "Explicit separation of concerns: scripts/ are validators and EPUB builders, not the product; 02-memory templates are user artifacts, not this file.",
+    "Anti-bypass stance: fix the underlying failure rather than using --no-verify, and no Co-Authored-By attribution.",
+    "A dedicated Token Efficiency section that bans re-reading, re-verifying, echoing, and narrating work."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file shows unusually disciplined taste for a documentation repository: it treats markdown as a compiled artifact with lint, link, and render gates, and it encodes curriculum invariants (module numbering, relative links, declared code-fence languages) as hard rules rather than conventions. The Token Efficiency block is a sharp, practical counterweight to agent verbosity, and the explicit 'tutorial > library' principle keeps contributors from over-abstracting teaching material. The result is a repo where an agent can act fast without eroding the structure that makes the guide usable.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "9f714d4a5719a6a361afca683dc77e77a9e5de19"
   },
   "discovered_at": "2026-10-23T06:42:44.308790+00:00",
-  "repo": "luongnv89/claude-howto"
+  "repo": "luongnv89/claude-howto",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

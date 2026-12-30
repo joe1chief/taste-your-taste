@@ -4,14 +4,15 @@
   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
   "url": "https://github.com/AgriciDaniel/claude-seo",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "vibe": "One skill library, nine agent harnesses, zero excuses — portability is a feature, not an afterthought.",
   "highlights": [
-    "Claude SEO: Multi-Platform Agent Instructions",
-    "> For **Cursor**, **Cursor Cloud Agents**, **Google Antigravity**, **Gemini CLI**,",
-    "> **Grok Build**,",
-    "> **OpenAI Codex CLI**, **Cline**, **Aider**, and any other agent harness that"
+    "Explicit cross-harness compatibility matrix mapping Claude Code tools (Read/Write/Edit/Bash) to Codex, Cline, Aider, and Cursor equivalents",
+    "A dedicated portability_check.py script that validates every SKILL.md against the minimum frontmatter contract and warns on Claude-Code-only features",
+    "Security-by-default: all scripts route through validate_url() for SSRF protection, and SSL failures are investigated rather than bypassed",
+    "Progressive disclosure architecture — SKILL.md handles routing, references load on demand, keeping context lean across 26 sub-skills and 19 sub-agents",
+    "Managed runtime discipline: bundled tools run through the claude-seo wrapper, never the venv interpreter directly"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file treats multi-harness support as a first-class engineering constraint rather than a marketing bullet, backing it with an executable portability check and a transparent tool-name mapping table. The security posture is notably mature for an agent skill repo — SSRF validation is mandated at the script layer and the Cursor Cloud gotchas explicitly forbid the lazy fix of disabling TLS verification. The progressive disclosure model and managed runtime wrapper show a clear understanding of context budgets and reproducibility in agentic tooling.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "51719e1757897b4e2592f0df92c475b5e5b0c672"
   },
   "discovered_at": "2026-10-26T07:13:21.531824+00:00",
-  "repo": "AgriciDaniel/claude-seo"
+  "repo": "AgriciDaniel/claude-seo",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

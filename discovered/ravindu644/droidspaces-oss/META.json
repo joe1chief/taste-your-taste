@@ -3,15 +3,16 @@
   "language": "Kotlin",
   "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
   "url": "https://github.com/ravindu644/Droidspaces-OSS",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship the smallest correct diff, never bypass a choke point, and never let a container write a file the host trusts.",
   "highlights": [
-    "Instructions for AI coding agents working in this repository. Humans should read",
-    "[CONTRIBUTING.md](./CONTRIBUTING.md), which carries the full inventory of what already",
-    "Droidspaces is a container runtime. Two halves:",
-    "`src/` is the C backend, statically linked against musl, one binary for Android and Linux."
+    "A six-rung 'does this need to exist' ladder that forces reuse of platform, stdlib, and existing dependencies before writing anything new.",
+    "Named security choke points (quote(), isSafeServiceName(), ds_peer_authorized()) declared fail-closed, with a documented past root container escape as the reason.",
+    "Explicit trust-boundary rule: the host never acts on files a container can write; config and init pid come from the monitor's command socket, not /proc/<pid>/root.",
+    "Style rules with teeth: no em-dashes, no ASCII banner comments, comments must explain why, and 'ten lines that work beat a hundred that do the same thing.'",
+    "Docs discipline: every claim needs a source (strings.xml, option parser, C source), one fact per page, and DESIGN.md deviations must be commented at the site."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3329 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance because it encodes judgment rather than just commands: the rung ladder prevents speculative abstraction, the choke-point list turns architectural invariants into checkable rules, and the security section explains the failure mode behind each constraint instead of asserting it. The testing section is equally strong, documenting the daemon-proxy trap and the adb/su quoting layers that would otherwise silently invalidate every test run. It reads like a maintainer who has been burned by specific bugs and is writing down the scar tissue.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-12-05T09:57:04.390363+00:00",
-  "repo": "ravindu644/Droidspaces-OSS"
+  "repo": "ravindu644/Droidspaces-OSS",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

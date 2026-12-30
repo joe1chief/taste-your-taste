@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
   "url": "https://github.com/macro-inc/macro",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "A single source of truth, symlinked everywhere, where every rule lives in exactly one place and stale docs are treated as bugs.",
   "highlights": [
-    "Repository guide for coding agents",
-    "Macro is a document and collaboration app with a Rust backend and a web frontend.",
-    "This file is the shared entry point: `AGENTS.md` symlinks to `CLAUDE.md`. Edit",
-    "`CLAUDE.md` and preserve the symlink; do not maintain two copies."
+    "Real guidance files live in .agents/ and every tool-specific directory (Claude, Cursor, Pi) only symlinks to them — no duplicated instruction copies.",
+    "Guidance has a strict placement taxonomy: behavior rules in AGENTS.md, language rules in CODING.md, path conventions in .agents/rules/, and anything mechanically checkable becomes an ast-grep rule instead of prose.",
+    "Docs are updated in the same change that makes them stale, including the AGENTS.md of every touched directory, with a one-line report of what changed.",
+    "Hard environment guardrails: never touch production, never deploy, never reset databases, never commit secrets or customer PII, and PR text describes only the code.",
+    "Handoff is defined as CI green plus an audit subagent pass plus browser verification of user-visible changes — a failing or still-running PR is explicitly 'not done'."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, self-maintaining agent instruction system rather than a prompt dump: it separates navigation, rules, skills, and mechanically enforced checks, and it enforces the meta-rule that guidance must be edited in place rather than duplicated. The insistence on converting checkable conventions into ast-grep rules shows real taste — prose is reserved for judgment calls, not lintable facts. The tone is terse and anti-flattery ('Disagree when they're wrong. No flattery.'), which keeps agents from drifting into sycophantic over-explanation.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "4eb65897bdcaffad1043a797052ff89001309f94"
   },
   "discovered_at": "2026-10-29T07:46:38.921183+00:00",
-  "repo": "macro-inc/macro"
+  "repo": "macro-inc/macro",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

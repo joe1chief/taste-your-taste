@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
   "url": "https://github.com/milind-soni/OpenMausBot",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "If the code needs a paragraph to explain itself, rewrite the code instead of writing the comment.",
   "highlights": [
-    "OpenMausBot agent notes",
-    "Before claiming a server or conversation change works, follow",
-    "[`docs/verification/README.md`](docs/verification/README.md). Always launch an",
-    "isolated fixture; never verify mutations against the user's live app or data."
+    "Comments are restricted to an explicit allowlist: licenses, external-forced facts with versions, public contract doc comments, upstream issue links, and security invariants.",
+    "Bans narration, history ('used to', PR numbers, slice names), file pointers, banners, and commented-out code — git already holds the past.",
+    "Escalation rule: when a surprise needs prose, fix the code via naming, types, extraction, or a shared helper rather than documenting the smell.",
+    "Rules ('never X', 'must match Y') must live in a type, test, or lint rule — never in a comment.",
+    "Verification discipline: always launch an isolated fixture and never mutate the user's live app or data before claiming a change works."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined taste: it treats comments as a scarce resource reserved for information the code genuinely cannot express, and it closes the classic escape hatch of explaining away bad code. The rule that invariants belong in types, tests, or lint rules — plus the ban on suppressing correctness-guarding lint rules — pushes enforcement into tooling instead of prose, which is exactly where it stays honest. The fixture-only verification mandate shows the same instinct applied to runtime: never trust a claim that wasn't proven in isolation.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "ecb48c854d20b03adbc119c327e8d0a19e571479"
   },
   "discovered_at": "2026-10-30T07:52:50.748341+00:00",
-  "repo": "milind-soni/OpenMausBot"
+  "repo": "milind-soni/OpenMausBot",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

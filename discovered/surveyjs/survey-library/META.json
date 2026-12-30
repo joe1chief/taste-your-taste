@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, multi-step form wizards, surveys, quizzes, and other data-entry tools.",
   "url": "https://github.com/surveyjs/survey-library",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Framework-agnostic core, paper-thin renderers, and zero-warning discipline — the model owns the truth, the UI just paints it.",
   "highlights": [
-    "CLAUDE.md",
-    "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-    "Repository layout",
-    "This is a monorepo (npm workspaces are *not* used — each package installs and builds independently). The packages under `packages/` are:"
+    "Strict layering: all business logic, serialization, validation, and theming live in survey-core; UI packages are thin rendering layers that must never own behavior.",
+    "The Serializer metadata registry is the backbone — adding a property means touching the TypeScript getter/setter, the Serializer.addClass/addProperty registration, and localization strings together.",
+    "Build-order dependency is explicit and enforced: survey-core must be built before any UI package can build or test, via a Junction symlink to packages/survey-core/build.",
+    "Zero-warning ESLint (--max-warnings=0) plus Conventional Commits and lint-staged on commit — quality gates are automated, not aspirational.",
+    "Explicit anti-slop rule: no generated API doccomments; use plain implementation comments only when maintainers genuinely need clarification."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, battle-tested monorepo instruction file that prioritizes architectural invariants over generic advice. It correctly identifies the two things that actually break contributors — the Serializer metadata coupling and the survey-core build prerequisite — and states them bluntly. The refusal to generate doccomments is a rare, opinionated anti-slop stance that keeps the codebase free of LLM-flavored noise, and the reactivity-bridge explanation gives a clear mental model for where new code belongs.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "e01fcdf78d18f3368e1e1b250cb39b650faf005f"
   },
   "discovered_at": "2026-10-20T06:50:43.005595+00:00",
-  "repo": "surveyjs/survey-library"
+  "repo": "surveyjs/survey-library",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

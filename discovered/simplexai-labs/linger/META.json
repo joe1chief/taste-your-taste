@@ -4,14 +4,15 @@
   "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
   "url": "https://github.com/simplexai-labs/linger",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ship the smallest thing that works, then guard every boundary with contracts, compatibility, and a fast-check gate.",
   "highlights": [
-    "Linger: Human and Agent collaboration centered on Rooms",
-    "This monorepo uses React/Vite for Web, Go for TeamHub and the Local Computer",
-    "Daemon, and TypeScript for the Agent Service, Document Runtime, LLM Wiki,",
-    "Memory, and Voice services."
+    "Compatibility-first posture: forward/backward compatibility across rolling deploys, mixed client/server versions, and persisted user state is the default, with breaking changes requiring explicit justification.",
+    "Strict module boundaries: no cross-app imports, shared in-process code goes through packages, cross-process data through generated OpenAPI contracts, and generated files are never hand-edited.",
+    "Anti-slop minimalism: 'A feature is done when no code it made unnecessary and no abstraction the request does not require is left behind.'",
+    "Structured-over-prose rule: never branch on natural-language wording; decisions live in error codes, structured fields, or model structured output.",
+    "Enforced hygiene via tooling: env inventory checks, CJK rejection in changed files, contract verification, and a path-to-check map shared with CI."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3022 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent guidance: it encodes architectural invariants as machine-checkable gates rather than aspirational prose, which keeps a multi-language monorepo (Go, TypeScript, React) coherent as agents make changes. The emphasis on compatibility, single-source configuration, and refusing to drive behavior from natural-language matching shows real production scar tissue. The fast-check selection model (BASE-relative, no containers, no full suites by default) is a pragmatic answer to agent velocity without sacrificing correctness.",
   "files": [
     "AGENTS.md",
     "skills/AGENTS.md"
@@ -21,5 +22,7 @@
     "skills/AGENTS.md": "d20ea469f0d62d7816d076a167ac1a721c9d1ca6"
   },
   "discovered_at": "2026-11-30T10:47:16.253256+00:00",
-  "repo": "simplexai-labs/linger"
+  "repo": "simplexai-labs/linger",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

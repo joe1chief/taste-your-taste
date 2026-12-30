@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
   "url": "https://github.com/appwrite/appwrite",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Defensive Architect",
+  "vibe": "One directory, one problem — and if it's generic, it belongs in Utopia, not here.",
   "highlights": [
-    "Self-hosted Backend-as-a-Service. Hybrid monolithic-microservice architecture on PHP 8.5+ and Swoole 6, delivered as Docker containers.",
-    "Commands",
-    "| Command | Purpose |",
-    "|---------|---------|"
+    "Strict domain-boundary rule: `src/Appwrite/` holds only Appwrite-specific logic; anything generic enough for any app must live in a Utopia package under `packages/<name>`.",
+    "REST-verb-only action naming (`Get/Create/Update/Delete/XList.php`), with non-CRUD work modeled as a property update — RPC-style files like `Verify.php` or `Block.php` are explicitly banned.",
+    "Module layout is prescribed down to sibling-vs-nested resource directories, with a concrete tree example and registration in `Appwrite.php`.",
+    "Explicit performance guidance: whole-project `composer analyze` is slow, so prefer per-file checks during development.",
+    "Monorepo tooling (`bin/monorepo validate/check/test/absorb/split/release`) enforces package shape, QA, and mirror history mechanically."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes architectural taste as enforceable rules rather than vague advice: it draws a hard line between product domain and reusable library, bans RPC drift in favor of REST semantics, and backs every convention with a file path or command. The result is a codebase where a new contributor can predict where code belongs and what it should be named, which is exactly what a 58k-star monorepo needs to stay navigable.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-19T09:39:16.979961+00:00",
-  "repo": "appwrite/appwrite"
+  "repo": "appwrite/appwrite",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

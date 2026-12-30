@@ -3,15 +3,16 @@
   "language": "C++",
   "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
   "url": "https://github.com/deepseek-ai/3FS",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Coroutines, RDMA, and zero exceptions — a storage engineer who treats error paths as first-class citizens.",
   "highlights": [
-    "A distributed storage system built with C++20 coroutines, RDMA networking, and a Rust-based chunk engine.",
-    "Project Structure",
-    "`src/` - Main source code",
-    "`src/client/` - Client libraries: storage, meta, mgmtd, fs"
+    "Hard ban on exception-based error handling in C++: Result<T>/CoTryTask<T> with makeError and RETURN_ON_ERROR, exceptions only at third-party boundaries.",
+    "Toolchain pinned to clang/LLVM 18 to match CI, with explicit ccache opt-in and a note that the top-level CMakeLists clears RocksDB's global launch rules.",
+    "Profiling-aware build flags: frame pointers enabled across in-tree third-party libs, libfuse, and jemalloc so perf can unwind coroutine stacks.",
+    "Metrics tags constrained to a fixed ClickHouse column enum (TagKey), forbidding raw string maps or serde bypasses.",
+    "Generated configs under configs/ are treated as build artifacts: preserve dump ordering, no comments, document elsewhere."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1301 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "assessment": "This is a disciplined systems-engineering instruction file: it encodes the non-obvious operational facts (coroutine stack unwinding, static linking, ccache override, auto-globbed tests) that actually cost time, rather than restating generic style advice. The error-handling rule is unusually well-specified — it names the allowed types, the forbidden patterns, and the one legitimate exception boundary — which is exactly the kind of constraint that survives contact with a large codebase. The metrics-tag section shows real production awareness, tying API design to deployed ClickHouse schema.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "a858add3b3b96778e6342d007dc413629873f8cc"
   },
   "discovered_at": "2026-12-22T08:10:41.989103+00:00",
-  "repo": "deepseek-ai/3FS"
+  "repo": "deepseek-ai/3FS",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

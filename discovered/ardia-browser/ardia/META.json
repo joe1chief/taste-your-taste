@@ -4,14 +4,15 @@
   "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
   "url": "https://github.com/ardia-browser/ardia",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships a browser with CI-first discipline, zero comments, and a video or it didn't happen.",
   "highlights": [
-    "Ardia is a macOS-first Chromium browser (GPUI/Rust desktop app in `crates/`, ArdiaCore Chromium framework in `engine/`, Expo phone app in `apps/phone/`, shared cores in `packages/`",
-    "This file holds universal rules and pointers. Read the domain guide in `.agents/guides/` or the nearest nested `AGENTS.md` before working in that area.",
-    "Knowledge & Anti-Scatter Rule",
-    "Everything that helps any contributor or agent belongs in this repo, never in private scratch files or local agent memory:"
+    "No comments in code anywhere — enforced by a conventions test; name things so code reads itself and put the why in the commit message.",
+    "Every user-noticeable behavior change requires a real before/after video recorded in hidden instances, attached to the PR; static screenshots never suffice.",
+    "Reviews shrink PRs, never grow them: cap at 5 rounds, ~300 LOC default, anything past ~3x the first reviewed diff must be simplified or split.",
+    "The system heals itself — root-cause fixes land in the same PR as the bug, never papering over flakes or skipping tests.",
+    "Never steal focus or touch user data: hidden instances only, no live profiles, keychain, pasteboard, or system permission dialogs."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~3557 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is unusually mature agent governance: it separates universal rules from on-demand domain guides, makes local verification explicitly optional while keeping CI as the real gate, and encodes taste as machine-checkable constraints (comment ban, boundary rows, UI-surface sign-off). The anti-scatter rule and the 'three questions per bug' ritual turn every failure into durable repo knowledge rather than private memory. The result is a file that constrains agents without micromanaging them, and that treats review as a shrinking force rather than an expansion one.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-12-15T20:58:57.577930+00:00",
-  "repo": "ardia-browser/ardia"
+  "repo": "ardia-browser/ardia",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

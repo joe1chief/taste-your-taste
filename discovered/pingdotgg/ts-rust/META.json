@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "An experimental Rust port of the TypeScript 7 compiler (tsc)",
   "url": "https://github.com/pingdotgg/ts-rust",
-  "archetype": "Hacker Velocity",
-  "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+  "archetype": "Defensive Architect",
+  "vibe": "Runs a compiler port like a mission-control room: state files, independent auditors, and hard STOP gates before a single line of code moves.",
   "highlights": [
-    "Typechecker work rules",
-    "Read before work",
-    "For typechecker work, read these files in this order before editing compiler code or starting a compiler run:",
-    "1. `docs/typechecker-accountability.md`"
+    "Mandatory read-order ritual (accountability doc, saved state, reset plan) before any compiler edit or run, with an explicit stop-and-report if files are missing or inconsistent.",
+    "Separation of powers: one implementer, one independent reviewer, one regression auditor; root can implement but can never supply either independent verdict, and neither agent may edit code or test expectations.",
+    "Append-only state ledger (history.jsonl) that must never be rewritten or fully loaded into context; a batch check rejects rewritten history.",
+    "Token-budgeted agent lanes: size agents under 500k context, split into chained handoffs, and never SendMessage a running workflow agent because it spawns a duplicate writer.",
+    "Evidence discipline: every revision runs the full protected set, every run of a source is kept, and a loss counts unless a reviewer accepts a recorded flake."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is an unusually rigorous process document that treats agent orchestration as a distributed systems problem: single-writer invariants, append-only logs, lock files, and independent verification are all enforced mechanically rather than by trust. The rules are grounded in measured failure modes (997k-token reused agents, 4.3-hour stalls from a single question, 26 workflow hours on a lane that was never taken), which makes the constraints credible rather than ceremonial. The main risk is that the process overhead itself becomes the bottleneck, but the file anticipates that by pruning waits and timing runs that produced no signal.",
   "files": [
     "AGENTS.md"
   ],
@@ -22,5 +23,7 @@
   "repo": "pingdotgg/ts-rust",
   "source_commit": "8ff1f8db21d4bd6d0aea28e3b28da1c7883b3fe5",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

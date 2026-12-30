@@ -3,15 +3,16 @@
   "language": "Shell",
   "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
   "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-  "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "archetype": "Defensive Architect",
+  "vibe": "A 49-agent studio where every write needs a signed permission slip and the file, not the chat, is the memory.",
   "highlights": [
-    "Claude Code Game Studios -- Game Studio Agent Architecture",
-    "Indie game development managed through 49 coordinated Claude Code subagents.",
-    "Each agent owns a specific domain, enforcing separation of concerns and quality.",
-    "Technology Stack"
+    "Explicit human-in-the-loop gate: Question -> Options -> Decision -> Draft -> Approval before any Write/Edit, with a narrow, documented exemption list.",
+    "Config resolution is layered and honest: project.yaml is primary, technical-preferences.md is a legacy fallback read on demand, and placeholder files are deliberately not imported into session context.",
+    "Session durability via production/session-state/active.md as the checkpoint — 'the file is the memory, not the conversation' — read first after compaction, crash, or /clear.",
+    "Scripts emit observations, never verdicts, because a scoring script will eventually contradict a mode or override it cannot see.",
+    "Engine-agnostic template hygiene: the engine reference import is rewritten by /setup-engine so a Unity or Unreal project stops loading the Godot reference every session."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file shows unusually mature taste for an agent-instruction document: it distinguishes what must be loaded into context from what should be read on demand, and it names the failure modes it is defending against rather than just listing rules. The 'observations, never verdicts' rule for helper scripts is a genuinely sharp insight about tooling that outlives its assumptions, and the explicit handling of skipped questions ('a skipped or dismissed question is not an answer') closes a real loophole in approval protocols. The tone is procedural and slightly bureaucratic, but every constraint is traceable to a concrete failure it prevents.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "d9292fbd59f8dc5ad5efa0d3c3a93998c601201c"
   },
   "discovered_at": "2026-10-30T07:52:55.568962+00:00",
-  "repo": "Donchitos/Claude-Code-Game-Studios"
+  "repo": "Donchitos/Claude-Code-Game-Studios",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

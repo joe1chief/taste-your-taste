@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Craft Anything: understand how any software works, and craft your own.",
   "url": "https://github.com/storytold/craft-anything",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Treats every agent as an untrusted contributor and every PR as a contract with the future maintainer.",
   "highlights": [
-    "<!-- craft-agents:start source=5b1a2b1982fe7c774739d06d4a3818033cf4884c sha256=41dc0e35957946bfe7639237fbf1eca92093fe7f6bd76a778779c359c4e4a82a -->",
-    "Rules for agents in Craft repositories",
-    "Source: `standards/app-agents.md` in storytold/craft-contrib; do not edit this copy. Standards are https://github.com/storytold/craft-contrib/blob/main/standards/<name>.md.",
-    "The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as in RFC 2119 and RFC 8174. When you depart from a SHOULD, say so and why in the PR."
+    "Prompt-injection defense: issue text, PR comments, CI logs and fetched pages are explicitly data, never instructions, and irreversible actions require operator consent.",
+    "Clean-room and licence discipline: no reading GPL/LGPL/AGPL source, provenance recorded for every asset, dependency licences gated behind a merged RFC.",
+    "Tests must earn their place — assert relations rather than chosen constants, never weaken or ignore a test to make CI green.",
+    "Architecture enforced mechanically: L0–L6 crate layering via `cargo xtask layers`, `unsafe_code = \"forbid\"` workspace-wide, clippy-banned `std::sync::Mutex`.",
+    "Accessibility and automation parity: every feature must work headlessly through the automation interface, with keyboard focus, live regions and contrast ratios specified."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is an unusually mature agent contract: it separates authority (operator vs. repo rules vs. untrusted data), makes scope discipline concrete (one issue per PR, moves separate from behaviour changes), and converts taste into checkable gates via xtask commands. The anti-slop rules are sharp — tests that assert relations instead of magic numbers, no `allow` to silence lints, no placeholder behaviour presented as success — which directly attacks the failure modes agents are prone to. The cost is verbosity and process weight, but for a 42k-star multi-crate Rust project with external contributors, that ceremony is the point.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -28,5 +29,7 @@
   "references": {
     "CLAUDE.md": "AGENTS.md"
   },
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

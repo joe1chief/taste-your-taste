@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
   "url": "https://github.com/databendlabs/databend",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Human-accountable, root-cause-driven Rust craftsmanship where every line that survives review earns its keep.",
   "highlights": [
-    "Repository Guidelines",
-    "This file is the top-level guide for repository-specific working rules. Start by confirming the target area and what outputs are expected to remain in the branch. Prefer a closer `AGENTS.md` when one exists, then read the matching detail documents in `agents/`. If maintainer guidance conflicts with repository docs or current practice, treat the maintainer's explicit guidance as the primary source of intent.",
-    "Core Workflow",
-    "Build context from the codebase first. Databend is a multi-crate Rust workspace, so understand the affected module boundaries before editing."
+    "Every AI-assisted PR must name a responsible human who has read the full diff and can explain the changes, with the AI assistance section filled in.",
+    "Default to best-effort root cause analysis rather than symptom-only fixes when the underlying cause is findable with reasonable investigation.",
+    "Tests are treated as part of the change: planner, executor, storage, and behavior changes require regression coverage, with Rust unit tests confined to a single #[cfg(test)] mod tests block at file end.",
+    "Validation is incremental and scoped to what will actually remain in the branch, acknowledging a ~20 minute full workspace build as a reason to start small.",
+    "Explicitly surfaces conflicts and gaps between maintainer guidance, docs, and practice instead of silently picking a source."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, accountability-first instruction file that treats AI agents as contributors subject to the same review bar as humans rather than as task-completion machines. Its strongest move is distinguishing temporary investigation artifacts from branch-retained code, which prevents both over-polishing throwaway work and under-polishing real deliverables. The insistence on naming a human owner, documenting unresolved constraints, and flagging documentation gaps shows a team that has already been burned by opaque AI-generated diffs and has responded with process rather than prohibition.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "e8fca3a6c447842b2377c11fdbdac447d87b6eb4"
   },
   "discovered_at": "2026-10-28T07:43:04.685968+00:00",
-  "repo": "databendlabs/databend"
+  "repo": "databendlabs/databend",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

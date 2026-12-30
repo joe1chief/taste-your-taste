@@ -4,14 +4,15 @@
   "description": "An open-source database of AI models.",
   "url": "https://github.com/anomalyco/models.dev",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Catalog-only, schema-strict, and v1 is sacred — every field must be sourced, scoped, and provable.",
   "highlights": [
-    "Agent Guidelines for models.dev",
-    "Catalog-only. This file is how to add and maintain **models** and **providers**. Nothing else.",
-    "Validate",
-    "bun validate"
+    "Hard backward-compatibility contract: v1 API must never break, with a dedicated `v1:check` gate that diffs against the merge-base and exits 1 on any drift.",
+    "Strict separation of concerns between lab model files (universal model facts) and provider model files (per-host serving details, overrides only).",
+    "Conservative-by-default capability flags: mid-conversation flags default to false and require explicit documentation or a live probe before being set true.",
+    "Schema is strict and filename-derived: no `id` field in TOML, unknown keys fail validation, `schema = 2` mandatory.",
+    "Evidence-driven data entry: freeform tool formats require a live grammar-enforcing probe and the evidence recorded in the file header comment."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined documentation for a data repository: it treats a TOML catalog with the same rigor as a versioned public API, encoding invariants (v1 immutability, lab-vs-provider split, conservative flag defaults) directly into validation tooling rather than relying on reviewer memory. The insistence on live probes and recorded evidence for ambiguous capabilities is a strong anti-slop stance that prevents plausible-but-wrong data from accumulating. The main cost is verbosity and a steep learning curve, but for a widely consumed public dataset that tradeoff is clearly correct.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "c78b88cc1a9bb455b738e319ed3bf93c3ede049e"
   },
   "discovered_at": "2026-11-01T08:22:48.507371+00:00",
-  "repo": "anomalyco/models.dev"
+  "repo": "anomalyco/models.dev",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

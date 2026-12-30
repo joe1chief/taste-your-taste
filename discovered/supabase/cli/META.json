@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Supabase CLI. Manage postgres migrations, run Supabase locally, deploy edge functions. Postgres backups. Generating types from your database schema.",
   "url": "https://github.com/supabase/cli",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Engineering Craft",
+  "vibe": "Effect-first TypeScript with zero-narration comments, story-shaped tests, and a fast local loop that never lies.",
   "highlights": [
-    "Bun monorepo with workspaces under `apps/` and `packages/`. `pnpm` is the package manager; use",
-    "`pnpm <script>`, never `bun run` or `npm run`.",
-    "Workspaces and naming",
-    "`apps/cli` — published `supabase` CLI"
+    "All TypeScript runtime code must be written in Effect; Promise APIs are permitted only as package exports for non-Effect consumers, and the Effect skill overrides conflicting repo instructions.",
+    "Comments are strictly for the next reader: no code narration, provenance, ticket IDs as history, section banners, or ALL-CAPS emphasis; a file whose comments exceed a quarter of its code lines must move prose to docs.",
+    "Test quality is gated by a test-audit skill: assert consumer-visible behavior over mock call details, prefer handler integration over E2E, and reserve E2E for one to three golden-path subprocess workflows.",
+    "Flake resistance is treated as a contract: subscribe before triggering transitions, never sleep or poll for propagation, assume file-level parallelism, and never release-and-reuse ephemeral ports.",
+    "Refactoring favors deletion over compatibility scaffolding: internal unreleased APIs may be reshaped, obsolete shims removed, and complexity justified only by a current need or documented contract."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file reads like a mature platform team's operating manual rather than a generic style guide: it pins down ownership boundaries (root-owned lint, package scripts as source of truth), makes instrumentation a default rather than an afterthought, and encodes hard-won flake lessons as explicit prohibitions. The comment policy is unusually disciplined, treating prose as a maintenance liability with a measurable threshold, and the review workflow demands evidence-based resolution rather than forced consensus. The result is a document that constrains slop structurally instead of pleading against it.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-06T08:43:47.510605+00:00",
-  "repo": "supabase/cli"
+  "repo": "supabase/cli",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

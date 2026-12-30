@@ -4,14 +4,15 @@
   "description": "The library for web and native user interfaces.",
   "url": "https://github.com/react/react",
   "archetype": "Pragmatic Systems",
-  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "vibe": "A terse map of a massive monorepo: know where you are, know what's active, don't waste words.",
   "highlights": [
-    "React is a JavaScript library for building user interfaces.",
-    "Monorepo Overview",
-    "React**: All files outside `/compiler/`",
-    "React Compiler**: `/compiler/` directory (has its own instructions)"
+    "Explicit monorepo boundary rule: everything outside /compiler/ is React, /compiler/ is React Compiler with its own instructions",
+    "Delegates to nested instruction files rather than duplicating rules at the root",
+    "Calls out the current active workstream (Rust compiler port) and its exact plan/implementation paths",
+    "Names the active branch so agents don't drift onto stale work",
+    "Zero ceremony: no style essays, no boilerplate, just orientation"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a deliberately minimal orientation file for a 250k-star monorepo, and its restraint is the point: it spends its few lines on the two things an agent actually gets wrong — crossing the /compiler/ boundary and working on the wrong branch. By pointing to nested instruction files and the rust-port docs instead of inlining them, it keeps the root file from rotting as the compiler subproject evolves. The tradeoff is that it offers no general engineering taste or anti-slop rules, so it functions as a router rather than a style guide.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "863aaab66c523299eae4a1781169929701ed67c6"
   },
   "discovered_at": "2026-11-07T07:58:32.185809+00:00",
-  "repo": "react/react"
+  "repo": "react/react",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

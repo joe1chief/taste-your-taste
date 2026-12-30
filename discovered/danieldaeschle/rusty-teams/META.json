@@ -4,14 +4,15 @@
   "description": "A fast, native Microsoft Teams chat client.",
   "url": "https://github.com/danieldaeschle/rusty-teams",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Ships native Teams parity with a paper trail, a screenshot, and two independent reviewers before anyone says 'ready'.",
   "highlights": [
-    "Rusty Teams: a native Microsoft Teams client in Rust (GPUI). It must behave like the Teams web client.",
-    "`GUARDRAILS.md`: where the app must match Teams and where it may differ. It wins over everything else.",
-    "`CONTRIBUTING.md` before you start: scope, when to open an issue first, PR rules.",
-    "| Task | Command |"
+    "GUARDRAILS.md is declared the supreme authority over all other instructions, explicitly defining where the app must match Teams and where it may diverge.",
+    "A 'Where a change lives' routing table maps each feature area to exact files, eliminating guesswork and preventing agents from inventing new modules.",
+    "Hard privacy rule: no real Teams account data in code, tests, logs, or screenshots — demo mode only, with explicit consent and cleanup rules for live testing.",
+    "PR readiness is a checklist enforced by a script (pr_gate.py --dry-run) and requires two independent reviews from non-authors, with every finding fixed or justified.",
+    "Scoped tooling discipline: cargo fmt (never --all, which would rewrite vendored forks), and tests run only on the changed module."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1437 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that treats agent output as a governed engineering artifact rather than a suggestion. The combination of a file-routing table, a machine-checked PR gate, mandatory independent review, and a precedence hierarchy (GUARDRAILS.md wins) closes the classic failure modes of AI contributions: scope creep, unverifiable claims, and silent divergence from product behavior. The privacy and provenance rules — every copied Teams behavior needs a named source — show genuine product-engineering maturity.",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-12-15T20:58:45.419178+00:00",
-  "repo": "danieldaeschle/rusty-teams"
+  "repo": "danieldaeschle/rusty-teams",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

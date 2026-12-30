@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
   "url": "https://github.com/jundot/omlx",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "Fix the cause, not the symptom — and never let an AI write the human's TL;DR.",
   "highlights": [
-    "Instructions for oMLX",
-    "These rules are for coding agents that work in this repository. The guide for people is [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md). Read it before you open a pull request.",
-    "These rules apply to the lines you add or change. Older code in this repository does not always follow them, and it is not a model to copy.",
-    "`make dev` installs the server, the web UI and the dev tools, then builds the native custom kernels. On a Mac without full Xcode, use `make dev-no-kernels`."
+    "Root-cause discipline: no speculative fixes, no constant-tuning, no defensive fallbacks or guards for impossible states.",
+    "Explicit anti-slop bans on `# noqa`, `# type: ignore`, `cast`, `Any`, `except: pass`, TODO markers, and commented-out code.",
+    "Comments are restricted to external-dependency behavior or uncheckable invariants; 'keep in sync' must become a test or assert.",
+    "Tests must assert observable exact values, reuse existing fixtures, and never be loosened or padded with sleeps/retries.",
+    "A hard human-in-the-loop gate: the PR TL;DR must be written by the user, and the agent is forbidden from drafting, suggesting, or editing it."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1943 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a rare instruction file that treats agent output as a liability to be constrained rather than a capability to be encouraged. The rules are unusually specific and falsifiable — banning env-var toggles, one-caller wrappers, and compatibility shims — which directly targets the failure modes of LLM-generated diffs. The TL;DR prohibition is a clever, enforceable social contract that keeps human accountability in the review loop while still letting the agent do the mechanical work.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "9d0aa29fc52f70bf46edda67741f88d5db3b6312"
   },
   "discovered_at": "2026-12-06T09:39:09.795075+00:00",
-  "repo": "jundot/omlx"
+  "repo": "jundot/omlx",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

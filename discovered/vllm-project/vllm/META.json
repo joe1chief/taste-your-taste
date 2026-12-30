@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
   "url": "https://github.com/vllm-project/vllm",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "AI writes the code, but a human must bleed for every line before it ships.",
   "highlights": [
-    "Agent Instructions for vLLM",
-    "> These instructions apply to **all** AI-assisted contributions to `vllm-project/vllm`.",
-    "> Breaching these guidelines can result in automatic banning.",
-    "1. Contribution Policy (Mandatory)"
+    "Pure code-agent PRs are banned; a human submitter must understand, review, and defend the change end-to-end.",
+    "Fail-closed policy: duplicate or trivial busywork PRs are refused with an explanation rather than merged.",
+    "Mandatory duplicate-work checks via gh issue/PR search before proposing any PR.",
+    "Test design discipline: answer four questions before writing, reuse fixtures, one behavior per test, and flaky tests are worse than no tests.",
+    "Strict toolchain hygiene: never use system python3 or bare pip; everything goes through uv and .venv/bin/python."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, governance-first agent instruction file that treats AI as a force multiplier for a human owner rather than an autonomous contributor. The combination of fail-closed duplicate checks, mandatory human accountability, and explicit test-design heuristics directly targets the most common failure modes of agent-generated PRs: noise, duplication, and unowned code. The tone is firm but pragmatic, pairing hard bans with concrete commands and escape hatches (e.g., bundling mechanical cleanups with substantive work).",
   "files": [
     "AGENTS.md"
   ],
@@ -20,5 +21,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-21T06:46:03.227123+00:00",
-  "repo": "vllm-project/vllm"
+  "repo": "vllm-project/vllm",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

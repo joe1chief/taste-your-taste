@@ -3,15 +3,16 @@
   "language": "Shell",
   "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
   "url": "https://github.com/expo/skills",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ships one plugin, two manifests, zero aliases — and lets CI enforce every invariant.",
   "highlights": [
-    "Expo Skills Repository",
-    "This repository contains official Expo AI agent skills. Codex and other Agent Plugins clients load each plugin from a root `plugin.json` ([Agent Plugins](https://agent-plugins.org/) 1.0.0). Grok uses that root manifest when it is present. Claude Code and Cursor read `.claude-plugin/plugin.json`. The skills should stay useful to any agent that can consume `SKILL.md` files.",
-    "Repository Structure",
-    ".claude-plugin/"
+    "Closed-schema Agent Plugins manifest: only ten permitted top-level fields, component paths fixed, client-specific data quarantined under reverse-domain `extensions`.",
+    "Dual-manifest version lockstep — `plugin.json` and `.claude-plugin/plugin.json` must share one version and be bumped together, enforced by `check-plugin-version-bump.ts`.",
+    "Hard CI-enforced budgets: `SKILL.md` body under 500 lines, `description` under 1024 chars, plus a canonical feedback block whose subject must match the skill name.",
+    "Explicit per-client resolution matrix documenting exactly which manifest and MCP file Claude Code, Cursor, Codex, and Grok read — and why no compatibility aliases exist.",
+    "Progressive disclosure by design: detail moves to `references/`, reusable logic moves to `scripts/`, and every skill must be registered in four catalogs plus the `expo-overview` router."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually disciplined agent-infrastructure documentation: it treats plugin manifests as a versioned contract with a closed schema rather than a bag of JSON, and it encodes every fragile invariant (version parity, line limits, catalog registration, router dispatch) as a CI check instead of a hope. The refusal to add compatibility aliases, combined with a precise table of which client reads which file, shows real systems taste — the complexity is documented once, in one place, rather than smeared across workarounds. The tone is terse and declarative, which is exactly right for a file that agents will parse and obey.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-10-29T07:46:48.085252+00:00",
-  "repo": "expo/skills"
+  "repo": "expo/skills",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

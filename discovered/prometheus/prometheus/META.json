@@ -4,14 +4,15 @@
   "description": "The Prometheus monitoring system and time series database.",
   "url": "https://github.com/prometheus/prometheus",
   "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "vibe": "Maintainer-grade discipline: every commit compiles, every bug has a reproducing test, every perf claim has a benchstat.",
   "highlights": [
-    "Agents Guide for Prometheus",
-    "This document captures patterns and preferences observed from maintainer reviews",
-    "of recently merged pull requests. Use it to align your contributions with what",
-    "maintainers expect."
+    "Commits must compile and pass tests independently, with DCO sign-off and no bundled unrelated changes.",
+    "Bug fixes require a reproducing test; new behavior requires unit or e2e tests mirroring realistic data.",
+    "Performance PRs demand before/after benchmarks run with `-count=6 -benchmem`, raw benchstat output, and exact commit links.",
+    "Exported Go API changes are minimized and checked against downstream consumers (Cortex, Thanos, Mimir).",
+    "Interface contracts — especially buffer ownership and lifetime — must be documented at the interface, not the implementation."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This guide is unusually effective because it encodes the actual review heuristics of a mature maintainer team rather than generic style advice. It draws sharp lines around what counts as a real bug (Prometheus behavior, not hypothetical library use), demands empirical evidence for performance claims, and enforces scope discipline through commit-level atomicity. The result is a document that reduces review friction and prevents the most common classes of low-quality contributions.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-07T07:58:36.002864+00:00",
-  "repo": "prometheus/prometheus"
+  "repo": "prometheus/prometheus",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

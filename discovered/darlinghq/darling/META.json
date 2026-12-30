@@ -4,14 +4,15 @@
   "description": "Darwin/macOS emulation layer for Linux",
   "url": "https://github.com/darlinghq/darling",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Clean-room discipline first: implement the documented contract, never the app-specific hack.",
   "highlights": [
-    "AGENTS.md",
-    "> **Note to human contributors and reviewers.** This document tells an AI",
-    "> agent how to behave *if* you use one. It is not permission to submit code",
-    "> you do not understand. You are responsible for every line in a PR you open,"
+    "Hard ban on bundle-ID, app-name, or version-sniffing special cases; failures must be fixed at the general documented behavior.",
+    "Strict macOS layering model: mirror Apple's stack, fix bugs at the lowest originating layer, and forbid dependency inversions or private shortcuts around interposition points.",
+    "Quirks are a last resort with a formal evidence hierarchy (docs > black-box tests > human-supplied backtraces > reports > labeled inference) and explicit forbidden evidence like disassembly or leaked source.",
+    "Every quirk must be isolated, tagged with a self-contained `QUIRK:` comment citing evidence tier and OS versions, and pinned by a test that fails without it.",
+    "Absolute prohibition on CoreCrypto and any non-compatible Apple source, including translation, refactoring, or memory reproduction; security-sensitive quirks require maintainer approval."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent governance for a legally sensitive clean-room reimplementation. It converts vague 'don't hack it' instincts into enforceable, auditable rules: a tiered evidence ladder, a quirk-vs-hack decision table, mandatory code tagging, and test pinning. The explicit human-accountability preamble also guards against the common failure mode of AI-generated PRs that no one can explain.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "8c293a8ef02d6390941665c533f8801af3cb00cd"
   },
   "discovered_at": "2026-11-09T08:50:36.277439+00:00",
-  "repo": "darlinghq/darling"
+  "repo": "darlinghq/darling",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

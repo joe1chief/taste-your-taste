@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
   "url": "https://github.com/omnigent-ai/omnigent",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Ship clean, tested, well-named code — then tell the human exactly how to verify it themselves.",
   "highlights": [
-    "Agent guidance",
-    "Guidance for AI agents (Claude Code, Copilot, Cursor, etc.) working in this",
-    "repository. See `CONTRIBUTING.md` for the full contributor workflow.",
-    "Reuse and design"
+    "Reuse-before-write rule: search for existing helpers and refactor rather than duplicate, with descriptive names over cryptic abbreviations.",
+    "Test-layer discipline: keep input matrices at the lowest reliable layer, reserve E2E for real process/transport/browser boundaries, and count helper changes toward test LOC so coverage can't be gamed.",
+    "Comments are capped at ~3 lines and must describe the scenario, never PR/issue/ticket IDs — history belongs in git, not the source.",
+    "Framework-owned runtime instructions stay strictly separate from user-authored agent specs, composed at a single prompt boundary rather than duplicated across harness adapters.",
+    "Explicit deprecation hygiene: name the target removal version in code and in the PR so cleanup has a trigger."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, opinionated contributor guide that treats AI agents as first-class teammates with the same standards as humans — no shortcuts, no duplicated helpers, no comment archaeology. Its strongest move is making verification a deliverable: the agent must end by telling the user concrete manual steps to confirm the change, which closes the loop between code generation and real-world trust. The architectural constraints around prompt composition and named DB sessions show genuine systems taste, keeping policy in one owning module instead of leaking across adapters.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-10-22T06:49:18.048916+00:00",
-  "repo": "omnigent-ai/omnigent"
+  "repo": "omnigent-ai/omnigent",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

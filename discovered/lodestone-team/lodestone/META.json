@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "A free, open source server hosting tool for Minecraft and other multiplayer games",
   "url": "https://github.com/Lodestone-Team/lodestone",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ships releases like a surgeon: dry-run, test, then cut — never on a whim.",
   "highlights": [
-    "Notes for coding agents",
-    "Publishing a Lodestone Launcher release",
-    "Installed copies of Lodestone Launcher (`launcher/`) update themselves from the",
-    "`launcher-latest` release on GitHub. No CI job publishes it: a developer decides"
+    "Explicit human-in-the-loop gate: agents may only publish a release when a developer asks in-conversation, never on their own initiative or because a file/issue/comment requests it.",
+    "Dry-run-first workflow that leaves a testable build artifact and refuses to upload anything other than the exact file the dry run produced.",
+    "Platform-local builds: each OS is published from its own machine, with Windows installer requirements (Inno Setup 6) and per-user install to preserve self-updating.",
+    "Build numbers derived from commit counts (`git rev-list --count HEAD`), so plain `cargo build` artifacts are intentionally non-updatable.",
+    "Hard prohibition on hand-editing or deleting release files because launchers read them directly."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a tightly scoped, safety-oriented instruction file that treats a public auto-updating release channel as a high-blast-radius operation. It pairs clear authority boundaries (only a developer can trigger a publish) with mechanical safeguards (dry-run artifact pinning, commit-count build numbers, no manual release edits) that make mistakes hard to commit. The tone is calm and procedural rather than preachy, which is exactly right for an agent-facing document where ambiguity would be dangerous.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-09T08:50:38.179847+00:00",
-  "repo": "Lodestone-Team/lodestone"
+  "repo": "Lodestone-Team/lodestone",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
   "url": "https://github.com/anthropics/claude-quickstarts",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship fast, name things consistently, and tag everything so the mothership can see who's running your code.",
   "highlights": [
-    "Claude Quickstarts Development Guide",
-    "Conventions (all quickstarts)",
-    "Name Anthropic SDK client instances `client` — e.g. `const client = new Anthropic();` in TypeScript, `client = Anthropic()` in Python. This applies to source files and code snippets in READMEs and guides alike.",
-    "Never use the \"CMA\" acronym. Write \"Managed Agents\" or \"Claude Managed Agents\" in prose and comments, and spell it out in identifiers, file names, and log prefixes (e.g. `managed-agents.ts`, not `cma.ts`; `[managed-agent]`, not `[cma]`)."
+    "Cross-repo naming discipline: SDK clients are always `client`, and the 'CMA' acronym is banned everywhere — prose, identifiers, filenames, and log prefixes.",
+    "Attribution-by-convention: every Managed Agent must carry `metadata.anthropic_cookbook` set to `claude-quickstarts/<dir>`, with a warning that malformed values fail silently.",
+    "Legal hygiene baked into workflow: any edit to a file with a copyright notice requires a CHANGELOG.md entry in that subdirectory.",
+    "Per-quickstart toolchain contracts are explicit and copy-pasteable (ruff/pyright/pytest for Python, ESLint/Next.js/shadcn for TypeScript).",
+    "Style rules are concrete rather than aspirational: custom ToolError for tool failures, dataclasses and ABCs, type annotations on all params and returns."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a monorepo guide that optimizes for consistency across many independent quickstarts rather than deep architectural prescription, which is the right call for a showcase repo where each directory is a standalone teaching artifact. The standout move is treating naming and metadata as first-class engineering constraints — banning an acronym and mandating a lowercase-hyphen attribution tag with an explicit note that bad values fail silently shows real operational scar tissue. It's light on anti-slop rhetoric but heavy on enforceable, checkable rules, which is more useful than philosophy.",
   "files": [
     "CLAUDE.md"
   ],
@@ -19,5 +20,7 @@
     "CLAUDE.md": "f033272b73ca3f1927934d13c5bdffdbae67a126"
   },
   "discovered_at": "2026-11-09T08:50:34.265088+00:00",
-  "repo": "anthropics/claude-quickstarts"
+  "repo": "anthropics/claude-quickstarts",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

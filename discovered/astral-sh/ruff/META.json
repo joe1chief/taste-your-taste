@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "An extremely fast Python linter and code formatter, written in Rust.",
   "url": "https://github.com/astral-sh/ruff",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Engineering Craft",
+  "vibe": "Writes code and tests for the next human reader, not for the agent that just typed them.",
   "highlights": [
-    "Ruff Repository",
-    "This repository contains both Ruff (a Python linter and formatter) and ty (a Python type checker). The crates follow a naming convention: `ruff_*` for Ruff-specific code and `ty_*` for ty-specific code. ty reuses several Ruff crates, including the Python parser (`ruff_python_parser`) and AST definitions (`ruff_python_ast`).",
-    "Before contributing",
-    "Before starting work on an issue and again before opening a pull request, follow the"
+    "Explicit 'writing for human readers' doctrine: artifacts must stand alone without the session, tool usage, or discarded alternatives leaking in.",
+    "Review posture is deliberately nitpicky — architectural risk, weak coverage, and unclear code are reported alongside bugs, ordered by severity and numbered for follow-up.",
+    "Snapshot discipline: never hand-edit snapshots; regenerate via test runs with INSTA/MDTEST env vars, then review the diff.",
+    "mdtests treated as literate specifications — short focused code blocks, setup near assertions, basic-to-specialized ordering, prose explaining rationale.",
+    "Security reviews anchored to written threat models for both runtime and repository/CI trust boundaries."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file is unusually strong on the meta-level of engineering: it governs how knowledge is transmitted, not just how code is written. The insistence that every comment, PR description, and mdtest be legible to a reader with zero session context directly attacks the most common failure mode of AI-assisted development — artifacts that only make sense to the agent that produced them. The snapshot and test-runner rules are concrete and reproducible, and the review rules convert vague 'be thorough' guidance into an actionable, severity-ordered, numbered protocol.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-08T08:16:24.181426+00:00",
-  "repo": "astral-sh/ruff"
+  "repo": "astral-sh/ruff",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

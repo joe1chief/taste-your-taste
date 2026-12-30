@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
   "url": "https://github.com/LibreChat-AI/LibreChat",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship the observable experience, keep the boundaries honest, and never let an outage masquerade as data.",
   "highlights": [
-    "LibreChat contributor and agent guidance",
-    "`AGENTS.md` is the repository's contributor guidance. Backend code lives in `packages/api`",
-    "(TypeScript) and `packages/data-schemas` (database methods); `api` is legacy Express wiring.",
-    "Shared API types and services live in `packages/data-provider`, and the React app lives in"
+    "Strict module boundaries: /api is wiring only, behavior lives in packages/api, DB contracts in packages/data-schemas, and Mongoose types never leak into public signatures.",
+    "Failure semantics are chosen at the contract boundary — typed discriminated results for expected failures, throws for operational ones, and never catching an exception to return null or a truthy record.",
+    "Error disclosure is treated as a security boundary: no raw exceptions, stacks, query text, credentials, or arbitrary error.message reaching clients or persisted user-visible status.",
+    "New levers must ship configurable via configSchema with defaults reproducing current behavior; hard-coded constants and env-only switches need justification.",
+    "Verification is concrete and adversarial: a green tsdown build is not a typecheck, reviews must name the exact pushed head, and after two rounds you stop patching threads and audit by invariant."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~4837 est. tokens) codifying anti-slop minimalist guardrails and repository conventions.",
+  "assessment": "This is unusually mature contributor guidance because it encodes judgment rather than procedure: it explains why /api must stay thin, why dependency injection beats singletons, and why a clean review is a signal rather than a definition of done. The failure-handling section is the standout — it distinguishes absence from failure, expected from operational errors, and internal diagnostics from user-facing copy, which is exactly where most codebases quietly rot. The tone is firm and specific, citing real files as shapes to copy or stop extending, which makes the rules enforceable instead of aspirational.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "255fe09bfd2a1b438aed5c21def41b59224fb25e"
   },
   "discovered_at": "2026-12-09T13:55:08.226416+00:00",
-  "repo": "LibreChat-AI/LibreChat"
+  "repo": "LibreChat-AI/LibreChat",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
   "url": "https://github.com/NVIDIA/cuda-rust",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Know exactly which workspace, toolchain, and remote you're standing in before you type a single command.",
   "highlights": [
-    "CUDA Rust agent instructions",
-    "Repository-wide guidance. When a subdirectory has its own `AGENTS.md`, that file",
-    "is the primary guide for the conventions and workflows of that component; this",
-    "one covers what applies everywhere."
+    "Explicit multi-workspace topology: root host workspace vs. nested cuda-oxide and cutile-rs workspaces, with the warning that a root `cargo test` tests neither kernel model.",
+    "Toolchain pins are sacred — 'Do not float a pin to work around a failure' — plus parity scripts that verify pins against containers, scaffolds, and docs.",
+    "`--manifest-path` does not change the working directory, so it silently selects the wrong rustup toolchain; change directory first.",
+    "Hard safety rails on git: never push to canonical upstream, verify the push remote by full OWNER/REPOSITORY name, and preserve original authorship during PR transplants.",
+    "CI constraints encoded as rules: no `pull_request` triggers, no `ubuntu-latest`, and no workflow-level `paths:` filters because copy-pr-bot SHAs look pathless."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that treats agent failure modes as first-class engineering problems: it preempts the exact mistakes an LLM makes in a polyglot, multi-workspace repo — running the wrong Cargo command, floating a toolchain pin, pushing to the wrong remote, or misreading a missing CI run. The transplant procedure is unusually precise about git plumbing (index files, commit-tree, rerere off, rename detection) and about preserving authorship, which shows real respect for contribution provenance. The tone is procedural and non-negotiable rather than motivational, which is exactly right for a file whose job is to prevent silent breakage.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
   },
   "discovered_at": "2026-11-23T09:59:15.698292+00:00",
-  "repo": "NVIDIA/cuda-rust"
+  "repo": "NVIDIA/cuda-rust",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

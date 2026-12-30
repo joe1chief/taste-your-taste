@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
   "url": "https://github.com/moeru-ai/airi",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "A monorepo that treats every import, workaround, and private string as a potential incident.",
   "highlights": [
-    "Project AIRI Agent Guide",
-    "This file gives the core rules for all work in the `moeru-ai/airi` monorepo. Skills and nested `AGENTS.md` files give the rules for specific tasks. Before you start a task, find it",
-    "All apps use Vue 3, Vite, TypeScript, Pinia, VueUse, UnoCSS, Vitest, and ESLint.",
-    "| Path | Content |"
+    "Circular imports are treated as design problems, not lint noise — ownership and module boundaries must be reconsidered before asking for help.",
+    "Backward-compatibility guards are banned by default; legacy support requires a refactor doc or a `// NOTICE:` block with an explicit removal condition.",
+    "Dependency injection is scoped strictly to external boundaries (DB, network, clocks, filesystems) via `injeca`, explicitly forbidding DI for internal sibling helpers.",
+    "Private data hygiene is enforced across code, tests, fixtures, commit messages, and PR text, with reserved example values mandated.",
+    "Standard implementations are pinned: `errorMessageFrom` from `@moeru/std`, `date-fns` for all date logic, `es-toolkit` for utilities, Valibot for schemas."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~5005 est. tokens) codifying engineering craft guardrails and repository conventions.",
+  "assessment": "This guide reads like a contract written after real incidents: the private-data section, the `// NOTICE:` workaround format, and the ban on `tsconfig.json` edits to hide errors all encode hard-won lessons rather than generic advice. The discipline around module boundaries, circular imports, and scoped DI shows genuine architectural taste — it resists the common AI-agent failure mode of papering over design problems with compatibility shims. The explicit task-routing and verification protocol (branch-affected tests, final-commit UI checks, reporting only commands actually run) makes it unusually resistant to slop.",
   "files": [
     "AGENTS.md",
     ".github/copilot-instructions.md"
@@ -22,5 +23,7 @@
     ".github/copilot-instructions.md": "2f6f1262c629aa5c6f7e4bc94b158c518f8005f0"
   },
   "discovered_at": "2026-11-29T09:38:51.370653+00:00",
-  "repo": "moeru-ai/airi"
+  "repo": "moeru-ai/airi",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

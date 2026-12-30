@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "C/C++ package manager and build system, inspired by Cargo",
   "url": "https://github.com/cabinpkg/cabin",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ship the smallest correct change, prove it with a check that could actually fail, and never let speculative complexity in the door.",
   "highlights": [
-    "AGENTS.md",
-    "Cabin is a pre-1.0, Cargo-inspired, but not Cargo-compatible, package manager",
-    "and build system for C/C++, implemented in Rust. Use Cargo vocabulary only",
-    "when the C/C++ semantics match."
+    "Complexity must be proportional to the failure being prevented — no lifecycle tracking or reconciliation machinery for rare transient-failure combinations.",
+    "Prefer reducing the state space or simplifying an invariant over adding logic to make every possible state behave perfectly; stop once supported behavior is correct and secure.",
+    "Review comments are findings to evaluate, not requirements to implement — reject incorrect, speculative, or out-of-scope findings with a concise rationale.",
+    "Verification honesty: claim a check only when the executed check could have detected the relevant failure, and report what was skipped.",
+    "Anti-reimplementation stance: use maintained upstream tools and platform features; owning a replacement parser, linter, or compatibility layer requires explicit maintainer approval."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature agent guidance: it encodes taste as falsifiable rules rather than platitudes, pairing a strong anti-speculation bias with concrete escape hatches (security issues, data loss, realistic user-visible bugs). The scoped AGENTS.md routing, authoritative architecture doc, and explicit 'stop when correct' boundary prevent both scope creep and documentation drift. The PR/worktree/merge-queue protocol is the rare part that reads as process-heavy, but it is grounded in real multi-agent coordination hazards.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "326de417e2101ddb7e6ca057c99f385db682f743"
   },
   "discovered_at": "2026-10-31T07:43:13.742486+00:00",
-  "repo": "cabinpkg/cabin"
+  "repo": "cabinpkg/cabin",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
   "url": "https://github.com/n8n-io/n8n",
-  "archetype": "Anti-Slop Minimalist",
-  "vibe": "Ruthless conciseness, outcome-first execution, and zero conversational waste.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A monorepo that treats agents like new hires: strict shared utilities, typed errors, and logs you can actually read.",
   "highlights": [
-    "AGENTS.md",
-    "This file provides guidance on how to work with the n8n repository.",
-    "Project Overview",
-    "n8n is a workflow automation platform written in TypeScript, using a monorepo"
+    "Mandates checking shared packages (@n8n/utils, @n8n/ai-utilities, n8n-workflow) before hand-rolling any utility, with domain logic staying in its owning package.",
+    "Replaces the deprecated ApplicationError shim with a three-way taxonomy: UserError, OperationalError, UnexpectedError, chosen by cause.",
+    "Enforces ASD-STE100 Simplified Technical English for all technical prose, with an explicit documented override for public @Env JSDoc.",
+    "Bans `any` and discourages `as` casts outside tests, pushing shared FE/BE interfaces into @n8n/api-types.",
+    "Operationalizes agent ergonomics: pnpm agent:setup caps memory and turbo concurrency, streams logs to files, and writes a machine-readable summary.json."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file is unusually disciplined about the failure modes of AI-assisted work in a large monorepo: it preempts duplicate utilities, vague error types, and unreadable build output with concrete, checkable rules. The error taxonomy and shared-package mandate encode real architectural judgment rather than style preference, and the agent:setup wrapper shows genuine empathy for constrained environments. The ASD-STE100 requirement is a bold, opinionated bet on documentation clarity that most repos would never attempt.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-11-19T09:39:18.702347+00:00",
-  "repo": "n8n-io/n8n"
+  "repo": "n8n-io/n8n",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
   "url": "https://github.com/WhiteTowerAI/ohmygame",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship focused PRs, never break stored data, and keep every doc and locale in lockstep.",
   "highlights": [
-    "Repository instructions",
-    "Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, verification, formatting, and",
-    "the contribution workflow. [docs/README.md](docs/README.md) maps modules to",
-    "their code, documentation, and tests."
+    "Branch discipline is explicit: contributions start from `dev`, target `dev`, and never use `dev` or `main` as a PR head branch because merged head branches are deleted.",
+    "Compatibility is treated as a contract: migrate on load, never overwrite unreadable data, and mark compatibility code with an expiry.",
+    "Documentation and localization are part of the change, not follow-up work: README translations and UI locale files must be updated in the same PR.",
+    "Verification is scoped by change type, with skipped checks and manual validation explicitly recorded.",
+    "Tests and guides are extended before new ones are added, and unrelated formatting cleanup is kept out of feature PRs."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This file shows strong pragmatic systems taste: it encodes repository-specific failure modes, such as deleting a base branch closing every dependent PR, and turns them into concrete rules instead of vague advice. The compatibility and documentation-in-same-PR constraints are especially effective because they prevent silent data loss and drift in a multi-language, multi-module codebase. The tone is terse and operational, which suits a contributor-facing instruction file.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md",
@@ -50,5 +51,7 @@
   "references": {
     "CLAUDE.md": "AGENTS.md"
   },
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

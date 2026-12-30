@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
   "url": "https://github.com/usestrix/strix",
-  "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Ship the scan, but never call it clean until the exit code, run.json, and budget agree.",
   "highlights": [
-    "Strix — Agent Guide",
-    "Strix is an open-source autonomous AI pentesting tool. This file is for AI coding agents that want to use Strix (run security scans) or contribute to it.",
-    "Using Strix from an agent",
-    "Install the agent skills for step-by-step workflows:"
+    "Explicit dual-mode architecture: self-hosted CLI vs. managed cloud, with clear guidance on when to pick each based on Docker, LLM keys, and team needs.",
+    "Honest result semantics: exit code 0 only covers what was analyzed, and agents are told to verify run.json status and llm_usage.cost against the budget before declaring a run clean.",
+    "Digest-bound upload handoff: dry-run to capture source.archive_sha256, then approve that exact hash, with --yes reserved for deliberate one-shot human approval.",
+    "Ambiguity-aware failure handling: staged uploads are retained on network/5xx/interruption with launch_outcome_unknown or cleanup_unknown flags, and agents must check scans list before retrying.",
+    "Non-interactive by default: JSON output when stdout is not a TTY, no prompts without a TTY, and explicit exit code taxonomy (0/1/2/4/5)."
   ],
-  "assessment": "Structured `AGENTS.md` specification (~1921 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This guide treats AI agents as first-class operators rather than a documentation afterthought, encoding the exact failure modes that cause silent security-scan false negatives: ambiguous exit codes, unverified budgets, and orphaned uploads. The digest-bound approval flow and explicit unknown-outcome flags show unusually mature thinking about idempotency and auditability in agent-driven infrastructure. It also draws a clean line between consumer skills and internal knowledge packs, avoiding the common trap of conflating tooling docs with contributor docs.",
   "files": [
     "AGENTS.md"
   ],
@@ -19,5 +20,7 @@
     "AGENTS.md": "b2fa4156a486bdc5c2f66d773462c7a6e676aca4"
   },
   "discovered_at": "2026-12-02T23:34:53.682870+00:00",
-  "repo": "usestrix/strix"
+  "repo": "usestrix/strix",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

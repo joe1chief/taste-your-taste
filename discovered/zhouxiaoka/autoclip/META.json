@@ -3,15 +3,16 @@
   "language": "Python",
   "description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
   "url": "https://github.com/zhouxiaoka/autoclip",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ships nothing until the exact SHA, package hash, and real-model evidence all agree.",
   "highlights": [
-    "AutoClip quality and release requirements",
-    "Read [docs/TESTING_ACCEPTANCE.md](docs/TESTING_ACCEPTANCE.md) before changing code or preparing a release. Use [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) for release operations.",
-    "Diagnose the latest report using its version, platform and build. Preserve unrelated work, user data and secrets. Use isolated data directories for every test.",
-    "For a production defect, reproduce the triggering conditions and show the regression fails before the fix and passes afterward. Test boundaries between configuration, requests, persistence, runtime and UI; test count alone is not acceptance."
+    "Evidence is bound to exact source SHA and package hashes; inherited assertions must preserve original source, hashes, and execution time.",
+    "Regression discipline: reproduce the defect, show the test failing before the fix and passing after, and test boundaries rather than counting tests.",
+    "Explicit NO-GO rule that forbids bypassing failed/pending acceptance by extending observation windows or merely disclosing gaps.",
+    "Release promotion is gated by an annotated tag carrying `Internal-Acceptance-Run: RUN_ID`, with the tag build rejecting missing or mismatched acceptance.",
+    "Strict separation of hotfixes from unrelated cleanup, plus a ban on uploading raw telemetry, credentials, personal paths, or user media."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature release engineering for an open-source desktop app: it treats acceptance as a cryptographic, auditable artifact rather than a vibe check, and it closes the classic escape hatches (waiving new runtime errors, promoting via `gh release edit`, claiming a local fix shipped). The impact-inheritance contract is a genuinely thoughtful compromise between rigor and rebuild cost, and the explicit authorization boundary for paid calls and publishing shows good operational hygiene. The main risk is process weight, but the file mitigates it by allowing targeted runs during development and reserving full gates for releases.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "40906b8ce1eef21c986ad360cbae47cafa0f8c5a"
   },
   "discovered_at": "2026-11-21T08:59:52.661191+00:00",
-  "repo": "zhouxiaoka/autoclip"
+  "repo": "zhouxiaoka/autoclip",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

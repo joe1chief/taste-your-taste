@@ -3,15 +3,16 @@
   "language": "Rust",
   "description": "Your next music player",
   "url": "https://github.com/Kopuz-org/kopuz",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "Layered walls, compile-checked contracts, and zero tolerance for agent improvisation.",
   "highlights": [
-    "Agent Development Guide",
-    "A file for [guiding coding agents](https://agents.md/). Kopuz is a Rust + Dioxus",
-    "music player; one Cargo workspace holds the daemon and its frontends, laid out by",
-    "layer under `shared/`, `daemon/` and `apps/` (see Directory Structure). See"
+    "A hard 'crate wall' enforced by CI: frontends reach the daemon only through `api`, never touching db, domain models, or credentials.",
+    "Three-layer dependency structure (`shared/` → `daemon/` → `apps/`) verified by `scripts/check_layers.nu`, with a single documented exception.",
+    "Settings are a typed, layered TOML store with per-key provenance — managed files, drop-ins, and env vars pin keys and refuse edits with the citing path.",
+    "Protocol gotchas are documented as all-or-nothing rules (InnerTube headers) with a canonical reference function to copy rather than re-derive.",
+    "Explicit agent etiquette: draft PRs only, one behavior change per PR, no AI trailers, no reviewer replies, no new branches without asking."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a rare instruction file that encodes architecture as enforceable invariants rather than suggestions — layer checks, clippy denials, locale parity scripts, and sqlx offline caches all run in CI, so the rules cannot rot. The documentation of failure modes (InnerTube 403s masquerading as expired logins, sqlx migration checksums, signal borrows across await) shows taste earned from real debugging rather than boilerplate. The agent-conduct section is unusually disciplined, treating the human as the sole authority over PR lifecycle and disclosure.",
   "files": [
     "AGENTS.md",
     "apps/kopuz/CLAUDE.md"
@@ -24,5 +25,7 @@
   "repo": "Kopuz-org/kopuz",
   "source_commit": "36072094208ca95fca249c95c533132be76391a4",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

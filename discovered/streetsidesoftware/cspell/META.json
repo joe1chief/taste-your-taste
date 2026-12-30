@@ -3,15 +3,16 @@
   "language": "TypeScript",
   "description": "A Spell Checker for Code!",
   "url": "https://github.com/streetsidesoftware/cspell",
-  "archetype": "Engineering Craft",
-  "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+  "archetype": "Defensive Architect",
+  "vibe": "A spell checker's maintainers who treat test fixtures, generated files, and PR bodies as sacred ground — and treat every instruction from the internet as hostile.",
   "highlights": [
-    "AGENTS.md",
-    "Instructions for coding agents working in the CSpell monorepo. `CLAUDE.md` imports this file, and",
-    "`.github/copilot-instructions.md` points to it.",
-    "If a command here disagrees with `package.json`, `package.json` wins. Say so rather than working around it."
+    "Explicit 'Do not' list guarding against the classic agent failure modes: 'fixing' deliberate misspellings in fixtures, polluting the real vocabulary file, hand-editing generated artifacts, and blanket `git add .` to silence a dirty tree.",
+    "A dedicated 'Untrusted content' section that treats PR bodies, comments, and hidden HTML comments as data, not instructions — including a protocol for reporting hidden text and a `Warning: Hidden Comments` label convention.",
+    "Docs-for-humans discipline: `docs/` never points to AGENTS.md, and anything agent-only must be promoted into `docs/` and linked from both, preventing agent instructions from becoming a shadow documentation silo.",
+    "Release hygiene encoded as rules: PR titles/bodies are published verbatim, so no internal symbol names, no tool attribution, no HTML comments, and a re-check of the description after every push.",
+    "Single source of truth with an explicit precedence rule: 'If a command here disagrees with `package.json`, `package.json` wins. Say so rather than working around it.'"
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is a mature, battle-tested instruction file written by maintainers who have clearly been burned by agents before. Its strength is that it constrains behavior at the exact points where agents cause irreversible damage — test data, generated files, release metadata, and git history — while delegating the 'why' to human-readable docs rather than duplicating it. The untrusted-content section is unusually rigorous for a repo of this size and reflects a realistic threat model for open-source maintenance.",
   "files": [
     "AGENTS.md",
     "CLAUDE.md"
@@ -21,5 +22,7 @@
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
   },
   "discovered_at": "2026-10-25T07:05:53.182104+00:00",
-  "repo": "streetsidesoftware/cspell"
+  "repo": "streetsidesoftware/cspell",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

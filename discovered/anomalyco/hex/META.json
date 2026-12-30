@@ -4,14 +4,15 @@
   "description": "Local voice dictation for mac, windows and linux",
   "url": "https://github.com/anomalyco/hex",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Every microphone, model, and millisecond of audio has a named owner, a bounded lifetime, and a documented failure mode.",
   "highlights": [
-    "<!-- tallow -->",
-    "Hex Agent Guide",
-    "Private Kit Tool",
-    "`dev` and `production` take changes only through pull requests (Dax's"
+    "Labs-by-default policy: new or user-requested features ship off by default in a flat Labs list, with explicit Everyone vs Dev audience gating.",
+    "Single-owner architecture: one OpenCode client, one transcription engine thread, one authoritative microphone timeline, and one shared output-ducking ramp across all three OSes.",
+    "Docs-as-contract: docs/features/README.md must be updated in the same change when behavior, defaults, entry points, or verification coverage shifts, organized by user capability rather than module.",
+    "Honest verification language: distinguishes implemented behavior, available checks, and observed verification; a test's existence is not a passing run and a preview is not native end-to-end proof.",
+    "Golden-image discipline: any change to what the window draws regenerates goldens in the same PR, and every changed image must be inspected before commit."
   ],
-  "assessment": "Standard operational configuration for agentic pair programming.",
+  "assessment": "This is unusually mature systems taste: it treats resource ownership (audio streams, model sessions, sleep inhibitors, volume ramps) as the primary design axis and encodes that in module boundaries rather than prose alone. The anti-slop rules are behavioral rather than stylistic — no hidden downloads, no second model copy, no silent fallback, no rewriting expected outcomes to hide regressions. The explicit proof-limit vocabulary and the requirement to inspect golden diffs show a team that has been burned by false confidence and has institutionalized the fix.",
   "files": [
     "AGENTS.md",
     "site/public/skill.md",
@@ -32,5 +33,7 @@
   "repo": "anomalyco/hex",
   "source_commit": "6266009ad475b9e7dfc730c24e597a68cfc1a238",
   "references": {},
-  "context_paths": []
+  "context_paths": [],
+  "llm_powered": true,
+  "analysis_reason": "model"
 }

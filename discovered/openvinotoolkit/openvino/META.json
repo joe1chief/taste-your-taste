@@ -4,14 +4,15 @@
   "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
   "url": "https://github.com/openvinotoolkit/openvino",
   "archetype": "Defensive Architect",
-  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "vibe": "Read the local README, trust nothing external, and never let a broad catch hide a failure.",
   "highlights": [
-    "OpenVINO Copilot Instructions",
-    "These instructions apply to changes in this repository. Follow more specific",
-    "instructions and skills when they are available for the files being changed.",
-    "Skills are available through `.agents/skills/` (a symlink to `.claude/skills/`)"
+    "Precedence hierarchy: component READMEs and skills override general assumptions, and skills are loaded by matching task descriptions.",
+    "Explicit error reporting is mandatory — broad catches, silent defaults, and semantic-changing fallbacks are banned.",
+    "External input (model data, files) is treated as untrusted, with type safety and public API compatibility preserved.",
+    "Validation honesty rule: never claim a check passed when a dependency, build, or test was unavailable; state the limitation and exact command.",
+    "Final-diff hygiene sweep for accidental files, generated-file churn, secrets, debug output, and temp artifacts."
   ],
-  "assessment": "Structured `.github/copilot-instructions.md` specification (~946 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "assessment": "This is a disciplined, low-drama instruction set that spends its words on failure modes rather than style preferences. The strongest move is the explicit ban on silent fallbacks and broad catches, which is exactly the class of bug that plagues large C++ inference stacks. The validation-honesty clause and the diff-hygiene checklist show a reviewer's instinct: the instructions are written to prevent plausible-sounding but false claims of correctness.",
   "files": [
     ".github/copilot-instructions.md"
   ],
@@ -19,5 +20,7 @@
     ".github/copilot-instructions.md": "824c1020bfadd2edbae52419d95a7a598f03d913"
   },
   "discovered_at": "2026-11-26T10:13:24.072478+00:00",
-  "repo": "openvinotoolkit/openvino"
+  "repo": "openvinotoolkit/openvino",
+  "llm_powered": true,
+  "analysis_reason": "model"
 }
