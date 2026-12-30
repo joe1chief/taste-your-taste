@@ -34,12 +34,12 @@
     ".agents/skills/rea-changelog-update/SKILL.md": "4a621237a801a7c19a1381bf2406f9dbe9f5725d",
     ".agents/skills/rea-ci-tests-audit/SKILL.md": "b820caeee877571d9298cf1c4e2894e2517d2755",
     ".agents/skills/rea-tool-design/SKILL.md": "b381776a80c578185807c09e961b0aa4d1ef7303",
-    ".agents/skills/reverse-engineer-anything/SKILL.md": "0ffada6a37ad8fc63b9a069172d2e57604e5abc1",
-    ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md": "321ec9b20638d8c20e082841c82b15f468b21888"
+    ".agents/skills/reverse-engineer-anything/SKILL.md": "4e302e5ffca9cb26669e6a05da6b2be379c1da17",
+    ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md": "146a3cbfb82e66976f56b1700a20c10f174b4d14"
   },
   "discovered_at": "2026-10-07T07:53:49.086097+00:00",
   "repo": "morluto/rea",
-  "source_commit": "6ccc4027e3a969c37a8f3c70ef171ac04c108ec3",
+  "source_commit": "cf7322044469572672e689605acc2c3ca14204d3",
   "references": {},
   "context_paths": []
 }

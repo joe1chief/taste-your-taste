@@ -390,7 +390,12 @@
       "SKILL.md"
     ],
     "archetype": "Engineering Craft",
-    "status": "curated"
+    "status": "curated",
+    "file_shas": {
+      "AGENTS.md": "c7423062ca6a0fc2d6ee13fdaa40931ba25d0fdb",
+      "skills/markit/SKILL.md": "40e9a8f8f517bff832968df8b547749dca9711d1"
+    },
+    "source_commit": "415db8afe6ddc3c671f8766e7a4424353b63fb03"
   },
   "wasp-lang/open-saas": {
     "dir": "curated/open-saas",
@@ -413,14 +418,14 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "4e5ede28a2433c9532f6de566584942c6b6596cd",
+      "AGENTS.md": "b38e992a2085e14ce553b1282f5309246efb4b02",
       "docs/AGENTS.md": "7fec6c8355dbe10ce3531297273d6168a3d37072",
       "extensions/AGENTS.md": "35cfd16e1dd131467bbd0182f2e282663e65db96",
       "scripts/AGENTS.md": "77c6866f2edcea1e4be7df5c3f1e22c643e47ae6",
       "skills/AGENTS.md": "5869cb51b45c16719a2dcbbb82c18a6e02271729",
       "test/AGENTS.md": "15153e569e5e557941f15fe3269e8b191960522e",
       "ui/AGENTS.md": "151a42a928b83ccb9ae485676a172bb62c8f91c5",
-      ".agents/skills/AGENTS.md": "213c0952c5756719a60eab9a38110c0d1b164fce",
+      ".agents/skills/AGENTS.md": "ef89816eedcf6aadffed6faffb144404349a34d3",
       ".github/instructions/copilot.instructions.md": "7fc98b18b5fc2575ab6e419f9d2cbbeddf600356",
       "apps/android/AGENTS.md": "8980d50efe88903d535ce7bd31367a963f3e9f0e",
       "apps/ios/AGENTS.md": "40bbcb2baba619a1b89c6bf0b63317ba33bc1d28",
@@ -488,13 +493,13 @@
       "skills/xurl/SKILL.md": "8c291fb1088143c8ae6a534ee413a8675d65d2bc",
       "src/agents/AGENTS.md": "ff5701f29351799f5bf8df852e2b58cdf2e3cca9",
       "src/channels/AGENTS.md": "b9ca67f8f93b64fcdaabff46aada369c94fb0cad",
-      "src/gateway/AGENTS.md": "7d6e5363c2ba086207ece460de368eef8ca05f89",
+      "src/gateway/AGENTS.md": "09edd714b8ef2b5e80746dd2f1f22e784c4d4d87",
       "src/plugin-sdk/AGENTS.md": "40e380173a47edfd4a8766413a8c058faaa487c7",
       "src/plugins/AGENTS.md": "d0e34ee9ed193dce9359279cce7fab19294af36c",
       "src/tui/AGENTS.md": "4c802173bf024a1872a1aa1d77adc11e0273fed4",
       "src/update/AGENTS.md": "80591c4d84e5084b21fd8129327456bef7762318",
       "test/helpers/AGENTS.md": "1898b7ab076f3abab1039d7311c5a5ba1229b221",
-      ".agents/skills/autoreview/SKILL.md": "34d42864078946e0ba0f7b3d9f9dee56a805937b",
+      ".agents/skills/autoreview/SKILL.md": "a66eaebe1600a21b5a5a185dd9dae81e4e73568d",
       ".agents/skills/claw-score/SKILL.md": "0f6d7ab552871a23a49fc3931cfcec23949e680f",
       ".agents/skills/control-ui-e2e/SKILL.md": "8c4f0737ba2f006080a3b5ce34851749a0b07d26",
       ".agents/skills/discord-e2e/SKILL.md": "a01a43b332020824335d7eb1b530b0d4df81ca0a",
@@ -2543,9 +2548,78 @@
         "llm_powered": false,
         "analysis_reason": "provider_blocked",
         "timestamp": "2026-12-29T08:56:59.755227+00:00"
+      },
+      {
+        "file": ".agents/skills/AGENTS.md",
+        "change": "modified",
+        "old_sha": "213c0952c5756719a60eab9a38110c0d1b164fce",
+        "new_sha": "ef89816eedcf6aadffed6faffb144404349a34d3",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `.agents/skills/AGENTS.md` with 7 added and 4 removed non-empty lines (net +4 lines, +70 est. tokens).",
+        "key_changes": [
+          "Added: For maintainer operations, install and read the required skills. Use a current,",
+          "Added: reviewed `openclaw/agent-skills` checkout. If `scripts/install-skills.cjs` is",
+          "Added: missing, update the checkout or use a fresh checkout.",
+          "Added: node scripts/install-skills.cjs autoreview crabbox",
+          "Removed: For maintainer operations, install and read the required skills. From a reviewed",
+          "Removed: `openclaw/agent-skills` checkout:"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:46.081395+00:00"
+      },
+      {
+        "file": ".agents/skills/autoreview/SKILL.md",
+        "change": "modified",
+        "old_sha": "34d42864078946e0ba0f7b3d9f9dee56a805937b",
+        "new_sha": "a66eaebe1600a21b5a5a185dd9dae81e4e73568d",
+        "vibe_shift": "Expanded operational specification (+207 tokens).",
+        "summary": "Updated `.agents/skills/autoreview/SKILL.md` with 21 added and 10 removed non-empty lines (net +13 lines, +207 est. tokens).",
+        "key_changes": [
+          "Added: description: Structured code review through the selected Auto Review skill.",
+          "Added: In an **OpenClaw sandbox**, use the session's `autoreview` tool when available.",
+          "Added: If the tool is unavailable, tell the operator and link to [Gateway enablement](https://docs.openclaw.ai/tools/autoreview#enable)",
+          "Added: and [sandbox skill installation](https://docs.openclaw.ai/tools/autoreview#install-a-sandbox-skill).",
+          "Removed: description: Structured code review through the shared OpenClaw agent-skills installation.",
+          "Removed: Use the canonical [autoreview skill](https://github.com/openclaw/agent-skills/tree/main/skills/autoreview)."
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:46.081665+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "4e5ede28a2433c9532f6de566584942c6b6596cd",
+        "new_sha": "b38e992a2085e14ce553b1282f5309246efb4b02",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 2 added and 1 removed non-empty lines (net +1 lines, +158 est. tokens).",
+        "key_changes": [
+          "Added rule: [Timeouts](CONTRIBUTING.md#configurable-timeouts): make production deadlines user-configurable. A number is a fallback, not a fixed cutoff. ",
+          "Added rule: Use strict ESM, real types or `unknown`. Fix unsafe operations instead of masking them with casts, `@ts-ignore` or `@ts-nocheck` (use `@ts-e",
+          "Removed rule: Use strict ESM, real types or `unknown`. Fix unsafe operations instead of masking them with casts or `@ts-nocheck`. Explain exceptions. Omit"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:46.082051+00:00"
+      },
+      {
+        "file": "src/gateway/AGENTS.md",
+        "change": "modified",
+        "old_sha": "7d6e5363c2ba086207ece460de368eef8ca05f89",
+        "new_sha": "09edd714b8ef2b5e80746dd2f1f22e784c4d4d87",
+        "vibe_shift": "Surgical rule refinement (+1 / -1 lines).",
+        "summary": "Updated `src/gateway/AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +28 est. tokens).",
+        "key_changes": [
+          "Added rule: Admit queued, replayed and recovered turns at start under the original authenticated source. Require the recorded durable policy grant if pr",
+          "Removed rule: Admit queued, replayed and recovered turns at start under the original authenticated source. Require the recorded durable policy grant if pr"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:46.082436+00:00"
       }
     ],
-    "source_commit": "0011160758b75a83f3b0a1678b472e2b3a1964e7"
+    "source_commit": "fea03baca1363bfe6687bf03636188d657a1a38a"
   },
   "Prismer-AI/Prismer": {
     "dir": "curated/prismer",
@@ -2601,10 +2675,87 @@
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "files": [
       "AGENTS.md",
-      "CLAUDE.md"
+      "skills/engineering/ask-matt/SKILL.md",
+      "skills/engineering/code-review/SKILL.md",
+      "skills/engineering/codebase-design/SKILL.md",
+      "skills/engineering/diagnosing-bugs/SKILL.md",
+      "skills/engineering/domain-modeling/SKILL.md",
+      "skills/engineering/grill-with-docs/SKILL.md",
+      "skills/engineering/implement-spec/SKILL.md",
+      "skills/engineering/implement/SKILL.md",
+      "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "skills/engineering/pr/SKILL.md",
+      "skills/engineering/prototype/SKILL.md",
+      "skills/engineering/research/SKILL.md",
+      "skills/engineering/retro/SKILL.md",
+      "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "skills/engineering/tdd/SKILL.md",
+      "skills/engineering/to-spec/SKILL.md",
+      "skills/engineering/to-tickets/SKILL.md",
+      "skills/engineering/triage/SKILL.md",
+      "skills/engineering/wayfinder/SKILL.md",
+      "skills/engineering/wizard/SKILL.md",
+      "skills/in-progress/claude-handoff/SKILL.md",
+      "skills/in-progress/ea/SKILL.md",
+      "skills/in-progress/loop-me/SKILL.md",
+      "skills/in-progress/perfect-docs/SKILL.md",
+      "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "skills/in-progress/software-factory/SKILL.md",
+      "skills/in-progress/writing-beats/SKILL.md",
+      "skills/in-progress/writing-fragments/SKILL.md",
+      "skills/in-progress/writing-shape/SKILL.md",
+      "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "skills/misc/migrate-to-shoehorn/SKILL.md",
+      "skills/misc/scaffold-exercises/SKILL.md",
+      "skills/productivity/grill-me/SKILL.md",
+      "skills/productivity/grilling/SKILL.md",
+      "skills/productivity/handoff/SKILL.md",
+      "skills/productivity/teach/SKILL.md",
+      "skills/productivity/to-questionnaire/SKILL.md",
+      "skills/productivity/wait-what/SKILL.md",
+      "skills/productivity/writing-for-agents/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "cc3dbb34289bc045a896675bc71cca7bd8613c5b"
+      "AGENTS.md": "cc3dbb34289bc045a896675bc71cca7bd8613c5b",
+      "skills/engineering/ask-matt/SKILL.md": "91909d289505502c7a1ab9d0738be651a9897f54",
+      "skills/engineering/code-review/SKILL.md": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
+      "skills/engineering/codebase-design/SKILL.md": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+      "skills/engineering/diagnosing-bugs/SKILL.md": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+      "skills/engineering/domain-modeling/SKILL.md": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
+      "skills/engineering/grill-with-docs/SKILL.md": "62b9efb6f991d1b229adee7506962f13ced0c499",
+      "skills/engineering/implement-spec/SKILL.md": "df8aaa393c2e704f10fddff348fb4699d3d31887",
+      "skills/engineering/implement/SKILL.md": "ea1acc82d956cbb24b6425ceeb7b11eaf91ffb31",
+      "skills/engineering/improve-codebase-architecture/SKILL.md": "a639f12dd5978f3323f81161df96e80c209dc0fd",
+      "skills/engineering/pr/SKILL.md": "84dd4fb2f068e9f6282690235d20dd505b418119",
+      "skills/engineering/prototype/SKILL.md": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
+      "skills/engineering/research/SKILL.md": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
+      "skills/engineering/retro/SKILL.md": "9b22ff709f52cb435371bf75dfafca6fd4d1220d",
+      "skills/engineering/setup-matt-pocock-skills/SKILL.md": "13895e3e466d750c350a666ed24097c7ffd74bdd",
+      "skills/engineering/tdd/SKILL.md": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+      "skills/engineering/to-spec/SKILL.md": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+      "skills/engineering/to-tickets/SKILL.md": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
+      "skills/engineering/triage/SKILL.md": "3fd5617e906cf9b71a6b17424791adb905fc248b",
+      "skills/engineering/wayfinder/SKILL.md": "86c3ccac5f012d064e195a169c8d4995c8d8adaf",
+      "skills/engineering/wizard/SKILL.md": "c4294ad8298b9b95fc727496b1b802b1f7363fba",
+      "skills/in-progress/claude-handoff/SKILL.md": "77f82fc59c89c3a83ed5a92521dc2869f0533724",
+      "skills/in-progress/ea/SKILL.md": "b71e11233f802f452732cc88b2c96202ffaabaaf",
+      "skills/in-progress/loop-me/SKILL.md": "e58a474ca80feffdeb28842bc3bdee37da6510e7",
+      "skills/in-progress/perfect-docs/SKILL.md": "bc7f1c6302bd847b8a98a7e2dc9096e3c36c9379",
+      "skills/in-progress/setup-ts-deep-modules/SKILL.md": "75d5b870da2d71c08e86dbf24ebb29f78ffcbd4e",
+      "skills/in-progress/software-factory/SKILL.md": "ba4adc45935e8c24d6bed9b869792e4436ad5979",
+      "skills/in-progress/writing-beats/SKILL.md": "3d3b25b605491adc5c62ae5423127717a94b9632",
+      "skills/in-progress/writing-fragments/SKILL.md": "c7c889b880cf9c8d289119dea5ff240641b615ca",
+      "skills/in-progress/writing-shape/SKILL.md": "02f2866d13e72504e010f2ad3458eb9b36b876db",
+      "skills/misc/git-guardrails-claude-code/SKILL.md": "58bcdd875b164093b95f436fa32a65c6cb5eb572",
+      "skills/misc/migrate-to-shoehorn/SKILL.md": "ae4f965e204fc93cedbc4e2c306e92829d93f800",
+      "skills/misc/scaffold-exercises/SKILL.md": "d87df28e7d8abb4e57ecc6e47d71c274d16054c7",
+      "skills/productivity/grill-me/SKILL.md": "3947ff9c4ad980d14fc07fccbf659d47c114e81d",
+      "skills/productivity/grilling/SKILL.md": "bfbc297f16d840487f8682b91d40cd8004b1f8ce",
+      "skills/productivity/handoff/SKILL.md": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+      "skills/productivity/teach/SKILL.md": "f99a4833485b8d9137aa0c85123e65b4aa1c583a",
+      "skills/productivity/to-questionnaire/SKILL.md": "dadd0c00d6a350acaa15bb9ca1b96b20ead684ca",
+      "skills/productivity/wait-what/SKILL.md": "9b15cd1a7dda0854ca093e29e3e0de57e241b2ac",
+      "skills/productivity/writing-for-agents/SKILL.md": "a37608daf6e835e767deecfb498facecaaba82ba"
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
@@ -2651,8 +2802,477 @@
           "Added an 'Agent skills' section pointing to docs/agents/triage-labels.md for canonical triage label names and SCOPE.md for judging issues."
         ],
         "timestamp": "2026-12-15T20:58:20.147772+00:00"
+      },
+      {
+        "file": "skills/engineering/ask-matt/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "91909d289505502c7a1ab9d0738be651a9897f54",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/ask-matt/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660355+00:00"
+      },
+      {
+        "file": "skills/engineering/code-review/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/code-review/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660378+00:00"
+      },
+      {
+        "file": "skills/engineering/codebase-design/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/codebase-design/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660382+00:00"
+      },
+      {
+        "file": "skills/engineering/diagnosing-bugs/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/diagnosing-bugs/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660384+00:00"
+      },
+      {
+        "file": "skills/engineering/domain-modeling/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/domain-modeling/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660387+00:00"
+      },
+      {
+        "file": "skills/engineering/grill-with-docs/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "62b9efb6f991d1b229adee7506962f13ced0c499",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/grill-with-docs/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660389+00:00"
+      },
+      {
+        "file": "skills/engineering/implement-spec/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "df8aaa393c2e704f10fddff348fb4699d3d31887",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/implement-spec/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660392+00:00"
+      },
+      {
+        "file": "skills/engineering/implement/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ea1acc82d956cbb24b6425ceeb7b11eaf91ffb31",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/implement/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660394+00:00"
+      },
+      {
+        "file": "skills/engineering/improve-codebase-architecture/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "a639f12dd5978f3323f81161df96e80c209dc0fd",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/improve-codebase-architecture/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660396+00:00"
+      },
+      {
+        "file": "skills/engineering/pr/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "84dd4fb2f068e9f6282690235d20dd505b418119",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/pr/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660399+00:00"
+      },
+      {
+        "file": "skills/engineering/prototype/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/prototype/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660401+00:00"
+      },
+      {
+        "file": "skills/engineering/research/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/research/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660403+00:00"
+      },
+      {
+        "file": "skills/engineering/retro/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9b22ff709f52cb435371bf75dfafca6fd4d1220d",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/retro/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660406+00:00"
+      },
+      {
+        "file": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "13895e3e466d750c350a666ed24097c7ffd74bdd",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/setup-matt-pocock-skills/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660408+00:00"
+      },
+      {
+        "file": "skills/engineering/tdd/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/tdd/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660411+00:00"
+      },
+      {
+        "file": "skills/engineering/to-spec/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/to-spec/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660414+00:00"
+      },
+      {
+        "file": "skills/engineering/to-tickets/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/to-tickets/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660416+00:00"
+      },
+      {
+        "file": "skills/engineering/triage/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3fd5617e906cf9b71a6b17424791adb905fc248b",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/triage/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660419+00:00"
+      },
+      {
+        "file": "skills/engineering/wayfinder/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "86c3ccac5f012d064e195a169c8d4995c8d8adaf",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/wayfinder/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660421+00:00"
+      },
+      {
+        "file": "skills/engineering/wizard/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c4294ad8298b9b95fc727496b1b802b1f7363fba",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/engineering/wizard/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660423+00:00"
+      },
+      {
+        "file": "skills/in-progress/claude-handoff/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "77f82fc59c89c3a83ed5a92521dc2869f0533724",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/claude-handoff/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660426+00:00"
+      },
+      {
+        "file": "skills/in-progress/ea/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b71e11233f802f452732cc88b2c96202ffaabaaf",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/ea/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660428+00:00"
+      },
+      {
+        "file": "skills/in-progress/loop-me/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "e58a474ca80feffdeb28842bc3bdee37da6510e7",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/loop-me/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660431+00:00"
+      },
+      {
+        "file": "skills/in-progress/perfect-docs/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "bc7f1c6302bd847b8a98a7e2dc9096e3c36c9379",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/perfect-docs/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660433+00:00"
+      },
+      {
+        "file": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "75d5b870da2d71c08e86dbf24ebb29f78ffcbd4e",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/setup-ts-deep-modules/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660435+00:00"
+      },
+      {
+        "file": "skills/in-progress/software-factory/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ba4adc45935e8c24d6bed9b869792e4436ad5979",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/software-factory/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660438+00:00"
+      },
+      {
+        "file": "skills/in-progress/writing-beats/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3d3b25b605491adc5c62ae5423127717a94b9632",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/writing-beats/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660440+00:00"
+      },
+      {
+        "file": "skills/in-progress/writing-fragments/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c7c889b880cf9c8d289119dea5ff240641b615ca",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/writing-fragments/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660442+00:00"
+      },
+      {
+        "file": "skills/in-progress/writing-shape/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "02f2866d13e72504e010f2ad3458eb9b36b876db",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/in-progress/writing-shape/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660444+00:00"
+      },
+      {
+        "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "58bcdd875b164093b95f436fa32a65c6cb5eb572",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/misc/git-guardrails-claude-code/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660447+00:00"
+      },
+      {
+        "file": "skills/misc/migrate-to-shoehorn/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ae4f965e204fc93cedbc4e2c306e92829d93f800",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/misc/migrate-to-shoehorn/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660449+00:00"
+      },
+      {
+        "file": "skills/misc/scaffold-exercises/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "d87df28e7d8abb4e57ecc6e47d71c274d16054c7",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/misc/scaffold-exercises/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660452+00:00"
+      },
+      {
+        "file": "skills/productivity/grill-me/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3947ff9c4ad980d14fc07fccbf659d47c114e81d",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/productivity/grill-me/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660454+00:00"
+      },
+      {
+        "file": "skills/productivity/grilling/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "bfbc297f16d840487f8682b91d40cd8004b1f8ce",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/productivity/grilling/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660456+00:00"
+      },
+      {
+        "file": "skills/productivity/handoff/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/productivity/handoff/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660459+00:00"
+      },
+      {
+        "file": "skills/productivity/teach/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "f99a4833485b8d9137aa0c85123e65b4aa1c583a",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/productivity/teach/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660461+00:00"
+      },
+      {
+        "file": "skills/productivity/to-questionnaire/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "dadd0c00d6a350acaa15bb9ca1b96b20ead684ca",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/productivity/to-questionnaire/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660463+00:00"
+      },
+      {
+        "file": "skills/productivity/wait-what/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9b15cd1a7dda0854ca093e29e3e0de57e241b2ac",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/productivity/wait-what/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660465+00:00"
+      },
+      {
+        "file": "skills/productivity/writing-for-agents/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "a37608daf6e835e767deecfb498facecaaba82ba",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/productivity/writing-for-agents/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:15.660467+00:00"
       }
-    ]
+    ],
+    "source_commit": "558baad362af1352fb24c7998d758ba15ed8d581"
   },
   "heygen-com/hyperframes": {
     "stars": 54916,
@@ -2954,11 +3574,63 @@
     "description": "The design language that makes your AI harness better at design.",
     "files": [
       "AGENTS.md",
-      "CLAUDE.md"
+      "CLAUDE.md",
+      ".agent/skills/impeccable/SKILL.md",
+      ".agents/skills/impeccable/SKILL.md",
+      ".claude/skills/impeccable/SKILL.md",
+      ".cursor/skills/impeccable/SKILL.md",
+      ".devin/skills/impeccable/SKILL.md",
+      ".dsh/skills/impeccable/SKILL.md",
+      ".gemini/skills/impeccable/SKILL.md",
+      ".github/skills/impeccable/SKILL.md",
+      ".hermes/skills/impeccable/SKILL.md",
+      ".kiro/skills/impeccable/SKILL.md",
+      ".omp/skills/impeccable/SKILL.md",
+      ".opencode/skills/impeccable/SKILL.md",
+      ".pi/skills/impeccable/SKILL.md",
+      ".qoder/skills/impeccable/SKILL.md",
+      ".rovodev/skills/impeccable/SKILL.md",
+      ".trae-cn/skills/impeccable/SKILL.md",
+      ".trae/skills/impeccable/SKILL.md",
+      ".veto/skills/impeccable/SKILL.md",
+      ".vibe/skills/impeccable/SKILL.md",
+      "cursor-plugin/skills/impeccable/SKILL.md",
+      "plugin/skills/impeccable/SKILL.md",
+      "workspace/custom-skills/impeccable/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9b8566101b14952f66008b61cca09bce3667eb97",
-      "CLAUDE.md": "fca207813c4c5eb6eae93e9e9eefe910e5a63a32"
+      "AGENTS.md": "d30fde21491fbdceda22833e4f7049cbf4755a97",
+      "CLAUDE.md": "a2c8932902bb1b873b194e88f8c12dd8f70f15dd",
+      ".agent/skills/impeccable/SKILL.md": "cac3be03c731f804386bdcd84a33b99af4df58b0",
+      ".agents/skills/impeccable/SKILL.md": "02538a544d36139c91a0a589a7bf9aef783cd37e",
+      ".claude/skills/impeccable/SKILL.md": "a3de4b8138091a9ce1ddc1a2e92ff99ebd760024",
+      ".cursor/skills/impeccable/SKILL.md": "1cca59beba5e0a8f04bff848b43e000f7eee9b50",
+      ".devin/skills/impeccable/SKILL.md": "c53ee6e27bd8fd38e01f93a8e9b07191acd46216",
+      ".dsh/skills/impeccable/SKILL.md": "51c9f60bb34f2fcf1e12fa2ad25a43869c4473b2",
+      ".gemini/skills/impeccable/SKILL.md": "99e14f3e55602f68f44d68f36aa712af67638376",
+      ".github/skills/impeccable/SKILL.md": "0c070d47d790b96ff2eb3487728e04dd2447729f",
+      ".hermes/skills/impeccable/SKILL.md": "da2adb608c9a4a70c8d497bda0f74aaa8e5c1749",
+      ".kiro/skills/impeccable/SKILL.md": "ec98e263846b5771e32bc58ad4e95d4b55b34794",
+      ".omp/skills/impeccable/SKILL.md": "22192b0ce48e53e191ab4369e442ba6145e657cf",
+      ".opencode/skills/impeccable/SKILL.md": "6c8160db875de48760f90c806264e91195b233d5",
+      ".pi/skills/impeccable/SKILL.md": "8ae10f453dfd72a5107b488dc425f0a9a7c2cb68",
+      ".qoder/skills/impeccable/SKILL.md": "f6ba2ddd05e22b58018e8c243e1443aa751faa4f",
+      ".rovodev/skills/impeccable/SKILL.md": "21a192a89b182f715742912f690e55620337582b",
+      ".trae-cn/skills/impeccable/SKILL.md": "6b76ea6a4d3667d611c8401e5837b43413a955f2",
+      ".trae/skills/impeccable/SKILL.md": "7b8a617cac1624b37e6673cf18cf8a1149e931b2",
+      ".veto/skills/impeccable/SKILL.md": "ca7efe6e6157569e8f82dbb9751c756b9dbca5d9",
+      ".vibe/skills/impeccable/SKILL.md": "03bcb0ee0edcc0750c4901042f65595cea4fd049",
+      "cursor-plugin/skills/impeccable/SKILL.md": "136b7187eb79f95cf9308edb1194801421cab8d6",
+      "plugin/skills/impeccable/SKILL.md": "e50119ffa932acb101bb514c944fd1ccbb1e6000",
+      "workspace/custom-skills/impeccable/SKILL.md": "c7d305a024918c2f773862c34e3ff9023a7a89bb",
+      "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md": "5502476132bbe0c55a7783ed716b2332ce33a148",
+      "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md": "85c84418d3254c04a93409afff4e39abe9850a5b",
+      "tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md": "5502476132bbe0c55a7783ed716b2332ce33a148",
+      "tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md": "5502476132bbe0c55a7783ed716b2332ce33a148"
     },
     "source": "trending",
     "archetype": "Anti-Slop Minimalist",
@@ -2999,8 +3671,359 @@
         "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
         "summary": "Updated `AGENTS.md` with 8 added and 5 removed non-empty lines (net +6 lines, +333 est. tokens).",
         "timestamp": "2026-12-04T02:40:58.022702+00:00"
+      },
+      {
+        "file": ".agent/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "cac3be03c731f804386bdcd84a33b99af4df58b0",
+        "vibe_shift": "Rule file added",
+        "summary": ".agent/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398354+00:00"
+      },
+      {
+        "file": ".agents/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "02538a544d36139c91a0a589a7bf9aef783cd37e",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398377+00:00"
+      },
+      {
+        "file": ".claude/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "a3de4b8138091a9ce1ddc1a2e92ff99ebd760024",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398380+00:00"
+      },
+      {
+        "file": ".cursor/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "1cca59beba5e0a8f04bff848b43e000f7eee9b50",
+        "vibe_shift": "Rule file added",
+        "summary": ".cursor/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398382+00:00"
+      },
+      {
+        "file": ".devin/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c53ee6e27bd8fd38e01f93a8e9b07191acd46216",
+        "vibe_shift": "Rule file added",
+        "summary": ".devin/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398384+00:00"
+      },
+      {
+        "file": ".dsh/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "51c9f60bb34f2fcf1e12fa2ad25a43869c4473b2",
+        "vibe_shift": "Rule file added",
+        "summary": ".dsh/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398387+00:00"
+      },
+      {
+        "file": ".gemini/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "99e14f3e55602f68f44d68f36aa712af67638376",
+        "vibe_shift": "Rule file added",
+        "summary": ".gemini/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398389+00:00"
+      },
+      {
+        "file": ".github/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "0c070d47d790b96ff2eb3487728e04dd2447729f",
+        "vibe_shift": "Rule file added",
+        "summary": ".github/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398391+00:00"
+      },
+      {
+        "file": ".hermes/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "da2adb608c9a4a70c8d497bda0f74aaa8e5c1749",
+        "vibe_shift": "Rule file added",
+        "summary": ".hermes/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398393+00:00"
+      },
+      {
+        "file": ".kiro/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ec98e263846b5771e32bc58ad4e95d4b55b34794",
+        "vibe_shift": "Rule file added",
+        "summary": ".kiro/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398395+00:00"
+      },
+      {
+        "file": ".omp/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "22192b0ce48e53e191ab4369e442ba6145e657cf",
+        "vibe_shift": "Rule file added",
+        "summary": ".omp/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398397+00:00"
+      },
+      {
+        "file": ".opencode/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "6c8160db875de48760f90c806264e91195b233d5",
+        "vibe_shift": "Rule file added",
+        "summary": ".opencode/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398399+00:00"
+      },
+      {
+        "file": ".pi/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "8ae10f453dfd72a5107b488dc425f0a9a7c2cb68",
+        "vibe_shift": "Rule file added",
+        "summary": ".pi/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398401+00:00"
+      },
+      {
+        "file": ".qoder/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "f6ba2ddd05e22b58018e8c243e1443aa751faa4f",
+        "vibe_shift": "Rule file added",
+        "summary": ".qoder/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398403+00:00"
+      },
+      {
+        "file": ".rovodev/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "21a192a89b182f715742912f690e55620337582b",
+        "vibe_shift": "Rule file added",
+        "summary": ".rovodev/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398405+00:00"
+      },
+      {
+        "file": ".trae-cn/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "6b76ea6a4d3667d611c8401e5837b43413a955f2",
+        "vibe_shift": "Rule file added",
+        "summary": ".trae-cn/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398406+00:00"
+      },
+      {
+        "file": ".trae/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7b8a617cac1624b37e6673cf18cf8a1149e931b2",
+        "vibe_shift": "Rule file added",
+        "summary": ".trae/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398409+00:00"
+      },
+      {
+        "file": ".veto/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ca7efe6e6157569e8f82dbb9751c756b9dbca5d9",
+        "vibe_shift": "Rule file added",
+        "summary": ".veto/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398411+00:00"
+      },
+      {
+        "file": ".vibe/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "03bcb0ee0edcc0750c4901042f65595cea4fd049",
+        "vibe_shift": "Rule file added",
+        "summary": ".vibe/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.398413+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "9b8566101b14952f66008b61cca09bce3667eb97",
+        "new_sha": "d30fde21491fbdceda22833e4f7049cbf4755a97",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 10 added and 2 removed non-empty lines (net +12 lines, +603 est. tokens).",
+        "key_changes": [
+          "Added rule: Unreleased features sit behind a flag, not on a branch. Anything that would reveal accounts, sign-in or Pro before launch is off unless the ",
+          "Added rule: Features can require a minimum version. The server sets the oldest version each gated feature still runs on (`minVersions` on `/api/version`",
+          "Added: The root harness folders (`.agents/skills/`, `.claude/skills/`, `.cursor/skills/`, `.devin/skills/`, `.dsh/skills/`, `.gemini/skills/`, `.gi",
+          "Added section: `Maintainer Workflow & PR Hygiene`",
+          "Removed rule: Unreleased features sit behind a flag, not on a branch. Anything that would reveal accounts, sign-in or Pro before launch is off unless the ",
+          "Removed: The root harness folders (`.agents/skills/`, `.claude/skills/`, `.cursor/skills/`, `.devin/skills/`, `.dsh/skills/`, `.gemini/skills/`, `.gi"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:23.399527+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "change": "modified",
+        "old_sha": "fca207813c4c5eb6eae93e9e9eefe910e5a63a32",
+        "new_sha": "a2c8932902bb1b873b194e88f8c12dd8f70f15dd",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `CLAUDE.md` with 43 added and 24 removed non-empty lines (net +28 lines, +1854 est. tokens).",
+        "key_changes": [
+          "Added: The skill has no runtime of its own. Every command the skill text runs is `{{scripts_path}}/impeccable <verb>` (Setup step 1 says `impeccabl",
+          "Added rule: Mode is not stored in PRODUCT.md. It persists only in that surface's brief under `.impeccable/surfaces/`. There is no `## Register` field an",
+          "Added rule: Live mode, `impeccable detect`, and the design hook are web-only. They operate on a browser / HTML rules, so SKILL.md's routing skips live a",
+          "Added rule: `doctor` is a utility command, not a design command. It follows the `hooks` and `pin` pattern (a line in SKILL.src.md plus `reference/doctor",
+          "Removed: The skill has no runtime of its own. Every command the skill text runs is `{{scripts_path}}/impeccable <verb>` (Setup step 1 says `impeccabl",
+          "Removed rule: Mode is not stored in PRODUCT.md. It persists only in that surface's brief under `.impeccable/surfaces/`. There is no `## Register` field an"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:23.401351+00:00"
+      },
+      {
+        "file": "cursor-plugin/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "136b7187eb79f95cf9308edb1194801421cab8d6",
+        "vibe_shift": "Rule file added",
+        "summary": "cursor-plugin/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.401357+00:00"
+      },
+      {
+        "file": "plugin/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "e50119ffa932acb101bb514c944fd1ccbb1e6000",
+        "vibe_shift": "Rule file added",
+        "summary": "plugin/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.401359+00:00"
+      },
+      {
+        "file": "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5502476132bbe0c55a7783ed716b2332ce33a148",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.401361+00:00"
+      },
+      {
+        "file": "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "85c84418d3254c04a93409afff4e39abe9850a5b",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.401363+00:00"
+      },
+      {
+        "file": "tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5502476132bbe0c55a7783ed716b2332ce33a148",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.401365+00:00"
+      },
+      {
+        "file": "tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5502476132bbe0c55a7783ed716b2332ce33a148",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.401367+00:00"
+      },
+      {
+        "file": "workspace/custom-skills/impeccable/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c7d305a024918c2f773862c34e3ff9023a7a89bb",
+        "vibe_shift": "Rule file added",
+        "summary": "workspace/custom-skills/impeccable/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:23.401369+00:00"
       }
-    ]
+    ],
+    "source_commit": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad"
   },
   "apache/seatunnel": {
     "stars": 9696,
@@ -3321,7 +4344,7 @@
       ".repos/alchemy/packages/domain/skills/alchemy-domain/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ee2f7e7711daa104ffa494fc5bd418d77b0aea83",
+      "AGENTS.md": "38c980923106e65e8907fdd6acf2e46f96ba39a0",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
       ".cursor/rules/cursor-cloud.mdc": "bd6c4596c6055b54b9408bd8b7cb7e105c28aff1",
       ".repos/alchemy/AGENTS.md": "6e0955e9ff7d98cd95611d4ebf802b273b9d252c",
@@ -3981,9 +5004,28 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-29T08:56:14.367942+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "ee2f7e7711daa104ffa494fc5bd418d77b0aea83",
+        "new_sha": "38c980923106e65e8907fdd6acf2e46f96ba39a0",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 36 added and 88 removed non-empty lines (net -62 lines, -2509 est. tokens).",
+        "key_changes": [
+          "Added: T3 Code is a minimal GUI for coding agents. A Node WebSocket server connects web, desktop, and mobile clients to provider CLIs and SDKs.",
+          "Added section: `Protect the running app`",
+          "Added: Use your judgment on defaults. Get the developer’s approval before overriding an explicit requirement.",
+          "Added rule: Keep `~/.t3/userdata` read-only. Never serve from it, clean it up or symlink it into dev. Copy settings or secrets only when needed. Linked ",
+          "Removed: T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCo",
+          "Removed section: `Terminology`"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:14.760119+00:00"
       }
     ],
-    "source_commit": "636bf301da9a48f3c2ae52706241224857d2b353"
+    "source_commit": "cd3b7437b0c4c8b10cb867a50227ae01d2cc4bd4"
   },
   "thedotmack/claude-mem": {
     "stars": 95736,
@@ -4382,8 +5424,8 @@
       ".agents/skills/rea-changelog-update/SKILL.md": "4a621237a801a7c19a1381bf2406f9dbe9f5725d",
       ".agents/skills/rea-ci-tests-audit/SKILL.md": "b820caeee877571d9298cf1c4e2894e2517d2755",
       ".agents/skills/rea-tool-design/SKILL.md": "b381776a80c578185807c09e961b0aa4d1ef7303",
-      ".agents/skills/reverse-engineer-anything/SKILL.md": "0ffada6a37ad8fc63b9a069172d2e57604e5abc1",
-      ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md": "321ec9b20638d8c20e082841c82b15f468b21888"
+      ".agents/skills/reverse-engineer-anything/SKILL.md": "4e302e5ffca9cb26669e6a05da6b2be379c1da17",
+      ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md": "146a3cbfb82e66976f56b1700a20c10f174b4d14"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -4662,9 +5704,43 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-29T03:40:05.736290+00:00"
+      },
+      {
+        "file": ".agents/skills/reverse-engineer-anything/SKILL.md",
+        "change": "modified",
+        "old_sha": "0ffada6a37ad8fc63b9a069172d2e57604e5abc1",
+        "new_sha": "4e302e5ffca9cb26669e6a05da6b2be379c1da17",
+        "vibe_shift": "Surgical rule refinement (+3 / -1 lines).",
+        "summary": "Updated `.agents/skills/reverse-engineer-anything/SKILL.md` with 3 added and 1 removed non-empty lines (net +2 lines, +34 est. tokens).",
+        "key_changes": [
+          "Added: Run `read_file_bytes` for the exact bytes at a file offset, up to 1,042,022 at a",
+          "Added: time, such as the header after `details.leading_bytes`.",
+          "Added: means, such as a short script that reads the file.",
+          "Removed: means, such as a hex dump or a short script that reads the file."
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2026-12-30T08:49:16.003364+00:00"
+      },
+      {
+        "file": ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
+        "change": "modified",
+        "old_sha": "321ec9b20638d8c20e082841c82b15f468b21888",
+        "new_sha": "146a3cbfb82e66976f56b1700a20c10f174b4d14",
+        "vibe_shift": "Surgical rule refinement (+3 / -1 lines).",
+        "summary": "Updated `.cursor-plugin/skills/reverse-engineer-anything/SKILL.md` with 3 added and 1 removed non-empty lines (net +2 lines, +34 est. tokens).",
+        "key_changes": [
+          "Added: Run `read_file_bytes` for the exact bytes at a file offset, up to 1,042,022 at a",
+          "Added: time, such as the header after `details.leading_bytes`.",
+          "Added: means, such as a short script that reads the file.",
+          "Removed: means, such as a hex dump or a short script that reads the file."
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2026-12-30T08:49:16.004381+00:00"
       }
     ],
-    "source_commit": "6ccc4027e3a969c37a8f3c70ef171ac04c108ec3"
+    "source_commit": "cf7322044469572672e689605acc2c3ca14204d3"
   },
   "alchemy-run/alchemy": {
     "stars": 1549,
@@ -4692,11 +5768,57 @@
     "description": "Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions",
     "files": [
       "AGENTS.md",
-      "CLAUDE.md"
+      ".github/AGENTS.md",
+      ".agents/skills/nightly-triage/SKILL.md",
+      ".agents/skills/shopware-admin-js/SKILL.md",
+      ".agents/skills/shopware-change-scope/SKILL.md",
+      ".agents/skills/shopware-knowledge-capture/SKILL.md",
+      ".agents/skills/shopware-php-code/SKILL.md",
+      ".agents/skills/shopware-phpunit-tests/SKILL.md",
+      ".agents/skills/shopware-pr-hygiene/SKILL.md",
+      ".agents/skills/shopware-release-docs/SKILL.md",
+      ".agents/skills/sw-bugfixer/SKILL.md",
+      ".agents/skills/sw-review/SKILL.md",
+      ".agents/skills/sw-triage/SKILL.md",
+      "src/Storefront/Mcp/AGENTS.md",
+      "src/Core/Framework/Mcp/AGENTS.md",
+      "src/Administration/Resources/app/administration/AGENTS.md",
+      "src/Core/Framework/Mcp/Command/AGENTS.md",
+      "src/Core/Framework/Mcp/Context/AGENTS.md",
+      "src/Core/Framework/Mcp/Loader/AGENTS.md",
+      "src/Core/Framework/Mcp/Prompt/AGENTS.md",
+      "src/Core/Framework/Mcp/Resource/AGENTS.md",
+      "src/Core/Framework/Mcp/Tool/AGENTS.md",
+      "src/Administration/Resources/app/administration/src/app/AGENTS.md",
+      "src/Administration/Resources/app/administration/src/core/AGENTS.md",
+      "src/Administration/Resources/app/administration/src/module/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c73e98dc59a3eab8227d5060ab2fb31b82f27dfe",
-      "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+      "AGENTS.md": "e31ad5f184dcd4e93a52e8ab95188830f8de2e2c",
+      ".github/AGENTS.md": "48366e6f44ea811155edd0f05264f2994cce77a9",
+      ".agents/skills/nightly-triage/SKILL.md": "4529ce4494c39ab36b04cfc8853d05d20a146406",
+      ".agents/skills/shopware-admin-js/SKILL.md": "5e41f8f10deca79f93e2f19bec6673d770e9b558",
+      ".agents/skills/shopware-change-scope/SKILL.md": "6b8be893e88880c889275a2f61dc6d9d70894601",
+      ".agents/skills/shopware-knowledge-capture/SKILL.md": "10353c6082ccb17def090a9ec9fb021ce810f63d",
+      ".agents/skills/shopware-php-code/SKILL.md": "9b8b8ef01e6ef1da7ac394625a3ffe82644d069c",
+      ".agents/skills/shopware-phpunit-tests/SKILL.md": "ab9be925b7cd8cdf70b2e796ade75cb2f679c27a",
+      ".agents/skills/shopware-pr-hygiene/SKILL.md": "8303a47bdaaa0680ce9fb619f2a3f6feb191e1e1",
+      ".agents/skills/shopware-release-docs/SKILL.md": "a48744d804e2c9c79a5bf7ca9be56e40238f9cb2",
+      ".agents/skills/sw-bugfixer/SKILL.md": "b9bdd1513be91e5003ebebb25de0d23366558352",
+      ".agents/skills/sw-review/SKILL.md": "fd64d9c7dc4a9e129548e044ffb82f05f6c81758",
+      ".agents/skills/sw-triage/SKILL.md": "ab01c72096c8ffb259f2af7c41a42e64be907520",
+      "src/Storefront/Mcp/AGENTS.md": "46c16feec1a3d46343ad91b34fae47f54607bb40",
+      "src/Core/Framework/Mcp/AGENTS.md": "5f0e1b0682cce3c45fcf616abe64db572a40e485",
+      "src/Administration/Resources/app/administration/AGENTS.md": "b350a8a1be2bb255e9744a9a95a42823446e9452",
+      "src/Core/Framework/Mcp/Command/AGENTS.md": "afac936ae3595a1f00feb3d7ef1af23f3acc9407",
+      "src/Core/Framework/Mcp/Context/AGENTS.md": "1779f3d12d4a39589bd93e1907d61a462ed8477a",
+      "src/Core/Framework/Mcp/Loader/AGENTS.md": "c4d351a99916cb3237cc1ce70b38c61766efc018",
+      "src/Core/Framework/Mcp/Prompt/AGENTS.md": "ca0024362c0750039556d006b19ffacaedd16f81",
+      "src/Core/Framework/Mcp/Resource/AGENTS.md": "e9f4050dbaed87250919ea0273fde9aaa2610864",
+      "src/Core/Framework/Mcp/Tool/AGENTS.md": "1e817baefb086bb1bf33610bb26c5e9ecbbe6b1c",
+      "src/Administration/Resources/app/administration/src/app/AGENTS.md": "27b3b8b0b2bfc78fbcdad452826ad26333241d09",
+      "src/Administration/Resources/app/administration/src/core/AGENTS.md": "7bfda55d7b663d3b70d360ac087a4b91d1c29d9e",
+      "src/Administration/Resources/app/administration/src/module/AGENTS.md": "80795f076a4c219e1e95494c56638ab1975d6563"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -4704,7 +5826,329 @@
     "discovered_at": "2026-10-07T07:54:02.692170+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/47",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": ".agents/skills/nightly-triage/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "4529ce4494c39ab36b04cfc8853d05d20a146406",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/nightly-triage/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272075+00:00"
+      },
+      {
+        "file": ".agents/skills/shopware-admin-js/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5e41f8f10deca79f93e2f19bec6673d770e9b558",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/shopware-admin-js/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272100+00:00"
+      },
+      {
+        "file": ".agents/skills/shopware-change-scope/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "6b8be893e88880c889275a2f61dc6d9d70894601",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/shopware-change-scope/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272104+00:00"
+      },
+      {
+        "file": ".agents/skills/shopware-knowledge-capture/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "10353c6082ccb17def090a9ec9fb021ce810f63d",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/shopware-knowledge-capture/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272106+00:00"
+      },
+      {
+        "file": ".agents/skills/shopware-php-code/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9b8b8ef01e6ef1da7ac394625a3ffe82644d069c",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/shopware-php-code/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272108+00:00"
+      },
+      {
+        "file": ".agents/skills/shopware-phpunit-tests/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ab9be925b7cd8cdf70b2e796ade75cb2f679c27a",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/shopware-phpunit-tests/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272110+00:00"
+      },
+      {
+        "file": ".agents/skills/shopware-pr-hygiene/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "8303a47bdaaa0680ce9fb619f2a3f6feb191e1e1",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/shopware-pr-hygiene/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272112+00:00"
+      },
+      {
+        "file": ".agents/skills/shopware-release-docs/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "a48744d804e2c9c79a5bf7ca9be56e40238f9cb2",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/shopware-release-docs/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272114+00:00"
+      },
+      {
+        "file": ".agents/skills/sw-bugfixer/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b9bdd1513be91e5003ebebb25de0d23366558352",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/sw-bugfixer/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272117+00:00"
+      },
+      {
+        "file": ".agents/skills/sw-review/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "fd64d9c7dc4a9e129548e044ffb82f05f6c81758",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/sw-review/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272118+00:00"
+      },
+      {
+        "file": ".agents/skills/sw-triage/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ab01c72096c8ffb259f2af7c41a42e64be907520",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/sw-triage/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272120+00:00"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "48366e6f44ea811155edd0f05264f2994cce77a9",
+        "vibe_shift": "Rule file added",
+        "summary": ".github/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:57.272122+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "c73e98dc59a3eab8227d5060ab2fb31b82f27dfe",
+        "new_sha": "e31ad5f184dcd4e93a52e8ab95188830f8de2e2c",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 40 added and 8 removed non-empty lines (net +38 lines, +600 est. tokens).",
+        "key_changes": [
+          "Added: Shopware is an open-source e-commerce platform with API-first architecture exposing three distinct APIs (Admin, Store, Sync) alongside a bui",
+          "Added: It uses a custom Data Abstraction Layer instead of a traditional ORM, an event-driven extension system replacing decorators, and Flow Builde",
+          "Added: This repo ships Agent Skills under `.agents/skills/`, with `.claude/skills` as a symlink for Claude Code compatibility.",
+          "Added: Skills normally match their `description` against the task — best-effort and model-decided, **not guaranteed** — while skills with unattende",
+          "Removed: Shopware is an open-source e-commerce platform with API-first architecture exposing three distinct APIs (Admin, Store, Sync) alongside a bui",
+          "Removed: This repo ships Agent Skills under `.agents/skills/`, with `.claude/skills` as a symlink for Claude Code compatibility. Skills normally matc"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "http_403",
+        "timestamp": "2026-12-30T08:47:58.351575+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "change": "deleted",
+        "old_sha": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+        "new_sha": null,
+        "vibe_shift": "Rule file deleted",
+        "summary": "CLAUDE.md deleted.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_deleted",
+        "timestamp": "2026-12-30T08:47:58.351600+00:00"
+      },
+      {
+        "file": "src/Administration/Resources/app/administration/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b350a8a1be2bb255e9744a9a95a42823446e9452",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Administration/Resources/app/administration/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351604+00:00"
+      },
+      {
+        "file": "src/Administration/Resources/app/administration/src/app/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "27b3b8b0b2bfc78fbcdad452826ad26333241d09",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Administration/Resources/app/administration/src/app/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351607+00:00"
+      },
+      {
+        "file": "src/Administration/Resources/app/administration/src/core/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7bfda55d7b663d3b70d360ac087a4b91d1c29d9e",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Administration/Resources/app/administration/src/core/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351609+00:00"
+      },
+      {
+        "file": "src/Administration/Resources/app/administration/src/module/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "80795f076a4c219e1e95494c56638ab1975d6563",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Administration/Resources/app/administration/src/module/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351612+00:00"
+      },
+      {
+        "file": "src/Core/Framework/Mcp/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5f0e1b0682cce3c45fcf616abe64db572a40e485",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Core/Framework/Mcp/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351614+00:00"
+      },
+      {
+        "file": "src/Core/Framework/Mcp/Command/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "afac936ae3595a1f00feb3d7ef1af23f3acc9407",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Core/Framework/Mcp/Command/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351617+00:00"
+      },
+      {
+        "file": "src/Core/Framework/Mcp/Context/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "1779f3d12d4a39589bd93e1907d61a462ed8477a",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Core/Framework/Mcp/Context/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351620+00:00"
+      },
+      {
+        "file": "src/Core/Framework/Mcp/Loader/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c4d351a99916cb3237cc1ce70b38c61766efc018",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Core/Framework/Mcp/Loader/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351621+00:00"
+      },
+      {
+        "file": "src/Core/Framework/Mcp/Prompt/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ca0024362c0750039556d006b19ffacaedd16f81",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Core/Framework/Mcp/Prompt/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351624+00:00"
+      },
+      {
+        "file": "src/Core/Framework/Mcp/Resource/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "e9f4050dbaed87250919ea0273fde9aaa2610864",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Core/Framework/Mcp/Resource/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351626+00:00"
+      },
+      {
+        "file": "src/Core/Framework/Mcp/Tool/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "1e817baefb086bb1bf33610bb26c5e9ecbbe6b1c",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Core/Framework/Mcp/Tool/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351628+00:00"
+      },
+      {
+        "file": "src/Storefront/Mcp/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "46c16feec1a3d46343ad91b34fae47f54607bb40",
+        "vibe_shift": "Rule file added",
+        "summary": "src/Storefront/Mcp/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:58.351630+00:00"
+      }
+    ],
+    "source_commit": "dcc89771466485be5c57fabbd977d62873453062"
   },
   "chthollyphile/folia-major": {
     "stars": 3715,
@@ -4808,7 +6252,7 @@
       "libs/cua/skills/gui-automation/SKILL.md": "3cc53bc716afb14bdae674f6fc039eef1a06712b",
       "libs/cua/skills/supercomputer/SKILL.md": "9c72e12880f7dc5ddb293327cb9babba8814a152",
       "libs/cua-bench/cua_bench/templates/starter_env/CLAUDE.md": "1d13162d4ed00e564951f3159cedb3555afd46d4",
-      "libs/cua-driver/rust/Skills/cua-driver/SKILL.md": "20df6162bdde3990b80c38ff6272adb793f181e0"
+      "libs/cua-driver/rust/Skills/cua-driver/SKILL.md": "7d00a6de36723702be56506f0c0c2b95881d38f0"
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
@@ -5028,9 +6472,27 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-29T03:37:51.410121+00:00"
+      },
+      {
+        "file": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
+        "change": "modified",
+        "old_sha": "20df6162bdde3990b80c38ff6272adb793f181e0",
+        "new_sha": "7d00a6de36723702be56506f0c0c2b95881d38f0",
+        "vibe_shift": "Surgical rule refinement (+3 / -3 lines).",
+        "summary": "Updated `libs/cua-driver/rust/Skills/cua-driver/SKILL.md` with 3 added and 3 removed non-empty lines (net +0 lines, +52 est. tokens).",
+        "key_changes": [
+          "Added: version: 0.88.2 # x-release-please-version",
+          "Added: | `browser` | Check `browser.cdp` in `apps` first. For `grant_required` or `unavailable`, use `computer`, or `{\"profile\":\"isolated\"}` for a ",
+          "Added: | Install, update, or grant macOS permissions | `update --apply`, `permissions status`; MDM, authorized VNC approval, or ask the user       ",
+          "Removed: version: 0.88.0 # x-release-please-version",
+          "Removed: | `browser` | Check `browser.cdp` in `apps` first. For `grant_required` or `unavailable`, use `computer`. For `endpoint_required`, only the "
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:21.018471+00:00"
       }
     ],
-    "source_commit": "b0e8c829f0fdb2b0535cbbe7db516024cbf8a620"
+    "source_commit": "abd063bfc1bab35bd52d8d76e760bc66746fb4f7"
   },
   "modular/modular": {
     "stars": 29933,
@@ -5159,6 +6621,7 @@
       "skills/orca-plugin-authoring/SKILL.md",
       "skills/orchestration/SKILL.md",
       "tests/e2e/AGENTS.md",
+      "docs/agents-md-refs/review-and-submit/SKILL.md",
       "src/main/daemon/AGENTS.md",
       "tests/tools/native-chat-lab/AGENTS.md",
       "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md",
@@ -5166,8 +6629,8 @@
       "src/renderer/src/components/native-chat/composer/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "2d509b6599421db6f993ba86d232052ff792775b",
-      "tests/AGENTS.md": "60b8d7f85d08d4fac6d8dfac9a057ee2cfec7dc8",
+      "AGENTS.md": "05c754713d8631292825cf555cffa64bc1bad634",
+      "tests/AGENTS.md": "0aaa8e28621b059c250ca32b40b3cb1668eebbad",
       "skills/jira-tickets/SKILL.md": "d658e33370366479531bdcdf0c7c259e80ad3c7a",
       "skills/linear-tickets/SKILL.md": "6b03bc61d8a1daade79d90a57718606075f18332",
       "skills/orca-cli/SKILL.md": "cdd70a7215db367958b47cdaa0e549017b7f4914",
@@ -5179,12 +6642,13 @@
       "skills/orca-per-workspace-env/SKILL.md": "fffd1f33f9d608580e9477f82b0f20fb72ab1cdd",
       "skills/orca-plugin-authoring/SKILL.md": "cf9c2afa191cda376a2a5ae021cdf2840faad633",
       "skills/orchestration/SKILL.md": "6058161dce66f69ba2995f4a4c8a8dff5311512e",
-      "tests/e2e/AGENTS.md": "0e951b1deb318e74a264b4e11767b081d756182a",
+      "tests/e2e/AGENTS.md": "d2d478fd9c27611733a6f28c577db1526c7a9403",
+      "docs/agents-md-refs/review-and-submit/SKILL.md": "3aaa404e0a3596d6a2facb081c34bb720f4ee60b",
       "src/main/daemon/AGENTS.md": "89a2c206d06b6e71e010ea09c3f8baf193f73cce",
       "tests/tools/native-chat-lab/AGENTS.md": "6917db3d0361af55ccfb24b079f66f0285b0d15f",
       "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md": "e3b48a7dfffd7ca013422338384c14cdbb560e4c",
       "src/renderer/src/store/AGENTS.md": "f8fad46bed40a60a8351808678da4e5cf5ca32a1",
-      "src/renderer/src/components/native-chat/composer/AGENTS.md": "734cf6a59fe0e0d203212d44a24c6b56dcea4ec2"
+      "src/renderer/src/components/native-chat/composer/AGENTS.md": "7a7b0ee22a4e1233139873bd77223a3dddf8c95f"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -5620,9 +7084,87 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-29T08:56:44.536220+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "2d509b6599421db6f993ba86d232052ff792775b",
+        "new_sha": "05c754713d8631292825cf555cffa64bc1bad634",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `AGENTS.md` with 8 added and 0 removed non-empty lines (net +12 lines, +437 est. tokens).",
+        "key_changes": [
+          "Added: For end-to-end branch review and PR submission, use [review-and-submit](docs/agents-md-refs/review-and-submit/SKILL.md).",
+          "Added rule: In a comparison loop, close any database a case opened for itself in `finally` with `db.close()`. Even `:memory:` databases hold native memo",
+          "Added rule: In `mobile/`, `pnpm android:check <AVD> -- <command>` runs a foreground command on a temporary headless emulator and closes it afterward. [S",
+          "Added rule: `pnpm test:targets <source-file>` lists direct tests before you edit. Omit the path to preview preflight's selection for the current diff. N"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:32.745650+00:00"
+      },
+      {
+        "file": "docs/agents-md-refs/review-and-submit/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3aaa404e0a3596d6a2facb081c34bb720f4ee60b",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/agents-md-refs/review-and-submit/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:48:32.745670+00:00"
+      },
+      {
+        "file": "src/renderer/src/components/native-chat/composer/AGENTS.md",
+        "change": "modified",
+        "old_sha": "734cf6a59fe0e0d203212d44a24c6b56dcea4ec2",
+        "new_sha": "7a7b0ee22a4e1233139873bd77223a3dddf8c95f",
+        "vibe_shift": "Surgical rule refinement (+2 / -1 lines).",
+        "summary": "Updated `src/renderer/src/components/native-chat/composer/AGENTS.md` with 2 added and 1 removed non-empty lines (net +1 lines, +18 est. tokens).",
+        "key_changes": [
+          "Added rule: question or approval card (replaces the composer, or sits above it while an IME message is being typed;",
+          "Added: the goal banner and MCP tray hide while it shows)",
+          "Removed rule: question card (replaces the composer; the goal banner and MCP tray hide while it shows)"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:32.745887+00:00"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "change": "modified",
+        "old_sha": "60b8d7f85d08d4fac6d8dfac9a057ee2cfec7dc8",
+        "new_sha": "0aaa8e28621b059c250ca32b40b3cb1668eebbad",
+        "vibe_shift": "Surgical rule refinement (+1 / -0 lines).",
+        "summary": "Updated `tests/AGENTS.md` with 1 added and 0 removed non-empty lines (net +1 lines, +45 est. tokens).",
+        "key_changes": [
+          "Added rule: These fixtures hide the desktop keyring and real agent programs: put stand-ins on `PATH` through `launchEnv`, and spread `detachedDesktopSes"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:32.745999+00:00"
+      },
+      {
+        "file": "tests/e2e/AGENTS.md",
+        "change": "modified",
+        "old_sha": "0e951b1deb318e74a264b4e11767b081d756182a",
+        "new_sha": "d2d478fd9c27611733a6f28c577db1526c7a9403",
+        "vibe_shift": "Surgical rule refinement (+6 / -6 lines).",
+        "summary": "Updated `tests/e2e/AGENTS.md` with 6 added and 6 removed non-empty lines (net +0 lines, +4 est. tokens).",
+        "key_changes": [
+          "Added rule: Run `ORCA_BACKGROUND_LAUNCH=1 pnpm run test:e2e <spec>` directly. Setup prepares the",
+          "Added: CLI and builds with `--mode e2e` to expose `window.__store`. Local builds can reuse",
+          "Added: unchanged Electron targets, including across worktrees.",
+          "Added rule: For spec-only reruns, add `SKIP_BUILD=1` while the outputs are current. After app edits",
+          "Removed rule: `ORCA_BACKGROUND_LAUNCH=1 pnpm run test:e2e` builds with `--mode e2e`, which exposes",
+          "Removed rule: For iteration, build with `pnpm exec electron-vite build --mode e2e`, then run"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:32.746152+00:00"
       }
     ],
-    "source_commit": "056eb1870b97a90530789720b380fb3398a02f19"
+    "source_commit": "917d1327f8bc2f42a672aec34ceeb0551b8eaf61"
   },
   "isaac-sim/IsaacLab": {
     "stars": 8303,
@@ -6163,13 +7705,13 @@
     ],
     "file_shas": {
       "AGENTS.md": "302be61315539bb98112c26bbf9463ded98e5de9",
-      "agent/AGENTS.md": "1e79573ec321784e3a125fd01be900e3c95b882d",
+      "agent/AGENTS.md": "522ccb84a255f99bc5b3f494f3461cf9e4234034",
       "cron/AGENTS.md": "52887ea6269d5e3c1e98bd3804974daceb87b270",
       "gateway/AGENTS.md": "82130c6011240742d0505b4df440e75848870e88",
       "hermes_cli/AGENTS.md": "a431ff7df8dd5f558b2c02481ce6e2b031ea6856",
       "hermes_platform/AGENTS.md": "5b22f039fe5d0a6faaa84eaa85a509f617c65e99",
       "persistence/AGENTS.md": "660af727941e68be1a09b4a4a4b530998464c951",
-      "plugins/AGENTS.md": "1d48b19fccb07db353833b6ca78e9d6777a4ca66",
+      "plugins/AGENTS.md": "3e846d66dfee65838508f2c0e766247031fe4249",
       "pm/AGENTS.md": "80ce6a15bdb8ec173ca7e7adac02a527c9c87da8",
       "skills/AGENTS.md": "bd903778044bb2f9812f24c0e6adcd86302354bd",
       "tests/AGENTS.md": "b1442be6d801017704a374fd3e45059658e66267",
@@ -6321,14 +7863,14 @@
       "skills/autonomous-ai-agents/claude-code/SKILL.md": "565701870b3603071ada3e74acc737a7edbe9799",
       "skills/autonomous-ai-agents/codex/SKILL.md": "4cf94cf81d777ecf689901bb4a55d068b0c6a9b2",
       "skills/autonomous-ai-agents/computer-use/SKILL.md": "a17b6901f636d9dc5a51ac35f50b8c90f6ba6ba3",
-      "skills/autonomous-ai-agents/hermes-agent/SKILL.md": "2cd4f1c70da8854a987aea89f2c9fb79fc474e26",
+      "skills/autonomous-ai-agents/hermes-agent/SKILL.md": "55d9a7f24af0018196bf99be3632e5c79dc72337",
       "skills/creative/architecture-diagram/SKILL.md": "2c813c53c131e67a76806e8dc5a2934efafba4a4",
       "skills/creative/ascii-video/SKILL.md": "8534dfbfc09db84e0523d97a1218600677d54fa1",
       "skills/creative/baoyu-infographic/SKILL.md": "bab7607aadf4080b73543be4cd17163f21e67f21",
       "skills/creative/claude-design/SKILL.md": "1e6382d9ea632998b9d90559977d9f4c18a7f41e",
       "skills/creative/humanizer/SKILL.md": "74510278b1606a7b59214f42c358f0c5822b286b",
       "skills/creative/manim-video/SKILL.md": "1e775451dbd7a67b8dd0f528d871bd93c0d9b6d2",
-      "skills/creative/p5js/SKILL.md": "4d114d8decd870ce663b691140cd0c33f7022f47",
+      "skills/creative/p5js/SKILL.md": "12af590b2fd7ef67a9cd721691e526fb8dc01b2d",
       "skills/creative/popular-web-designs/SKILL.md": "24a926b6c16afa46e85b83a0ed7b9d03b8e2b7df",
       "skills/creative/songwriting-and-ai-music/SKILL.md": "148e3d3e3b46cbfc3ab7117ce154aa23febe308b",
       "skills/devops/sdlc-review/SKILL.md": "c9d3450361ce7c475fc509aa6672a75a2f5780b8",
@@ -8915,9 +10457,72 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-29T08:58:09.826325+00:00"
+      },
+      {
+        "file": "agent/AGENTS.md",
+        "change": "modified",
+        "old_sha": "1e79573ec321784e3a125fd01be900e3c95b882d",
+        "new_sha": "522ccb84a255f99bc5b3f494f3461cf9e4234034",
+        "vibe_shift": "Surgical rule refinement (+1 / -1 lines).",
+        "summary": "Updated `agent/AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +13 est. tokens).",
+        "key_changes": [
+          "Added: `agent/memory_provider.py` (ABC) + `agent/memory_manager/` (orchestrator; `prefetch.py` runs recall and records its outcome) drive memory-pr",
+          "Removed: `agent/memory_provider.py` (ABC) + `agent/memory_manager.py` (orchestrator) drive memory-provider"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2026-12-30T08:48:27.802051+00:00"
+      },
+      {
+        "file": "plugins/AGENTS.md",
+        "change": "modified",
+        "old_sha": "1d48b19fccb07db353833b6ca78e9d6777a4ca66",
+        "new_sha": "3e846d66dfee65838508f2c0e766247031fe4249",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `plugins/AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +0 est. tokens).",
+        "key_changes": [
+          "Added: | Memory provider | `plugins/memory/<name>/` | `plugins/memory/__init__.py`: bundled → `$HERMES_HOME/plugins/` → `./.hermes/plugins/` (opt-i",
+          "Removed: | Memory provider | `plugins/memory/<name>/` | `plugins/memory/__init__.py`: bundled → `$HERMES_HOME/plugins/` → `./.hermes/plugins/` (opt-i"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2026-12-30T08:48:27.802683+00:00"
+      },
+      {
+        "file": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+        "change": "modified",
+        "old_sha": "2cd4f1c70da8854a987aea89f2c9fb79fc474e26",
+        "new_sha": "55d9a7f24af0018196bf99be3632e5c79dc72337",
+        "vibe_shift": "Tightened token economy and anti-slop response brevity.",
+        "summary": "Updated `skills/autonomous-ai-agents/hermes-agent/SKILL.md` with 29 added and 1 removed non-empty lines (net +33 lines, +809 est. tokens).",
+        "key_changes": [
+          "Added: description: \"Change how you or this app behave; set up and extend Hermes.\"",
+          "Added section: `Change or find a setting`",
+          "Added: When the user wants something about you or the app to be different from now on, it is almost always a real setting. Promising it, or saving ",
+          "Added rule: Find the key below, else in `references/configuration.md`, else `hermes config get <section>`.",
+          "Removed: description: \"Use, configure, theme, extend, and orchestrate Hermes Agent.\""
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:48:27.803384+00:00"
+      },
+      {
+        "file": "skills/creative/p5js/SKILL.md",
+        "change": "modified",
+        "old_sha": "4d114d8decd870ce663b691140cd0c33f7022f47",
+        "new_sha": "12af590b2fd7ef67a9cd721691e526fb8dc01b2d",
+        "vibe_shift": "Surgical rule refinement (+1 / -1 lines).",
+        "summary": "Updated `skills/creative/p5js/SKILL.md` with 1 added and 1 removed non-empty lines (net +0 lines, +35 est. tokens).",
+        "key_changes": [
+          "Added: <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js\" integrity=\"sha512-I0Pwwz3PPNQkWes+rcSoQqikKFfRmTfGQrcNzZbm8ALaUy",
+          "Removed: <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js\"></script>"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2026-12-30T08:48:27.804425+00:00"
       }
     ],
-    "source_commit": "b1eff911af20a1f779f0e7745743b504a59f3a95"
+    "source_commit": "26a7c69311b978abcd241068b46a056f932822ca"
   },
   "NVIDIA/cccl": {
     "stars": 2534,
@@ -21657,13 +23262,37 @@
     "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
     "files": [
       "AGENTS.md",
-      "CLAUDE.md"
+      "CLAUDE.md",
+      "GEMINI.md",
+      ".github/copilot-instructions.md",
+      ".omp/AGENTS.md",
+      "web/AGENTS.md",
+      "plugins/apify/skill.md",
+      "plugins/gmail/skill.md",
+      "plugins/h1b-sponsor/skill.md",
+      "plugins/notion/skill.md",
+      ".agents/skills/career-ops/SKILL.md",
+      "antigravity-directory/skills/career-ops/SKILL.md",
+      "claude-directory/skills/career-ops/SKILL.md",
+      "cursor-directory/skills/career-ops/SKILL.md",
+      "openai-directory/skills/career-ops/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "793766cbb78423dc0cbaf9fd8581693a4750b8f4",
+      "AGENTS.md": "0486a9fb6b2a3d9b0b99cdfb46713634bfa6c77f",
       "CLAUDE.md": "3959513407423e88db72a74fe398c9ff237e67e9",
-      "GEMINI.md": "d86436b3b9826d21539ad4212b46f3be23fb4707",
-      ".github/copilot-instructions.md": "c15e223256bd94cdbfa0ee39b80d2bc12c875059"
+      "GEMINI.md": "037878c39aee1a35a46762edaa81b3e085e292f7",
+      ".github/copilot-instructions.md": "2ab3cf28a8a18027a16d2e40f0102929187d4b4a",
+      ".omp/AGENTS.md": "dba71e970eb2c92987fc36ef572f04cbf9cee4c8",
+      "web/AGENTS.md": "9536e22713cf98bf50eea12cdeeadd2097a338d5",
+      "plugins/apify/skill.md": "b48ccaf971d7c88e436c9ad1676244b9e1994664",
+      "plugins/gmail/skill.md": "9b261e1122d8f0e9c6f53d1f452a322c18bd36df",
+      "plugins/h1b-sponsor/skill.md": "db217bc6dbf2a4b39d76dca791f876c9160fe910",
+      "plugins/notion/skill.md": "21a1bc4648a51f63f329752cb1815a75e87b88a6",
+      ".agents/skills/career-ops/SKILL.md": "c17ab68913f1a5c9b66e5a0db1ec28767787d522",
+      "antigravity-directory/skills/career-ops/SKILL.md": "7adb765427b25c279f5b1ef391115f732a640b63",
+      "claude-directory/skills/career-ops/SKILL.md": "7adb765427b25c279f5b1ef391115f732a640b63",
+      "cursor-directory/skills/career-ops/SKILL.md": "7adb765427b25c279f5b1ef391115f732a640b63",
+      "openai-directory/skills/career-ops/SKILL.md": "7adb765427b25c279f5b1ef391115f732a640b63"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -21719,8 +23348,194 @@
           "Removed: | Wants to turn company names into scannable ATS boards in `portals.yml` | `discover` |"
         ],
         "timestamp": "2026-12-20T07:21:02.308628+00:00"
+      },
+      {
+        "file": ".agents/skills/career-ops/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c17ab68913f1a5c9b66e5a0db1ec28767787d522",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/career-ops/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.162538+00:00"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "change": "modified",
+        "old_sha": "c15e223256bd94cdbfa0ee39b80d2bc12c875059",
+        "new_sha": "2ab3cf28a8a18027a16d2e40f0102929187d4b4a",
+        "vibe_shift": "Established initial `.github/copilot-instructions.md` agent contract (~1441 tokens).",
+        "summary": "Updated `.github/copilot-instructions.md` with 41 added and 0 removed non-empty lines (net +57 lines, +1441 est. tokens).",
+        "key_changes": [
+          "Added section: `Instructions for GitHub Copilot in this repository`",
+          "Added: This repository is two things at once, and which one you are working on depends on what you were asked.",
+          "Added rule: A. Helping a person with their job search. If the user runs career-ops as a product (evaluate a posting, tailor a CV, scan portals, track ap",
+          "Added rule: B. Working on the repository itself. If you were asked to reproduce a bug, brief a pull request, write or fix a test, re-sync a translation,"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:13.162914+00:00"
+      },
+      {
+        "file": ".omp/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "dba71e970eb2c92987fc36ef572f04cbf9cee4c8",
+        "vibe_shift": "Rule file added",
+        "summary": ".omp/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.162920+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "793766cbb78423dc0cbaf9fd8581693a4750b8f4",
+        "new_sha": "0486a9fb6b2a3d9b0b99cdfb46713634bfa6c77f",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 50 added and 52 removed non-empty lines (net -1 lines, -540 est. tokens).",
+        "key_changes": [
+          "Added section: `Data Contract`",
+          "Added rule: Read `modes/_custom.md` (if it exists) after `modes/_profile.md` and honor its house rules in every mode, every language and every batch ite",
+          "Added rule: Data root: the User Layer lives under the data root, which `node doctor.mjs --json` reports as `data_root`. `DATA_CONTRACT.md` → \"Custom Dat",
+          "Added section: `Source-of-Truth Boundary`",
+          "Removed section: `Data Contract (CRITICAL)`",
+          "Removed rule: Read `modes/_custom.md` (if it exists) after `modes/_profile.md` and honor its house rules in every mode, every language and every batch ite"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:13.164596+00:00"
+      },
+      {
+        "file": "GEMINI.md",
+        "change": "modified",
+        "old_sha": "d86436b3b9826d21539ad4212b46f3be23fb4707",
+        "new_sha": "037878c39aee1a35a46762edaa81b3e085e292f7",
+        "vibe_shift": "Established initial `GEMINI.md` agent contract (~101 tokens).",
+        "summary": "Updated `GEMINI.md` with 7 added and 0 removed non-empty lines (net +9 lines, +101 est. tokens).",
+        "key_changes": [
+          "Added section: `Gemini CLI context`",
+          "Added: If `AGENTS.md` is already in your context, ignore this file. Antigravity loads",
+          "Added: both files, so this one does not import `AGENTS.md`: that would load the full",
+          "Added: project instructions twice."
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:13.164698+00:00"
+      },
+      {
+        "file": "antigravity-directory/skills/career-ops/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7adb765427b25c279f5b1ef391115f732a640b63",
+        "vibe_shift": "Rule file added",
+        "summary": "antigravity-directory/skills/career-ops/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164702+00:00"
+      },
+      {
+        "file": "claude-directory/skills/career-ops/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7adb765427b25c279f5b1ef391115f732a640b63",
+        "vibe_shift": "Rule file added",
+        "summary": "claude-directory/skills/career-ops/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164704+00:00"
+      },
+      {
+        "file": "cursor-directory/skills/career-ops/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7adb765427b25c279f5b1ef391115f732a640b63",
+        "vibe_shift": "Rule file added",
+        "summary": "cursor-directory/skills/career-ops/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164707+00:00"
+      },
+      {
+        "file": "openai-directory/skills/career-ops/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7adb765427b25c279f5b1ef391115f732a640b63",
+        "vibe_shift": "Rule file added",
+        "summary": "openai-directory/skills/career-ops/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164709+00:00"
+      },
+      {
+        "file": "plugins/apify/skill.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b48ccaf971d7c88e436c9ad1676244b9e1994664",
+        "vibe_shift": "Rule file added",
+        "summary": "plugins/apify/skill.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164711+00:00"
+      },
+      {
+        "file": "plugins/gmail/skill.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9b261e1122d8f0e9c6f53d1f452a322c18bd36df",
+        "vibe_shift": "Rule file added",
+        "summary": "plugins/gmail/skill.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164713+00:00"
+      },
+      {
+        "file": "plugins/h1b-sponsor/skill.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "db217bc6dbf2a4b39d76dca791f876c9160fe910",
+        "vibe_shift": "Rule file added",
+        "summary": "plugins/h1b-sponsor/skill.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164715+00:00"
+      },
+      {
+        "file": "plugins/notion/skill.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "21a1bc4648a51f63f329752cb1815a75e87b88a6",
+        "vibe_shift": "Rule file added",
+        "summary": "plugins/notion/skill.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164717+00:00"
+      },
+      {
+        "file": "web/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9536e22713cf98bf50eea12cdeeadd2097a338d5",
+        "vibe_shift": "Rule file added",
+        "summary": "web/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:13.164719+00:00"
       }
-    ]
+    ],
+    "source_commit": "1e92297ebab9223fbefd1b88b5eee95148aa58f0"
   },
   "getarcaneapp/arcane": {
     "stars": 8995,
@@ -24689,17 +26504,34 @@
     "language": "TypeScript",
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "files": [
-      "CLAUDE.md"
+      "CLAUDE.md",
+      "plugins/shannon/skills/shannon/SKILL.md"
     ],
     "file_shas": {
-      "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5"
+      "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5",
+      "plugins/shannon/skills/shannon/SKILL.md": "503521872021ef1519d99e31c2491d4681a82254"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
     "vibe": "Build security tooling like a bunker: isolate every scan, bound every operation, and fail fast before ambiguity becomes a vulnerability.",
     "discovered_at": "2026-12-13T15:13:15.059977+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "plugins/shannon/skills/shannon/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "503521872021ef1519d99e31c2491d4681a82254",
+        "vibe_shift": "Rule file added",
+        "summary": "plugins/shannon/skills/shannon/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:49:16.677999+00:00"
+      }
+    ],
+    "source_commit": "3bee258345c4cb22fab4f74dab96a68a84b04847"
   },
   "AlexsJones/llmfit": {
     "stars": 40043,
@@ -27085,17 +28917,146 @@
     "language": "HTML",
     "description": "from vibe coding to agentic engineering - practice makes claude perfect",
     "files": [
-      "CLAUDE.md"
+      "CLAUDE.md",
+      ".claude/skills/agent-browser/SKILL.md",
+      ".claude/skills/time-skill/SKILL.md",
+      ".claude/skills/weather-fetcher/SKILL.md",
+      ".claude/skills/weather-svg-creator/SKILL.md",
+      ".claude/skills/presentation/presentation-structure/SKILL.md",
+      ".claude/skills/presentation/presentation-styling/SKILL.md",
+      ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md",
+      "agent-teams/.claude/skills/time-fetcher/SKILL.md",
+      "agent-teams/.claude/skills/time-svg-creator/SKILL.md"
     ],
     "file_shas": {
-      "CLAUDE.md": "85a0dd6ee6babe5186b6190c1ba9311089b17096"
+      "CLAUDE.md": "85a0dd6ee6babe5186b6190c1ba9311089b17096",
+      ".claude/skills/agent-browser/SKILL.md": "5cd897ad16ab5e737d796d9a1da30559e529aa48",
+      ".claude/skills/time-skill/SKILL.md": "909907768144c78560c298f87013909b89642dd6",
+      ".claude/skills/weather-fetcher/SKILL.md": "846ac0791a0c208d9b3bff5ae790cfd5959684c3",
+      ".claude/skills/weather-svg-creator/SKILL.md": "7b0acdffdfc1dc7c734c957c23d27b01275ace2f",
+      ".claude/skills/presentation/presentation-structure/SKILL.md": "4ba0cc4512d87121adac8dfff684f7ed35cc6c22",
+      ".claude/skills/presentation/presentation-styling/SKILL.md": "f27f4c928cfdb8baf39b764a2af7ca59017e7bae",
+      ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md": "9708935d64c2b2fc6ac20a717790d6a78665b208",
+      "agent-teams/.claude/skills/time-fetcher/SKILL.md": "3dffa962234b2982617f6440dae36f60535ccdd7",
+      "agent-teams/.claude/skills/time-svg-creator/SKILL.md": "b6dbe6c37992d64eb38a5c6d32ac201dcbaf6161"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
     "vibe": "Treats the agent's context window as a scarce engineering budget and the repo as the single source of truth.",
     "discovered_at": "2026-12-16T12:58:49.253358+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": ".claude/skills/agent-browser/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5cd897ad16ab5e737d796d9a1da30559e529aa48",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/agent-browser/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822769+00:00"
+      },
+      {
+        "file": ".claude/skills/presentation/presentation-structure/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "4ba0cc4512d87121adac8dfff684f7ed35cc6c22",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/presentation/presentation-structure/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822794+00:00"
+      },
+      {
+        "file": ".claude/skills/presentation/presentation-styling/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "f27f4c928cfdb8baf39b764a2af7ca59017e7bae",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/presentation/presentation-styling/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822797+00:00"
+      },
+      {
+        "file": ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9708935d64c2b2fc6ac20a717790d6a78665b208",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822799+00:00"
+      },
+      {
+        "file": ".claude/skills/time-skill/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "909907768144c78560c298f87013909b89642dd6",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/time-skill/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822801+00:00"
+      },
+      {
+        "file": ".claude/skills/weather-fetcher/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "846ac0791a0c208d9b3bff5ae790cfd5959684c3",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/weather-fetcher/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822804+00:00"
+      },
+      {
+        "file": ".claude/skills/weather-svg-creator/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7b0acdffdfc1dc7c734c957c23d27b01275ace2f",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/weather-svg-creator/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822806+00:00"
+      },
+      {
+        "file": "agent-teams/.claude/skills/time-fetcher/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3dffa962234b2982617f6440dae36f60535ccdd7",
+        "vibe_shift": "Rule file added",
+        "summary": "agent-teams/.claude/skills/time-fetcher/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822809+00:00"
+      },
+      {
+        "file": "agent-teams/.claude/skills/time-svg-creator/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b6dbe6c37992d64eb38a5c6d32ac201dcbaf6161",
+        "vibe_shift": "Rule file added",
+        "summary": "agent-teams/.claude/skills/time-svg-creator/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2026-12-30T08:47:46.822811+00:00"
+      }
+    ],
+    "source_commit": "c7b51261e3baf4d31fdaf348f8bdd6212460c3db"
   },
   "Zaneris/passenger": {
     "stars": 1688,
@@ -28887,14 +30848,14 @@
       "pkg/ui/linux/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "9a3916ba1dccee23a9acedde381318e679075f35",
+      "AGENTS.md": "befbc25a1df1a79966c7997d3c3dbc2f708ca87c",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
       "apps/bgrep/AGENTS.md": "e94fa6af29ea1b7acbda23e9cd8a4c66674b66d7",
-      "compiler/llvm/AGENTS.md": "bd0aa82654ba1e64a72eed8b64a641a7f9f4c969",
+      "compiler/llvm/AGENTS.md": "77fc0fedbe15d84a986c2e3c543aff6d669ce28e",
       "pkg/sql/AGENTS.md": "d1f1b496c750becb40195400315e82ffc1c3dcef",
       "pkg/terminal/AGENTS.md": "01a245f2828767f4d0fe86cae232d861d2abc2aa",
-      "pkg/ui/AGENTS.md": "b0c75633146dd3f76df84242ae25d65d4e1c9775",
-      "skills/blood/SKILL.md": "dea6ad8f37d9d88ae8e14d4c1e64314bab1caa57",
+      "pkg/ui/AGENTS.md": "62dd9d242b123e0f20c16aec37d193f474f8ae03",
+      "skills/blood/SKILL.md": "3cfbd21c2b17d6da98db7eccc2c3b86ab4282182",
       "pkg/ui/linux/AGENTS.md": "4f788bf58344cf5c2a64cd5437ad384a4adc5612"
     },
     "source": "popular_stars",
@@ -29024,9 +30985,80 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-29T03:36:44.908997+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "9a3916ba1dccee23a9acedde381318e679075f35",
+        "new_sha": "befbc25a1df1a79966c7997d3c3dbc2f708ca87c",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 12 added and 12 removed non-empty lines (net +0 lines, +1 est. tokens).",
+        "key_changes": [
+          "Added: Self-hosting language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (types, ownershi",
+          "Added rule: Style, naming, UI & build DSLs: [docs/style.md](docs/style.md) (naming, folders, visibility, APIs, [build DSLs](docs/style.md#build-dsls-fro",
+          "Added rule: Visibility today: write `pub` on exported items and exported `pub struct` fields, `priv` on hidden ones; never leave new helpers bare. Befor",
+          "Added rule: Doc freshness: query live symbols/docs via `blood map` / `blood show` (no copied inventories); keep `AGENTS.md` <= 8 KiB, zero `file:line` r",
+          "Removed: Self-hosting programming language written in Blood (native host bindings where needed). **Goal:** seconds from edit to complete verdict (typ",
+          "Removed rule: Style, naming, UI & build DSLs: [Blood style and naming](docs/style.md) (naming, folders, visibility, APIs, [build DSLs](docs/style.md#build"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:10.338270+00:00"
+      },
+      {
+        "file": "compiler/llvm/AGENTS.md",
+        "change": "modified",
+        "old_sha": "bd0aa82654ba1e64a72eed8b64a641a7f9f4c969",
+        "new_sha": "77fc0fedbe15d84a986c2e3c543aff6d669ce28e",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `compiler/llvm/AGENTS.md` with 1 added and 1 removed non-empty lines (net +0 lines, +0 est. tokens).",
+        "key_changes": [
+          "Added rule: `BirModule` uses unified `@derive(bind.Pack)` BIR wire v33 (`BirWireEnvelope`, `BirPackedFunction`, `BirFrames`); `BirModule.refs` is typed ",
+          "Removed rule: `BirModule` uses unified `@derive(bind.Pack)` BIR wire v32 (`BirWireEnvelope`, `BirPackedFunction`, `BirFrames`); `BirModule.refs` is typed "
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:10.338459+00:00"
+      },
+      {
+        "file": "pkg/ui/AGENTS.md",
+        "change": "modified",
+        "old_sha": "b0c75633146dd3f76df84242ae25d65d4e1c9775",
+        "new_sha": "62dd9d242b123e0f20c16aec37d193f474f8ae03",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `pkg/ui/AGENTS.md` with 16 added and 5 removed non-empty lines (net +11 lines, +280 est. tokens).",
+        "key_changes": [
+          "Added rule: Run size units, markers & overlay bit: `TextRun.size_milli` and `IconRun.size_milli` encode",
+          "Added: 1/64 pt (`ui.engine.RUN_SIZE_UNITS_PER_PT = 64.0`, max `1023.984375` pt; changed from 1/16 pt in",
+          "Added: v0.0.26, while `EV_MOVE`/`EV_DOWN`/`EV_UP`/`EV_RESIZE`/`EV_SCROLL` stay 1/16 pt). Decode with",
+          "Added: `TextRun.size_pt()` and `IconRun.size_pt()` (never divide by `16.0`). `size_milli == 0` marks a",
+          "Removed rule: `pkg/ui/gpu/abi.blood` + `pkg/ui/host/abi.blood` + `pkg/ui/window/shell.blood` + `pkg/ui/window/display.blood` — the `@repr(C, nopad)` GPU A",
+          "Removed rule: `ui.blood`, `app.blood`, `step.blood`, `view.blood`, `slab/slab.blood`, `slab/layout.blood` — core geometry and identity, `Effect`/`Cmds`, f"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:10.339204+00:00"
+      },
+      {
+        "file": "skills/blood/SKILL.md",
+        "change": "modified",
+        "old_sha": "dea6ad8f37d9d88ae8e14d4c1e64314bab1caa57",
+        "new_sha": "3cfbd21c2b17d6da98db7eccc2c3b86ab4282182",
+        "vibe_shift": "Surgical rule refinement (+4 / -4 lines).",
+        "summary": "Updated `skills/blood/SKILL.md` with 4 added and 4 removed non-empty lines (net +0 lines, -3 est. tokens).",
+        "key_changes": [
+          "Added: The `v0.0.27` snapshot matches the syntax below.",
+          "Added rule: Net: tls grpc quic jsonrpc jwt mcp | Text: regex diff fuzzy syntax grammar tree_sitter ansi text.font | UI/media: ui tui terminal vt pty ima",
+          "Added: | A `std` function | Above, or `blood map --sig 'std.text.*'` or `'std.*gzip*'` |",
+          "Removed: The `v0.0.26` snapshot matches the syntax below.",
+          "Removed rule: Net: tls grpc quic jsonrpc jwt mcp | Text: regex diff fuzzy syntax grammar tree_sitter ansi | UI/media: ui tui terminal vt pty image audio f"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "provider_blocked",
+        "timestamp": "2026-12-30T08:49:10.339715+00:00"
       }
     ],
-    "source_commit": "c9b292deb1e3c82e0d13edc3ee43544f94d766c1"
+    "source_commit": "700870e281969989680c471b9897971a1836aee4"
   },
   "Gamer92000/echo-dot-assist": {
     "stars": 3861,
@@ -29906,7 +31938,8 @@
     "analysis_reason": "provider_blocked",
     "discovered_at": "2026-12-28T09:00:04.712270+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "source_commit": "7f51c81e5159f46eb166f39495e2b7aba0181b77"
   },
   "deusyu/translate-book": {
     "stars": 2640,
@@ -29975,10 +32008,45 @@
       "skills/codeart2d/SKILL.md": "233c4725b7cfabab5cb4b5e573e4a566ab18fc2b",
       "skills/generate2dmap/SKILL.md": "f805b36240e6fb94daa628978c0709a24e283fb8",
       "skills/generate2dmedia/SKILL.md": "8ee39c5f07ac506263ab14c75e0dc64a70192fb3",
-      "skills/generate2dsprite/SKILL.md": "e31651dd2e987730625d7654ba0fe4b817c0143f",
-      "skills/video2dsprite/SKILL.md": "a4d4d61cb7ada85b2a45ed78c3e5b9ad9b859c18"
+      "skills/generate2dsprite/SKILL.md": "64df54e6a55a55f4fcd1319599726136da3b8fe6",
+      "skills/video2dsprite/SKILL.md": "ecbb3874dc14379bdb6f6af026705a3bc2fd26ee"
     },
-    "source_commit": "76e432ef1901038731ef4404508fe63ab9468342"
+    "source_commit": "b04eff2879d7197150dc0cc62ced638d3f0ddeb8",
+    "evolution_history": [
+      {
+        "file": "skills/generate2dsprite/SKILL.md",
+        "change": "modified",
+        "old_sha": "e31651dd2e987730625d7654ba0fe4b817c0143f",
+        "new_sha": "64df54e6a55a55f4fcd1319599726136da3b8fe6",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `skills/generate2dsprite/SKILL.md` with 3 added and 1 removed non-empty lines (net +2 lines, +197 est. tokens).",
+        "key_changes": [
+          "Added rule: The idle of a pixel hero, partner or boss: the painter draws a breath in which the whole body takes part, `living_idle.py` lays the finished",
+          "Added: | A pixel figure that stands and lives: breath, blink, a small act; or: is this idle stiff? | `living_idle.py parts`, the breath through `pa",
+          "Added: [processing.md](references/processing.md) (process flags, legacy switches), [modes.md](references/modes.md), [prompt-rules.md](references/pr",
+          "Removed: [processing.md](references/processing.md) (process flags, legacy switches), [modes.md](references/modes.md), [prompt-rules.md](references/pr"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2026-12-30T08:47:59.950361+00:00"
+      },
+      {
+        "file": "skills/video2dsprite/SKILL.md",
+        "change": "modified",
+        "old_sha": "a4d4d61cb7ada85b2a45ed78c3e5b9ad9b859c18",
+        "new_sha": "ecbb3874dc14379bdb6f6af026705a3bc2fd26ee",
+        "vibe_shift": "Expanded deterministic test, lint, and verification gates.",
+        "summary": "Updated `skills/video2dsprite/SKILL.md` with 2 added and 1 removed non-empty lines (net +1 lines, +118 est. tokens).",
+        "key_changes": [
+          "Added rule: Preview GIF. `preview_gif.py --package <dir> --output-dir <new>` (or `--frames-dir <fin>/frames --fps N`) writes `preview.gif` and a JSON si",
+          "Added rule: Pixel looks (only on request): a 1x sprite made by generate2dsprite `pixel_look.py` does not go through register_clip or finish_frames. Idle",
+          "Removed rule: Pixel looks (only on request): a 1x sprite made by generate2dsprite `pixel_look.py` does not go through register_clip or finish_frames. Idle"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2026-12-30T08:47:59.950996+00:00"
+      }
+    ]
   },
   "Thysrael/Horizon": {
     "stars": 22847,
@@ -30530,5 +32598,147 @@
       "skills/bloodshot/SKILL.md": "4b55e2c1975725fe5c075743bff50fd34a78b558"
     },
     "source_commit": "42adf2e5c4960aa8da13e8fb3227081956ce3fec"
+  },
+  "shinyobjectz/raea": {
+    "stars": 8456,
+    "language": "TypeScript",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-30T08:49:46.359217+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "skills/raea/SKILL.md"
+    ],
+    "file_shas": {
+      "skills/raea/SKILL.md": "3c96a04b93a64b574868a25513e5893916761a16"
+    },
+    "source_commit": "3c00501d20cc837138acc47da160e276f2f65a61"
+  },
+  "infiniflow/ragflow": {
+    "stars": 96911,
+    "language": "Go",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "archetype": "Defensive Architect",
+    "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-30T08:49:48.918350+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md",
+      "web/AGENTS.md",
+      ".agents/skills/go-naming/SKILL.md",
+      ".agents/skills/react-doctor/SKILL.md",
+      "plugins/ragflow/skills/ragflow-deploy/SKILL.md",
+      "plugins/ragflow/skills/ragflow-mcp/SKILL.md",
+      "plugins/ragflow/skills/ragflow-python-sdk/SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "dd506f3f1a97673f13c67ae21e7110157a9e5fd7",
+      ".github/copilot-instructions.md": "5161ded2b6c5e5d08f07addc1e7e2a8bcac375a6",
+      "web/AGENTS.md": "0cf70411a2283b2563b9144ab44cadeebaddcd3a",
+      ".agents/skills/go-naming/SKILL.md": "5fc19a8d1374111c01af69fd89d44f8a2edc0c7d",
+      ".agents/skills/react-doctor/SKILL.md": "a1e8994b138b122432ce3729b75a93e0e9c767a0",
+      "plugins/ragflow/skills/ragflow-deploy/SKILL.md": "322864c8c9e4b0757c93295511f3e84ad4e74f03",
+      "plugins/ragflow/skills/ragflow-mcp/SKILL.md": "626243534b5ff5c4ec4a30d2262a3997c56ebe84",
+      "plugins/ragflow/skills/ragflow-python-sdk/SKILL.md": "4ff41d63c128320149bd8dd2b2053db3320594ad"
+    },
+    "source_commit": "2fcb20a1fc61f3d4d4ea98eee206e936562f1086"
+  },
+  "HeyPuter/everything": {
+    "stars": 18280,
+    "language": "JavaScript",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-30T08:49:49.655459+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "src/documents/AGENTS.md"
+    ],
+    "file_shas": {
+      "src/documents/AGENTS.md": "53f5ea453b5f16cdcc8a1c369849886786077740"
+    },
+    "source_commit": "29453aee8ca22aa6128d7eb7a5e91353de000631"
+  },
+  "OpenGithubs/weekly": {
+    "stars": 1963,
+    "language": "General",
+    "description": "OpenGithub 社区：让每一个开源项目被发现、被看见。欢迎投稿，成为社区贡献者 🎉  OpenGithub Community: Let every open-source project be discovered and seen. Submit your PR project and become a community contributor  ",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Clean and practical instructions tailored for real-world development.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-30T08:49:50.331131+00:00",
+    "source": "popular_stars",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      ".trae/skills/weekly-recommend-sync/SKILL.md"
+    ],
+    "file_shas": {
+      ".trae/skills/weekly-recommend-sync/SKILL.md": "7779e6db3a0427097e543aefae17ebe7f93484cc"
+    },
+    "source_commit": "6b0a42306a3c99f33e382c31953ff5771fb3247b"
+  },
+  "HKUDS/AI-Trader": {
+    "stars": 23864,
+    "language": "JavaScript",
+    "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
+    "archetype": "Hacker Velocity",
+    "vibe": "Rapid iteration, thin wrappers, and high developer velocity.",
+    "llm_powered": false,
+    "analysis_reason": "provider_blocked",
+    "discovered_at": "2026-12-30T08:49:54.462084+00:00",
+    "source": "popular_stars",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AI-Exchange/skills/ai4trade/SKILL.md",
+      "AI-Exchange/skills/copytrade/SKILL.md",
+      "AI-Exchange/skills/heartbeat/SKILL.md",
+      "AI-Exchange/skills/market-intel/SKILL.md",
+      "AI-Exchange/skills/polymarket/SKILL.md",
+      "AI-Exchange/skills/tradesync/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.2/plugins/finlean/skills/audit/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.3/plugins/finlean/skills/audit/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.4/plugins/finlean/skills/audit/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.4/plugins/finlean/skills/global/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.5/plugins/finlean/skills/audit/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.5/plugins/finlean/skills/global/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.6/plugins/finlean/skills/audit/SKILL.md",
+      "Lean4Finance/finlean-plugin-1.6/plugins/finlean/skills/global/SKILL.md",
+      "Lean4Finance/finlean-plugin/plugins/finlean/skills/audit/SKILL.md"
+    ],
+    "file_shas": {
+      "AI-Exchange/skills/ai4trade/SKILL.md": "58c8d11477389fec3e1f46cf10435f9923dfa6a0",
+      "AI-Exchange/skills/copytrade/SKILL.md": "1387f6bfc75eff466a1a4080c7c9d497130b95aa",
+      "AI-Exchange/skills/heartbeat/SKILL.md": "60b2873d2b49d5c5b719a1d3cb270301814b0580",
+      "AI-Exchange/skills/market-intel/SKILL.md": "20c5ba4b63bd436bd673520e997929b96d8b4987",
+      "AI-Exchange/skills/polymarket/SKILL.md": "df87555ac80c0509185990b23c266fe4285e3fc8",
+      "AI-Exchange/skills/tradesync/SKILL.md": "158724584c89c96dc8c82eee3fb52ca349e5cfb0",
+      "Lean4Finance/finlean-plugin-1.2/plugins/finlean/skills/audit/SKILL.md": "0c32429050da96c578c07da648c705714eec9fef",
+      "Lean4Finance/finlean-plugin-1.3/plugins/finlean/skills/audit/SKILL.md": "dee08f77f38c7a74025b5d2cc694f0a6ceb239f8",
+      "Lean4Finance/finlean-plugin-1.4/plugins/finlean/skills/audit/SKILL.md": "dee08f77f38c7a74025b5d2cc694f0a6ceb239f8",
+      "Lean4Finance/finlean-plugin-1.4/plugins/finlean/skills/global/SKILL.md": "81c98f539fe14bb22438e8ddc142723d2c29f91c",
+      "Lean4Finance/finlean-plugin-1.5/plugins/finlean/skills/audit/SKILL.md": "abe586a49b040460337765990ed0e8103a02b45d",
+      "Lean4Finance/finlean-plugin-1.5/plugins/finlean/skills/global/SKILL.md": "39390390d62d97116092c40be7c4ac00b3a5b59b",
+      "Lean4Finance/finlean-plugin-1.6/plugins/finlean/skills/audit/SKILL.md": "0488f7fdc3a6a70423f5513892daea3561b748d0",
+      "Lean4Finance/finlean-plugin-1.6/plugins/finlean/skills/global/SKILL.md": "97f399004cb1dec13ee38ffe4ce1e7cf9ccc046c",
+      "Lean4Finance/finlean-plugin/plugins/finlean/skills/audit/SKILL.md": "400c9b97789f3825035c57c2087abd0e2c46db6d"
+    },
+    "source_commit": "cf8dce6644ea5619fd49d0de98ecb4aaa59ae5c7"
   }
 }

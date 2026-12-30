@@ -21,5 +21,8 @@
     "AGENTS.md": "1c81d86c5c311458bb805b716235fac34d226af6"
   },
   "discovered_at": "2026-12-28T09:00:04.711790+00:00",
-  "repo": "seedds/nxnative"
+  "repo": "seedds/nxnative",
+  "source_commit": "7f51c81e5159f46eb166f39495e2b7aba0181b77",
+  "references": {},
+  "context_paths": []
 }

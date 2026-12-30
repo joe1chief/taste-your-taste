@@ -1,0 +1,28 @@
+{
+  "stars": 18280,
+  "language": "JavaScript",
+  "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-30T08:49:49.655459+00:00",
+  "files": [
+    "src/documents/AGENTS.md"
+  ],
+  "file_shas": {
+    "src/documents/AGENTS.md": "53f5ea453b5f16cdcc8a1c369849886786077740"
+  },
+  "source_commit": "29453aee8ca22aa6128d7eb7a5e91353de000631",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/HeyPuter/everything",
+  "highlights": [
+    "Dependencies and licensing",
+    "Run tests, browser checks, conformance checks, license checks and builds locally.",
+    "Do not introduce AGPL-licensed code or dependencies (direct, transitive, vendored, or remotely loaded).",
+    "Do not introduce proprietary third-party document engines, including in tests or tools."
+  ],
+  "assessment": "Structured `src/documents/AGENTS.md` specification (~546 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "repo": "HeyPuter/everything"
+}

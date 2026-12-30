@@ -14,7 +14,7 @@ Store-backed `.blood` language (user cache; `--db DIR` / `$BLOOD_DB`). Verdicts 
 
 > **Pre-alpha:** No back-compat before 1.0. `std.crypto`, `std.hash` BLAKE3, and crypto/TLS packages ([packages.md](references/packages.md)) are unaudited; **not for production**.
 
-The `v0.0.26` snapshot matches the syntax below.
+The `v0.0.27` snapshot matches the syntax below.
 
 ## Write this
 
@@ -105,7 +105,7 @@ Do not hand-roll, even small helpers: add matches with `blood pkg add <name>` to
 - **Common:** retry/backoff/jitter/cron: `schedule` | LRU/TTL/single-flight: `cache` | dotenv+TOML: `config` | rate limit/GCRA: `ratelimit` | pool: `pool` | HTTP/router/OpenAPI/SSE/WS: `http` | SQL: `sql` (`sql.sqlite`/`sql.pg`), `bsqlite`, `pg` | logs/metrics/traces: `log` (`std.Log` sinks), `metrics`, `otel`
 - **In `std`:** `std.sort`, `std.text.ascii_lower_str`, `std.enc` (hex/base64), `std.url`, `std.time`, `std.mime`, `std.rand`, `std.compress.{gzip,deflate,zstd}`, `cli.Command`, `std.Redacted`, `std.SecureMap`, `std.sync.SingleFlight`, `std.tasks`, `std.{tasks,sim}.SimClock`, `std.sys.Clock.{Test,Fixed}`, `std.sys.MemFs`
 - Data: kv redis parquet arrow gguf git bitmap graph sketch trie | Formats: csv toml yaml xml md pdf svg mermaid binfmt proto cbor msgpack semver html | Archives: brotli lz4 xz zip tar snappy
-- Net: tls grpc quic jsonrpc jwt mcp | Text: regex diff fuzzy syntax grammar tree_sitter ansi | UI/media: ui tui terminal vt pty image audio flac ffv1 color gpu shader materials motion noise
+- Net: tls grpc quic jsonrpc jwt mcp | Text: regex diff fuzzy syntax grammar tree_sitter ansi text.font | UI/media: ui tui terminal vt pty image audio flac ffv1 color gpu shader materials motion noise
 - Math/crypto/time: math blas uint kmeans bls crypto kzg merkle secp256k1 time timeline decimal rational | OS/tools: blood_core abi objc jni walk watch verify lua
 
 ## A project
@@ -157,7 +157,7 @@ Global flags: `--db`, `--store-branch` (not `test`), `--json`, `--color`, `--no-
 ```sh
 (
   set -eu
-  ver=0.0.26
+  ver=0.0.27
   platform=$(uname -sm) || exit 1
   case "$platform" in
     "Darwin arm64") host=macos-arm64 ;;
@@ -209,7 +209,7 @@ Intel macOS is cross-compile only.
 | Need | Read |
 |---|---|
 | One topic, offline | `blood guide packages\|ffi\|effects\|bytes\|concurrency\|testing\|ui\|perf` |
-| A `std` function | Signatures above; in a project, `blood map --sig 'std.text.*'` or `'std.*gzip*'` |
+| A `std` function | Above, or `blood map --sig 'std.text.*'` or `'std.*gzip*'` |
 | One definition | `blood show --docs std.sys.run_bytes std.time.parse_rfc3339` |
 | A package | `blood pkg search [q]`, `references/packages.md`, or `blood map --sig 'csv.*'` once added |
 | A whole program | `examples/` |

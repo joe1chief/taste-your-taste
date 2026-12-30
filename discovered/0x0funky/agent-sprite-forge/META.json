@@ -18,10 +18,10 @@
     "skills/codeart2d/SKILL.md": "233c4725b7cfabab5cb4b5e573e4a566ab18fc2b",
     "skills/generate2dmap/SKILL.md": "f805b36240e6fb94daa628978c0709a24e283fb8",
     "skills/generate2dmedia/SKILL.md": "8ee39c5f07ac506263ab14c75e0dc64a70192fb3",
-    "skills/generate2dsprite/SKILL.md": "e31651dd2e987730625d7654ba0fe4b817c0143f",
-    "skills/video2dsprite/SKILL.md": "a4d4d61cb7ada85b2a45ed78c3e5b9ad9b859c18"
+    "skills/generate2dsprite/SKILL.md": "64df54e6a55a55f4fcd1319599726136da3b8fe6",
+    "skills/video2dsprite/SKILL.md": "ecbb3874dc14379bdb6f6af026705a3bc2fd26ee"
   },
-  "source_commit": "76e432ef1901038731ef4404508fe63ab9468342",
+  "source_commit": "b04eff2879d7197150dc0cc62ced638d3f0ddeb8",
   "references": {},
   "context_paths": [],
   "url": "https://github.com/0x0funky/agent-sprite-forge",

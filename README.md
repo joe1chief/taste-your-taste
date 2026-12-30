@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=3d2d72b0334786ad">
-    <img src="assets/almanac/masthead.svg?v=e3dfbc4b66c0a4ac" alt="Taste Your Taste: 472 tracked projects, 26 curated, 446 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=1e19546dfa1e1019">
+    <img src="assets/almanac/masthead.svg?v=307f9203f14efd47" alt="Taste Your Taste: 477 tracked projects, 26 curated, 451 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-29T08:58:59Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52485997018)
+Last completed scan: [`2026-12-30T08:49:54Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52714873374)
 
-`2026-12-29` UTC
+`2026-12-30` UTC
 
-- `anomalyco/bloodshot` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/bloodshot)
-- `future-agi/future-agi` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/future-agi/future-agi)
-- `KettuAI/Kettu` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/kettuai/kettu)
-- `inclusionAI/AntOmniEvo` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/inclusionai/antomnievo)
-- `rrweb-io/rrweb` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/rrweb-io/rrweb)
+- `HKUDS/AI-Trader` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hkuds/ai-trader)
+- `OpenGithubs/weekly` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/opengithubs/weekly)
+- `HeyPuter/everything` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heyputer/everything)
+- `infiniflow/ragflow` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/infiniflow/ragflow)
+- `shinyobjectz/raea` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shinyobjectz/raea)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

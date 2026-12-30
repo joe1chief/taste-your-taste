@@ -1,0 +1,14 @@
+{
+  "files": [
+    "AGENTS.md",
+    "skills/markit/SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "c7423062ca6a0fc2d6ee13fdaa40931ba25d0fdb",
+    "skills/markit/SKILL.md": "40e9a8f8f517bff832968df8b547749dca9711d1"
+  },
+  "source_commit": "415db8afe6ddc3c671f8766e7a4424353b63fb03",
+  "references": {},
+  "context_paths": [],
+  "repo": "shift-labs-ai/markit"
+}

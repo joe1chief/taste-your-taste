@@ -1,13 +1,13 @@
 {
   "file_shas": {
-    "AGENTS.md": "4e5ede28a2433c9532f6de566584942c6b6596cd",
+    "AGENTS.md": "b38e992a2085e14ce553b1282f5309246efb4b02",
     "docs/AGENTS.md": "7fec6c8355dbe10ce3531297273d6168a3d37072",
     "extensions/AGENTS.md": "35cfd16e1dd131467bbd0182f2e282663e65db96",
     "scripts/AGENTS.md": "77c6866f2edcea1e4be7df5c3f1e22c643e47ae6",
     "skills/AGENTS.md": "5869cb51b45c16719a2dcbbb82c18a6e02271729",
     "test/AGENTS.md": "15153e569e5e557941f15fe3269e8b191960522e",
     "ui/AGENTS.md": "151a42a928b83ccb9ae485676a172bb62c8f91c5",
-    ".agents/skills/AGENTS.md": "213c0952c5756719a60eab9a38110c0d1b164fce",
+    ".agents/skills/AGENTS.md": "ef89816eedcf6aadffed6faffb144404349a34d3",
     ".github/instructions/copilot.instructions.md": "7fc98b18b5fc2575ab6e419f9d2cbbeddf600356",
     "apps/android/AGENTS.md": "8980d50efe88903d535ce7bd31367a963f3e9f0e",
     "apps/ios/AGENTS.md": "40bbcb2baba619a1b89c6bf0b63317ba33bc1d28",
@@ -75,13 +75,13 @@
     "skills/xurl/SKILL.md": "8c291fb1088143c8ae6a534ee413a8675d65d2bc",
     "src/agents/AGENTS.md": "ff5701f29351799f5bf8df852e2b58cdf2e3cca9",
     "src/channels/AGENTS.md": "b9ca67f8f93b64fcdaabff46aada369c94fb0cad",
-    "src/gateway/AGENTS.md": "7d6e5363c2ba086207ece460de368eef8ca05f89",
+    "src/gateway/AGENTS.md": "09edd714b8ef2b5e80746dd2f1f22e784c4d4d87",
     "src/plugin-sdk/AGENTS.md": "40e380173a47edfd4a8766413a8c058faaa487c7",
     "src/plugins/AGENTS.md": "d0e34ee9ed193dce9359279cce7fab19294af36c",
     "src/tui/AGENTS.md": "4c802173bf024a1872a1aa1d77adc11e0273fed4",
     "src/update/AGENTS.md": "80591c4d84e5084b21fd8129327456bef7762318",
     "test/helpers/AGENTS.md": "1898b7ab076f3abab1039d7311c5a5ba1229b221",
-    ".agents/skills/autoreview/SKILL.md": "34d42864078946e0ba0f7b3d9f9dee56a805937b",
+    ".agents/skills/autoreview/SKILL.md": "a66eaebe1600a21b5a5a185dd9dae81e4e73568d",
     ".agents/skills/claw-score/SKILL.md": "0f6d7ab552871a23a49fc3931cfcec23949e680f",
     ".agents/skills/control-ui-e2e/SKILL.md": "8c4f0737ba2f006080a3b5ce34851749a0b07d26",
     ".agents/skills/discord-e2e/SKILL.md": "a01a43b332020824335d7eb1b530b0d4df81ca0a",
@@ -306,7 +306,7 @@
     "docs/reference/templates/roles/reviewer/workspace/AGENTS.md",
     "docs/reference/templates/roles/writer/workspace/AGENTS.md"
   ],
-  "source_commit": "0011160758b75a83f3b0a1678b472e2b3a1964e7",
+  "source_commit": "fea03baca1363bfe6687bf03636188d657a1a38a",
   "references": {},
   "context_paths": []
 }

@@ -1,0 +1,28 @@
+{
+  "stars": 1963,
+  "language": "General",
+  "description": "OpenGithub 社区：让每一个开源项目被发现、被看见。欢迎投稿，成为社区贡献者 🎉  OpenGithub Community: Let every open-source project be discovered and seen. Submit your PR project and become a community contributor  ",
+  "archetype": "Pragmatic Systems",
+  "vibe": "Clean and practical instructions tailored for real-world development.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-30T08:49:50.331131+00:00",
+  "files": [
+    ".trae/skills/weekly-recommend-sync/SKILL.md"
+  ],
+  "file_shas": {
+    ".trae/skills/weekly-recommend-sync/SKILL.md": "7779e6db3a0427097e543aefae17ebe7f93484cc"
+  },
+  "source_commit": "6b0a42306a3c99f33e382c31953ff5771fb3247b",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/OpenGithubs/weekly",
+  "highlights": [
+    "Weekly Recommend Sync",
+    "每天（或用户触发时）执行三件事：",
+    "首页最新推荐 `Readme.md` → 「最新推荐-展示近10条」表格，始终只保留最新 10 条",
+    "用户推荐总列表 `recommedlist-Readme.md` → 完整表格，维护总行数计数（`(N个)`）"
+  ],
+  "assessment": "Structured `.trae/skills/weekly-recommend-sync/SKILL.md` specification (~1302 est. tokens) codifying pragmatic systems guardrails and repository conventions.",
+  "repo": "OpenGithubs/weekly"
+}

@@ -24,19 +24,19 @@
     "pkg/ui/linux/AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "9a3916ba1dccee23a9acedde381318e679075f35",
+    "AGENTS.md": "befbc25a1df1a79966c7997d3c3dbc2f708ca87c",
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
     "apps/bgrep/AGENTS.md": "e94fa6af29ea1b7acbda23e9cd8a4c66674b66d7",
-    "compiler/llvm/AGENTS.md": "bd0aa82654ba1e64a72eed8b64a641a7f9f4c969",
+    "compiler/llvm/AGENTS.md": "77fc0fedbe15d84a986c2e3c543aff6d669ce28e",
     "pkg/sql/AGENTS.md": "d1f1b496c750becb40195400315e82ffc1c3dcef",
     "pkg/terminal/AGENTS.md": "01a245f2828767f4d0fe86cae232d861d2abc2aa",
-    "pkg/ui/AGENTS.md": "b0c75633146dd3f76df84242ae25d65d4e1c9775",
-    "skills/blood/SKILL.md": "dea6ad8f37d9d88ae8e14d4c1e64314bab1caa57",
+    "pkg/ui/AGENTS.md": "62dd9d242b123e0f20c16aec37d193f474f8ae03",
+    "skills/blood/SKILL.md": "3cfbd21c2b17d6da98db7eccc2c3b86ab4282182",
     "pkg/ui/linux/AGENTS.md": "4f788bf58344cf5c2a64cd5437ad384a4adc5612"
   },
   "discovered_at": "2026-12-25T08:19:33.857834+00:00",
   "repo": "anomalyco/blood",
-  "source_commit": "c9b292deb1e3c82e0d13edc3ee43544f94d766c1",
+  "source_commit": "700870e281969989680c471b9897971a1836aee4",
   "references": {
     "CLAUDE.md": "AGENTS.md"
   },

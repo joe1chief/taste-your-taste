@@ -14,11 +14,32 @@
   ],
   "assessment": "This file is unusually disciplined about the meta-problem of agent reliability: it encodes context-window economics (line limits, lazy loading, compaction thresholds, subtask sizing) as hard rules rather than vague advice. It also documents the actual mechanics of the harness — frontmatter fields, config precedence, hook events — so the agent reasons from a precise model instead of guessing. The result is a reference implementation that doubles as its own operating manual, which is exactly the right shape for a best-practices repository.",
   "files": [
-    "CLAUDE.md"
+    "CLAUDE.md",
+    ".claude/skills/agent-browser/SKILL.md",
+    ".claude/skills/time-skill/SKILL.md",
+    ".claude/skills/weather-fetcher/SKILL.md",
+    ".claude/skills/weather-svg-creator/SKILL.md",
+    ".claude/skills/presentation/presentation-structure/SKILL.md",
+    ".claude/skills/presentation/presentation-styling/SKILL.md",
+    ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md",
+    "agent-teams/.claude/skills/time-fetcher/SKILL.md",
+    "agent-teams/.claude/skills/time-svg-creator/SKILL.md"
   ],
   "file_shas": {
-    "CLAUDE.md": "85a0dd6ee6babe5186b6190c1ba9311089b17096"
+    "CLAUDE.md": "85a0dd6ee6babe5186b6190c1ba9311089b17096",
+    ".claude/skills/agent-browser/SKILL.md": "5cd897ad16ab5e737d796d9a1da30559e529aa48",
+    ".claude/skills/time-skill/SKILL.md": "909907768144c78560c298f87013909b89642dd6",
+    ".claude/skills/weather-fetcher/SKILL.md": "846ac0791a0c208d9b3bff5ae790cfd5959684c3",
+    ".claude/skills/weather-svg-creator/SKILL.md": "7b0acdffdfc1dc7c734c957c23d27b01275ace2f",
+    ".claude/skills/presentation/presentation-structure/SKILL.md": "4ba0cc4512d87121adac8dfff684f7ed35cc6c22",
+    ".claude/skills/presentation/presentation-styling/SKILL.md": "f27f4c928cfdb8baf39b764a2af7ca59017e7bae",
+    ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md": "9708935d64c2b2fc6ac20a717790d6a78665b208",
+    "agent-teams/.claude/skills/time-fetcher/SKILL.md": "3dffa962234b2982617f6440dae36f60535ccdd7",
+    "agent-teams/.claude/skills/time-svg-creator/SKILL.md": "b6dbe6c37992d64eb38a5c6d32ac201dcbaf6161"
   },
   "discovered_at": "2026-12-16T12:58:49.253041+00:00",
-  "repo": "shanraisshan/claude-code-best-practice"
+  "repo": "shanraisshan/claude-code-best-practice",
+  "source_commit": "c7b51261e3baf4d31fdaf348f8bdd6212460c3db",
+  "references": {},
+  "context_paths": []
 }

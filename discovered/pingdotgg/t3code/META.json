@@ -56,7 +56,7 @@
     ".repos/alchemy/packages/domain/skills/alchemy-domain/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "ee2f7e7711daa104ffa494fc5bd418d77b0aea83",
+    "AGENTS.md": "38c980923106e65e8907fdd6acf2e46f96ba39a0",
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
     ".cursor/rules/cursor-cloud.mdc": "bd6c4596c6055b54b9408bd8b7cb7e105c28aff1",
     ".repos/alchemy/AGENTS.md": "6e0955e9ff7d98cd95611d4ebf802b273b9d252c",
@@ -99,7 +99,7 @@
   },
   "discovered_at": "2026-10-04T07:34:06.695843+00:00",
   "repo": "pingdotgg/t3code",
-  "source_commit": "636bf301da9a48f3c2ae52706241224857d2b353",
+  "source_commit": "cd3b7437b0c4c8b10cb867a50227ae01d2cc4bd4",
   "references": {
     "CLAUDE.md": "AGENTS.md",
     ".repos/alchemy/CLAUDE.md": ".repos/alchemy/AGENTS.md"

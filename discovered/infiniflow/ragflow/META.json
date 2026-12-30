@@ -1,0 +1,42 @@
+{
+  "stars": 96911,
+  "language": "Go",
+  "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+  "archetype": "Defensive Architect",
+  "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+  "llm_powered": false,
+  "analysis_reason": "provider_blocked",
+  "discovered_at": "2026-12-30T08:49:48.918350+00:00",
+  "files": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    "web/AGENTS.md",
+    ".agents/skills/go-naming/SKILL.md",
+    ".agents/skills/react-doctor/SKILL.md",
+    "plugins/ragflow/skills/ragflow-deploy/SKILL.md",
+    "plugins/ragflow/skills/ragflow-mcp/SKILL.md",
+    "plugins/ragflow/skills/ragflow-python-sdk/SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "dd506f3f1a97673f13c67ae21e7110157a9e5fd7",
+    ".github/copilot-instructions.md": "5161ded2b6c5e5d08f07addc1e7e2a8bcac375a6",
+    "web/AGENTS.md": "0cf70411a2283b2563b9144ab44cadeebaddcd3a",
+    ".agents/skills/go-naming/SKILL.md": "5fc19a8d1374111c01af69fd89d44f8a2edc0c7d",
+    ".agents/skills/react-doctor/SKILL.md": "a1e8994b138b122432ce3729b75a93e0e9c767a0",
+    "plugins/ragflow/skills/ragflow-deploy/SKILL.md": "322864c8c9e4b0757c93295511f3e84ad4e74f03",
+    "plugins/ragflow/skills/ragflow-mcp/SKILL.md": "626243534b5ff5c4ec4a30d2262a3997c56ebe84",
+    "plugins/ragflow/skills/ragflow-python-sdk/SKILL.md": "4ff41d63c128320149bd8dd2b2053db3320594ad"
+  },
+  "source_commit": "2fcb20a1fc61f3d4d4ea98eee206e936562f1086",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/infiniflow/ragflow",
+  "highlights": [
+    "RAGFlow Instructions",
+    "When working in the enterprise repository, also read [AGENTS-ee.md](AGENTS-ee.md) in this directory and follow its EE-specific rules.",
+    "Use this file as the local operating guide for the current codebase. Prefer the code and the current AGENTS.md over any older convention or remembered project shape.",
+    "Treat legacy code as liability, not as a compatibility target."
+  ],
+  "assessment": "Structured `AGENTS.md` specification (~4394 est. tokens) codifying defensive architect guardrails and repository conventions.",
+  "repo": "infiniflow/ragflow"
+}

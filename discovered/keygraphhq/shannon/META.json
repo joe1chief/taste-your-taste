@@ -14,11 +14,16 @@
   ],
   "assessment": "This file shows strong systems taste: it separates orchestration from business logic, makes lifecycle operations bounded and observable, and treats container isolation and credential handling as first-class architecture. The emphasis on mirrored types, stale-worker detection, and explicit failure modes suggests a team that values operational correctness over convenience. It is notably effective because the constraints are concrete and tied to real failure scenarios rather than vague style preferences.",
   "files": [
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "plugins/shannon/skills/shannon/SKILL.md"
   ],
   "file_shas": {
-    "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5"
+    "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5",
+    "plugins/shannon/skills/shannon/SKILL.md": "503521872021ef1519d99e31c2491d4681a82254"
   },
   "discovered_at": "2026-12-13T15:13:15.059525+00:00",
-  "repo": "KeygraphHQ/shannon"
+  "repo": "KeygraphHQ/shannon",
+  "source_commit": "3bee258345c4cb22fab4f74dab96a68a84b04847",
+  "references": {},
+  "context_paths": []
 }

@@ -45,11 +45,11 @@
     "libs/cua/skills/gui-automation/SKILL.md": "3cc53bc716afb14bdae674f6fc039eef1a06712b",
     "libs/cua/skills/supercomputer/SKILL.md": "9c72e12880f7dc5ddb293327cb9babba8814a152",
     "libs/cua-bench/cua_bench/templates/starter_env/CLAUDE.md": "1d13162d4ed00e564951f3159cedb3555afd46d4",
-    "libs/cua-driver/rust/Skills/cua-driver/SKILL.md": "20df6162bdde3990b80c38ff6272adb793f181e0"
+    "libs/cua-driver/rust/Skills/cua-driver/SKILL.md": "7d00a6de36723702be56506f0c0c2b95881d38f0"
   },
   "discovered_at": "2026-10-08T08:09:36.266006+00:00",
   "repo": "trycua/cua",
-  "source_commit": "b0e8c829f0fdb2b0535cbbe7db516024cbf8a620",
+  "source_commit": "abd063bfc1bab35bd52d8d76e760bc66746fb4f7",
   "references": {
     "CLAUDE.md": "AGENTS.md"
   },
