@@ -16,12 +16,31 @@
   "analysis_reason": "provider_blocked",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "guide/dsh-tui-guide/SKILL.md",
+    ".agents/skills/audit/SKILL.md",
+    ".agents/skills/bug/SKILL.md",
+    ".agents/skills/pr-comments/SKILL.md",
+    ".agents/skills/pr/SKILL.md",
+    ".agents/skills/practice/SKILL.md",
+    ".agents/skills/release-notes/SKILL.md",
+    ".agents/skills/review/SKILL.md",
+    ".agents/skills/vuln-check/SKILL.md"
   ],
   "file_shas": {
     "AGENTS.md": "15bb98bceeee9f164bfd3a910c47bf9db62db2d3",
-    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    "guide/dsh-tui-guide/SKILL.md": "bf353685f06e6c978fbf360d0610290077b75956",
+    ".agents/skills/audit/SKILL.md": "805308f6615096cdfbc5ef337c884bd5b35fa884",
+    ".agents/skills/bug/SKILL.md": "8e776bd1677645e59998dfe71d0ddb01dd9f298e",
+    ".agents/skills/pr-comments/SKILL.md": "bd637f3384284d5bb2a523951cdad39fbe7e90c1",
+    ".agents/skills/pr/SKILL.md": "2b5b0df4a5efd7af38d259af2b92e7f5b21fae41",
+    ".agents/skills/practice/SKILL.md": "4bfe69bd0b9763dbebc8501a854480761181697c",
+    ".agents/skills/release-notes/SKILL.md": "f54b9e35c0e0c1e1c73eaabdff6ae7810f63684d",
+    ".agents/skills/review/SKILL.md": "9b0d385fb6a7427146849004fc3a12d266219e5a",
+    ".agents/skills/vuln-check/SKILL.md": "ebb4c68ee204a43d31530c560d39d6fed0ab6d0d"
   },
   "discovered_at": "2026-12-26T07:57:18.347072+00:00",
-  "repo": "ccch1mneyyy/dsh-TUI"
+  "repo": "ccch1mneyyy/dsh-TUI",
+  "source_commit": "8f7445c0172632c2f727988e6b74df259e6bc64c",
+  "references": {},
+  "context_paths": []
 }

@@ -17,9 +17,12 @@
     "CLAUDE.md"
   ],
   "file_shas": {
-    "AGENTS.md": "f0af1173b8d7539e57bcd428b1cb0cd03d54fa72",
+    "AGENTS.md": "70a499b17cc8e948434bbaa2afc75d832eb10445",
     "CLAUDE.md": "8d770e2555cb47855b4b23d3eca501f2c971bb6f"
   },
   "discovered_at": "2026-11-02T08:36:08.023696+00:00",
-  "repo": "cjpais/Handy"
+  "repo": "cjpais/Handy",
+  "source_commit": "cbde284ecdd9c157a9fea81ee7459b4967f9d840",
+  "references": {},
+  "context_paths": []
 }

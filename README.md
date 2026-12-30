@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=da0c1291b04d1b3b">
-    <img src="assets/almanac/masthead.svg?v=bcb9b1119a2bab07" alt="Taste Your Taste: 482 tracked projects, 26 curated, 456 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=b0c4aea4dbe27ae9">
+    <img src="assets/almanac/masthead.svg?v=7a11554f08a0eb9f" alt="Taste Your Taste: 487 tracked projects, 26 curated, 461 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-30T09:17:21Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52718758194)
+Last completed scan: [`2026-12-30T09:31:04Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52721222561)
 
 `2026-12-30` UTC
 
-- `glanderness/BeefTV` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/glanderness/beeftv)
-- `metadist/synaplan` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/metadist/synaplan)
-- `Sagargupta16/awesome-mcp-servers` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/sagargupta16/awesome-mcp-servers)
-- `Flagsmith/flagsmith` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/flagsmith/flagsmith)
-- `gamedev-skills/awesome-gamedev-agent-skills` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/gamedev-skills/awesome-gamedev-agent-skills)
+- `ShayanAbbas1/dbdelve` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shayanabbas1/dbdelve)
+- `apache/opendal` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/opendal)
+- `Water-Run/deepseek-harness-uncensored` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/water-run/deepseek-harness-uncensored)
+- `marmottajr/habblaud` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/marmottajr/habblaud)
+- `Monica-Pass/Monica` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/monica-pass/monica)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

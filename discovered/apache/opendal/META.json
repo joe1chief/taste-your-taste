@@ -1,0 +1,33 @@
+{
+  "stars": 5597,
+  "language": "Rust",
+  "description": "Apache OpenDAL: Read, write, and stream files on S3, GCS, R2, Azure Blob Storage, local disk, and more. One Layer, All Storage.",
+  "archetype": "Defensive Architect",
+  "vibe": "Protect the community's attention and the code's readability with equal rigor—no fabricated evidence, no speculative abstractions.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:30:59.055332+00:00",
+  "files": [
+    "AGENTS.md",
+    ".agents/skills/deslopify/SKILL.md",
+    ".agents/skills/opendal-release/SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "15b060d2def65166f67fd2e0c14dd8efbf0dbbca",
+    ".agents/skills/deslopify/SKILL.md": "7a8ed381f40a537de527c2ab7bf96cdd9897b378",
+    ".agents/skills/opendal-release/SKILL.md": "cefa1110dabb919dbc0c479521b8999ed3acacd6"
+  },
+  "source_commit": "08093d567144920a7a7f12e9179325c432818657",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/apache/opendal",
+  "highlights": [
+    "Requires real-service reproduction before any service-specific change; mock or emulator evidence is explicitly insufficient to justify a PR.",
+    "Bans AI-generated micro-PRs (wording tweaks, example edits, isolated assertion changes) and redirects contributors toward real workloads and grounded issues.",
+    "Mandates disclosure of harness, model, and reasoning effort in PRs, plus explicit AI labeling on comments and reviews.",
+    "Optimizes for top-to-bottom reading: local duplication is preferred over cross-file indirection, and helpers are extracted only for stable, cohesive responsibilities.",
+    "Defines hard governance boundaries for maintenance agents—no PMC consensus claims, no release votes, no unsolicited public actions, bounded one-to-two-round escalation."
+  ],
+  "assessment": "This is an unusually mature agent policy that treats AI as a high-volume noise source to be constrained rather than a productivity multiplier to be unleashed. Its strongest move is epistemic: it separates 'tests that verify implementation behavior' from 'evidence that a real-world problem exists,' which directly attacks the most common failure mode of AI-assisted open-source contributions. The reading-optimization section is equally notable—it codifies a defensible, opinionated stance against premature abstraction that most style guides leave implicit.",
+  "repo": "apache/opendal"
+}

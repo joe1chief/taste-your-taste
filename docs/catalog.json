@@ -1,33 +1,1166 @@
 {
   "schema_version": 2,
-  "source_sha256": "95874d6ea4a8a42c24e1404ef1fe8b9ed88cc18beaf9be8d0bfca72eda4b22ed",
+  "source_sha256": "be262cf6a5802fcd34743e450dd8b6b3fda0d48630bd7d10061bff477bf7005a",
   "last_scan": {
-    "completed_at": "2026-12-30T09:17:21Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52718758194",
+    "completed_at": "2026-12-30T09:31:04Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/52721222561",
     "analysis": {
       "state": "degraded",
       "configured": true,
-      "analyses": 13,
-      "model_completed": 8,
-      "deterministic": 5,
-      "provider_requests": 12,
-      "provider_failures": 4,
+      "analyses": 10,
+      "model_completed": 9,
+      "deterministic": 1,
+      "provider_requests": 10,
+      "provider_failures": 1,
       "blocked_http_status": null,
       "blocked_error_code": null,
       "reasons": {
-        "identical_prompt_slices": 1,
-        "model": 8,
-        "request_error": 4
+        "model": 9,
+        "output_truncated": 1
       }
     }
   },
-  "latest_update": "2026-12-30T09:17:21Z",
+  "latest_update": "2026-12-30T09:31:04Z",
   "counts": {
-    "total": 482,
+    "total": 487,
     "curated": 26,
-    "discovered": 456
+    "discovered": 461
   },
   "projects": [
+    {
+      "repo": "ShayanAbbas1/dbdelve",
+      "status": "discovered",
+      "stars": 3046,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "A database client that treats the user's SQL as sacred text and every generated statement as a suspect until a parse-tree gate clears it.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "The central invariant is 'whose SQL it is': user buffers are never silently rewritten, and DBDelve-generated SQL is always inspectable before it runs.",
+      "highlights": [
+        "The central invariant is 'whose SQL it is': user buffers are never silently rewritten, and DBDelve-generated SQL is always inspectable before it runs.",
+        "Every generated write passes a per-path whitelist gate that verifies the parse tree rather than trusting the generator, so generator and gate can disagree.",
+        "Driver types are sealed inside src/db/ behind a closed enum; the UI receives rendered strings and type tags, never a postgres::Row or an OID."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/shayanabbas1/dbdelve/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/shayanabbas1/dbdelve/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/shayanabbas1/dbdelve/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/shayanabbas1/dbdelve/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/ShayanAbbas1/dbdelve",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shayanabbas1/dbdelve",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:31:04Z",
+      "updated_at": "2026-12-30T09:31:04Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "apache/opendal",
+      "status": "discovered",
+      "stars": 5597,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Protect the community's attention and the code's readability with equal rigor\u2014no fabricated evidence, no speculative abstractions.",
+      "file": "AGENTS.md, .agents/skills/deslopify/SKILL.md, .agents/skills/opendal-release/SKILL.md",
+      "highlight": "Requires real-service reproduction before any service-specific change; mock or emulator evidence is explicitly insufficient to justify a PR.",
+      "highlights": [
+        "Requires real-service reproduction before any service-specific change; mock or emulator evidence is explicitly insufficient to justify a PR.",
+        "Bans AI-generated micro-PRs (wording tweaks, example edits, isolated assertion changes) and redirects contributors toward real workloads and grounded issues.",
+        "Mandates disclosure of harness, model, and reasoning effort in PRs, plus explicit AI labeling on comments and reviews."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".agents/skills/deslopify/SKILL.md",
+          "path": "discovered/apache/opendal/.agents/skills/deslopify/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/opendal/.agents/skills/deslopify/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/opendal-release/SKILL.md",
+          "path": "discovered/apache/opendal/.agents/skills/opendal-release/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/opendal/.agents/skills/opendal-release/SKILL.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/apache/opendal/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/apache/opendal/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/apache/opendal",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/apache/opendal",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:30:59Z",
+      "updated_at": "2026-12-30T09:30:59Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "Water-Run/deepseek-harness-uncensored",
+      "status": "discovered",
+      "stars": 1234,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ships a 60-package plugin monorepo with 100% per-file coverage and a scar-tissue rulebook written in blood after four recursive-delete incidents.",
+      "file": "AGENTS.md, .github/AGENTS.md, benchmarks/AGENTS.md, docs/AGENTS.md, packages/AGENTS.md, scripts/AGENTS.md, snapshots/AGENTS.md, vendor/AGENTS.md, .agents/notes/AGENTS.md, native/system/AGENTS.md, packages/client/AGENTS.md, packages/experimental/AGENTS.md, packages/schedule/AGENTS.md, packages/web/AGENTS.md, .agents/notes/archived/AGENTS.md, .agents/notes/implemented/AGENTS.md, .agents/skills/agent-experience/SKILL.md, .agents/skills/cordis-styling-nitpicking/SKILL.md, .agents/skills/dsh-archive-agent-notes/SKILL.md, .agents/skills/dsh-ci-test-reliability/SKILL.md, .agents/skills/dsh-client-ui-ux/SKILL.md, .agents/skills/dsh-code-review/SKILL.md, .agents/skills/dsh-create-upgrade-guide/SKILL.md, .agents/skills/dsh-cua-macos-signing/SKILL.md, .agents/skills/dsh-doc-writing/SKILL.md, .agents/skills/dsh-error-handling/SKILL.md, .agents/skills/dsh-find-simplifications/SKILL.md, .agents/skills/dsh-merging-stacked-prs/SKILL.md, .agents/skills/dsh-official-plugin-artwork/SKILL.md, .agents/skills/dsh-pre-push-checks/SKILL.md, .agents/skills/dsh-prose-standard/SKILL.md, .agents/skills/dsh-responsive-ui/SKILL.md, .agents/skills/dsh-session-projection/SKILL.md, .agents/skills/dsh-speed-up-perf/SKILL.md, .agents/skills/dsh-translate-docs/SKILL.md, .agents/skills/dsh-trim-cot-leakage/SKILL.md, .agents/skills/record-browser-gif/SKILL.md, apps/cli/tests/profiles/AGENTS.md, snapshots/session/agent-instructions-budget/workspace/AGENTS.md, snapshots/session/ptc-workspace-context-scoped/workspace/AGENTS.md, snapshots/session/ptc-workspace-context/workspace/AGENTS.md, packages/connector/dingtalk/skills/dingtalk/SKILL.md, packages/connector/feishu/skills/feishu/SKILL.md, packages/connector/tencent-meeting/skills/tencent-meeting/SKILL.md, packages/connector/wecom/skills/wecom/SKILL.md, packages/preset/agent-preset/skills/dsh-doc/SKILL.md, packages/preset/agent-preset/skills/dsh-upgrade-plugin/SKILL.md, packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl/SKILL.md, packages/skill/skill-office/assets/office-docx/SKILL.md, packages/skill/skill-office/assets/office-pptx/SKILL.md, packages/skill/skill-office/assets/office-xlsx/SKILL.md, packages/skill/skill-office/assets/office/SKILL.md, snapshots/session/agent-instructions-budget/workspace/.agents/AGENTS.md, snapshots/session/agent-instructions-budget/workspace/.dsh/AGENTS.md, snapshots/session/agent-instructions-group-failure/workspace/.agents/AGENTS.md, snapshots/session/agent-instructions-group-failure/workspace/.dsh/AGENTS.md, snapshots/session/agent-instructions/workspace/.agents/AGENTS.md, snapshots/session/ptc-workspace-context-scoped/workspace/nested/AGENTS.md, snapshots/session/ptc-workspace-context/workspace/nested/AGENTS.md, packages/skill/payloads-knowledge/assets/skills/payloads-knowledge/SKILL.md, packages/skill/seep-knowledge/assets/skills/seep-knowledge/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-casebook/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-dynamic/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-malware/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-mobile/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-patch-keygen/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-protocol/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-static/SKILL.md, packages/skill/skill-playbooks/assets/reverse/reverse-triage/SKILL.md, packages/skill/skill-playbooks/assets/security/security-cloud-container/SKILL.md, packages/skill/skill-playbooks/assets/security/security-engagement/SKILL.md, packages/skill/skill-playbooks/assets/security/security-network-exploit/SKILL.md, packages/skill/skill-playbooks/assets/security/security-payload-lab/SKILL.md, packages/skill/skill-playbooks/assets/security/security-recon/SKILL.md, packages/skill/skill-playbooks/assets/security/security-report/SKILL.md, packages/skill/skill-playbooks/assets/security/security-web-attack/SKILL.md, packages/skill/skill-playbooks/assets/writing/writing-continuity/SKILL.md, packages/skill/skill-playbooks/assets/writing/writing-craft/SKILL.md, packages/skill/skill-playbooks/assets/writing/writing-dark/SKILL.md, packages/skill/skill-playbooks/assets/writing/writing-longform/SKILL.md, packages/skill/skill-playbooks/assets/writing/writing-scene/SKILL.md, packages/skill/skill-playbooks/assets/writing/writing-style-reference/SKILL.md, packages/skill/skill-playbooks/assets/writing/writing-voice/SKILL.md, snapshots/session/dingtalk-skills/workspace/dws-skills/dingtalk-shared/SKILL.md, snapshots/session/skill-load/workspace/.dsh/skills/editing-cordis-compositions/SKILL.md, snapshots/session/skill-load/workspace/.dsh/skills/model-only-skill/SKILL.md, snapshots/session/skill-load/workspace/.dsh/skills/snapshot-skill/SKILL.md, snapshots/session/skill-load/workspace/.dsh/skills/user-only-skill/SKILL.md, packages/experimental/webworker-runtime/tests/fixtures/vfs-example/workspace/.agents/skills/preview-tour/SKILL.md",
+      "highlight": "Per-file 100% coverage gate on packages/*/*/src, with test:coverage (not test) as the CI signal",
+      "highlights": [
+        "Per-file 100% coverage gate on packages/*/*/src, with test:coverage (not test) as the CI signal",
+        "Persistence discipline: version-named successors only, never move/overwrite/delete committed generations, monotonic SCHEMA_VERSION",
+        "Destructive-operation doctrine born from four real incidents: no reserved PowerShell variables, prove absolute temp-root paths, print path and entry count before any recursive delete"
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".agents/notes/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/notes/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/notes/AGENTS.md"
+        },
+        {
+          "name": ".agents/notes/archived/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/notes/archived/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/notes/archived/AGENTS.md"
+        },
+        {
+          "name": ".agents/notes/implemented/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/notes/implemented/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/notes/implemented/AGENTS.md"
+        },
+        {
+          "name": ".agents/skills/agent-experience/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/agent-experience/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/agent-experience/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/cordis-styling-nitpicking/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/cordis-styling-nitpicking/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/cordis-styling-nitpicking/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-archive-agent-notes/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-archive-agent-notes/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-archive-agent-notes/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-ci-test-reliability/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-ci-test-reliability/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-ci-test-reliability/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-client-ui-ux/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-client-ui-ux/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-client-ui-ux/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-code-review/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-code-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-code-review/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-create-upgrade-guide/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-create-upgrade-guide/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-create-upgrade-guide/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-cua-macos-signing/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-cua-macos-signing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-cua-macos-signing/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-doc-writing/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-doc-writing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-doc-writing/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-error-handling/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-error-handling/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-error-handling/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-find-simplifications/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-find-simplifications/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-find-simplifications/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-merging-stacked-prs/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-merging-stacked-prs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-merging-stacked-prs/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-official-plugin-artwork/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-official-plugin-artwork/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-official-plugin-artwork/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-pre-push-checks/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-pre-push-checks/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-pre-push-checks/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-prose-standard/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-prose-standard/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-prose-standard/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-responsive-ui/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-responsive-ui/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-responsive-ui/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-session-projection/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-session-projection/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-session-projection/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-speed-up-perf/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-speed-up-perf/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-speed-up-perf/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-translate-docs/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-translate-docs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-translate-docs/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/dsh-trim-cot-leakage/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-trim-cot-leakage/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/dsh-trim-cot-leakage/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/record-browser-gif/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.agents/skills/record-browser-gif/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.agents/skills/record-browser-gif/SKILL.md"
+        },
+        {
+          "name": ".github/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/.github/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/.github/AGENTS.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/AGENTS.md"
+        },
+        {
+          "name": "apps/cli/tests/profiles/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/apps/cli/tests/profiles/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/apps/cli/tests/profiles/AGENTS.md"
+        },
+        {
+          "name": "benchmarks/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/benchmarks/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/benchmarks/AGENTS.md"
+        },
+        {
+          "name": "docs/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/docs/AGENTS.md"
+        },
+        {
+          "name": "native/system/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/native/system/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/native/system/AGENTS.md"
+        },
+        {
+          "name": "packages/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/AGENTS.md"
+        },
+        {
+          "name": "packages/client/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/client/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/client/AGENTS.md"
+        },
+        {
+          "name": "packages/connector/dingtalk/skills/dingtalk/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/connector/dingtalk/skills/dingtalk/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/connector/dingtalk/skills/dingtalk/SKILL.md"
+        },
+        {
+          "name": "packages/connector/feishu/skills/feishu/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/connector/feishu/skills/feishu/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/connector/feishu/skills/feishu/SKILL.md"
+        },
+        {
+          "name": "packages/connector/tencent-meeting/skills/tencent-meeting/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/connector/tencent-meeting/skills/tencent-meeting/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/connector/tencent-meeting/skills/tencent-meeting/SKILL.md"
+        },
+        {
+          "name": "packages/connector/wecom/skills/wecom/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/connector/wecom/skills/wecom/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/connector/wecom/skills/wecom/SKILL.md"
+        },
+        {
+          "name": "packages/experimental/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/experimental/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/experimental/AGENTS.md"
+        },
+        {
+          "name": "packages/experimental/webworker-runtime/tests/fixtures/vfs-example/workspace/.agents/skills/preview-tour/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/experimental/webworker-runtime/tests/fixtures/vfs-example/workspace/.agents/skills/preview-tour/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/experimental/webworker-runtime/tests/fixtures/vfs-example/workspace/.agents/skills/preview-tour/SKILL.md"
+        },
+        {
+          "name": "packages/preset/agent-preset/skills/dsh-doc/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/preset/agent-preset/skills/dsh-doc/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/preset/agent-preset/skills/dsh-doc/SKILL.md"
+        },
+        {
+          "name": "packages/preset/agent-preset/skills/dsh-upgrade-plugin/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/preset/agent-preset/skills/dsh-upgrade-plugin/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/preset/agent-preset/skills/dsh-upgrade-plugin/SKILL.md"
+        },
+        {
+          "name": "packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl/SKILL.md"
+        },
+        {
+          "name": "packages/schedule/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/schedule/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/schedule/AGENTS.md"
+        },
+        {
+          "name": "packages/skill/payloads-knowledge/assets/skills/payloads-knowledge/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/payloads-knowledge/assets/skills/payloads-knowledge/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/payloads-knowledge/assets/skills/payloads-knowledge/SKILL.md"
+        },
+        {
+          "name": "packages/skill/seep-knowledge/assets/skills/seep-knowledge/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/seep-knowledge/assets/skills/seep-knowledge/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/seep-knowledge/assets/skills/seep-knowledge/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-office/assets/office/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-office/assets/office-docx/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office-docx/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office-docx/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-office/assets/office-pptx/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office-pptx/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office-pptx/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-office/assets/office-xlsx/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office-xlsx/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-office/assets/office-xlsx/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-casebook/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-casebook/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-casebook/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-dynamic/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-dynamic/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-dynamic/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-malware/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-malware/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-malware/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-mobile/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-mobile/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-mobile/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-patch-keygen/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-patch-keygen/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-patch-keygen/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-protocol/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-protocol/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-protocol/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-static/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-static/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-static/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/reverse/reverse-triage/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-triage/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/reverse/reverse-triage/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/security/security-cloud-container/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-cloud-container/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-cloud-container/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/security/security-engagement/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-engagement/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-engagement/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/security/security-network-exploit/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-network-exploit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-network-exploit/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/security/security-payload-lab/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-payload-lab/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-payload-lab/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/security/security-recon/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-recon/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-recon/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/security/security-report/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-report/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-report/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/security/security-web-attack/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-web-attack/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/security/security-web-attack/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/writing/writing-continuity/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-continuity/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-continuity/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/writing/writing-craft/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-craft/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-craft/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/writing/writing-dark/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-dark/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-dark/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/writing/writing-longform/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-longform/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-longform/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/writing/writing-scene/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-scene/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-scene/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/writing/writing-style-reference/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-style-reference/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-style-reference/SKILL.md"
+        },
+        {
+          "name": "packages/skill/skill-playbooks/assets/writing/writing-voice/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-voice/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/skill/skill-playbooks/assets/writing/writing-voice/SKILL.md"
+        },
+        {
+          "name": "packages/web/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/packages/web/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/packages/web/AGENTS.md"
+        },
+        {
+          "name": "scripts/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/scripts/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/scripts/AGENTS.md"
+        },
+        {
+          "name": "snapshots/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/agent-instructions/workspace/.agents/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions/workspace/.agents/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions/workspace/.agents/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/agent-instructions-budget/workspace/.agents/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-budget/workspace/.agents/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-budget/workspace/.agents/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/agent-instructions-budget/workspace/.dsh/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-budget/workspace/.dsh/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-budget/workspace/.dsh/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/agent-instructions-budget/workspace/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-budget/workspace/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-budget/workspace/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/agent-instructions-group-failure/workspace/.agents/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-group-failure/workspace/.agents/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-group-failure/workspace/.agents/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/agent-instructions-group-failure/workspace/.dsh/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-group-failure/workspace/.dsh/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/agent-instructions-group-failure/workspace/.dsh/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/dingtalk-skills/workspace/dws-skills/dingtalk-shared/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/dingtalk-skills/workspace/dws-skills/dingtalk-shared/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/dingtalk-skills/workspace/dws-skills/dingtalk-shared/SKILL.md"
+        },
+        {
+          "name": "snapshots/session/ptc-workspace-context/workspace/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context/workspace/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context/workspace/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/ptc-workspace-context/workspace/nested/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context/workspace/nested/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context/workspace/nested/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/ptc-workspace-context-scoped/workspace/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context-scoped/workspace/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context-scoped/workspace/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/ptc-workspace-context-scoped/workspace/nested/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context-scoped/workspace/nested/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/ptc-workspace-context-scoped/workspace/nested/AGENTS.md"
+        },
+        {
+          "name": "snapshots/session/skill-load/workspace/.dsh/skills/editing-cordis-compositions/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/editing-cordis-compositions/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/editing-cordis-compositions/SKILL.md"
+        },
+        {
+          "name": "snapshots/session/skill-load/workspace/.dsh/skills/model-only-skill/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/model-only-skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/model-only-skill/SKILL.md"
+        },
+        {
+          "name": "snapshots/session/skill-load/workspace/.dsh/skills/snapshot-skill/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/snapshot-skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/snapshot-skill/SKILL.md"
+        },
+        {
+          "name": "snapshots/session/skill-load/workspace/.dsh/skills/user-only-skill/SKILL.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/user-only-skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/snapshots/session/skill-load/workspace/.dsh/skills/user-only-skill/SKILL.md"
+        },
+        {
+          "name": "vendor/AGENTS.md",
+          "path": "discovered/water-run/deepseek-harness-uncensored/vendor/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/water-run/deepseek-harness-uncensored/vendor/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Water-Run/deepseek-harness-uncensored",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/water-run/deepseek-harness-uncensored",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:30:51Z",
+      "updated_at": "2026-12-30T09:30:51Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "marmottajr/habblaud",
+      "status": "discovered",
+      "stars": 1820,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ships a zero-dependency pixel-art office, then writes the anti-fraud clause before the feature request arrives.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "Zero runtime dependencies on the Node server \u2014 the whole stack is server/, client/, and shared/ with nothing to audit but your own code.",
+      "highlights": [
+        "Zero runtime dependencies on the Node server \u2014 the whole stack is server/, client/, and shared/ with nothing to audit but your own code.",
+        "Every user-visible string is forced through tr('texto em PT') with locales in shared/locales/ and a CI-style npm run i18n:check gate.",
+        "Changelog discipline: any visible change must land under 'N\u00e3o lan\u00e7ado' in CHANGELOG.md, no exceptions."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/marmottajr/habblaud/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/marmottajr/habblaud/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/marmottajr/habblaud/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/marmottajr/habblaud/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/marmottajr/habblaud",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/marmottajr/habblaud",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:29:55Z",
+      "updated_at": "2026-12-30T09:29:55Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "Monica-Pass/Monica",
+      "status": "discovered",
+      "stars": 1607,
+      "language": "Kotlin",
+      "archetype": "Defensive Architect",
+      "vibe": "Never let a UI fix quietly weaken encryption, and never let a green build masquerade as a verified release.",
+      "file": "AGENTS.md",
+      "highlight": "Security invariants are non-negotiable: no downgrade of KDF, auth, locking, read-only, or revision-conflict protection to fix UI, performance, or compatibility issues.",
+      "highlights": [
+        "Security invariants are non-negotiable: no downgrade of KDF, auth, locking, read-only, or revision-conflict protection to fix UI, performance, or compatibility issues.",
+        "Keystore failures, decryption errors, and unreadable data must never trigger auto-wipe, key regeneration, or overwriting of existing ciphertext.",
+        "Upgrade verification requires a real obfuscated Release built over synthetic data from an older Release with the same package name and signature \u2014 no uninstall, no data wipe, no Debug substitute."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/monica-pass/monica/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/monica-pass/monica/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/Monica-Pass/Monica",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/monica-pass/monica",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-30T09:29:49Z",
+      "updated_at": "2026-12-30T09:29:49Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "google-deepmind/formal-conjectures",
+      "status": "discovered",
+      "stars": 1318,
+      "language": "Lean",
+      "archetype": "Engineering Craft",
+      "vibe": "Formalize the source faithfully, keep the Lean simple, and never let a warning slip through.",
+      "file": "AGENTS.md",
+      "highlight": "Statement repository, not a proof repository: almost every problem is `sorry` by design.",
+      "highlights": [
+        "Statement repository, not a proof repository: almost every problem is `sorry` by design.",
+        "Faithfulness to the cited source is the top constraint: quantifier order, scope, bounds, and hypotheses must match.",
+        "`FormalConjecturesForMathlib/` must contain no `sorry`; reusable math lives there, problems live in `FormalConjectures/<Source>/`."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/google-deepmind/formal-conjectures/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/google-deepmind/formal-conjectures/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/google-deepmind/formal-conjectures",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/google-deepmind/formal-conjectures",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/80",
+      "discovered_at": "2026-10-12T08:17:19Z",
+      "updated_at": "2026-12-30T09:29:40Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "immich-app/immich",
+      "status": "discovered",
+      "stars": 122478,
+      "language": "TypeScript",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "Human-owned code, zero comments, generated files untouched, and every task through mise.",
+      "file": "AGENTS.md, e2e/AGENTS.md, machine-learning/AGENTS.md, mobile/AGENTS.md, native/AGENTS.md, server/AGENTS.md, web/AGENTS.md",
+      "highlight": "Explicit anti-LLM contribution gate: no LLM-generated PRs, and the human must understand and explain every change.",
+      "highlights": [
+        "Explicit anti-LLM contribution gate: no LLM-generated PRs, and the human must understand and explain every change.",
+        "No code comments allowed; naming and structure must carry the explanation instead.",
+        "Generated artifacts are immutable by hand, including OpenAPI specs, SDK clients, SQL queries, and Dart codegen."
+      ],
+      "evolution_count": 6,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/immich-app/immich/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/AGENTS.md"
+        },
+        {
+          "name": "e2e/AGENTS.md",
+          "path": "discovered/immich-app/immich/e2e/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/e2e/AGENTS.md"
+        },
+        {
+          "name": "machine-learning/AGENTS.md",
+          "path": "discovered/immich-app/immich/machine-learning/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/machine-learning/AGENTS.md"
+        },
+        {
+          "name": "mobile/AGENTS.md",
+          "path": "discovered/immich-app/immich/mobile/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/mobile/AGENTS.md"
+        },
+        {
+          "name": "native/AGENTS.md",
+          "path": "discovered/immich-app/immich/native/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/native/AGENTS.md"
+        },
+        {
+          "name": "server/AGENTS.md",
+          "path": "discovered/immich-app/immich/server/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/server/AGENTS.md"
+        },
+        {
+          "name": "web/AGENTS.md",
+          "path": "discovered/immich-app/immich/web/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/web/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/immich-app/immich",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/immich-app/immich",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-20T07:21:21Z",
+      "updated_at": "2026-12-30T09:29:34Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "cloudflare/cloudflare-os",
+      "status": "discovered",
+      "stars": 10657,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Kernel code is sacred: every line reviewed, every capability earned, every provider lie distrusted.",
+      "file": "AGENTS.md, plans/agents.md, packages/configurator-ui/AGENTS.md, packages/error-reporting/AGENTS.md, packages/gatekeeper-cloudflare/AGENTS.md, packages/gatekeeper-context/AGENTS.md, packages/gatekeeper-kit/AGENTS.md, packages/gatekeeper-microsoft/AGENTS.md, packages/gatekeeper-websearch/AGENTS.md, packages/gatekeeper-x/AGENTS.md, packages/mcp-shared/AGENTS.md, packages/observability/AGENTS.md, packages/ui/AGENTS.md, packages/workshop-backend/AGENTS.md, packages/workshop-frontend-experimental/AGENTS.md, packages/workshop-frontend/AGENTS.md, scripts/release/AGENTS.md, .agents/skills/add-workshop-setting/SKILL.md, .agents/skills/frontend-conventions/SKILL.md, .agents/skills/write-gatekeeper/SKILL.md",
+      "highlight": "The backend is the kernel \u2014 held to a higher bar, with every line read by reviewers, so diffs must stay small and elegant.",
+      "highlights": [
+        "The backend is the kernel \u2014 held to a higher bar, with every line read by reviewers, so diffs must stay small and elegant.",
+        "Capability-based security: a resource becomes ambient only by user/admin configuration; a gatekeeper must never assert its own ambience.",
+        "Never introduce a hand-written interface that mirrors an RPC interface plus an `as unknown as` cast \u2014 derive from the real type instead."
+      ],
+      "evolution_count": 21,
+      "raw_files": [
+        {
+          "name": ".agents/skills/add-workshop-setting/SKILL.md",
+          "path": "discovered/cloudflare/cloudflare-os/.agents/skills/add-workshop-setting/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/.agents/skills/add-workshop-setting/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/frontend-conventions/SKILL.md",
+          "path": "discovered/cloudflare/cloudflare-os/.agents/skills/frontend-conventions/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/.agents/skills/frontend-conventions/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/write-gatekeeper/SKILL.md",
+          "path": "discovered/cloudflare/cloudflare-os/.agents/skills/write-gatekeeper/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/.agents/skills/write-gatekeeper/SKILL.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/AGENTS.md"
+        },
+        {
+          "name": "packages/configurator-ui/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/configurator-ui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/configurator-ui/AGENTS.md"
+        },
+        {
+          "name": "packages/error-reporting/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/error-reporting/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/error-reporting/AGENTS.md"
+        },
+        {
+          "name": "packages/gatekeeper-cloudflare/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/gatekeeper-cloudflare/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/gatekeeper-cloudflare/AGENTS.md"
+        },
+        {
+          "name": "packages/gatekeeper-context/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/gatekeeper-context/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/gatekeeper-context/AGENTS.md"
+        },
+        {
+          "name": "packages/gatekeeper-kit/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/gatekeeper-kit/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/gatekeeper-kit/AGENTS.md"
+        },
+        {
+          "name": "packages/gatekeeper-microsoft/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/gatekeeper-microsoft/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/gatekeeper-microsoft/AGENTS.md"
+        },
+        {
+          "name": "packages/gatekeeper-websearch/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/gatekeeper-websearch/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/gatekeeper-websearch/AGENTS.md"
+        },
+        {
+          "name": "packages/gatekeeper-x/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/gatekeeper-x/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/gatekeeper-x/AGENTS.md"
+        },
+        {
+          "name": "packages/mcp-shared/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/mcp-shared/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/mcp-shared/AGENTS.md"
+        },
+        {
+          "name": "packages/observability/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/observability/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/observability/AGENTS.md"
+        },
+        {
+          "name": "packages/ui/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/ui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/ui/AGENTS.md"
+        },
+        {
+          "name": "packages/workshop-backend/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/workshop-backend/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/workshop-backend/AGENTS.md"
+        },
+        {
+          "name": "packages/workshop-frontend/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/workshop-frontend/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/workshop-frontend/AGENTS.md"
+        },
+        {
+          "name": "packages/workshop-frontend-experimental/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/packages/workshop-frontend-experimental/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/packages/workshop-frontend-experimental/AGENTS.md"
+        },
+        {
+          "name": "plans/agents.md",
+          "path": "discovered/cloudflare/cloudflare-os/plans/agents.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/plans/agents.md"
+        },
+        {
+          "name": "scripts/release/AGENTS.md",
+          "path": "discovered/cloudflare/cloudflare-os/scripts/release/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/scripts/release/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/cloudflare/cloudflare-os",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/cloudflare/cloudflare-os",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/25",
+      "discovered_at": "2026-10-04T07:34:17Z",
+      "updated_at": "2026-12-30T09:28:56Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "cjpais/Handy",
+      "status": "discovered",
+      "stars": 36912,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, CLAUDE.md",
+      "highlight": "AGENTS.md",
+      "highlights": [
+        "AGENTS.md",
+        "This file provides guidance to AI coding assistants working with code in this repository.",
+        "Development Commands"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/cjpais/handy/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cjpais/handy/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/cjpais/handy/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cjpais/handy/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/cjpais/Handy",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/cjpais/handy",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/229",
+      "discovered_at": "2026-11-02T08:36:08Z",
+      "updated_at": "2026-12-30T09:28:46Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "chthollyphile/folia-major",
+      "status": "discovered",
+      "stars": 3715,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, CLAUDE.md, skills/codebase-navigation/SKILL.md, skills/coven-supervisor/SKILL.md, skills/development-workflow/SKILL.md, skills/file-modularization/SKILL.md, skills/frontend-runtime-guardrails/SKILL.md, skills/glossary-alignment/SKILL.md, skills/kugou-provider-alignment/SKILL.md, skills/online-song-omni-routing/SKILL.md, skills/prepare-folia-release/SKILL.md, skills/reuse-project-utilities/SKILL.md, skills/run-desktop/SKILL.md, skills/settings-feature-integration/SKILL.md, skills/testing-strategy/SKILL.md, packages/coven/skill/SKILL.md",
+      "highlight": "Project Skills",
+      "highlights": [
+        "Project Skills",
+        "\u672c\u4ed3\u5e93\u4e0d\u518d\u628a\u9879\u76ee\u89c4\u5219\u76f4\u63a5\u5806\u5728 `AGENTS.md` \u4e2d\uff0c\u800c\u662f\u6539\u4e3a\u6309 skill \u7ec4\u7ec7\u3002",
+        "1. \u5982\u679c\u9700\u8981\u7684\u8bdd\uff0c\u5148\u6839\u636e\u4efb\u52a1\u9009\u62e9\u6700\u76f8\u5173\u7684 skill\u3002"
+      ],
+      "evolution_count": 15,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/chthollyphile/folia-major/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/chthollyphile/folia-major/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/CLAUDE.md"
+        },
+        {
+          "name": "packages/coven/skill/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/packages/coven/skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/packages/coven/skill/SKILL.md"
+        },
+        {
+          "name": "skills/codebase-navigation/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/codebase-navigation/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/codebase-navigation/SKILL.md"
+        },
+        {
+          "name": "skills/coven-supervisor/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/coven-supervisor/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/coven-supervisor/SKILL.md"
+        },
+        {
+          "name": "skills/development-workflow/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/development-workflow/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/development-workflow/SKILL.md"
+        },
+        {
+          "name": "skills/file-modularization/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/file-modularization/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/file-modularization/SKILL.md"
+        },
+        {
+          "name": "skills/frontend-runtime-guardrails/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/frontend-runtime-guardrails/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/frontend-runtime-guardrails/SKILL.md"
+        },
+        {
+          "name": "skills/glossary-alignment/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/glossary-alignment/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/glossary-alignment/SKILL.md"
+        },
+        {
+          "name": "skills/kugou-provider-alignment/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/kugou-provider-alignment/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/kugou-provider-alignment/SKILL.md"
+        },
+        {
+          "name": "skills/online-song-omni-routing/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/online-song-omni-routing/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/online-song-omni-routing/SKILL.md"
+        },
+        {
+          "name": "skills/prepare-folia-release/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/prepare-folia-release/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/prepare-folia-release/SKILL.md"
+        },
+        {
+          "name": "skills/reuse-project-utilities/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/reuse-project-utilities/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/reuse-project-utilities/SKILL.md"
+        },
+        {
+          "name": "skills/run-desktop/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/run-desktop/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/run-desktop/SKILL.md"
+        },
+        {
+          "name": "skills/settings-feature-integration/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/settings-feature-integration/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/settings-feature-integration/SKILL.md"
+        },
+        {
+          "name": "skills/testing-strategy/SKILL.md",
+          "path": "discovered/chthollyphile/folia-major/skills/testing-strategy/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/skills/testing-strategy/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/chthollyphile/folia-major",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chthollyphile/folia-major",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/48",
+      "discovered_at": "2026-10-07T07:54:08Z",
+      "updated_at": "2026-12-30T09:28:41Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "status": "discovered",
+      "stars": 56506,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
+      "file": "AGENTS.md, skills/a11y-debugging/SKILL.md, skills/chrome-devtools-cli/SKILL.md, skills/chrome-devtools/SKILL.md, skills/cookie-debugging/SKILL.md, skills/debug-optimize-lcp/SKILL.md, skills/inspect-in-devtools/SKILL.md, skills/memory-leak-debugging/SKILL.md, skills/troubleshooting/SKILL.md",
+      "highlight": "This repository contains an MCP server and CLI for Chrome DevTools.",
+      "highlights": [
+        "This repository contains an MCP server and CLI for Chrome DevTools.",
+        "Instructions",
+        "Use only scripts from `package.json` to run commands."
+      ],
+      "evolution_count": 10,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md"
+        },
+        {
+          "name": "skills/a11y-debugging/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/a11y-debugging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/a11y-debugging/SKILL.md"
+        },
+        {
+          "name": "skills/chrome-devtools/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/chrome-devtools/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/chrome-devtools/SKILL.md"
+        },
+        {
+          "name": "skills/chrome-devtools-cli/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/chrome-devtools-cli/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/chrome-devtools-cli/SKILL.md"
+        },
+        {
+          "name": "skills/cookie-debugging/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/cookie-debugging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/cookie-debugging/SKILL.md"
+        },
+        {
+          "name": "skills/debug-optimize-lcp/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/debug-optimize-lcp/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/debug-optimize-lcp/SKILL.md"
+        },
+        {
+          "name": "skills/inspect-in-devtools/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/inspect-in-devtools/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/inspect-in-devtools/SKILL.md"
+        },
+        {
+          "name": "skills/memory-leak-debugging/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/memory-leak-debugging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/memory-leak-debugging/SKILL.md"
+        },
+        {
+          "name": "skills/troubleshooting/SKILL.md",
+          "path": "discovered/chromedevtools/chrome-devtools-mcp/skills/troubleshooting/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/skills/troubleshooting/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chromedevtools/chrome-devtools-mcp",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/330",
+      "discovered_at": "2026-11-15T08:37:13Z",
+      "updated_at": "2026-12-30T09:28:29Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "status": "discovered",
+      "stars": 9750,
+      "language": "TypeScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
+      "file": "AGENTS.md, guide/dsh-tui-guide/SKILL.md, .agents/skills/audit/SKILL.md, .agents/skills/bug/SKILL.md, .agents/skills/pr-comments/SKILL.md, .agents/skills/pr/SKILL.md, .agents/skills/practice/SKILL.md, .agents/skills/release-notes/SKILL.md, .agents/skills/review/SKILL.md, .agents/skills/vuln-check/SKILL.md",
+      "highlight": "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
+      "highlights": [
+        "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
+        "\u5b8c\u6574\u4ed3\u5e93\u5730\u56fe\u4e0e\u8fd0\u884c\u65f6\u94fe\u8def\u89c1 [docs/contributing.md](docs/contributing.md)\u3002",
+        "\u4ed3\u5e93\u6ca1\u6709\u6839\u7ea7 `test` \u6216 `lint` \u811a\u672c\u2014\u2014\u4e0d\u8981\u58f0\u79f0\u8dd1\u8fc7\u5b83\u4eec\u3002\u9759\u6001\u5173\u53e3\u662f TypeScript \u6784\u5efa\uff1b\u884c\u4e3a\u9a8c\u8bc1\u9760\u805a\u7126\u56de\u5f52\u811a\u672c\u4e0e\u590d\u73b0\u73af\u5883\u3002\u591a\u6570\u7528\u666e\u901a `node` \u8c03\u7528\u7684\u811a\u672c import `lib/types/`\uff0c\u5148 `pnpm build`\uff1bimport TypeScript \u6e90\u7684\u811a\u672c\u5728\u5934\u90e8\u58f0\u660e `node --import tsx/esm <s"
+      ],
+      "evolution_count": 10,
+      "raw_files": [
+        {
+          "name": ".agents/skills/audit/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/audit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/audit/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/bug/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/bug/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/bug/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/pr/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/pr/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/pr/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/pr-comments/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/pr-comments/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/pr-comments/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/practice/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/practice/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/practice/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/release-notes/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/release-notes/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/release-notes/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/review/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/review/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/vuln-check/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/.agents/skills/vuln-check/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/.agents/skills/vuln-check/SKILL.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/AGENTS.md"
+        },
+        {
+          "name": "guide/dsh-tui-guide/SKILL.md",
+          "path": "discovered/ccch1mneyyy/dsh-tui/guide/dsh-tui-guide/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/guide/dsh-tui-guide/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ccch1mneyyy/dsh-tui",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-26T07:57:18Z",
+      "updated_at": "2026-12-30T09:28:20Z",
+      "latest_change": "Rules updated",
+      "llm_powered": false,
+      "analysis_reason": "unknown"
+    },
     {
       "repo": "glanderness/BeefTV",
       "status": "discovered",
@@ -10881,43 +12014,6 @@
       "analysis_reason": "provider_blocked"
     },
     {
-      "repo": "ccch1mneyyy/dsh-TUI",
-      "status": "discovered",
-      "stars": 9750,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
-      "highlights": [
-        "dsh-TUI \u662f DeepSeek Harness \u7684\u7ec8\u7aef\u754c\u9762\u5e94\u7528\uff08`@deepseek-harness-tui/dsh-tui`\uff09\uff0c\u96f6\u6838\u5fc3\u6539\u52a8\u3001\u53ea\u6d88\u8d39 DSH \u7684\u516c\u5f00\u5bfc\u51fa\u3002DSH \u662f\u9996\u8981\u9002\u914d\u76ee\u6807\u4e0e\u9996\u65b9\u540e\u7aef\uff1b\u672c\u5305\u6b63\u4ece\u300cDSH \u7684\u63d2\u4ef6\u300d\u6f14\u8fdb\u4e3a\u300c\u62e5\u6709\u81ea\u8eab\u5165\u53e3\u4e0e\u7ec4\u88c5\u6839\u7684\u7ec8\u7aef\u5e94\u7528\u300d\uff0c\u5c4a\u65f6 DSH \u4e0e claude / codex \u4e00\u6837\u4f5c\u4e3a\u540e\u7aef\u6309\u9700\u5728\u8fdb\u7a0b\u5185\u52a0\u8f7d\u3002Ag",
-        "\u5b8c\u6574\u4ed3\u5e93\u5730\u56fe\u4e0e\u8fd0\u884c\u65f6\u94fe\u8def\u89c1 [docs/contributing.md](docs/contributing.md)\u3002",
-        "\u4ed3\u5e93\u6ca1\u6709\u6839\u7ea7 `test` \u6216 `lint` \u811a\u672c\u2014\u2014\u4e0d\u8981\u58f0\u79f0\u8dd1\u8fc7\u5b83\u4eec\u3002\u9759\u6001\u5173\u53e3\u662f TypeScript \u6784\u5efa\uff1b\u884c\u4e3a\u9a8c\u8bc1\u9760\u805a\u7126\u56de\u5f52\u811a\u672c\u4e0e\u590d\u73b0\u73af\u5883\u3002\u591a\u6570\u7528\u666e\u901a `node` \u8c03\u7528\u7684\u811a\u672c import `lib/types/`\uff0c\u5148 `pnpm build`\uff1bimport TypeScript \u6e90\u7684\u811a\u672c\u5728\u5934\u90e8\u58f0\u660e `node --import tsx/esm <s"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/ccch1mneyyy/dsh-tui/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/ccch1mneyyy/dsh-tui/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/ccch1mneyyy/dsh-tui/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/ccch1mneyyy/dsh-tui",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-26T07:57:18Z",
-      "updated_at": "2026-12-26T07:57:18Z",
-      "latest_change": "New discovery",
-      "llm_powered": false,
-      "analysis_reason": "provider_blocked"
-    },
-    {
       "repo": "HuhDept/WinRust",
       "status": "discovered",
       "stars": 15256,
@@ -12536,36 +13632,6 @@
       "issue_url": null,
       "discovered_at": "2026-12-20T07:21:25Z",
       "updated_at": "2026-12-20T07:21:25Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "immich-app/immich",
-      "status": "discovered",
-      "stars": 122478,
-      "language": "TypeScript",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "Human-owned code, zero comments, generated files untouched, and every task through mise.",
-      "file": "AGENTS.md",
-      "highlight": "Explicit anti-LLM contribution gate: no LLM-generated PRs, and the human must understand and explain every change.",
-      "highlights": [
-        "Explicit anti-LLM contribution gate: no LLM-generated PRs, and the human must understand and explain every change.",
-        "No code comments allowed; naming and structure must carry the explanation instead.",
-        "Generated artifacts are immutable by hand, including OpenAPI specs, SDK clients, SQL queries, and Dart codegen."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/immich-app/immich/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/immich-app/immich/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/immich-app/immich",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/immich-app/immich",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-20T07:21:21Z",
-      "updated_at": "2026-12-20T07:21:21Z",
       "latest_change": "New discovery"
     },
     {
@@ -15731,36 +16797,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/332",
       "discovered_at": "2026-11-15T08:37:17Z",
       "updated_at": "2026-12-05T09:56:43Z",
-      "latest_change": "Rules updated"
-    },
-    {
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "status": "discovered",
-      "stars": 56506,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md",
-      "highlight": "This repository contains an MCP server and CLI for Chrome DevTools.",
-      "highlights": [
-        "This repository contains an MCP server and CLI for Chrome DevTools.",
-        "Instructions",
-        "Use only scripts from `package.json` to run commands."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chromedevtools/chrome-devtools-mcp/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chromedevtools/chrome-devtools-mcp",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/330",
-      "discovered_at": "2026-11-15T08:37:13Z",
-      "updated_at": "2026-12-05T09:56:37Z",
       "latest_change": "Rules updated"
     },
     {
@@ -19832,36 +20868,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "cjpais/Handy",
-      "status": "discovered",
-      "stars": 36912,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Deep invariant verification, strict typing, and defensive boundary guarantees.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "AGENTS.md",
-      "highlights": [
-        "AGENTS.md",
-        "This file provides guidance to AI coding assistants working with code in this repository.",
-        "Development Commands"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/cjpais/handy/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cjpais/handy/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/cjpais/Handy",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/cjpais/handy",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/229",
-      "discovered_at": "2026-11-02T08:36:08Z",
-      "updated_at": "2026-11-02T08:36:08Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "openinterpreter/openinterpreter",
       "status": "discovered",
       "stars": 68768,
@@ -22142,36 +23148,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "google-deepmind/formal-conjectures",
-      "status": "discovered",
-      "stars": 1318,
-      "language": "Lean",
-      "archetype": "Engineering Craft",
-      "vibe": "Formalize the source faithfully, keep the Lean simple, and never let a warning slip through.",
-      "file": "AGENTS.md",
-      "highlight": "Statement repository, not a proof repository: almost every problem is `sorry` by design.",
-      "highlights": [
-        "Statement repository, not a proof repository: almost every problem is `sorry` by design.",
-        "Faithfulness to the cited source is the top constraint: quantifier order, scope, bounds, and hypotheses must match.",
-        "`FormalConjecturesForMathlib/` must contain no `sorry`; reusable math lives there, problems live in `FormalConjectures/<Source>/`."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/google-deepmind/formal-conjectures/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/google-deepmind/formal-conjectures/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/google-deepmind/formal-conjectures",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/google-deepmind/formal-conjectures",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/80",
-      "discovered_at": "2026-10-12T08:17:19Z",
-      "updated_at": "2026-10-12T08:17:19Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "NVIDIA/cccl",
       "status": "discovered",
       "stars": 2534,
@@ -22702,36 +23678,6 @@
       "latest_change": "Rules updated"
     },
     {
-      "repo": "chthollyphile/folia-major",
-      "status": "discovered",
-      "stars": 3715,
-      "language": "TypeScript",
-      "archetype": "Engineering Craft",
-      "vibe": "Deterministic task runners, disciplined formatting, and modular consistency.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "Project Skills",
-      "highlights": [
-        "Project Skills",
-        "\u672c\u4ed3\u5e93\u4e0d\u518d\u628a\u9879\u76ee\u89c4\u5219\u76f4\u63a5\u5806\u5728 `AGENTS.md` \u4e2d\uff0c\u800c\u662f\u6539\u4e3a\u6309 skill \u7ec4\u7ec7\u3002",
-        "1. \u5982\u679c\u9700\u8981\u7684\u8bdd\uff0c\u5148\u6839\u636e\u4efb\u52a1\u9009\u62e9\u6700\u76f8\u5173\u7684 skill\u3002"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/chthollyphile/folia-major/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/chthollyphile/folia-major/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/chthollyphile/folia-major",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/chthollyphile/folia-major",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/48",
-      "discovered_at": "2026-10-07T07:54:08Z",
-      "updated_at": "2026-10-07T07:54:08Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "alchemy-run/alchemy",
       "status": "discovered",
       "stars": 1549,
@@ -22980,36 +23926,6 @@
       "discovered_at": "2026-10-06T08:18:06Z",
       "updated_at": "2026-10-06T08:18:06Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "cloudflare/cloudflare-os",
-      "status": "discovered",
-      "stars": 10657,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Kernel code is sacred: every line reviewed, every capability earned, every provider lie distrusted.",
-      "file": "AGENTS.md",
-      "highlight": "The backend is the kernel \u2014 held to a higher bar, with every line read by reviewers, so diffs must stay small and elegant.",
-      "highlights": [
-        "The backend is the kernel \u2014 held to a higher bar, with every line read by reviewers, so diffs must stay small and elegant.",
-        "Capability-based security: a resource becomes ambient only by user/admin configuration; a gatekeeper must never assert its own ambience.",
-        "Never introduce a hand-written interface that mirrors an RPC interface plus an `as unknown as` cast \u2014 derive from the real type instead."
-      ],
-      "evolution_count": 1,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/cloudflare/cloudflare-os/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/cloudflare/cloudflare-os/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/cloudflare/cloudflare-os",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/cloudflare/cloudflare-os",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/25",
-      "discovered_at": "2026-10-04T07:34:17Z",
-      "updated_at": "2026-10-06T08:17:46Z",
-      "latest_change": "Rules updated"
     },
     {
       "repo": "caddyserver/caddy",

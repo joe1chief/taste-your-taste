@@ -13,11 +13,30 @@
   ],
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "skills/a11y-debugging/SKILL.md",
+    "skills/chrome-devtools-cli/SKILL.md",
+    "skills/chrome-devtools/SKILL.md",
+    "skills/cookie-debugging/SKILL.md",
+    "skills/debug-optimize-lcp/SKILL.md",
+    "skills/inspect-in-devtools/SKILL.md",
+    "skills/memory-leak-debugging/SKILL.md",
+    "skills/troubleshooting/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "3ae66d120fd3db4e6e66667e792d3b688bff8960"
+    "AGENTS.md": "b8896b4f34647a8551f39c9c6bfeafc17dbd5e40",
+    "skills/a11y-debugging/SKILL.md": "d247beb9a32889a3a9e5094844b15c22b0c36b2c",
+    "skills/chrome-devtools-cli/SKILL.md": "61e830fcdcfff2a8349ee5eee65d94f5f4e2bdda",
+    "skills/chrome-devtools/SKILL.md": "96158e0ef0f08273e40ee174192057a3f59535cc",
+    "skills/cookie-debugging/SKILL.md": "2a0d5663dd94cba6c89a3c9d1a76d066b949f1d6",
+    "skills/debug-optimize-lcp/SKILL.md": "6ee6b84cfc49a5c723d26ddf335a1e36e6e85512",
+    "skills/inspect-in-devtools/SKILL.md": "725610f3076d67a7ade9f7a68a745db350afe2b8",
+    "skills/memory-leak-debugging/SKILL.md": "6492aefb18a786eb22d2d60433dc645dbd38d798",
+    "skills/troubleshooting/SKILL.md": "4766009eebcdcc0f9be6adab6ef3f28df55a6e64"
   },
   "discovered_at": "2026-11-15T08:37:12.806135+00:00",
-  "repo": "ChromeDevTools/chrome-devtools-mcp"
+  "repo": "ChromeDevTools/chrome-devtools-mcp",
+  "source_commit": "215b06ab431d59ec046c34c5e87122c9d4ed71fb",
+  "references": {},
+  "context_paths": []
 }

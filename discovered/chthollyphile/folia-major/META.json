@@ -14,12 +14,43 @@
   "assessment": "Standard operational configuration for agentic pair programming.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "skills/codebase-navigation/SKILL.md",
+    "skills/coven-supervisor/SKILL.md",
+    "skills/development-workflow/SKILL.md",
+    "skills/file-modularization/SKILL.md",
+    "skills/frontend-runtime-guardrails/SKILL.md",
+    "skills/glossary-alignment/SKILL.md",
+    "skills/kugou-provider-alignment/SKILL.md",
+    "skills/online-song-omni-routing/SKILL.md",
+    "skills/prepare-folia-release/SKILL.md",
+    "skills/reuse-project-utilities/SKILL.md",
+    "skills/run-desktop/SKILL.md",
+    "skills/settings-feature-integration/SKILL.md",
+    "skills/testing-strategy/SKILL.md",
+    "packages/coven/skill/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "378f5f0784f8ebf7838a58e059f156d627a97c9e",
-    "CLAUDE.md": "cb9d24dd74ba2ead1b4b7d53b20905f7d0a97cc2"
+    "AGENTS.md": "3b759e495ea4d9e879c3957559687b8ebbf9baa1",
+    "CLAUDE.md": "cb9d24dd74ba2ead1b4b7d53b20905f7d0a97cc2",
+    "skills/codebase-navigation/SKILL.md": "36318a21f45970d804f1b7bc2992250e5b759262",
+    "skills/coven-supervisor/SKILL.md": "411ce63abc06741d33b28ac9df7bfda6033c1d69",
+    "skills/development-workflow/SKILL.md": "6e7149d1917fac7791692acabeb919aaac8db0ba",
+    "skills/file-modularization/SKILL.md": "6c55f351039c719822ab9ace141a2af512c3a85f",
+    "skills/frontend-runtime-guardrails/SKILL.md": "6b7de454853668eb7b172715baee32781f6a05cc",
+    "skills/glossary-alignment/SKILL.md": "9e20de57b030c0cead0637f80e499376d41443de",
+    "skills/kugou-provider-alignment/SKILL.md": "7d107e2c99a56064648d5b6509dcea0ddd1eab67",
+    "skills/online-song-omni-routing/SKILL.md": "b74aec71a6f022b38e8fb985416846afb6b5962b",
+    "skills/prepare-folia-release/SKILL.md": "8c873c938632c2ae136b4f36a09c94928e518874",
+    "skills/reuse-project-utilities/SKILL.md": "59b80bd8454077c99678f3b9f279c81298ac0252",
+    "skills/run-desktop/SKILL.md": "70e88c1b81360d9a9f2f9602952b61049c4df613",
+    "skills/settings-feature-integration/SKILL.md": "cc5a0e1ba12ea4cd5da4780cc2446c2a8db57f74",
+    "skills/testing-strategy/SKILL.md": "ff8ab1c9b0fb3e8b4b9d100345edb440f4a37b1a",
+    "packages/coven/skill/SKILL.md": "90f3cf0ccafb6cad860d4ed8dee68e9f25b68665"
   },
   "discovered_at": "2026-10-07T07:54:07.920445+00:00",
-  "repo": "chthollyphile/folia-major"
+  "repo": "chthollyphile/folia-major",
+  "source_commit": "dee99ca420944f16d0f54c6a318ccfe04f7654ce",
+  "references": {},
+  "context_paths": []
 }

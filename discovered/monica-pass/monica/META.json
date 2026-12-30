@@ -1,0 +1,29 @@
+{
+  "stars": 1607,
+  "language": "Kotlin",
+  "description": " Monica Pass，Password Management, 2FA Generator",
+  "archetype": "Defensive Architect",
+  "vibe": "Never let a UI fix quietly weaken encryption, and never let a green build masquerade as a verified release.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:29:49.436456+00:00",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "3b283a70c1073584ebadea81b67060890bdbb649"
+  },
+  "source_commit": "325049297472bae7d75be057a2135d4c63ae51fa",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/Monica-Pass/Monica",
+  "highlights": [
+    "Security invariants are non-negotiable: no downgrade of KDF, auth, locking, read-only, or revision-conflict protection to fix UI, performance, or compatibility issues.",
+    "Keystore failures, decryption errors, and unreadable data must never trigger auto-wipe, key regeneration, or overwriting of existing ciphertext.",
+    "Upgrade verification requires a real obfuscated Release built over synthetic data from an older Release with the same package name and signature — no uninstall, no data wipe, no Debug substitute.",
+    "Native data semantics (KeePass, MDBX, Bitwarden) must be preserved end-to-end, including unknown fields, UUIDs, protection bits, attachments, history, and references.",
+    "Verification reports must distinguish actually passed, failed-then-retested, skipped, and unverified — synthetic data or emulator results cannot be generalized to real-device acceptance."
+  ],
+  "assessment": "This is a mature, security-first maintenance guide that treats verification as a first-class engineering artifact rather than a checkbox. Its strength lies in explicit anti-shortcut rules — banning assertion deletion, timeout inflation, and retry-until-green — paired with concrete, change-type-specific verification matrices. The insistence on distinguishing real revisions from Room projections and on preserving unknown fields during migration shows genuine systems-level taste.",
+  "repo": "Monica-Pass/Monica"
+}

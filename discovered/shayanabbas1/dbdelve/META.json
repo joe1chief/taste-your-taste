@@ -1,0 +1,33 @@
+{
+  "stars": 3046,
+  "language": "Rust",
+  "description": "Fast and lightweight DB Client made in Rust and GPUI.",
+  "archetype": "Defensive Architect",
+  "vibe": "A database client that treats the user's SQL as sacred text and every generated statement as a suspect until a parse-tree gate clears it.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:31:04.813868+00:00",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9d4104a4cfe7b0ce325e0b79a2bcb1132a1905e2",
+    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+  },
+  "source_commit": "89a68d361b1554292ddb4fb776fb253bfebd8355",
+  "references": {
+    "CLAUDE.md": "AGENTS.md"
+  },
+  "context_paths": [],
+  "url": "https://github.com/ShayanAbbas1/dbdelve",
+  "highlights": [
+    "The central invariant is 'whose SQL it is': user buffers are never silently rewritten, and DBDelve-generated SQL is always inspectable before it runs.",
+    "Every generated write passes a per-path whitelist gate that verifies the parse tree rather than trusting the generator, so generator and gate can disagree.",
+    "Driver types are sealed inside src/db/ behind a closed enum; the UI receives rendered strings and type tags, never a postgres::Row or an OID.",
+    "Connection modes (Read-only/Read-write/Full) are enforced by sqlparser classification, with unreadable statements defaulting to Destructive::Unreadable rather than being guessed at.",
+    "Security failures are made loud by construction: sslmode is never quietly downgraded, and blank passwords or '@' usernames must work for cloud IAM auth."
+  ],
+  "assessment": "This is unusually rigorous taste for a GUI tool: it encodes trust boundaries as hard rules with named enforcement points (is_generated_write_on, classify, gate) instead of relying on convention. The reasoning is explicit about failure modes — silent LIMIT injection, silent TLS downgrade, tree-sitter misreading GRANT as SELECT — which shows the constraints were earned from real bugs rather than aspirational style. The closed-enum-over-trait decision and the 'add a method rather than a match at the caller' rule are exactly the kind of architectural discipline that keeps a multi-engine client from rotting into per-view special cases.",
+  "repo": "ShayanAbbas1/dbdelve"
+}

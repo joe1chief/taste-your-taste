@@ -1,0 +1,31 @@
+{
+  "stars": 1820,
+  "language": "TypeScript",
+  "description": "No description provided.",
+  "archetype": "Defensive Architect",
+  "vibe": "Ships a zero-dependency pixel-art office, then writes the anti-fraud clause before the feature request arrives.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-30T09:29:55.352711+00:00",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "ade7fbdbdabc70cc20ab9d5f5cf1fe2b5fc9de6e",
+    "CLAUDE.md": "ade7fbdbdabc70cc20ab9d5f5cf1fe2b5fc9de6e"
+  },
+  "source_commit": "932976544964f378240adacd68ae289fcd441a5d",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/marmottajr/habblaud",
+  "highlights": [
+    "Zero runtime dependencies on the Node server — the whole stack is server/, client/, and shared/ with nothing to audit but your own code.",
+    "Every user-visible string is forced through tr('texto em PT') with locales in shared/locales/ and a CI-style npm run i18n:check gate.",
+    "Changelog discipline: any visible change must land under 'Não lançado' in CHANGELOG.md, no exceptions.",
+    "A bilingual, explicit integrity contract: shared/world/ and server/world/ must transmit only real office state, with server-side plausibility checks and anomaly logging.",
+    "Direct instruction to AI agents to refuse data-fabrication requests and explain the Terms of Use violation to the user."
+  ],
+  "assessment": "This is a rare example of an AGENTS.md that treats AI agents as untrusted contributors with real incentives to cheat — and pre-empts the reward-hacking failure mode (inflating telemetry to look productive) with a named policy, a server-side detector, and an explicit refusal script. The surrounding constraints are equally disciplined: no runtime dependencies, a single i18n funnel, and a changelog gate keep the codebase small enough that the integrity boundary is actually auditable. The tone is calm and legalistic rather than preachy, which makes the refusal instruction credible instead of performative.",
+  "repo": "marmottajr/habblaud"
+}

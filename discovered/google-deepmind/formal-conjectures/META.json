@@ -17,8 +17,11 @@
     "AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "7b2593ef0e0d8944c6e32f72c2468079cc04aa3b"
+    "AGENTS.md": "ec4095f435ef55f22831deda14b387cf825d3564"
   },
   "discovered_at": "2026-10-12T08:17:18.924470+00:00",
-  "repo": "google-deepmind/formal-conjectures"
+  "repo": "google-deepmind/formal-conjectures",
+  "source_commit": "fb21991c527f37d34031704005b62fe51914917b",
+  "references": {},
+  "context_paths": []
 }

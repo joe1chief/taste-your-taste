@@ -14,11 +14,26 @@
   ],
   "assessment": "This file has unusually strong engineering taste because it treats generated code, CI drift, and human accountability as first-class constraints rather than afterthoughts. The no-comments rule is aggressive but coherent with a codebase that values self-explanatory structure and automated regeneration. Its terse, rule-based tone is effective for a large monorepo where ambiguity creates maintenance debt.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "e2e/AGENTS.md",
+    "machine-learning/AGENTS.md",
+    "mobile/AGENTS.md",
+    "native/AGENTS.md",
+    "server/AGENTS.md",
+    "web/AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "f23d4eead044f0b7d0989ba340eef6ef22fc8755"
+    "AGENTS.md": "f23d4eead044f0b7d0989ba340eef6ef22fc8755",
+    "e2e/AGENTS.md": "2d1ffa2115836be494fcd3352a2114cea8b6d050",
+    "machine-learning/AGENTS.md": "ec45eff310c2234ac3ba72c5af98e5338232b814",
+    "mobile/AGENTS.md": "461710c31f64775eaad1a8ccf9003cb65f4c9331",
+    "native/AGENTS.md": "968c8c6c3952f2e3c03eeac68ba40aa1380f804b",
+    "server/AGENTS.md": "878c685bb20c932682e82053331b59f0f87572ce",
+    "web/AGENTS.md": "2d46a3aa381820be5fbfec5dd2ecde4ad8f67d6e"
   },
   "discovered_at": "2026-12-20T07:21:21.785795+00:00",
-  "repo": "immich-app/immich"
+  "repo": "immich-app/immich",
+  "source_commit": "9fb8ce76f51f86d7d84e876dc7628e8fc3f00278",
+  "references": {},
+  "context_paths": []
 }
