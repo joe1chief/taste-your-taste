@@ -12,10 +12,10 @@
     "_devextras/planning/AGENTS.md"
   ],
   "file_shas": {
-    "AGENTS.md": "f25c12cbf9e2e995cf441d891373f04aa75297ae",
+    "AGENTS.md": "c4d8d96f75b0fb23aead2608ac145a4485251c8d",
     "_devextras/planning/AGENTS.md": "3d6c7459cbdfe8493b61469a2417b06db659e52e"
   },
-  "source_commit": "4d71a7228cc0303fb2136abffa3a65442e07dbe1",
+  "source_commit": "8b610a0f16166b517cb29473b118a39dff695a3d",
   "references": {},
   "context_paths": [],
   "url": "https://github.com/metadist/synaplan",

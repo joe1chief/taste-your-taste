@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=05f9413cc5912101">
-    <img src="assets/almanac/masthead.svg?v=ecefda3deab2a227" alt="Taste Your Taste: 492 tracked projects, 26 curated, 466 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=f7220745c4298f5c">
+    <img src="assets/almanac/masthead.svg?v=88d5dc4c5056cc7d" alt="Taste Your Taste: 497 tracked projects, 26 curated, 471 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-30T09:38:19Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52722489218)
+Last completed scan: [`2026-12-31T08:52:02Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52933887467)
 
-`2026-12-30` UTC
+`2026-12-31` UTC
 
-- `alookai/alook` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alookai/alook)
-- `tiann/iDroid` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tiann/idroid)
-- `binarywang/WxJava` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/binarywang/wxjava)
-- `unslothai/unsloth` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/unslothai/unsloth)
-- `TabularisDB/tabularis` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/tabularisdb/tabularis)
+- `daedlock/hyperbox` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/daedlock/hyperbox)
+- `mengxi-ream/read-frog` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mengxi-ream/read-frog)
+- `PrimeIntellect-ai/prime-rl` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/primeintellect-ai/prime-rl)
+- `togg53192-cmd/jailbreaks` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/togg53192-cmd/jailbreaks)
+- `cursor/plugins` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/cursor/plugins)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

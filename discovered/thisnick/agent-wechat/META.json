@@ -7,25 +7,9 @@
   "llm_powered": true,
   "analysis_reason": "model",
   "discovered_at": "2026-12-29T03:40:10.859173+00:00",
-  "files": [
-    "AGENTS.md",
-    "docs/AGENTS.md",
-    "scripts/AGENTS.md",
-    "packages/client-ui/AGENTS.md",
-    "packages/native-client-rust/AGENTS.md",
-    ".agents/skills/community-prs/SKILL.md",
-    "packages/native-client-rust/crates/wechat-profile/AGENTS.md"
-  ],
-  "file_shas": {
-    "AGENTS.md": "176a1a2953e6a84947c500f1a76382acd1d49e60",
-    "docs/AGENTS.md": "b037311ad4f4a83138ae2cd6c492db20549bc3f8",
-    "scripts/AGENTS.md": "4fb2955a2d0327300d2d2ab26f0a380d0a22f717",
-    "packages/client-ui/AGENTS.md": "13d3a24b22ae8b507dbdf0a8e9afeb8da79d8028",
-    "packages/native-client-rust/AGENTS.md": "dcb3a5ff3ee9e5b460e8a060e7f88896839261b4",
-    ".agents/skills/community-prs/SKILL.md": "b14380a1cccf4cea1ceca3e7faa1611725132562",
-    "packages/native-client-rust/crates/wechat-profile/AGENTS.md": "5890ca169be9a75a646100c3a19e1104460e4254"
-  },
-  "source_commit": "06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31",
+  "files": [],
+  "file_shas": {},
+  "source_commit": "a85312d07758d66836d1b88b3ca93579ea4bde2a",
   "references": {},
   "context_paths": [],
   "url": "https://github.com/thisnick/agent-wechat",

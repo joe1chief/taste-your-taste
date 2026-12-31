@@ -52,14 +52,14 @@
     "tests/e2e/AGENTS.md": "d2d478fd9c27611733a6f28c577db1526c7a9403",
     "docs/agents-md-refs/review-and-submit/SKILL.md": "3aaa404e0a3596d6a2facb081c34bb720f4ee60b",
     "src/main/daemon/AGENTS.md": "89a2c206d06b6e71e010ea09c3f8baf193f73cce",
-    "tests/tools/native-chat-lab/AGENTS.md": "6917db3d0361af55ccfb24b079f66f0285b0d15f",
+    "tests/tools/native-chat-lab/AGENTS.md": "c4a5e8141dd274f8b3602a115cd7c73e1ce43d02",
     "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md": "e3b48a7dfffd7ca013422338384c14cdbb560e4c",
     "src/renderer/src/store/AGENTS.md": "f8fad46bed40a60a8351808678da4e5cf5ca32a1",
-    "src/renderer/src/components/native-chat/composer/AGENTS.md": "7a7b0ee22a4e1233139873bd77223a3dddf8c95f"
+    "src/renderer/src/components/native-chat/composer/AGENTS.md": "8c38c1c60c2708fad184323acbd62ebee1779a5b"
   },
   "discovered_at": "2026-10-09T08:09:36.911558+00:00",
   "repo": "stablyai/orca",
-  "source_commit": "917d1327f8bc2f42a672aec34ceeb0551b8eaf61",
+  "source_commit": "d8f457f5bfe9b4a00f96dcffbd9627459a532c57",
   "references": {},
   "context_paths": []
 }

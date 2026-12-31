@@ -21,11 +21,11 @@
   ],
   "file_shas": {
     "AGENTS.md": "2498ba1dc46aa8a564cc94f9ac23a827bba68efb",
-    "skills/mineru/SKILL.md": "e27c72354d2d457efc0d21c90ef8e84ec277f0f1"
+    "skills/mineru/SKILL.md": "27f24630b8282b679c99a8e74e05a0e7702ebe3e"
   },
   "discovered_at": "2026-12-27T07:57:33.121479+00:00",
   "repo": "opendatalab/MinerU",
-  "source_commit": "61a9969cc6090da503be4c00dd91b761ae31cad3",
+  "source_commit": "60228aa09f6cddd46949b95759aeeb2cb1ea2473",
   "references": {},
   "context_paths": []
 }

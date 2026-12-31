@@ -15,14 +15,27 @@
   "assessment": "This instruction file reflects strong pragmatic systems taste: it encodes the actual operational reality of a monorepo (workers, harness, self-hosted variants) instead of generic advice. The test-first framing around explicit win conditions, combined with configuration-aware gating, prevents the classic failure mode of tests that pass locally but break in self-hosted or CI environments. Delegating the full suite to CI while keeping local runs targeted shows a mature understanding of feedback-loop economics.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "skills/firecrawl-build-interact/SKILL.md",
+    "skills/firecrawl-build-onboarding/SKILL.md",
+    "skills/firecrawl-build-scrape/SKILL.md",
+    "skills/firecrawl-build-search/SKILL.md",
+    "skills/firecrawl-build/SKILL.md"
   ],
   "file_shas": {
     "AGENTS.md": "93f2a1d39a7a5eeba69a28a10e7e25433506d3b1",
-    "CLAUDE.md": "1dd8c228191ce5c3880baac0b64d69331f76393f"
+    "CLAUDE.md": "1dd8c228191ce5c3880baac0b64d69331f76393f",
+    "skills/firecrawl-build-interact/SKILL.md": "66bcf97b6a36ce1b85f3d0c25716e0c349a5e422",
+    "skills/firecrawl-build-onboarding/SKILL.md": "522cbef98ebde30e8477ac3b58552a15fcc2b770",
+    "skills/firecrawl-build-scrape/SKILL.md": "deb25772c77237c7d43baf601e83422f4ad4678d",
+    "skills/firecrawl-build-search/SKILL.md": "5595695e47cd703e429a899523650c6abd743178",
+    "skills/firecrawl-build/SKILL.md": "2d190209c1f0c50392ada4c9ae09604a334cb13d"
   },
   "discovered_at": "2026-11-20T09:23:26.034146+00:00",
   "repo": "firecrawl/firecrawl",
   "llm_powered": true,
-  "analysis_reason": "model"
+  "analysis_reason": "model",
+  "source_commit": "edb17a35742e53e1b5879b69be46c6a2c50a3f1c",
+  "references": {},
+  "context_paths": []
 }

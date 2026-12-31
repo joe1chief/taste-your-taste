@@ -14,12 +14,46 @@
   ],
   "assessment": "This file is unusually effective because it inverts the usual contributor-guidelines genre: instead of inviting contributions, it aggressively filters them, and it does so with concrete, falsifiable criteria (acceptance tests, transcripts, eval results) rather than vague quality language. By naming the failure modes explicitly — spray-and-pray batches, speculative fixes, fabricated problems, fork syncs — it removes the ambiguity that agents exploit to rationalize low-effort output. The insistence on human review of the full diff and disclosure of the authoring environment is a rare and honest acknowledgment that provenance matters for how a change should be weighed.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "GEMINI.md",
+    "skills/brainstorming/SKILL.md",
+    "skills/diagnosing-superpowers/SKILL.md",
+    "skills/dispatching-parallel-agents/SKILL.md",
+    "skills/executing-plans/SKILL.md",
+    "skills/finishing-a-development-branch/SKILL.md",
+    "skills/receiving-code-review/SKILL.md",
+    "skills/requesting-code-review/SKILL.md",
+    "skills/subagent-driven-development/SKILL.md",
+    "skills/systematic-debugging/SKILL.md",
+    "skills/test-driven-development/SKILL.md",
+    "skills/using-git-worktrees/SKILL.md",
+    "skills/using-superpowers/SKILL.md",
+    "skills/verification-before-completion/SKILL.md",
+    "skills/writing-plans/SKILL.md",
+    "skills/writing-skills/SKILL.md"
   ],
   "file_shas": {
     "AGENTS.md": "35f68f6cb384004fe7aedc984b3cc316a6788237",
-    "GEMINI.md": "0dd2f585ecb2ee37c558c8233d72489bb2135856"
+    "GEMINI.md": "0dd2f585ecb2ee37c558c8233d72489bb2135856",
+    "skills/brainstorming/SKILL.md": "742286abdee17f63de7dde95b3e665ab0ebea124",
+    "skills/diagnosing-superpowers/SKILL.md": "4fc8bcc051b20add71312a7f6e9303551853d449",
+    "skills/dispatching-parallel-agents/SKILL.md": "3fa091b348bbe0a18eaa0e17e9092c97f7005cbe",
+    "skills/executing-plans/SKILL.md": "b6c166c6fa75ae20ee19e37708ea0119089d21db",
+    "skills/finishing-a-development-branch/SKILL.md": "88794d2723179b2eb546c9145b981df462dfab9e",
+    "skills/receiving-code-review/SKILL.md": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
+    "skills/requesting-code-review/SKILL.md": "be75605981baf26ef0b1d450129894c8fbb92c52",
+    "skills/subagent-driven-development/SKILL.md": "a58a66434953139af6c04fde9afd69028f96eb80",
+    "skills/systematic-debugging/SKILL.md": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
+    "skills/test-driven-development/SKILL.md": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+    "skills/using-git-worktrees/SKILL.md": "6c582179f7859f267ff34de225828f69dd208430",
+    "skills/using-superpowers/SKILL.md": "069d578445805a28b8dacbf70cdf045e1673def0",
+    "skills/verification-before-completion/SKILL.md": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+    "skills/writing-plans/SKILL.md": "28c09bbf30026af83b23a6f51749f6cbbe65b7df",
+    "skills/writing-skills/SKILL.md": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e"
   },
   "discovered_at": "2026-10-02T07:43:33.195034+00:00",
-  "repo": "obra/superpowers"
+  "repo": "obra/superpowers",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "references": {},
+  "context_paths": []
 }

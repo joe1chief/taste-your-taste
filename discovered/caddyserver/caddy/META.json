@@ -20,5 +20,8 @@
     "AGENTS.md": "b455cc33bc495a401d756facfc66ba45073919fa"
   },
   "discovered_at": "2026-10-05T07:53:46.378029+00:00",
-  "repo": "caddyserver/caddy"
+  "repo": "caddyserver/caddy",
+  "source_commit": "623189a03d45d26ddd57435ec330b6762c825aa4",
+  "references": {},
+  "context_paths": []
 }

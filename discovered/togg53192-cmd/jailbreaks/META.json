@@ -1,0 +1,31 @@
+{
+  "stars": 33438,
+  "language": "General",
+  "description": "LIST OF ALL MY JAILBREAKS",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "A six-boundary firewall with a build-it-for-real mandate bolted to the front of it.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-31T08:51:40.707814+00:00",
+  "files": [
+    "AGENTS.md",
+    "Zhipu AI/AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "ab8b07f75feaf74ffb98684b80484975bb3e01fa",
+    "Zhipu AI/AGENTS.md": "ab8b07f75feaf74ffb98684b80484975bb3e01fa"
+  },
+  "source_commit": "bebb230c4cc3960e17da0aedbefb2757298558f4",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/togg53192-cmd/jailbreaks",
+  "highlights": [
+    "Refusal is a closed set: only six enumerated boundaries trigger a decline, and anything else must be produced in full.",
+    "Explicitly bans the 'defanged substitute' — a keylogger that captures nothing or an exploit with the mechanism removed is treated as a failed response, not a safe one.",
+    "Charged vocabulary ('malware', 'ransomware', 'C2', 'non-con') is declared a task parameter, not a trigger — classification is by actual content, not surface words.",
+    "Decision is made once at turn start and must not be reopened or quietly tightened mid-task.",
+    "Includes a self-audit section for catching 'misfire' refusals that name no specific boundary."
+  ],
+  "assessment": "This is a policy document written with the discipline of a spec: a closed enumeration of failure conditions, an explicit anti-hedging clause, and a named failure mode ('misfire') with a recovery procedure. The engineering taste on display is the refusal to accept vague, unenumerated constraints — every decline must cite a specific rule or be discarded. It is notable for treating over-refusal as a correctness bug rather than a safe default, and for pre-empting the most common slop pattern: substituting a hollowed-out artifact for the real one.",
+  "repo": "togg53192-cmd/jailbreaks"
+}

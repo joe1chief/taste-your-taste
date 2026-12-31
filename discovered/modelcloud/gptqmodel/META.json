@@ -14,13 +14,50 @@
   ],
   "assessment": "This is a rare instruction file that encodes hard-won hardware and concurrency lessons as enforceable contracts rather than vague guidance. The insistence on real-device evidence, explicit device families, GIL=0 thread safety, and bounded tensor lifetimes directly targets the failure modes that plague multi-backend quantization toolkits. The skill map turns tribal knowledge into load-bearing rules, and the 'stricter rule wins, report the conflict' clause shows mature governance of agent behavior.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    ".agents/skills/gptqmodel-agent-workflow/SKILL.md",
+    ".agents/skills/gptqmodel-audit-and-review/SKILL.md",
+    ".agents/skills/gptqmodel-awq-model-onboarding/SKILL.md",
+    ".agents/skills/gptqmodel-checkpoint-serialization/SKILL.md",
+    ".agents/skills/gptqmodel-device-families/SKILL.md",
+    ".agents/skills/gptqmodel-issue-claims/SKILL.md",
+    ".agents/skills/gptqmodel-kernel-contract-verification/SKILL.md",
+    ".agents/skills/gptqmodel-lazy-load-smoke-testing/SKILL.md",
+    ".agents/skills/gptqmodel-logic-flow-diagrams/SKILL.md",
+    ".agents/skills/gptqmodel-model-plan-tests/SKILL.md",
+    ".agents/skills/gptqmodel-model-porting/SKILL.md",
+    ".agents/skills/gptqmodel-pytorch-gil0/SKILL.md",
+    ".agents/skills/gptqmodel-quantization-quality/SKILL.md",
+    ".agents/skills/gptqmodel-regression-test-design/SKILL.md",
+    ".agents/skills/gptqmodel-tokenizer-normalization/SKILL.md",
+    ".agents/skills/gptqmodel-torch-oracle-numerics/SKILL.md",
+    ".agents/skills/ttbfp-perf/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "87f02ce41e641ca409c8ac745973ebe00a0be9bb"
+    "AGENTS.md": "5ca2dac8d67d1aa94a10db6eea49dd09120be108",
+    ".agents/skills/gptqmodel-agent-workflow/SKILL.md": "ba61044d111057ec4bbf1a8483734d1509a64b1b",
+    ".agents/skills/gptqmodel-audit-and-review/SKILL.md": "98c20b378634477a725b0195f9e8b4df32ea746d",
+    ".agents/skills/gptqmodel-awq-model-onboarding/SKILL.md": "a568e1d2cd119cb09f708935ba04c9946b0f5f0c",
+    ".agents/skills/gptqmodel-checkpoint-serialization/SKILL.md": "4403f3548f60a1dd24eb7ed3cdcd9127c24eb47e",
+    ".agents/skills/gptqmodel-device-families/SKILL.md": "70a5a77be97067e1019759dafbb6da1dbcc1d1d2",
+    ".agents/skills/gptqmodel-issue-claims/SKILL.md": "554b2b1f6db75ad173a2e40efbacb43ea2171811",
+    ".agents/skills/gptqmodel-kernel-contract-verification/SKILL.md": "1eff62bab07dac93cea96cdce7b353f8d9f1f975",
+    ".agents/skills/gptqmodel-lazy-load-smoke-testing/SKILL.md": "1f251b764611c356b4863ee7cbce23ff42ee9a57",
+    ".agents/skills/gptqmodel-logic-flow-diagrams/SKILL.md": "448346327214737853d79fad2fb13cf9e7f68a16",
+    ".agents/skills/gptqmodel-model-plan-tests/SKILL.md": "d8800c0e3ec2bbee051870dd216f46ef4554075c",
+    ".agents/skills/gptqmodel-model-porting/SKILL.md": "3a37e641bac26fd759897c88795b502e0598dce7",
+    ".agents/skills/gptqmodel-pytorch-gil0/SKILL.md": "b3636570742bb3535c3b80b14c69ef2eaee56c02",
+    ".agents/skills/gptqmodel-quantization-quality/SKILL.md": "8546a9bce65ee8930f5ec8b2bf2f633098932bd4",
+    ".agents/skills/gptqmodel-regression-test-design/SKILL.md": "a128e3cd1e8d156ed42ab4ca37401ac7036ed30e",
+    ".agents/skills/gptqmodel-tokenizer-normalization/SKILL.md": "8a881a752e87131f1645dae6f3e8c2418a0a71b0",
+    ".agents/skills/gptqmodel-torch-oracle-numerics/SKILL.md": "5c93e83a625c71e8c401778bfcd863cc7062429d",
+    ".agents/skills/ttbfp-perf/SKILL.md": "6d30aa14e05a219b6749e1ba1fc5a718fd6bbb5b"
   },
   "discovered_at": "2026-11-18T09:28:01.242174+00:00",
   "repo": "ModelCloud/GPTQModel",
   "llm_powered": true,
-  "analysis_reason": "model"
+  "analysis_reason": "model",
+  "source_commit": "53d21cd39849ca4e9e8205686312bcaa61dc0cd8",
+  "references": {},
+  "context_paths": []
 }

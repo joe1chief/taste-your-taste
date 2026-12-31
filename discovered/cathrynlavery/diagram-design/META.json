@@ -15,14 +15,21 @@
   "assessment": "This is unusually disciplined agent guidance: it treats documentation, manifests, and gallery metadata as first-class build artifacts with verifiable invariants rather than afterthoughts. The explicit split between enforced gates and unenforced human tasks is the standout move — it prevents the classic failure mode where an agent assumes green CI means the change is complete. The tone is terse and procedural, with zero motivational filler, which is exactly right for a file whose only job is to stop repeated mistakes.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    ".claude/CLAUDE.md",
+    "skills/diagram-design/SKILL.md",
+    ".agents/skills/security-report-validation/SKILL.md"
   ],
   "file_shas": {
     "AGENTS.md": "137f15f808b8a9f97df1681c5d8f64a804d47ab3",
-    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    ".claude/CLAUDE.md": "dba71e970eb2c92987fc36ef572f04cbf9cee4c8",
+    "skills/diagram-design/SKILL.md": "5a3ba49d9d9077d443e0088d279849402a0f3695",
+    ".agents/skills/security-report-validation/SKILL.md": "3ebd9f14884fecde9598d4395c3f9f98b55004f5"
   },
   "discovered_at": "2026-11-20T09:23:27.933564+00:00",
   "repo": "cathrynlavery/diagram-design",
   "llm_powered": true,
-  "analysis_reason": "model"
+  "analysis_reason": "model",
+  "source_commit": "faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f",
+  "references": {},
+  "context_paths": []
 }

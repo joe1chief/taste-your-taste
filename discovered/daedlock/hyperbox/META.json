@@ -1,0 +1,30 @@
+{
+  "stars": 2700,
+  "language": "Rust",
+  "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+  "archetype": "Anti-Slop Minimalist",
+  "vibe": "One source of truth, zero duplication, and every rule lives in a PR.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2026-12-31T08:52:02.856143+00:00",
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "9fa849ef1353c497d138f52befd5d8f8dad45aab",
+    "CLAUDE.md": "eeb47df2ca2a94de0b801b8ba1699f4d111b99f2"
+  },
+  "source_commit": "0fff1e87574fc17e4b9ec31eec314876670aea3c",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/daedlock/hyperbox",
+  "highlights": [
+    "Delegates all team rules to CLAUDE.md as the single canonical source for every agent and tool",
+    "Explicitly forbids copying rules into AGENTS.md to prevent drift between instruction files",
+    "Points to area-specific lessons in docs/agents/ rather than inlining them",
+    "Requires rule changes to go through CLAUDE.md in a pull request, making policy reviewable"
+  ],
+  "assessment": "This is a rare example of instruction-file hygiene: instead of duplicating guidance across AGENTS.md and CLAUDE.md, it enforces a single source of truth and routes changes through normal PR review. That eliminates the classic failure mode where agent configs silently diverge and contradict each other, and it treats agent instructions as versioned engineering artifacts rather than ad-hoc prompts.",
+  "repo": "daedlock/hyperbox"
+}

@@ -31,7 +31,7 @@
     "openai-directory/skills/career-ops/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "0486a9fb6b2a3d9b0b99cdfb46713634bfa6c77f",
+    "AGENTS.md": "d32dd2533d9a834bf82b8e75165e5354a04ef1e4",
     "CLAUDE.md": "3959513407423e88db72a74fe398c9ff237e67e9",
     "GEMINI.md": "037878c39aee1a35a46762edaa81b3e085e292f7",
     ".github/copilot-instructions.md": "2ab3cf28a8a18027a16d2e40f0102929187d4b4a",
@@ -49,7 +49,7 @@
   },
   "discovered_at": "2026-11-16T08:45:58.411799+00:00",
   "repo": "career-ops-hq/career-ops",
-  "source_commit": "1e92297ebab9223fbefd1b88b5eee95148aa58f0",
+  "source_commit": "eb9a28c890473416ff43fd935a5c47aa44bc61c3",
   "references": {},
   "context_paths": [],
   "llm_powered": true,
