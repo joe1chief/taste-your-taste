@@ -15,12 +15,23 @@
   "assessment": "This file expresses unusually strong systems taste: it rejects local patches, duplicate authorities, and ceremonial validation in favor of structural correctness and single ownership. The strict-upgrade rule is notable because it treats most trade-offs as unresolved engineering problems rather than acceptable compromises. The measurement ladder keeps hardware work purposeful and prevents expensive benchmarking from becoming a substitute for reasoning.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "cli/AGENTS.md",
+    "inference/AGENTS.md",
+    "desktop/src/AGENTS.md",
+    "packages/client-common/AGENTS.md",
+    "inference/engine/kernels/AGENTS.md"
   ],
   "file_shas": {
     "AGENTS.md": "9354d8e04fd63885153a2f92a0a0a255a1cffa52",
-    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+    "cli/AGENTS.md": "1dc28e5519be92082b23680df9aef21630c79202",
+    "inference/AGENTS.md": "6aa0f622136000388942588f5b7f7089307fa936",
+    "desktop/src/AGENTS.md": "6528a8a9828e6dae33d9ff5d4d16bb97f7f32f7c",
+    "packages/client-common/AGENTS.md": "5ec5155b7e4b2c91b0311daf5c2e9b674e379c39",
+    "inference/engine/kernels/AGENTS.md": "e8b80159d59e600ee7f2e0eb1bb1770737dd13f0"
   },
   "discovered_at": "2026-12-08T12:34:13.896139+00:00",
-  "repo": "magnitudedev/magnitude"
+  "repo": "magnitudedev/magnitude",
+  "source_commit": "1691bf504ded3b44e77471c876579bf64304a24b",
+  "references": {},
+  "context_paths": []
 }

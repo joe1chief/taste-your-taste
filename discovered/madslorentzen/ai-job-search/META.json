@@ -15,12 +15,21 @@
   "assessment": "This file demonstrates mature multi-runtime architecture thinking: instead of forking instructions per agent framework, it centralizes canonical specs and treats every other file as a pointer. The explicit 'do not duplicate' rule is the kind of constraint that prevents the slow rot of divergent configs, and the layered directory structure (profile vs. workflow vs. portal skill) keeps responsibilities legible. It is a rare example of agent instructions written with the same discipline as production code.",
   "files": [
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    ".claude/skills/job-application-assistant/SKILL.md",
+    ".claude/skills/job-scraper/SKILL.md",
+    ".claude/skills/upskill/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "64349851a89fcdc93aeed9fb13d821c930b53426",
-    "CLAUDE.md": "b7b7632365a356f298df854136e93db687bdc079"
+    "AGENTS.md": "a7ebe7dbb7db5b998380dd0763f2980c28f2eb10",
+    "CLAUDE.md": "d730743eb9ef1fa660cb9f793e80cf8ef4964b08",
+    ".claude/skills/job-application-assistant/SKILL.md": "8e76efe26114cff6da0b79b6841a8e9e3556152b",
+    ".claude/skills/job-scraper/SKILL.md": "760fd7783879b54e3541b1defbf78077ec9405f4",
+    ".claude/skills/upskill/SKILL.md": "decd69ee4fcce9da39d97203a261bc5dfd61f3ad"
   },
   "discovered_at": "2026-10-17T06:22:44.684014+00:00",
-  "repo": "MadsLorentzen/ai-job-search"
+  "repo": "MadsLorentzen/ai-job-search",
+  "source_commit": "51fd2300f0624f74175253841d83831b75ab53aa",
+  "references": {},
+  "context_paths": []
 }

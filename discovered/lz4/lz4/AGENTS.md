@@ -19,6 +19,8 @@ Pull requests target the `dev` branch.
 - `make -C tests test-fuzzer`, `make -C tests test-frametest` : randomized tests (90 s each)
 - `make test` : all tests (long)
 - sanitizers : `make usan`, or `CFLAGS=-fsanitize=address LDFLAGS=-fsanitize=address make -C tests test-unittest`
+- formal verification (`lib/lz4.c` block decoder) : `make -C contrib/verified test` (Lean 4 spec + differential tests)
+  and `make -C contrib/verified test-c-proof` (ProofCert C decoder proof + `leanchecker`)
 
 ## Adding tests
 - Library behavior : add a `TEST()` to `tests/unit/unittest_<file>.c` (`lz4`, `lz4hc`, `lz4frame`,
@@ -33,9 +35,27 @@ Pull requests target the `dev` branch.
   and must also compile as C++ : see `CODING_STYLE`. Tests follow the same declaration rule.
 - CI builds with `-Werror` (C90 to C11, C++, 32-bit), and runs tests under sanitizers.
 - Speed matters : changes to compression or decompression code must be measured
-  (`lz4 -b`, `tests/fullbench`), not estimated.
+  (`lz4 -b`, `tests/fullbench`), not estimated. `tests/bench/fullbench-compare.sh` compares two revisions,
+  or a revision and the working tree, at fixed effort (instructions, cycles, speed), in 32 and 64-bit.
+- Formal verification : changes to the block decoder in `lib/lz4.c` must keep both
+  `make -C contrib/verified test` and `make -C contrib/verified test-c-proof` green. Update proofs under
+  `contrib/verified/proof/` as needed, without weakening `contrib/verified/spec/`,
+  `proof/Lz4Proof/{Audit,SpecBridge,BlockSpec}.lean`, or `proof/scripts/extract_lz4.py`
+  (see `contrib/verified/README.md`).
+- API contracts : untrusted input data (compressed blocks, frames, CLI files) must always be validated,
+  never causing UB or crashes. Caller-supplied C arguments follow documented API contracts :
+  functions without an error return (e.g. `LZ4F_compressBound*()`) assume valid arguments (`assert()` in debug
+  builds), and passing a `NULL` buffer or dictionary with a positive size is likewise a caller contract
+  violation (`assert()`, not a runtime error check on hot paths) — do not add silent fallbacks, defensive
+  `NULL` checks for out-of-contract `(NULL, size > 0)` calls, or tests for out-of-contract arguments
+  (e.g. uninitialized structs or out-of-range enum values).
 - `NEWS` lists significant user-visible changes, not every change : data corruption or memory safety
   in valid usage, major features, API or behavior changes users must act on, large speed or ratio changes.
   Such a change gets its line in the same pull request : short, in the style of previous versions.
   Minor fixes (edge cases, invalid arguments, small speed changes) extend an existing grouped line, or get none.
   Bugs never released get none.
+
+## Deliberate limitations
+Not bugs : not to be changed, nor reported.
+- `lz4 -d` : a legacy frame (`lz4 -l`) following a frame is not supported (#2166).
+- in-place decompression : assumes valid input ; corrupted input may overlap copies (#2192).

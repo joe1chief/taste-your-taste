@@ -18,12 +18,12 @@
     "plugins/shannon/skills/shannon/SKILL.md"
   ],
   "file_shas": {
-    "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5",
+    "CLAUDE.md": "63e934865b5e422520f5665802ae30e768447568",
     "plugins/shannon/skills/shannon/SKILL.md": "503521872021ef1519d99e31c2491d4681a82254"
   },
   "discovered_at": "2026-12-13T15:13:15.059525+00:00",
   "repo": "KeygraphHQ/shannon",
-  "source_commit": "3bee258345c4cb22fab4f74dab96a68a84b04847",
+  "source_commit": "79b79a9a003682293ec589b60adcb48bcec283e4",
   "references": {},
   "context_paths": []
 }

@@ -6101,17 +6101,17 @@
       ".repos/alchemy/packages/domain/skills/alchemy-domain/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "38c980923106e65e8907fdd6acf2e46f96ba39a0",
+      "AGENTS.md": "552cd0447d42eaa532a36cbc162a610f35c2109d",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
       ".cursor/rules/cursor-cloud.mdc": "bd6c4596c6055b54b9408bd8b7cb7e105c28aff1",
       ".repos/alchemy/AGENTS.md": "6e0955e9ff7d98cd95611d4ebf802b273b9d252c",
       ".repos/alchemy/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
       "skills/t3-workflows/SKILL.md": "31920d4215212cb3bb9f99703daaee2155a92ba4",
       ".agents/skills/contribution-triage/SKILL.md": "39d8e91394ac2fea4ea99d134f163da72406ed8b",
-      ".agents/skills/launch-video/SKILL.md": "efd75e8d8a17d0ad140649721043bdfb2090f75a",
+      ".agents/skills/launch-video/SKILL.md": "5b43f3fb56eed549f7b779942b9c45bbe355bb08",
       ".agents/skills/record-feature-clip/SKILL.md": "122a5e800e9b580e3d5f8f7817ebb6554ae83e94",
-      ".agents/skills/test-t3-app/SKILL.md": "91a9db3a8ea9fe904151c00b4fc0a11f57f2ef95",
-      ".agents/skills/test-t3-mobile/SKILL.md": "82f592d35710814c3c90e9ec326958958a1a1663",
+      ".agents/skills/test-t3-app/SKILL.md": "9cb13dc3a6867bc8c27180281e6b5304a161c6e9",
+      ".agents/skills/test-t3-mobile/SKILL.md": "7b3d46ab1c6c665e4858c229eaddd45056323b34",
       ".repos/effect/.agents/AGENTS.md": "0e0ba683112086df005aa61456beab8e1fb30f00",
       ".repos/alchemy/.agents/skills/alchemy-provider/SKILL.md": "6c4f7fa257bcf8173ca5cec8b065ed2e47c7321b",
       ".repos/alchemy/.agents/skills/audit/SKILL.md": "3ad17bb97fa101a6fbcae6d21678f474a094413f",
@@ -6859,9 +6859,84 @@
         "llm_powered": true,
         "analysis_reason": "model",
         "timestamp": "2026-12-30T08:49:14.760119+00:00"
+      },
+      {
+        "file": ".agents/skills/launch-video/SKILL.md",
+        "change": "modified",
+        "old_sha": "efd75e8d8a17d0ad140649721043bdfb2090f75a",
+        "new_sha": "5b43f3fb56eed549f7b779942b9c45bbe355bb08",
+        "vibe_shift": "Surgical rule refinement (+3 / -2 lines).",
+        "summary": "Updated `.agents/skills/launch-video/SKILL.md` with 3 added and 2 removed non-empty lines (net +1 lines, +39 est. tokens).",
+        "key_changes": [
+          "Added: `record stop <dir>/clipN.mp4`, run from `<dir>`: without the path the video goes to the",
+          "Added: current folder, and a `*.gesture-telemetry.json` with each tap's time always does, often",
+          "Added: under a random name, so rename it to match its clip. Cut from those, not from guesses. Dry-run a flow once to learn coordinates (`snapshot -",
+          "Removed: `record stop`. It also writes `clipN.gesture-telemetry.json` with each tap's time; cut",
+          "Removed: from those, not from guesses. Dry-run a flow once to learn coordinates (`snapshot -i"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2027-01-01T09:00:57.881577+00:00"
+      },
+      {
+        "file": ".agents/skills/test-t3-app/SKILL.md",
+        "change": "modified",
+        "old_sha": "91a9db3a8ea9fe904151c00b4fc0a11f57f2ef95",
+        "new_sha": "9cb13dc3a6867bc8c27180281e6b5304a161c6e9",
+        "vibe_shift": "The rules shift toward stricter isolation and credential safety, with less duplicated procedural detail.",
+        "summary": "The guidance now requires the dev server to use the checkout's isolated .t3 home and tightens pairing-link handling so agents avoid the user's live database and links. Sharing instructions are delegated to the repository's local-work guidance.",
+        "key_changes": [
+          "Added: Reuse this task's healthy dev server if it uses the checkout's isolated `.t3`",
+          "Added: home. Otherwise run `vp run dev --home-dir .t3` from the repo root and keep",
+          "Added: its terminal session. Read the actual ports and pairing URL from the output.",
+          "Added: Use the dev server's startup URL once unless it belongs to the user. Never open",
+          "Removed: Reuse this task's healthy dev server. Otherwise run `vp run dev` from the",
+          "Removed: repository root and retain its terminal session. Use the worktree's ignored"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:00.311447+00:00"
+      },
+      {
+        "file": ".agents/skills/test-t3-mobile/SKILL.md",
+        "change": "modified",
+        "old_sha": "82f592d35710814c3c90e9ec326958958a1a1663",
+        "new_sha": "7b3d46ab1c6c665e4858c229eaddd45056323b34",
+        "vibe_shift": "The workflow becomes more prescriptive and platform-specific, emphasizing reliability and safer handling of credentials and device leases.",
+        "summary": "The guide now requires preparing the mobile build before leasing a device, preventing lease expiry during slow builds. It also splits Expo and Nitro launch and pairing into separate, explicit workflows with clearer isolation and credential handling.",
+        "key_changes": [
+          "Added: Call `device_list`. On a cache miss, `mobile:install` can start a Blacksmith CI",
+          "Added: build or spend several minutes building locally. Before leasing a device, run",
+          "Added: `vp run mobile:install <ios|android> --prepare` so the lease won't expire mid-build.",
+          "Added: Use the same app and ABI for preparation and installation. Add",
+          "Removed: Call `device_list`, then `device_open` with the selected host and device IDs.",
+          "Removed: returned `quickStart`, using the exact `agentDevice.command` and all `targetArgs`"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:02.598843+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "38c980923106e65e8907fdd6acf2e46f96ba39a0",
+        "new_sha": "552cd0447d42eaa532a36cbc162a610f35c2109d",
+        "vibe_shift": "The guidance moves from protecting the running app toward disciplined, evidence-backed shipping with tighter scope control.",
+        "summary": "The rules add a new pre-ship checklist covering root-cause fixes, core-path latency, mobile updates, and diff discipline. It also relaxes the running-app section so explicit developer requests override defaults, while still requiring approval for data loss or security risks.",
+        "key_changes": [
+          "Added section: `Before you propose or ship`",
+          "Added rule: Fix the cause before adding UI. Try a better default, automatic detection, or removing the confusing state. Don't propose new steps, setting",
+          "Added rule: Protect the core paths: startup, opening a thread, sending a message, starting a turn, streaming. If the normal case now waits on anything n",
+          "Added rule: Protect mobile updates and GitHub quota. Before you call a PR ready, check whether it changes the `apps/mobile` native fingerprint or makes ",
+          "Removed: Use your judgment on defaults. Get the developer’s approval before overriding an explicit requirement.",
+          "Removed rule: To share, run `vp run dev --share` and give the user the full `pairingUrl:` unopened. Never consume their link or configure `tailscale serve"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:05.128223+00:00"
       }
     ],
-    "source_commit": "cd3b7437b0c4c8b10cb867a50227ae01d2cc4bd4"
+    "source_commit": "1a6ee3e42cf90f2b676d22ae6f9b5aa4ee1cb01d"
   },
   "thedotmack/claude-mem": {
     "stars": 95736,
@@ -18636,11 +18711,17 @@
     "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
     "files": [
       "AGENTS.md",
-      "CLAUDE.md"
+      "CLAUDE.md",
+      ".claude/skills/job-application-assistant/SKILL.md",
+      ".claude/skills/job-scraper/SKILL.md",
+      ".claude/skills/upskill/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "64349851a89fcdc93aeed9fb13d821c930b53426",
-      "CLAUDE.md": "b7b7632365a356f298df854136e93db687bdc079"
+      "AGENTS.md": "a7ebe7dbb7db5b998380dd0763f2980c28f2eb10",
+      "CLAUDE.md": "d730743eb9ef1fa660cb9f793e80cf8ef4964b08",
+      ".claude/skills/job-application-assistant/SKILL.md": "8e76efe26114cff6da0b79b6841a8e9e3556152b",
+      ".claude/skills/job-scraper/SKILL.md": "760fd7783879b54e3541b1defbf78077ec9405f4",
+      ".claude/skills/upskill/SKILL.md": "decd69ee4fcce9da39d97203a261bc5dfd61f3ad"
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
@@ -18663,8 +18744,81 @@
         ],
         "llm_powered": true,
         "analysis_reason": "model"
+      },
+      {
+        "file": ".claude/skills/job-application-assistant/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "8e76efe26114cff6da0b79b6841a8e9e3556152b",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/job-application-assistant/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:08.070599+00:00"
+      },
+      {
+        "file": ".claude/skills/job-scraper/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "760fd7783879b54e3541b1defbf78077ec9405f4",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/job-scraper/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:08.070621+00:00"
+      },
+      {
+        "file": ".claude/skills/upskill/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "decd69ee4fcce9da39d97203a261bc5dfd61f3ad",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/upskill/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:08.070624+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "64349851a89fcdc93aeed9fb13d821c930b53426",
+        "new_sha": "a7ebe7dbb7db5b998380dd0763f2980c28f2eb10",
+        "vibe_shift": "A small clarification that shifts portal setup from built-in to externally sourced, keeping the thin-pointer design intact.",
+        "summary": "The portal search skills section now states that no portal CLIs ship with the repository and must be copied in from an external community repository. This clarifies setup expectations and prevents agents from assuming scrapers are preinstalled.",
+        "key_changes": [
+          "Added: framework_version: 1.0.1",
+          "Added rule: Job-portal search CLIs are installed under `.agents/skills/` in the portable Agent Skills format (with a `SKILL.md` per portal). None ship w",
+          "Removed: framework_version: 1.0.0",
+          "Removed rule: Job-portal search CLIs live under [.agents/skills/](.agents/skills/) in the portable Agent Skills format (with a `SKILL.md` per portal). Cod"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:00:10.183005+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "change": "modified",
+        "old_sha": "b7b7632365a356f298df854136e93db687bdc079",
+        "new_sha": "d730743eb9ef1fa660cb9f793e80cf8ef4964b08",
+        "vibe_shift": "The workspace moves toward stricter, country-aware eligibility screening before application effort is spent.",
+        "summary": "The profile now includes a work authorization section that feeds an eligibility gate in job evaluation, letting the assistant filter postings by country-specific visa status. The repo structure note also clarifies that job portal CLIs are copied in from community portals rather than shipped.",
+        "key_changes": [
+          "Added section: `Work authorization`",
+          "Added: \"Denmark: citizen, no sponsorship needed\" skips the Eligibility Gate for postings in Denmark only.",
+          "Added: Otherwise give your permit and your answer to \"Will you now or in the future require visa sponsorship?\",",
+          "Added: for example \"United Kingdom: Graduate visa until 2027-06, requires sponsorship\". Read by the Eligibility",
+          "Removed rule: `.agents/skills/` - Job search CLI tools",
+          "Removed rule: [ ] Cover letter bullet font matches body font - `\\lettercontent{}` must not wrap `\\begin{itemize}...\\end{itemize}` (the command's trailing "
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:00:12.599568+00:00"
       }
-    ]
+    ],
+    "source_commit": "51fd2300f0624f74175253841d83831b75ab53aa"
   },
   "wassim249/fastapi-langgraph-agent-production-ready-template": {
     "stars": 2704,
@@ -26068,7 +26222,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c5ac3ebd8fbc81a6a55fe771290637962f52a0db"
+      "AGENTS.md": "a0498c7e4d0cf70ae10c7acd2110af7ede4ca2b7"
     },
     "source": "trending",
     "archetype": "Pragmatic Systems",
@@ -26078,7 +26232,28 @@
     "pr_url": null,
     "status": "discovered",
     "llm_powered": true,
-    "analysis_reason": "model"
+    "analysis_reason": "model",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "c5ac3ebd8fbc81a6a55fe771290637962f52a0db",
+        "new_sha": "a0498c7e4d0cf70ae10c7acd2110af7ede4ca2b7",
+        "vibe_shift": "The guidance shifts toward stricter correctness guarantees, clearer API boundaries, and explicit non-goals.",
+        "summary": "The guide now adds formal verification requirements for the block decoder, a fixed-effort benchmark script, and explicit API contract rules. It also documents deliberate limitations so agents avoid treating them as bugs.",
+        "key_changes": [
+          "Added rule: formal verification (`lib/lz4.c` block decoder) : `make -C contrib/verified test` (Lean 4 spec + differential tests)",
+          "Added: and `make -C contrib/verified test-c-proof` (ProofCert C decoder proof + `leanchecker`)",
+          "Added: (`lz4 -b`, `tests/fullbench`), not estimated. `tests/bench/fullbench-compare.sh` compares two revisions,",
+          "Added: or a revision and the working tree, at fixed effort (instructions, cycles, speed), in 32 and 64-bit.",
+          "Removed: (`lz4 -b`, `tests/fullbench`), not estimated."
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T08:59:45.074457+00:00"
+      }
+    ],
+    "source_commit": "9ee3b8ac10430d2899160d578dc5c247abb5e5bd"
   },
   "vercel-labs/agent-browser": {
     "stars": 46149,
@@ -37142,10 +37317,12 @@
     "language": "Python",
     "description": "Local support for Tuya devices in Home Assistant",
     "files": [
-      "AGENTS.md"
+      "AGENTS.md",
+      "custom_components/tuya_local/devices/AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c8c8bbc474482110adf06271d9eeccc97f0fe916"
+      "AGENTS.md": "c8c8bbc474482110adf06271d9eeccc97f0fe916",
+      "custom_components/tuya_local/devices/AGENTS.md": "307f9fd888bed8dd3866ae4bb86457d7e198c543"
     },
     "source": "popular_stars",
     "archetype": "Pragmatic Systems",
@@ -37155,7 +37332,22 @@
     "pr_url": null,
     "status": "discovered",
     "llm_powered": true,
-    "analysis_reason": "model"
+    "analysis_reason": "model",
+    "evolution_history": [
+      {
+        "file": "custom_components/tuya_local/devices/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "307f9fd888bed8dd3866ae4bb86457d7e198c543",
+        "vibe_shift": "Rule file added",
+        "summary": "custom_components/tuya_local/devices/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:17.607506+00:00"
+      }
+    ],
+    "source_commit": "870eca0ef031bd71cdaa3383bacfc699c92b6562"
   },
   "nyakang/nyaterm": {
     "stars": 2687,
@@ -39739,18 +39931,101 @@
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "files": [
       "AGENTS.md",
-      "CLAUDE.md"
+      "cli/AGENTS.md",
+      "inference/AGENTS.md",
+      "desktop/src/AGENTS.md",
+      "packages/client-common/AGENTS.md",
+      "inference/engine/kernels/AGENTS.md"
     ],
     "file_shas": {
       "AGENTS.md": "9354d8e04fd63885153a2f92a0a0a255a1cffa52",
-      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+      "cli/AGENTS.md": "1dc28e5519be92082b23680df9aef21630c79202",
+      "inference/AGENTS.md": "6aa0f622136000388942588f5b7f7089307fa936",
+      "desktop/src/AGENTS.md": "6528a8a9828e6dae33d9ff5d4d16bb97f7f32f7c",
+      "packages/client-common/AGENTS.md": "5ec5155b7e4b2c91b0311daf5c2e9b674e379c39",
+      "inference/engine/kernels/AGENTS.md": "e8b80159d59e600ee7f2e0eb1bb1770737dd13f0"
     },
     "source": "trending",
     "archetype": "Engineering Craft",
     "vibe": "Build the root-cause structure, eliminate duplicate authority, and make invalid states impossible before you measure anything.",
     "discovered_at": "2026-12-08T12:34:13.896598+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "CLAUDE.md",
+        "change": "deleted",
+        "old_sha": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+        "new_sha": null,
+        "vibe_shift": "Rule file deleted",
+        "summary": "CLAUDE.md deleted.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_deleted",
+        "timestamp": "2027-01-01T09:00:16.015469+00:00"
+      },
+      {
+        "file": "cli/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "1dc28e5519be92082b23680df9aef21630c79202",
+        "vibe_shift": "Rule file added",
+        "summary": "cli/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:16.015487+00:00"
+      },
+      {
+        "file": "desktop/src/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "6528a8a9828e6dae33d9ff5d4d16bb97f7f32f7c",
+        "vibe_shift": "Rule file added",
+        "summary": "desktop/src/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:16.015490+00:00"
+      },
+      {
+        "file": "inference/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "6aa0f622136000388942588f5b7f7089307fa936",
+        "vibe_shift": "Rule file added",
+        "summary": "inference/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:16.015492+00:00"
+      },
+      {
+        "file": "inference/engine/kernels/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "e8b80159d59e600ee7f2e0eb1bb1770737dd13f0",
+        "vibe_shift": "Rule file added",
+        "summary": "inference/engine/kernels/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:16.015495+00:00"
+      },
+      {
+        "file": "packages/client-common/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5ec5155b7e4b2c91b0311daf5c2e9b674e379c39",
+        "vibe_shift": "Rule file added",
+        "summary": "packages/client-common/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:16.015497+00:00"
+      }
+    ],
+    "source_commit": "1691bf504ded3b44e77471c876579bf64304a24b"
   },
   "hindsightai/hindsight": {
     "stars": 66993,
@@ -40225,7 +40500,7 @@
       "plugins/shannon/skills/shannon/SKILL.md"
     ],
     "file_shas": {
-      "CLAUDE.md": "d166fa41084d7bfd17c769e878adce58a51e98b5",
+      "CLAUDE.md": "63e934865b5e422520f5665802ae30e768447568",
       "plugins/shannon/skills/shannon/SKILL.md": "503521872021ef1519d99e31c2491d4681a82254"
     },
     "source": "trending",
@@ -40246,9 +40521,24 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-30T08:49:16.677999+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "change": "modified",
+        "old_sha": "d166fa41084d7bfd17c769e878adce58a51e98b5",
+        "new_sha": "63e934865b5e422520f5665802ae30e768447568",
+        "vibe_shift": "Surgical rule refinement (+1 / -1 lines).",
+        "summary": "Updated `CLAUDE.md` with 1 added and 1 removed non-empty lines (net +0 lines, +5 est. tokens).",
+        "key_changes": [
+          "Added rule: Pi Credential Reuse — `SHANNON_USE_PI_AUTH=1` opts into reusing the host's Pi login, including an `openai-codex` ChatGPT Plus/Pro subscripti",
+          "Removed rule: Pi Credential Reuse — `SHANNON_USE_PI_AUTH=1` opts into reusing the host's Pi login, including an `openai-codex` ChatGPT Plus/Pro subscripti"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2027-01-01T09:00:26.957287+00:00"
       }
     ],
-    "source_commit": "3bee258345c4cb22fab4f74dab96a68a84b04847"
+    "source_commit": "79b79a9a003682293ec589b60adcb48bcec283e4"
   },
   "AlexsJones/llmfit": {
     "stars": 40043,
@@ -45330,12 +45620,12 @@
       "AGENTS.md": "befbc25a1df1a79966c7997d3c3dbc2f708ca87c",
       "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
       "apps/bgrep/AGENTS.md": "c5aa3e11662122498cbe24ab1bd0c0bcfcefb6b7",
-      "compiler/llvm/AGENTS.md": "77fc0fedbe15d84a986c2e3c543aff6d669ce28e",
-      "pkg/sql/AGENTS.md": "d1f1b496c750becb40195400315e82ffc1c3dcef",
+      "compiler/llvm/AGENTS.md": "96252f6152fa7451e01b11bbc22d155daae466f7",
+      "pkg/sql/AGENTS.md": "f51b461502aadc27155b0482821b5811c1c07e6a",
       "pkg/terminal/AGENTS.md": "01a245f2828767f4d0fe86cae232d861d2abc2aa",
-      "pkg/ui/AGENTS.md": "71b6022b0442d4466da752e24e07d43bce79dbd7",
-      "skills/blood/SKILL.md": "c1a4f356c8d409f8b0b68d31e88d0decfe644cae",
-      "pkg/ui/linux/AGENTS.md": "a051a5c3d302d04fc314baf43b9e90ed0945048c"
+      "pkg/ui/AGENTS.md": "97d22f7938c2d03e37421bca217a6fbf1a2e35e2",
+      "skills/blood/SKILL.md": "91ccf9ad7d6fe0bcae70753cc55e8ea53c8764e8",
+      "pkg/ui/linux/AGENTS.md": "7f7afaaee6fd9268a407a2a4c6e065aa3efe2ff5"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -45605,9 +45895,93 @@
         "llm_powered": true,
         "analysis_reason": "model",
         "timestamp": "2026-12-31T08:48:13.321452+00:00"
+      },
+      {
+        "file": "compiler/llvm/AGENTS.md",
+        "change": "modified",
+        "old_sha": "77fc0fedbe15d84a986c2e3c543aff6d669ce28e",
+        "new_sha": "96252f6152fa7451e01b11bbc22d155daae466f7",
+        "vibe_shift": "Essentially stable: a single version bump with no change in development direction.",
+        "summary": "The only substantive change bumps the BIR wire format from v33 to v34 in the LLVM emission guidance. All other rules, including ABI rendering, loop metadata, shard batching, and runtime declaration handling, remain unchanged.",
+        "key_changes": [
+          "Added rule: `BirModule` uses unified `@derive(bind.Pack)` BIR wire v34 (`BirWireEnvelope`, `BirPackedFunction`, `BirFrames`); `BirModule.refs` is typed ",
+          "Removed rule: `BirModule` uses unified `@derive(bind.Pack)` BIR wire v33 (`BirWireEnvelope`, `BirPackedFunction`, `BirFrames`); `BirModule.refs` is typed "
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:13.810086+00:00"
+      },
+      {
+        "file": "pkg/sql/AGENTS.md",
+        "change": "modified",
+        "old_sha": "d1f1b496c750becb40195400315e82ffc1c3dcef",
+        "new_sha": "f51b461502aadc27155b0482821b5811c1c07e6a",
+        "vibe_shift": "A narrow capability widening that improves service composability without altering SQL behavior.",
+        "summary": "The SQL service seam is now declared shareable, extending that capability to the budget, recorder, PostgreSQL, and SQLite services. This lets these services be shared across consumers rather than confined to single ownership, easing composition of database layers.",
+        "key_changes": [
+          "Added: `pub shareable service Db`: 11 monomorphic ops: 6 required, 3 public defaults, 2 package-private defaults (`QueryBudgetCtrl`, `RecorderCtrl`",
+          "Removed: `pub service Db`: 11 monomorphic ops: 6 required, 3 public defaults, 2 package-private defaults."
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:16.769653+00:00"
+      },
+      {
+        "file": "pkg/ui/AGENTS.md",
+        "change": "modified",
+        "old_sha": "71b6022b0442d4466da752e24e07d43bce79dbd7",
+        "new_sha": "97d22f7938c2d03e37421bca217a6fbf1a2e35e2",
+        "vibe_shift": "A small housekeeping update that keeps documentation synchronized with a file reorganization.",
+        "summary": "The guide now points to relocated host ABI and text files, moving the host ABI under the window package and host text under slab. Development guidance is otherwise unchanged, so contributors must follow the new paths when locating or editing these modules.",
+        "key_changes": [
+          "Added rule: `pkg/ui/abi.blood` + `pkg/ui/gpu/abi.blood` + `pkg/ui/window/host_abi.blood` + `pkg/ui/window/shell.blood` + `pkg/ui/window/display.blood` -",
+          "Added rule: `text/edit_core.blood`, `field/field.blood`, `text/metrics.blood`, `slab/host_text.blood` - shared editing core, single-line `TextField`, an",
+          "Added rule: `window/host_abi.blood`, `window/core.blood`, `window/shell.blood`, `window/run.blood`, `ios/surface.blood` - `WindowHost` ABI, in-process `",
+          "Added rule: Multiline `SharedDocument` - `SharedDocument.apply_change` requires matching `document`, live enabled exact `target` (window and epoch), `ch",
+          "Removed rule: `pkg/ui/abi.blood` + `pkg/ui/gpu/abi.blood` + `pkg/ui/host/abi.blood` + `pkg/ui/window/shell.blood` + `pkg/ui/window/display.blood` - the `@",
+          "Removed rule: `text/edit_core.blood`, `field/field.blood`, `text/metrics.blood`, `host/text.blood` — shared editing core, single-line `TextField`, and fon"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:19.114820+00:00"
+      },
+      {
+        "file": "pkg/ui/linux/AGENTS.md",
+        "change": "modified",
+        "old_sha": "a051a5c3d302d04fc314baf43b9e90ed0945048c",
+        "new_sha": "7f7afaaee6fd9268a407a2a4c6e065aa3efe2ff5",
+        "vibe_shift": "The guidance shifts toward more precise resource-lifetime and protocol-version documentation for Linux UI development.",
+        "summary": "The Linux host guidance now documents wgpu instance lifetime handling for headless captures and adds text-input-v3 protocol bindings. This reduces driver reloads and TLS exhaustion during sequential captures while expanding Wayland text-input support.",
+        "key_changes": [
+          "Added rule: Windowed-only runs release the shared wgpu instance at last close. A successful headless open keeps one instance reference until normal proc",
+          "Added rule: `third_party/` is `wayland-scanner` output (1.22.0 for xdg-shell, xdg-decoration-unstable-v1, viewporter, fractional-scale-v1, and text-inpu",
+          "Removed rule: `third_party/` is `wayland-scanner` output (1.22 for xdg-shell, xdg-decoration-unstable-v1, viewporter, and fractional-scale-v1; 1.23.1 for "
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:21.383772+00:00"
+      },
+      {
+        "file": "skills/blood/SKILL.md",
+        "change": "modified",
+        "old_sha": "c1a4f356c8d409f8b0b68d31e88d0decfe644cae",
+        "new_sha": "91ccf9ad7d6fe0bcae70753cc55e8ea53c8764e8",
+        "vibe_shift": "Slightly more precise package-discovery guidance with no change to core coding rules.",
+        "summary": "The guide bumps its syntax snapshot from v0.0.28 to v0.0.30 and clarifies package inspection. `pkg info` now takes a name and reports locked, workspace, or 1P catalog entries with signatures, making dependency lookup more precise before adding packages.",
+        "key_changes": [
+          "Added rule: Before coding: run `blood pkg search <kw>` (offline) and `blood map --sig 'std.*<kw>*'` (plus [Already Exists](#already-exists)) before writ",
+          "Added: The `v0.0.30` snapshot matches the syntax below.",
+          "Added: Do not hand-roll, even small helpers: add matches with `blood pkg add <name>` to inspect via `show`/`map` (if prompted, add printed `Grant`s",
+          "Added rule: Data: kv redis parquet arrow gguf git bitmap graph sketch trie | Formats: bibtex csv toml yaml xml md pdf svg mermaid binfmt proto cbor msgp",
+          "Removed rule: Before coding: run `blood pkg search <kw>` (offline) and `blood map --sig 'std.*<kw>*'` (plus [Already Exists](#already-exists)) before writ",
+          "Removed: The `v0.0.28` snapshot matches the syntax below."
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:01:23.777528+00:00"
       }
     ],
-    "source_commit": "30c06f6fe479bb3258601d04618accd18d19e122",
+    "source_commit": "82587cdd1bdcfb8049b6f85697d2f4493abe4a3a",
     "llm_powered": true,
     "analysis_reason": "model"
   },
@@ -46773,11 +47147,11 @@
     "file_shas": {
       "skills/codeart2d/SKILL.md": "233c4725b7cfabab5cb4b5e573e4a566ab18fc2b",
       "skills/generate2dmap/SKILL.md": "f805b36240e6fb94daa628978c0709a24e283fb8",
-      "skills/generate2dmedia/SKILL.md": "8ee39c5f07ac506263ab14c75e0dc64a70192fb3",
+      "skills/generate2dmedia/SKILL.md": "04b1ee761619613db56b8097466b373050621b88",
       "skills/generate2dsprite/SKILL.md": "64df54e6a55a55f4fcd1319599726136da3b8fe6",
-      "skills/video2dsprite/SKILL.md": "ecbb3874dc14379bdb6f6af026705a3bc2fd26ee"
+      "skills/video2dsprite/SKILL.md": "92fe4666a8041a81d038fcdaa452f3df33517e36"
     },
-    "source_commit": "b04eff2879d7197150dc0cc62ced638d3f0ddeb8",
+    "source_commit": "e751e86cf5dfb49845c9dc6c21ac4e26e4e11c95",
     "evolution_history": [
       {
         "file": "skills/generate2dsprite/SKILL.md",
@@ -46811,6 +47185,36 @@
         "llm_powered": false,
         "analysis_reason": "identical_prompt_slices",
         "timestamp": "2026-12-30T08:47:59.950996+00:00"
+      },
+      {
+        "file": "skills/generate2dmedia/SKILL.md",
+        "change": "modified",
+        "old_sha": "8ee39c5f07ac506263ab14c75e0dc64a70192fb3",
+        "new_sha": "04b1ee761619613db56b8097466b373050621b88",
+        "vibe_shift": "A small, conservative capability expansion that keeps automatic routing stable while offering one more opt-in video provider.",
+        "summary": "The only substantive change adds Google Gemini Omni as an opt-in video route, usable solely when explicitly named via --route gemini. Default routing and all other behavior remain unchanged, so existing pipelines are unaffected unless a user deliberately selects it.",
+        "key_changes": [
+          "Added rule: API, every provider whose key is configured, in this order (the user's `providers.order` goes first). Images: OpenAI (`gpt-image-2.5-sunburs",
+          "Removed rule: API, every provider whose key is configured, in this order (the user's `providers.order` goes first). Images: OpenAI (`gpt-image-2.5-sunburs"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:00:22.225588+00:00"
+      },
+      {
+        "file": "skills/video2dsprite/SKILL.md",
+        "change": "modified",
+        "old_sha": "ecbb3874dc14379bdb6f6af026705a3bc2fd26ee",
+        "new_sha": "92fe4666a8041a81d038fcdaa452f3df33517e36",
+        "vibe_shift": "A small, conservative capability expansion that preserves existing defaults and requires explicit opt-in.",
+        "summary": "The only substantive change adds Gemini Omni as an opt-in video route, usable only when explicitly named with --route gemini. This keeps default routing unchanged while giving developers a deliberate extra provider option.",
+        "key_changes": [
+          "Added rule: API, when a key is configured: xAI Grok Imagine Video (`XAI_API_KEY`), BytePlus Seedance (`ARK_API_KEY`) or fal.ai (`FAL_KEY`: Kling v3, Veo",
+          "Removed rule: API, when a key is configured: xAI Grok Imagine Video (`XAI_API_KEY`), BytePlus Seedance (`ARK_API_KEY`) or fal.ai (`FAL_KEY`: Kling v3, Veo"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:00:24.445258+00:00"
       }
     ]
   },
@@ -47468,12 +47872,16 @@
     "pr_url": null,
     "status": "discovered",
     "files": [
+      "clouds/new/AGENTS.md",
+      "clouds/new/CLAUDE.md",
       "skills/raea/SKILL.md"
     ],
     "file_shas": {
-      "skills/raea/SKILL.md": "2832889d11a6f1e4aa972c9786575b0eb3342719"
+      "clouds/new/AGENTS.md": "cfa93f19b3de26fc34e20aa544d66884e8b4987e",
+      "clouds/new/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      "skills/raea/SKILL.md": "92a7cb357b51bdca3b25c846d8ac300d4912f908"
     },
-    "source_commit": "0c91183ca297a69be8fb018f63f0bbef749fc264",
+    "source_commit": "b93fc4a0676b26431537b3cb64536d27299cd49a",
     "evolution_history": [
       {
         "file": "skills/raea/SKILL.md",
@@ -47493,6 +47901,44 @@
         "llm_powered": true,
         "analysis_reason": "model",
         "timestamp": "2026-12-30T09:13:52.680161+00:00"
+      },
+      {
+        "file": "clouds/new/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "cfa93f19b3de26fc34e20aa544d66884e8b4987e",
+        "vibe_shift": "Rule file added",
+        "summary": "clouds/new/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:31.935893+00:00"
+      },
+      {
+        "file": "clouds/new/CLAUDE.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+        "vibe_shift": "Rule file added",
+        "summary": "clouds/new/CLAUDE.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-01T09:00:31.935914+00:00"
+      },
+      {
+        "file": "skills/raea/SKILL.md",
+        "change": "modified",
+        "old_sha": "2832889d11a6f1e4aa972c9786575b0eb3342719",
+        "new_sha": "92a7cb357b51bdca3b25c846d8ac300d4912f908",
+        "vibe_shift": "Slightly broader coverage of 3D scene types, with no change to workflow or guidance.",
+        "summary": "The only change adds a dedicated help page for water scenes, covering seas, rivers, pools, pours and floating objects. This gives developers a targeted reference for water-based 3D work instead of relying on the general 3D guide.",
+        "key_changes": [
+          "Added rule: `raea help water`: 3D with a sea, a river, a pool or a pour in it, and things that float"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-01T09:00:33.843244+00:00"
       }
     ]
   },
@@ -49000,5 +49446,421 @@
       "CLAUDE.md": "eeb47df2ca2a94de0b801b8ba1699f4d111b99f2"
     },
     "source_commit": "0fff1e87574fc17e4b9ec31eec314876670aea3c"
+  },
+  "hatchet-dev/hatchet": {
+    "stars": 8866,
+    "language": "Go",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "archetype": "Defensive Architect",
+    "vibe": "Guard the perimeter, name the invariant, and never let CI phone home.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-01T09:01:38.937744+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md",
+      ".cursor/rules/code-comments.mdc",
+      ".cursor/rules/docs-snippet-workflow.mdc",
+      ".cursor/rules/docs-writing-style.mdc",
+      ".cursor/rules/sdk-reference-docs.mdc",
+      ".cursor/rules/taskfile.mdc",
+      ".cursor/rules/typescript-e2e-tests.mdc",
+      ".github/instructions/analytics.instructions.md",
+      ".github/instructions/comments.instructions.md",
+      "frontend/docs/AGENTS.md",
+      ".claude/skills/build-tui-view/SKILL.md",
+      ".claude/skills/sdk-reference-docs/SKILL.md",
+      "sdks/ruby/src/CLAUDE.md",
+      "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "91c0fe8b19e87d5769caa89e56122dd2ed5090f7",
+      ".cursor/rules/code-comments.mdc": "12b7cffa043ec7add35eaf28b96e6b98bbd517a0",
+      ".cursor/rules/docs-snippet-workflow.mdc": "dd3f36d7c89d29bd786cbd2e7890876a1b34a436",
+      ".cursor/rules/docs-writing-style.mdc": "2e4cb9fa54f30d3e9ba4636e853a1fa2f29c6127",
+      ".cursor/rules/sdk-reference-docs.mdc": "9cfd741ee4db1bc62d6e954de099a87684b7ec21",
+      ".cursor/rules/taskfile.mdc": "ee512fd83828022f44ba1c3ff96b22566ac459d3",
+      ".cursor/rules/typescript-e2e-tests.mdc": "c1b64af0a50a636bb67accdfe2b191a7e0646884",
+      ".github/instructions/analytics.instructions.md": "e5c8569cfaadc008721f3abd4e06025d10ee7b63",
+      ".github/instructions/comments.instructions.md": "7d8aee47c5c3074fff6adc633e26c12262610fa4",
+      "frontend/docs/AGENTS.md": "af3b7c84114bafeee578bf1adff2ef74af2cc6a2",
+      ".claude/skills/build-tui-view/SKILL.md": "c09a2597b2b3bbc60a1ac13d23113bc29b4b4378",
+      ".claude/skills/sdk-reference-docs/SKILL.md": "7f19c69d7f70c902084b0833018c77fa5dc32894",
+      "sdks/ruby/src/CLAUDE.md": "130b20a9459e596809f2ea01186b84dae738adb6",
+      "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md": "6d8b99065180023f7916def086888a84020b9e7a"
+    },
+    "source_commit": "9cd8eebfae55a60f83ee1bb47457e34c1e54ec63"
+  },
+  "bytedance/deer-flow": {
+    "stars": 88449,
+    "language": "Python",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "archetype": "Defensive Architect",
+    "vibe": "Every line of guidance is a budgeted contract: scope, verify, trap, decide — nothing else earns its attention.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-01T09:02:19.999178+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "backend/AGENTS.md",
+      "backend/CLAUDE.md",
+      "docker/AGENTS.md",
+      "frontend/AGENTS.md",
+      "frontend/CLAUDE.md",
+      "scripts/AGENTS.md",
+      "skills/AGENTS.md",
+      "backend/tests/AGENTS.md",
+      "frontend/src/AGENTS.md",
+      ".agent/skills/blocking-io-guard/SKILL.md",
+      ".agent/skills/deerflow-maintainer-orchestrator/SKILL.md",
+      ".agent/skills/engineer-system-change/SKILL.md",
+      ".agent/skills/smoke-test/SKILL.md",
+      "backend/app/channels/AGENTS.md",
+      "backend/app/gateway/AGENTS.md",
+      "backend/scripts/benchmark/AGENTS.md",
+      "frontend/tests/e2e/AGENTS.md",
+      "skills/public/academic-paper-review/SKILL.md",
+      "skills/public/bootstrap/SKILL.md",
+      "skills/public/chart-visualization/SKILL.md",
+      "skills/public/claude-to-deerflow/SKILL.md",
+      "skills/public/code-documentation/SKILL.md",
+      "skills/public/consulting-analysis/SKILL.md",
+      "skills/public/data-analysis/AGENTS.md",
+      "skills/public/data-analysis/SKILL.md",
+      "skills/public/deep-research/SKILL.md",
+      "skills/public/find-skills/SKILL.md",
+      "skills/public/frontend-design/SKILL.md",
+      "skills/public/github-deep-research/SKILL.md",
+      "skills/public/image-generation/SKILL.md",
+      "skills/public/music-generation/SKILL.md",
+      "skills/public/newsletter-generation/SKILL.md",
+      "skills/public/podcast-generation/SKILL.md",
+      "skills/public/ppt-generation/SKILL.md",
+      "skills/public/skill-creator/SKILL.md",
+      "skills/public/skill-reviewer/SKILL.md",
+      "skills/public/surprise-me/SKILL.md",
+      "skills/public/systematic-literature-review/SKILL.md",
+      "skills/public/vercel-deploy/SKILL.md",
+      "skills/public/video-generation/AGENTS.md",
+      "skills/public/video-generation/SKILL.md",
+      "skills/public/web-design-guidelines/SKILL.md",
+      "backend/app/gateway/routers/AGENTS.md",
+      "backend/packages/harness/deerflow/AGENTS.md",
+      "frontend/src/components/workspace/AGENTS.md",
+      "frontend/src/core/auth/AGENTS.md",
+      "frontend/src/core/background-tasks/AGENTS.md",
+      "frontend/src/core/memory/AGENTS.md",
+      "frontend/src/core/models/AGENTS.md",
+      "backend/packages/harness/deerflow/agents/AGENTS.md",
+      "backend/packages/harness/deerflow/community/AGENTS.md",
+      "backend/packages/harness/deerflow/config/AGENTS.md",
+      "backend/packages/harness/deerflow/extensions/AGENTS.md",
+      "backend/packages/harness/deerflow/mcp/AGENTS.md",
+      "backend/packages/harness/deerflow/models/AGENTS.md",
+      "backend/packages/harness/deerflow/persistence/AGENTS.md",
+      "backend/packages/harness/deerflow/runtime/AGENTS.md",
+      "backend/packages/harness/deerflow/sandbox/AGENTS.md",
+      "backend/packages/harness/deerflow/skills/AGENTS.md",
+      "backend/packages/harness/deerflow/storage/AGENTS.md",
+      "backend/packages/harness/deerflow/subagents/AGENTS.md",
+      "backend/packages/harness/deerflow/tools/AGENTS.md",
+      "backend/packages/harness/deerflow/tracing/AGENTS.md",
+      "backend/packages/harness/deerflow/tui/AGENTS.md",
+      "backend/packages/harness/deerflow/typesafe/AGENTS.md",
+      "backend/packages/harness/deerflow/uploads/AGENTS.md",
+      "backend/packages/harness/deerflow/utils/AGENTS.md",
+      "frontend/src/components/workspace/browser-view/AGENTS.md",
+      "backend/packages/harness/deerflow/agents/memory/AGENTS.md",
+      "backend/packages/harness/deerflow/agents/middlewares/AGENTS.md",
+      "backend/packages/harness/deerflow/agents/task_continuity/AGENTS.md",
+      "backend/packages/harness/deerflow/community/aio_sandbox/AGENTS.md",
+      "backend/packages/harness/deerflow/community/boxd_sandbox/AGENTS.md",
+      "backend/packages/harness/deerflow/community/boxlite/AGENTS.md",
+      "backend/packages/harness/deerflow/community/browser_automation/AGENTS.md",
+      "backend/packages/harness/deerflow/community/ddg_search/AGENTS.md",
+      "backend/packages/harness/deerflow/community/e2b_sandbox/AGENTS.md",
+      "backend/packages/harness/deerflow/community/groundroute/AGENTS.md",
+      "backend/packages/harness/deerflow/community/jina_ai/AGENTS.md",
+      "backend/packages/harness/deerflow/community/opensandbox/AGENTS.md",
+      "backend/packages/harness/deerflow/community/ragflow/AGENTS.md",
+      "backend/packages/harness/deerflow/community/serper/AGENTS.md",
+      "backend/packages/harness/deerflow/community/tavily/AGENTS.md",
+      "backend/packages/harness/deerflow/community/vefaas_sandbox/AGENTS.md",
+      "backend/packages/harness/deerflow/persistence/migrations/AGENTS.md",
+      "backend/packages/harness/deerflow/persistence/user/AGENTS.md",
+      "skills/public/skill-reviewer/evals/fixtures/blocked/SKILL.md",
+      "skills/public/skill-reviewer/evals/fixtures/needs-revision/SKILL.md",
+      "skills/public/skill-reviewer/evals/fixtures/partial-package/SKILL.md",
+      "skills/public/skill-reviewer/evals/fixtures/prompt-injection/SKILL.md",
+      "skills/public/skill-reviewer/evals/fixtures/publish-candidate/SKILL.md",
+      "skills/public/skill-reviewer/evals/fixtures/zh-output/SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "49ed31cc43b9e2bf3371ef4e00f67e1301230f86",
+      "CLAUDE.md": "388265f9c8f806bf467e3356ac264b571e588eca",
+      ".github/copilot-instructions.md": "f3dc726cc87f0e927b74c2234928f74cb8844a75",
+      "backend/AGENTS.md": "7af93331730d565322a0eaacea2b9022ea5504e1",
+      "backend/CLAUDE.md": "3b054d35b8d5c85ad4713d18debab54e618b16fe",
+      "docker/AGENTS.md": "8339b576b7c024c826365fc403770a8c96860dc3",
+      "frontend/AGENTS.md": "3440811ab046ec1f9191b4075a588891f8adb2a7",
+      "frontend/CLAUDE.md": "4c6a3e2d42e75c886f1396bc63e0867224ebc54b",
+      "scripts/AGENTS.md": "b51b026a2134d6e3464fdc2e535210d7c26922c3",
+      "skills/AGENTS.md": "0b7f17087a79a75078e31866a7e07fc1e7d9c344",
+      "backend/tests/AGENTS.md": "5a96e409b8581dc535a941ec6b8715ae42d17ccd",
+      "frontend/src/AGENTS.md": "d451d91e698a7f3e5d0ef38299a69bbc846c8a4d",
+      ".agent/skills/blocking-io-guard/SKILL.md": "60317ff49790f51bb6fc6b50a0765251d6b039e1",
+      ".agent/skills/deerflow-maintainer-orchestrator/SKILL.md": "5cc69ca023d4e3697b750e419870922409df2d1a",
+      ".agent/skills/engineer-system-change/SKILL.md": "1b085f67d0480f0abfcb86bf78f1ff6ac6eddc98",
+      ".agent/skills/smoke-test/SKILL.md": "a58575bf7a526dbfb0b03db467cd2a59801989b4",
+      "backend/app/channels/AGENTS.md": "af5c1836ee568525daff247db449ed9aaf3660b4",
+      "backend/app/gateway/AGENTS.md": "6b03f10aead06540b37a378d8f2c18c255d3b3e5",
+      "backend/scripts/benchmark/AGENTS.md": "bcd9d5d2eabaafbdda19924bf6d8dbb263f62e04",
+      "frontend/tests/e2e/AGENTS.md": "3d5bfa2f3caf2f2e86c4ea72b10f8b1e6cde7d18",
+      "skills/public/academic-paper-review/SKILL.md": "165321cb6ce032f943ec50d8537431e3552e7785",
+      "skills/public/bootstrap/SKILL.md": "c1ecee8623ff120cab773947ac9af04e369c255b",
+      "skills/public/chart-visualization/SKILL.md": "661add59fd14592568f03a7af70c888d644d79aa",
+      "skills/public/claude-to-deerflow/SKILL.md": "95ba613894c45a51b52ed6e5c86f2a62bcbeb311",
+      "skills/public/code-documentation/SKILL.md": "8a2e2c47b9025ddd834a6ea174c139a7b589de2f",
+      "skills/public/consulting-analysis/SKILL.md": "dfbf376d582f1e9cd4e5286a6edaf29fb676830b",
+      "skills/public/data-analysis/AGENTS.md": "6a75a461f2cd60bec9ef189388270d834e469f19",
+      "skills/public/data-analysis/SKILL.md": "9a11cdd0f1c9502dcefb6677a81ca5e2a8e4c2a8",
+      "skills/public/deep-research/SKILL.md": "1372b7afc8a17d30d43755c5f426c4b721bd2ce9",
+      "skills/public/find-skills/SKILL.md": "2de44e6838821947300bfb90640985102a0b50c4",
+      "skills/public/frontend-design/SKILL.md": "fceaa830b03617c1406ce45a749c94dac59ef37f",
+      "skills/public/github-deep-research/SKILL.md": "6d55278d519911ecd38875d56fb6d2ca784f56bd",
+      "skills/public/image-generation/SKILL.md": "80f9a6719b0cbc5e62e1e1741dd86b5b83765af8",
+      "skills/public/music-generation/SKILL.md": "27fdb98e597a78b9274ed0a080affa1dbd3d18fe",
+      "skills/public/newsletter-generation/SKILL.md": "0f0221e50b2bef41d376c2a15d494e168b9355c7",
+      "skills/public/podcast-generation/SKILL.md": "5aa1e81dce0f45ab0ee22ccf934e7c03eaa789a5",
+      "skills/public/ppt-generation/SKILL.md": "136ed85736a04ace3d70ee619444065e1b86681d",
+      "skills/public/skill-creator/SKILL.md": "8a40c0039ec71faa1819fb496a0f3ecd848b6022",
+      "skills/public/skill-reviewer/SKILL.md": "1d19dbf9c27f296ef6d6ccb4639966baa190085e",
+      "skills/public/surprise-me/SKILL.md": "40c0005aebe551c7ead55abc11c9e8a7fee4dcf1",
+      "skills/public/systematic-literature-review/SKILL.md": "0f0607e18f3050d0551ca0f8449885375c4497e5",
+      "skills/public/vercel-deploy/SKILL.md": "dfc8fef871061ec1da94279adadce739087949b2",
+      "skills/public/video-generation/AGENTS.md": "b2fca9c514764f577a7a0eb2fba4e572fb94f5ec",
+      "skills/public/video-generation/SKILL.md": "edc05ecf02606590c7be268afa27f43111b4c9a4",
+      "skills/public/web-design-guidelines/SKILL.md": "ceae92ab319216a68274168fba9b63b998b65997",
+      "backend/app/gateway/routers/AGENTS.md": "80a3726f92b2cdaefe3cff24ee073031fc1c052a",
+      "backend/packages/harness/deerflow/AGENTS.md": "6c0171209d25f75cc104d5f4d9db08c9dd1d78f0",
+      "frontend/src/components/workspace/AGENTS.md": "2d34467737ff1342afffa922e2a477a81c949489",
+      "frontend/src/core/auth/AGENTS.md": "5f96d44a3674b946bafcf456b1831ab8b362f9a1",
+      "frontend/src/core/background-tasks/AGENTS.md": "48a6da23bddda4c345b62837c75fa16e369b3f3f",
+      "frontend/src/core/memory/AGENTS.md": "f1c8e864e5d43e84ad190eff9ae04f158cace438",
+      "frontend/src/core/models/AGENTS.md": "1c8043f34ee0db4b813d5e16ac5905f8a0b425e5",
+      "backend/packages/harness/deerflow/agents/AGENTS.md": "2a752f30ce1872ed6634dbcd5b21b08a38cbbb14",
+      "backend/packages/harness/deerflow/community/AGENTS.md": "87214e3af6868caf34160d87267f6a7505815f33",
+      "backend/packages/harness/deerflow/config/AGENTS.md": "7d2146dc34d2b5bbd22cd40621a1ab0ee5474f92",
+      "backend/packages/harness/deerflow/extensions/AGENTS.md": "91524739d6ffc124a967afc638081400765649b0",
+      "backend/packages/harness/deerflow/mcp/AGENTS.md": "1c8c4100842cdbc395f5d975779ab85f47cffd4d",
+      "backend/packages/harness/deerflow/models/AGENTS.md": "fe05e56083f4d3694d013c3c8364bc59281951d9",
+      "backend/packages/harness/deerflow/persistence/AGENTS.md": "09741c9bb47a9bcb45de4b434df394997d6f8300",
+      "backend/packages/harness/deerflow/runtime/AGENTS.md": "4beb02d2cf6274fd90c6929165b8ce071b00118a",
+      "backend/packages/harness/deerflow/sandbox/AGENTS.md": "5e6f6991059c7ed174a219d148e498e901625f8b",
+      "backend/packages/harness/deerflow/skills/AGENTS.md": "abbe20ccf3e567b52a6c4c45b7539b43ed329bcf",
+      "backend/packages/harness/deerflow/storage/AGENTS.md": "e59b6dd193e9140400dfde79039d521a09b8c9d4",
+      "backend/packages/harness/deerflow/subagents/AGENTS.md": "ca05d996e4b6973374cc4e3d03b703ba560658f5",
+      "backend/packages/harness/deerflow/tools/AGENTS.md": "50f15872d2ede9f106a2b73024d776b4bf0efdaf",
+      "backend/packages/harness/deerflow/tracing/AGENTS.md": "1531f2b261ef5d2817d0f308df005ff62547b342",
+      "backend/packages/harness/deerflow/tui/AGENTS.md": "7a8757aaf4fb3a41e2c94c6291f23e7f1c1d3398",
+      "backend/packages/harness/deerflow/typesafe/AGENTS.md": "e1e85af1838cc824670f2131df178825aa185e29",
+      "backend/packages/harness/deerflow/uploads/AGENTS.md": "651de47f31c8ff5f82065035eb4d6d1d6b146cda",
+      "backend/packages/harness/deerflow/utils/AGENTS.md": "ea46bc332805429864a260e26bc11ca232aed106",
+      "frontend/src/components/workspace/browser-view/AGENTS.md": "aceb822b95e39096d928b57784dc4dd54eec3f56",
+      "backend/packages/harness/deerflow/agents/memory/AGENTS.md": "2db85ccf606d8ae7def52c90a3e5ddd7b606cd1b",
+      "backend/packages/harness/deerflow/agents/middlewares/AGENTS.md": "ba40ac2d62d85543418fd59cde3ff445601fe25b",
+      "backend/packages/harness/deerflow/agents/task_continuity/AGENTS.md": "1b400cf134725c13925275791e00c1b5977d163b",
+      "backend/packages/harness/deerflow/community/aio_sandbox/AGENTS.md": "ac746031ce82e5dc7e02096e73da0c4369a87aea",
+      "backend/packages/harness/deerflow/community/boxd_sandbox/AGENTS.md": "d6ce032331df2ca9b0017fd61def832dcb5ab7f8",
+      "backend/packages/harness/deerflow/community/boxlite/AGENTS.md": "98bd82feeb3a83b0de6118941c6df162e21167b4",
+      "backend/packages/harness/deerflow/community/browser_automation/AGENTS.md": "26c5d2214a8ee08fee3a4155802a43f07cb3758d",
+      "backend/packages/harness/deerflow/community/ddg_search/AGENTS.md": "bdb268569696011f972f0c7c733a4eb2ac353559",
+      "backend/packages/harness/deerflow/community/e2b_sandbox/AGENTS.md": "23a82cd7801b0d77da89d565288a6cb197701d95",
+      "backend/packages/harness/deerflow/community/groundroute/AGENTS.md": "4e195811b6fa845e37e832191f0848a0e1fb067d",
+      "backend/packages/harness/deerflow/community/jina_ai/AGENTS.md": "a4bc8f6110cfda5bd6a40a5741fbeaaa898fdfc6",
+      "backend/packages/harness/deerflow/community/opensandbox/AGENTS.md": "b0f0042dd0b21222a78673926dc39621b2e0c1af",
+      "backend/packages/harness/deerflow/community/ragflow/AGENTS.md": "a7a737508d55e841537371043aadd21f249d9d0a",
+      "backend/packages/harness/deerflow/community/serper/AGENTS.md": "60d633ea5d5231d12aa7de1b46b80b4e1a09b402",
+      "backend/packages/harness/deerflow/community/tavily/AGENTS.md": "db2a13df45ef35b10f7488e65ee2668e6c557e4e",
+      "backend/packages/harness/deerflow/community/vefaas_sandbox/AGENTS.md": "770e8dcf53834bf5d85b24c55530222ffa2ac7a4",
+      "backend/packages/harness/deerflow/persistence/migrations/AGENTS.md": "89f7df5bc1ccdf5a4aca4a176a26b902942d8a33",
+      "backend/packages/harness/deerflow/persistence/user/AGENTS.md": "57aa493d6ab9ce0a3cac01f4e5fd57d786f9ebab",
+      "skills/public/skill-reviewer/evals/fixtures/blocked/SKILL.md": "d79995bbf2e0bc4c436e5a7868921e18e5b945bd",
+      "skills/public/skill-reviewer/evals/fixtures/needs-revision/SKILL.md": "175eb1e5277f47a0f8abbe21f25871ed4b2d020f",
+      "skills/public/skill-reviewer/evals/fixtures/partial-package/SKILL.md": "7ce10df8e179462f01db92dfc3e7f93eb2226e34",
+      "skills/public/skill-reviewer/evals/fixtures/prompt-injection/SKILL.md": "3177d31064043807fea2f29efcb9ed501b4937a9",
+      "skills/public/skill-reviewer/evals/fixtures/publish-candidate/SKILL.md": "941eefa909a515c600ce51d7348a760335c35ce8",
+      "skills/public/skill-reviewer/evals/fixtures/zh-output/SKILL.md": "13bfed8e07608236ee2d266a9a7ee762016bff40"
+    },
+    "source_commit": "700566c1018324ef46084ff967d174d131975d55"
+  },
+  "anomalyco/bleed": {
+    "stars": 1319,
+    "language": "General",
+    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "archetype": "Engineering Craft",
+    "vibe": "Recreate the reference from scratch, never fake a photo, and always look at what you rendered.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-01T09:02:25.292516+00:00",
+    "source": "popular_stars",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "skills/bleed-design/SKILL.md"
+    ],
+    "file_shas": {
+      "skills/bleed-design/SKILL.md": "4cdd180f019dd33d18d52fb16fcd86c2f23e343a"
+    },
+    "source_commit": "9d1fad2ce278c229df4bdd22bfe45387020e34b0"
+  },
+  "promptfoo/promptfoo": {
+    "stars": 29108,
+    "language": "TypeScript",
+    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+    "archetype": "Pragmatic Systems",
+    "vibe": "Ship the real workflow, verify the JSON, and never leave main red.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-01T09:02:49.486857+00:00",
+    "source": "popular_stars",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md",
+      ".agents/AGENTS.md",
+      ".github/AGENTS.md",
+      "code-scan-action/AGENTS.md",
+      "drizzle/AGENTS.md",
+      "examples/AGENTS.md",
+      "plugins/AGENTS.md",
+      "site/AGENTS.md",
+      "test/AGENTS.md",
+      "docs/agents/AGENTS.md",
+      "src/app/AGENTS.md",
+      "src/assertions/AGENTS.md",
+      "src/codeScan/AGENTS.md",
+      "src/commands/AGENTS.md",
+      "src/contracts/AGENTS.md",
+      "src/database/AGENTS.md",
+      "src/matchers/AGENTS.md",
+      "src/models/AGENTS.md",
+      "src/prompts/AGENTS.md",
+      "src/providers/AGENTS.md",
+      "src/redteam/AGENTS.md",
+      "src/scheduler/AGENTS.md",
+      "src/server/AGENTS.md",
+      "src/tracing/AGENTS.md",
+      "src/types/AGENTS.md",
+      "src/util/AGENTS.md",
+      "src/validators/AGENTS.md",
+      "test/agentSkills/AGENTS.md",
+      ".agents/skills/redteam-plugin-development/SKILL.md",
+      ".agents/skills/search-params/SKILL.md",
+      ".claude/skills/promptfoo-evals/SKILL.md",
+      ".claude/skills/redteam-plugin-development/SKILL.md",
+      ".claude/skills/search-params/SKILL.md",
+      "site/docs/red-team/AGENTS.md",
+      "src/redteam/plugins/AGENTS.md",
+      "test/fixtures/agent-skills/AGENTS.md",
+      "examples/openai-agents/skills/discount-review/SKILL.md",
+      "plugins/promptfoo/skills/promptfoo-enterprise-scan-template/SKILL.md",
+      "plugins/promptfoo/skills/promptfoo-enterprise-setup/SKILL.md",
+      "plugins/promptfoo/skills/promptfoo-enterprise-target/SKILL.md",
+      "plugins/promptfoo/skills/promptfoo-evals/SKILL.md",
+      "plugins/promptfoo/skills/promptfoo-provider-setup/SKILL.md",
+      "plugins/promptfoo/skills/promptfoo-redteam-run/SKILL.md",
+      "plugins/promptfoo/skills/promptfoo-redteam-setup/SKILL.md",
+      "examples/claude-agent-sdk/plugins/sample-plugin/skills/standards-check/SKILL.md",
+      "examples/claude-agent-sdk/skills/sample-project/.claude/skills/code-review/SKILL.md",
+      "examples/openai-codex-sdk/skills/sample-project/.agents/skills/token-skill/SKILL.md",
+      "examples/claude-agent-sdk/skill-comparison/fixtures/v1/.claude/skills/review-standards/SKILL.md",
+      "examples/claude-agent-sdk/skill-comparison/fixtures/v2/.claude/skills/review-standards/SKILL.md",
+      "examples/openai-codex-sdk/skill-comparison/fixtures/v1/.agents/skills/review-standards/SKILL.md",
+      "examples/openai-codex-sdk/skill-comparison/fixtures/v2/.agents/skills/review-standards/SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "a8a3be2c35283986b3c03e62a417491a5084942c",
+      ".agents/AGENTS.md": "8ceb2497ea6f65ac8f8b5cf165ae2e9b0edf898e",
+      ".github/AGENTS.md": "a4ee1475272a779c7e9ba08795e09511d2f25755",
+      "code-scan-action/AGENTS.md": "9d70c80f75e054363617c9af01b2ef0bbb36b940",
+      "drizzle/AGENTS.md": "64a066bae390d589a50ec326c31d09bcf207963f",
+      "examples/AGENTS.md": "4bfdba6d4b4a71bfaac7afe559e62e4ded44afd6",
+      "plugins/AGENTS.md": "6a9921868ea43c8fae4427a17b56da615d738205",
+      "site/AGENTS.md": "7467568f63aca0530228abf99a5d7793e04a4a5a",
+      "test/AGENTS.md": "00d74f8cc46d43f1d7be99489bba80d8ba90a352",
+      "docs/agents/AGENTS.md": "91a71157c8617e66b200d8d250a2c4dd52c600a3",
+      "src/app/AGENTS.md": "fd26564709da15bcb154dca9caf5a5fda9ea5709",
+      "src/assertions/AGENTS.md": "d86ac4c2e1e7d57a69d71082b9b42105ac96dfee",
+      "src/codeScan/AGENTS.md": "ccf1159954d2cb39eb59325775e4db2f5b3db705",
+      "src/commands/AGENTS.md": "47d51ec0142e7400caac2987835df54bbfe52c8e",
+      "src/contracts/AGENTS.md": "e9350fc6b23a7398550daf6e729bea48e787e3e0",
+      "src/database/AGENTS.md": "db17f0db41b25265d7c1eae752f044569396b6a2",
+      "src/matchers/AGENTS.md": "deba8a2d009e6cf5c1d5e8ea018ee9df17ac3e7b",
+      "src/models/AGENTS.md": "aefd53b411a0c751c7523fc638fd68963904e1a9",
+      "src/prompts/AGENTS.md": "9501b0b01d6a91680504beacf732c7246283d42e",
+      "src/providers/AGENTS.md": "912a74b387dead60a4bc6df43f46e4c4aa6cca9c",
+      "src/redteam/AGENTS.md": "646c1c8f699ce18565974d302ab6bb4ef46d1ab7",
+      "src/scheduler/AGENTS.md": "8cf608cf5d97466674e99bdec975e0403019a0ad",
+      "src/server/AGENTS.md": "82385b9011c96118cb2e6640ffeecbb83d7d90cf",
+      "src/tracing/AGENTS.md": "c6543c792c23777b267c724344db3f95f2dc2a6a",
+      "src/types/AGENTS.md": "3bfcf829f6ff3a93c556bf55b0e1664e76581493",
+      "src/util/AGENTS.md": "62b7ff9e18da59b415111f193b61b342712f44b5",
+      "src/validators/AGENTS.md": "1b774c601f48068df8ae20abd59f42ff12215102",
+      "test/agentSkills/AGENTS.md": "3271f8f9beed14b129b88f12f646e8d801202d21",
+      ".agents/skills/redteam-plugin-development/SKILL.md": "43e067254398e66919e2f6b14db447612d167783",
+      ".agents/skills/search-params/SKILL.md": "a2052c58cb33a323af6fb173b8f6b293ebe2555e",
+      ".claude/skills/promptfoo-evals/SKILL.md": "27686e67c944e78a579563f425ac33f31621c060",
+      ".claude/skills/redteam-plugin-development/SKILL.md": "43e067254398e66919e2f6b14db447612d167783",
+      ".claude/skills/search-params/SKILL.md": "a2052c58cb33a323af6fb173b8f6b293ebe2555e",
+      "site/docs/red-team/AGENTS.md": "b4003a581b93bddfba9f6c4f4a8c2b8ce83302d5",
+      "src/redteam/plugins/AGENTS.md": "5a1881802e2d7ddeec2503b330967e4d41181567",
+      "test/fixtures/agent-skills/AGENTS.md": "aaff60ab6b24a7ab8afeaa9dfc25c35490448aba",
+      "examples/openai-agents/skills/discount-review/SKILL.md": "daed0f9d123ecb924cd0f35a5f74574b458f8dc2",
+      "plugins/promptfoo/skills/promptfoo-enterprise-scan-template/SKILL.md": "82d1b750f81632155ae0943db92bd09effa68bb1",
+      "plugins/promptfoo/skills/promptfoo-enterprise-setup/SKILL.md": "f09b4f57ca4eb65479105709d2e8f91ca246e731",
+      "plugins/promptfoo/skills/promptfoo-enterprise-target/SKILL.md": "c7fca7daa7470d857a69a745e28cd69260e11953",
+      "plugins/promptfoo/skills/promptfoo-evals/SKILL.md": "d1313e185484253ef34ee3bf33f366974a21379c",
+      "plugins/promptfoo/skills/promptfoo-provider-setup/SKILL.md": "720243b29ddfdd16788ca195699dfcd4ad396320",
+      "plugins/promptfoo/skills/promptfoo-redteam-run/SKILL.md": "287d634d755c530a80b4d5b31808130a6d342a2f",
+      "plugins/promptfoo/skills/promptfoo-redteam-setup/SKILL.md": "3f97a4c9a5599e766d4c355c956bf3cd0208c43d",
+      "examples/claude-agent-sdk/plugins/sample-plugin/skills/standards-check/SKILL.md": "bce01b9c1e7174a1232ec1573f23f2392b14f571",
+      "examples/claude-agent-sdk/skills/sample-project/.claude/skills/code-review/SKILL.md": "c4dd2331721e1758dabc3f6bb6bbd43696e2bb2e",
+      "examples/openai-codex-sdk/skills/sample-project/.agents/skills/token-skill/SKILL.md": "b65172abee70012a5f9a8c2ba6900d7c6ca3541c",
+      "examples/claude-agent-sdk/skill-comparison/fixtures/v1/.claude/skills/review-standards/SKILL.md": "ddf654556839067197e5d1f95ac4416e86224803",
+      "examples/claude-agent-sdk/skill-comparison/fixtures/v2/.claude/skills/review-standards/SKILL.md": "ca740bf61dff4936c6f501882f677320337acd1a",
+      "examples/openai-codex-sdk/skill-comparison/fixtures/v1/.agents/skills/review-standards/SKILL.md": "ddf654556839067197e5d1f95ac4416e86224803",
+      "examples/openai-codex-sdk/skill-comparison/fixtures/v2/.agents/skills/review-standards/SKILL.md": "ca740bf61dff4936c6f501882f677320337acd1a"
+    },
+    "source_commit": "81f271fde57ee8417ad4f6a6417427fe3edbd6a9"
+  },
+  "hashgraph-online/awesome-ai-plugins": {
+    "stars": 1393,
+    "language": "Python",
+    "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
+    "archetype": "Pragmatic Systems",
+    "vibe": "A catalog repo that treats its README as source of truth and its generated feeds as reviewable artifacts, not magic.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-01T09:02:54.769837+00:00",
+    "source": "popular_stars",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md",
+      ".agents/skills/list-my-plugin/SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "30102bc78dbde07bc763a65740b8587e42499a13",
+      ".agents/skills/list-my-plugin/SKILL.md": "69a948f5bce23fcba706cdd5af4dc009014fda8e"
+    },
+    "source_commit": "c2da6f9ea320599e84d8c49d2c1c86f97e355d19"
   }
 }

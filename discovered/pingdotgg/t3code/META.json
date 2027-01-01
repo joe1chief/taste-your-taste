@@ -56,17 +56,17 @@
     ".repos/alchemy/packages/domain/skills/alchemy-domain/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "38c980923106e65e8907fdd6acf2e46f96ba39a0",
+    "AGENTS.md": "552cd0447d42eaa532a36cbc162a610f35c2109d",
     "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
     ".cursor/rules/cursor-cloud.mdc": "bd6c4596c6055b54b9408bd8b7cb7e105c28aff1",
     ".repos/alchemy/AGENTS.md": "6e0955e9ff7d98cd95611d4ebf802b273b9d252c",
     ".repos/alchemy/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
     "skills/t3-workflows/SKILL.md": "31920d4215212cb3bb9f99703daaee2155a92ba4",
     ".agents/skills/contribution-triage/SKILL.md": "39d8e91394ac2fea4ea99d134f163da72406ed8b",
-    ".agents/skills/launch-video/SKILL.md": "efd75e8d8a17d0ad140649721043bdfb2090f75a",
+    ".agents/skills/launch-video/SKILL.md": "5b43f3fb56eed549f7b779942b9c45bbe355bb08",
     ".agents/skills/record-feature-clip/SKILL.md": "122a5e800e9b580e3d5f8f7817ebb6554ae83e94",
-    ".agents/skills/test-t3-app/SKILL.md": "91a9db3a8ea9fe904151c00b4fc0a11f57f2ef95",
-    ".agents/skills/test-t3-mobile/SKILL.md": "82f592d35710814c3c90e9ec326958958a1a1663",
+    ".agents/skills/test-t3-app/SKILL.md": "9cb13dc3a6867bc8c27180281e6b5304a161c6e9",
+    ".agents/skills/test-t3-mobile/SKILL.md": "7b3d46ab1c6c665e4858c229eaddd45056323b34",
     ".repos/effect/.agents/AGENTS.md": "0e0ba683112086df005aa61456beab8e1fb30f00",
     ".repos/alchemy/.agents/skills/alchemy-provider/SKILL.md": "6c4f7fa257bcf8173ca5cec8b065ed2e47c7321b",
     ".repos/alchemy/.agents/skills/audit/SKILL.md": "3ad17bb97fa101a6fbcae6d21678f474a094413f",
@@ -99,7 +99,7 @@
   },
   "discovered_at": "2026-10-04T07:34:06.695843+00:00",
   "repo": "pingdotgg/t3code",
-  "source_commit": "cd3b7437b0c4c8b10cb867a50227ae01d2cc4bd4",
+  "source_commit": "1a6ee3e42cf90f2b676d22ae6f9b5aa4ee1cb01d",
   "references": {
     "CLAUDE.md": "AGENTS.md",
     ".repos/alchemy/CLAUDE.md": ".repos/alchemy/AGENTS.md"

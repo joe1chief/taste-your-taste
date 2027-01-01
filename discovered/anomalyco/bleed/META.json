@@ -1,0 +1,29 @@
+{
+  "stars": 1319,
+  "language": "General",
+  "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+  "archetype": "Engineering Craft",
+  "vibe": "Recreate the reference from scratch, never fake a photo, and always look at what you rendered.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2027-01-01T09:02:25.292516+00:00",
+  "files": [
+    "skills/bleed-design/SKILL.md"
+  ],
+  "file_shas": {
+    "skills/bleed-design/SKILL.md": "4cdd180f019dd33d18d52fb16fcd86c2f23e343a"
+  },
+  "source_commit": "9d1fad2ce278c229df4bdd22bfe45387020e34b0",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/anomalyco/bleed",
+  "highlights": [
+    "Hard ban on pasting reference images or faking photographs with cartoon SVGs — every layer must be rebuilt from real editable text, vectors, shaders, and independently sourced high-res photos.",
+    "Mandatory visual verification loop: render.png after edits, 3–4× zoom mask-edge inspection via render.rect, and fonts.missing checks before finishing.",
+    "Explicit layer-planning discipline (canvas, palette, typography, photo sourcing, depth planes bottom-to-top) before the first node.create.",
+    "Anti-default typography stance: do not blindly reach for Inter; use font curation RPCs (fonts.like_paid, fonts.vibe, fonts.pair, fonts.specimen) and verify loaded families.",
+    "Micro-typography precision: percentage-based tracking/leading, tnum for numerals, no horizontal glyph scaling, and exact weight checks to avoid faux styles."
+  ],
+  "assessment": "This skill file reads like a senior art director's checklist encoded as machine-executable constraints. It pairs hard anti-slop prohibitions (no pasted references, no fake photos, no default Inter) with concrete verification steps (render inspection, specimen strips, missing-font checks), which is exactly the right shape for agent instructions: falsifiable rules plus a feedback loop. The depth-plane decomposition and explicit RPC parameter tables make the taste operational rather than aspirational.",
+  "repo": "anomalyco/bleed"
+}

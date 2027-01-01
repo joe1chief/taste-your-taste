@@ -1,0 +1,112 @@
+# Sandbox (`deerflow/sandbox/`)
+
+`Sandbox`, `SandboxProvider`, the local provider, the sandbox tools and pieces all
+providers share: identity, leases, environment policy and bounded downloads.
+Existing remote providers live in `deerflow/community/<provider>/`; some have
+guides.
+
+## Verify
+
+```bash
+cd backend
+python -m pytest tests -q -k "sandbox or local_grep or env_policy"
+make test-blocking-io     # provider lookups run on the event loop
+```
+
+Changes to shell quoting, encoding or path mapping also need a native Windows
+run; portable string assertions do not replace it.
+
+## Paths
+
+- The agent sees `/mnt/user-data/{workspace,uploads,outputs}` and `/mnt/skills`.
+  Virtual paths map to host paths only through the provider's mount table. Tool
+  code resolves `/mnt/user-data/...` only and leaves skills, ACP workspaces and
+  custom mounts virtual, so there is one source of truth per acquire.
+- A virtual parent that has no host directory (the default skills root) is searched
+  through its mounts only. Falling back to the host parent would expose unrelated
+  host files.
+- Error messages translate host paths back to virtual paths at the sandbox
+  boundary. The model must not see host paths.
+- Both `local` and `local:<user>:<thread>` are local sandbox IDs. Use
+  `is_local_sandbox()`.
+
+## Identity, leases and shutdown
+
+- **Sandbox identity is `(user_id, thread_id)`.** Remote IDs come from
+  `derive_sandbox_scope_token`. Changing its output orphans every running
+  container. A lookup miss acquires by user and thread, never by checkpoint ID.
+- **Authorization comes first.** Every sandbox-backed tool call passes the
+  `sandbox:execute` gate before it reuses a persisted sandbox ID or acquires a new
+  one. A restored ID is not proof of permission.
+- **Leases.** Cross-instance ownership decides who can reap. Release after the
+  last local user leaves. Async cleanup waits for the scope lock without a worker
+  and runs blocking cleanup on its own executor, so writes and acquisitions
+  can keep using their pools independently. When a provider is replaced, reject
+  new acquisitions on its old manager and keep its cleanup executor alive
+  until the last admitted acquisition has finished any rollback.
+- **`get()` and `get_scoped()` never block.** They run on the event loop and read
+  process memory only. Store and network calls belong in the acquire path.
+- **Shutdown can be retried.** A provider whose shutdown failed stays registered so
+  that the next attempt can finish. Hosts that drain runs first (the Gateway
+  lifespan) take shutdown ownership before any provider exists; providers created
+  after that skip their own SIGTERM and SIGINT handlers.
+- **Cancellation.** Signal the managed shell before you drain a cancelled command,
+  and stop only the processes that belong to the lease owner.
+
+## Security
+
+- **Environment.** `build_sandbox_env()` removes inherited credential variables.
+  Values from `sandbox.environment` and per-request secrets are added after the
+  scrub. Route every new subprocess launch through it. Channel-managed
+  credentials belong to the integration that uses them.
+- **Network approval** needs a human. Runs with no interactive responder
+  (scheduled, webhook, autonomous, subagent) deny automatically. Never show an
+  approval card that nobody can answer.
+- **Downloads are bounded while reading.** Use `sandbox/download.py`; the smaller
+  of the caller limit and the provider limit applies. A size check after the read
+  is too late.
+- **Skill isolation.** Mount restricted subagents' skills on first use.
+  Keep their mounts separate and map user data to the original thread.
+
+## Tools
+
+- Agent shell commands require a separate execution provider. The local provider
+  serves workspace file operations.
+- Reads open only regular files; a FIFO open would block forever.
+  `write_file(append=True)` is the exception.
+- Tool execution depends on operational arguments only. The `description`
+  argument is a progress label and may be empty.
+- Preserve subprocess working directory handling for direct `LocalSandbox`
+  calls that use the `cmd.exe` fallback.
+- Local overwrites on Linux and macOS publish a new file revision atomically
+  and keep symlink targets and metadata. Check write access without
+  truncating the file. Other hosts encode to UTF-8 before overwriting in place.
+- Line endings are data. Full reads return the stored endings, and `str_replace`
+  matches the endings of the file. Remote providers split with `split_file_lines`,
+  because `splitlines()` also splits on other Unicode separators.
+- A failed or incomplete directory traversal is an error. Returning a partial
+  listing makes the model believe that files do not exist.
+- Outside user data, `search.ignore_rules_for()` hides names like `*.log` and
+  `logs/` unless a glob explicitly requests them. `.upload-*.part` files stay
+  hidden everywhere. The 1 MB limit applies only to directory walks.
+- Classify the search root locally by its mount. Resolved `/mnt/user-data`
+  paths remain user data. Skills and other mounts keep the repository filter.
+  Remote providers call `search.is_user_data_path()` before rewriting paths.
+  On e2b and Tenki, searching `/mnt/user-data` treats the whole backing home
+  (including nested skills) as user data. Searching the home path directly
+  keeps the repository filter.
+- Same-path write serialization is scoped to `(sandbox.id, path)`. Two isolated
+  sandboxes use the same virtual paths and must not contend.
+
+## Adding a provider
+
+New third-party providers ship as independent external packages
+(`sandbox: {use: "pkg.mod:Class"}`), not `deerflow/community/`.
+
+In-tree providers reuse `derive_sandbox_scope_token`, `AcquireSerializer`,
+`WarmPoolLifecycleMixin` (`warm_pool`) and `ownership/` here. Scoped command
+hooks default to pass-through, so stateless providers need no change.
+
+- **A provider reporting a failed read as text returns `ReadFailureText`
+  and sets `marks_read_failures`.** Otherwise `str_replace` refuses an
+  unmarked remote `Error: ...` result on it.

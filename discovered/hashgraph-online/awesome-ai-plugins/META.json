@@ -1,0 +1,31 @@
+{
+  "stars": 1393,
+  "language": "Python",
+  "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
+  "archetype": "Pragmatic Systems",
+  "vibe": "A catalog repo that treats its README as source of truth and its generated feeds as reviewable artifacts, not magic.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2027-01-01T09:02:54.769837+00:00",
+  "files": [
+    "AGENTS.md",
+    ".agents/skills/list-my-plugin/SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "30102bc78dbde07bc763a65740b8587e42499a13",
+    ".agents/skills/list-my-plugin/SKILL.md": "69a948f5bce23fcba706cdd5af4dc009014fda8e"
+  },
+  "source_commit": "c2da6f9ea320599e84d8c49d2c1c86f97e355d19",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+  "highlights": [
+    "Clear source-of-truth boundary: README.md is canonical, plugins.json and marketplace.json are generated feeds.",
+    "Generator is designed for safe iteration: --output-dir for scratch output, --offline for no-network runs, --check for dry comparison.",
+    "Explicit network-safety guidance: scanner and validation scripts touch GitHub and contributed repos, so run them only when external reads are appropriate.",
+    "CI is read-only by design — it never commits or pushes generated files, keeping feed diffs reviewable in the PR.",
+    "Agent handoff section is unusually careful: it forbids the agent from claiming, signing up, or buying on the user's behalf."
+  ],
+  "assessment": "This file shows strong operational taste for a content-plus-tooling repository: it names the canonical artifact, pins the toolchain version, and gives copy-pasteable offline verification commands before any network-touching step. The separation of offline checks from external-read scripts, plus the read-only CI contract, prevents the classic failure mode where generated files drift or get silently rewritten by automation. The agent-handoff block is a notable anti-slop move — it constrains agent behavior around third-party actions rather than just describing the repo.",
+  "repo": "hashgraph-online/awesome-ai-plugins"
+}

@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=f7220745c4298f5c">
-    <img src="assets/almanac/masthead.svg?v=88d5dc4c5056cc7d" alt="Taste Your Taste: 497 tracked projects, 26 curated, 471 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d87a3e7cd8b8c2de">
+    <img src="assets/almanac/masthead.svg?v=1ffa0881418cdbd0" alt="Taste Your Taste: 502 tracked projects, 26 curated, 476 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2026-12-31T08:52:02Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/52933887467)
+Last completed scan: [`2027-01-01T09:02:54Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/53116322855)
 
-`2026-12-31` UTC
+`2027-01-01` UTC
 
-- `daedlock/hyperbox` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/daedlock/hyperbox)
-- `mengxi-ream/read-frog` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/mengxi-ream/read-frog)
-- `PrimeIntellect-ai/prime-rl` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/primeintellect-ai/prime-rl)
-- `togg53192-cmd/jailbreaks` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/togg53192-cmd/jailbreaks)
-- `cursor/plugins` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/cursor/plugins)
+- `hashgraph-online/awesome-ai-plugins` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hashgraph-online/awesome-ai-plugins)
+- `promptfoo/promptfoo` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/promptfoo/promptfoo)
+- `anomalyco/bleed` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/bleed)
+- `bytedance/deer-flow` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bytedance/deer-flow)
+- `hatchet-dev/hatchet` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hatchet-dev/hatchet)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

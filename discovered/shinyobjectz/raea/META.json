@@ -8,13 +8,19 @@
   "analysis_reason": "model",
   "discovered_at": "2026-12-30T08:49:46.359217+00:00",
   "files": [
+    "clouds/new/AGENTS.md",
+    "clouds/new/CLAUDE.md",
     "skills/raea/SKILL.md"
   ],
   "file_shas": {
-    "skills/raea/SKILL.md": "2832889d11a6f1e4aa972c9786575b0eb3342719"
+    "clouds/new/AGENTS.md": "cfa93f19b3de26fc34e20aa544d66884e8b4987e",
+    "clouds/new/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "skills/raea/SKILL.md": "92a7cb357b51bdca3b25c846d8ac300d4912f908"
   },
-  "source_commit": "0c91183ca297a69be8fb018f63f0bbef749fc264",
-  "references": {},
+  "source_commit": "b93fc4a0676b26431537b3cb64536d27299cd49a",
+  "references": {
+    "clouds/new/CLAUDE.md": "clouds/new/AGENTS.md"
+  },
   "context_paths": [],
   "url": "https://github.com/shinyobjectz/raea",
   "highlights": [
