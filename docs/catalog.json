@@ -1,32 +1,1246 @@
 {
   "schema_version": 2,
-  "source_sha256": "848384be14e42872488903ec943b7b4f3512fd8180c0127309403c8ccaf88961",
+  "source_sha256": "49b06df460c2bfbbf54a70eb26f7f9cd601a4c91ff6a1037dfc670a565994a1f",
   "last_scan": {
-    "completed_at": "2027-01-01T09:02:54Z",
-    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/53116322855",
+    "completed_at": "2027-01-02T08:42:11Z",
+    "run_url": "https://github.com/joe1chief/taste-your-taste/actions/runs/53273370516",
     "analysis": {
       "state": "healthy",
       "configured": true,
-      "analyses": 21,
-      "model_completed": 19,
-      "deterministic": 2,
-      "provider_requests": 19,
+      "analyses": 29,
+      "model_completed": 25,
+      "deterministic": 4,
+      "provider_requests": 25,
       "provider_failures": 0,
       "blocked_http_status": null,
       "blocked_error_code": null,
       "reasons": {
-        "identical_prompt_slices": 2,
-        "model": 19
+        "identical_prompt_slices": 4,
+        "model": 25
       }
     }
   },
-  "latest_update": "2027-01-01T09:02:54Z",
+  "latest_update": "2027-01-02T08:42:11Z",
   "counts": {
-    "total": 502,
+    "total": 507,
     "curated": 26,
-    "discovered": 476
+    "discovered": 481
   },
   "projects": [
+    {
+      "repo": "shanselman/gputaskman",
+      "status": "discovered",
+      "stars": 4256,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Every byte must confess its provenance \u2014 measured, inferred, or unknown \u2014 or it doesn't get summed.",
+      "file": "AGENTS.md, .github/skills/verify/SKILL.md",
+      "highlight": "Provenance is the single governing rule: every number is measured, inferred, estimated, or runtime-reported, and the UI/JSON must label which \u2014 never present an inference as a measurement.",
+      "highlights": [
+        "Provenance is the single governing rule: every number is measured, inferred, estimated, or runtime-reported, and the UI/JSON must label which \u2014 never present an inference as a measurement.",
+        "Only measured bytes are summed; inferred rows (WSL, container guesses) sit under their parent total and are never added again, and unknown is null/n/a, never zero.",
+        "Evidence ladder for model detection (api > mapped > cmdline > path-arg > installed) with explicit rules on what can corroborate what and what stays informational only."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": ".github/skills/verify/SKILL.md",
+          "path": "discovered/shanselman/gputaskman/.github/skills/verify/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/shanselman/gputaskman/.github/skills/verify/SKILL.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/shanselman/gputaskman/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/shanselman/gputaskman/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/shanselman/gputaskman",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shanselman/gputaskman",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2027-01-02T08:42:11Z",
+      "updated_at": "2027-01-02T08:42:11Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "DavidHDev/react-bits",
+      "status": "discovered",
+      "stars": 56995,
+      "language": "JavaScript",
+      "archetype": "Engineering Craft",
+      "vibe": "Design the page someone came to see, then make the motion earn its place.",
+      "file": "skills/react-bits/SKILL.md",
+      "highlight": "Starts from the actual screen, content, and design tokens rather than from a component catalog, and treats examples as ways to think, never templates to repeat.",
+      "highlights": [
+        "Starts from the actual screen, content, and design tokens rather than from a component catalog, and treats examples as ways to think, never templates to repeat.",
+        "Requires a still-frame test: if every effect stops, the hierarchy must survive, and essential text must be visible on first paint.",
+        "Backgrounds are scoped to positioned sections, never fixed to the viewport, with shading behind text and fades into the next surface."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "skills/react-bits/SKILL.md",
+          "path": "discovered/davidhdev/react-bits/skills/react-bits/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/davidhdev/react-bits/skills/react-bits/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/DavidHDev/react-bits",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/davidhdev/react-bits",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2027-01-02T08:42:06Z",
+      "updated_at": "2027-01-02T08:42:06Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "status": "discovered",
+      "stars": 6089,
+      "language": "Python",
+      "archetype": "Engineering Craft",
+      "vibe": "Docs are code: every page has a contract, a gate, and a reader's next action.",
+      "file": "docs/AGENTS.md, examples/receivables-aging/SKILL.md, examples/revenue-retention/SKILL.md, examples/shared-answer-key/SKILL.md, skills/skillevaluator/SKILL.md, tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md, tests/fixtures/skills/lookup-code/SKILL.md, tests/fixtures/skills/simple/SKILL.md, src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md, src/skillevaluator/tier3/reference_skills/calculator/SKILL.md, src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md, src/skillevaluator/tier3/reference_skills/task-list/SKILL.md, src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md",
+      "highlight": "Entry pages must lead with a runnable command and expected output; reference contracts are pushed to linked pages.",
+      "highlights": [
+        "Entry pages must lead with a runnable command and expected output; reference contracts are pushed to linked pages.",
+        "Explicit MDX hazard rules: bare `<` and `{` must be backticked, and `<https://...>` autolinks are banned.",
+        "Link discipline is enforced by tooling \u2014 site paths for published pages, GitHub URLs for repo-only files, and a repo-wide grep on rename."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "docs/AGENTS.md",
+          "path": "discovered/nvidia/skillevaluator/docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/docs/AGENTS.md"
+        },
+        {
+          "name": "examples/receivables-aging/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/examples/receivables-aging/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/examples/receivables-aging/SKILL.md"
+        },
+        {
+          "name": "examples/revenue-retention/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/examples/revenue-retention/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/examples/revenue-retention/SKILL.md"
+        },
+        {
+          "name": "examples/shared-answer-key/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/examples/shared-answer-key/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/examples/shared-answer-key/SKILL.md"
+        },
+        {
+          "name": "skills/skillevaluator/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/skills/skillevaluator/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/skills/skillevaluator/SKILL.md"
+        },
+        {
+          "name": "src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md"
+        },
+        {
+          "name": "src/skillevaluator/tier3/reference_skills/calculator/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/calculator/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/calculator/SKILL.md"
+        },
+        {
+          "name": "src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md"
+        },
+        {
+          "name": "src/skillevaluator/tier3/reference_skills/task-list/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/task-list/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/task-list/SKILL.md"
+        },
+        {
+          "name": "src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md"
+        },
+        {
+          "name": "tests/fixtures/skills/lookup-code/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/tests/fixtures/skills/lookup-code/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/tests/fixtures/skills/lookup-code/SKILL.md"
+        },
+        {
+          "name": "tests/fixtures/skills/simple/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/tests/fixtures/skills/simple/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/tests/fixtures/skills/simple/SKILL.md"
+        },
+        {
+          "name": "tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md",
+          "path": "discovered/nvidia/skillevaluator/tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/nvidia/skillevaluator/tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/skillevaluator",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2027-01-02T08:42:03Z",
+      "updated_at": "2027-01-02T08:42:03Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "huggingface/speech-to-speech",
+      "status": "discovered",
+      "stars": 14919,
+      "language": "Python",
+      "archetype": "Defensive Architect",
+      "vibe": "Guardrails first: no surprise merges, no rewritten history, no untested prompt changes.",
+      "file": "AGENTS.md",
+      "highlight": "Explicit merge authorization required, with a fresh confirmation immediately before merging into main.",
+      "highlights": [
+        "Explicit merge authorization required, with a fresh confirmation immediately before merging into main.",
+        "History is append-only on open PRs: no amend, squash, rebase-rewrite, or force-push unless explicitly requested.",
+        "Behavioral changes to prompts, chat templates, tool handling, or LLM backend must be validated with a tool-use conversation eval compared against main."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/huggingface/speech-to-speech/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/huggingface/speech-to-speech/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/huggingface/speech-to-speech",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/huggingface/speech-to-speech",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2027-01-02T08:41:55Z",
+      "updated_at": "2027-01-02T08:41:55Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "google/osv-scanner",
+      "status": "discovered",
+      "stars": 12760,
+      "language": "Go",
+      "archetype": "Engineering Craft",
+      "vibe": "A disciplined external contributor who ships one surgical change at a time and lets names, types, and tests do the talking.",
+      "file": "AGENTS.md",
+      "highlight": "Strict Issue Assignment -> Pull Request workflow with explicit prohibition on touching issues assigned to others.",
+      "highlights": [
+        "Strict Issue Assignment -> Pull Request workflow with explicit prohibition on touching issues assigned to others.",
+        "Anti-comment-slop doctrine: default to no comment, one line max, state what the code must preserve rather than its history.",
+        "Scope discipline: one change per PR, no drive-by refactors, reformatting, or renames."
+      ],
+      "evolution_count": 0,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/google/osv-scanner/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/google/osv-scanner/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/google/osv-scanner",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/google/osv-scanner",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2027-01-02T08:41:51Z",
+      "updated_at": "2027-01-02T08:41:51Z",
+      "latest_change": "New discovery",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "status": "discovered",
+      "stars": 54916,
+      "language": "TypeScript",
+      "archetype": "Pragmatic Systems",
+      "vibe": "Write HTML, render video \u2014 but only after the linter, the browser gate, and determinism all say yes.",
+      "file": "AGENTS.md, CLAUDE.md, docs/AGENTS.md, packages/aws-lambda/AGENTS.md, packages/cli/AGENTS.md, packages/gcp-cloud-run/AGENTS.md, packages/studio/AGENTS.md, skills/figma/SKILL.md, skills/hyperframes-cli/SKILL.md, skills/hyperframes-registry/SKILL.md, skills/hyperframes/SKILL.md, skills/media-use/SKILL.md, skills/remotion-to-hyperframes/SKILL.md, skills/reverse-any-video/SKILL.md, skills/slideshow/SKILL.md, skills/style-sampling/SKILL.md, .agents/skills/captions-overlay/SKILL.md, .agents/skills/changelog-video/SKILL.md, .agents/skills/cut-the-curve/SKILL.md, .agents/skills/motion-doctrine/SKILL.md, .agents/skills/oversized-cursor/SKILL.md, .agents/skills/seam-craft/SKILL.md, .claude/skills/captions-overlay/SKILL.md, .claude/skills/changelog-video/SKILL.md, .claude/skills/cut-the-curve/SKILL.md, .claude/skills/motion-doctrine/SKILL.md, .claude/skills/oversized-cursor/SKILL.md, .claude/skills/seam-craft/SKILL.md, registry/blocks/canopy-part-title/SKILL.md, registry/blocks/code-slice-hero/SKILL.md, registry/blocks/cuboid-carousel/SKILL.md, registry/blocks/frost-sequence-camera-orbit/SKILL.md, registry/blocks/glass-shard-title/SKILL.md, registry/blocks/orbit-card/SKILL.md, registry/blocks/wireframe-portal-title/SKILL.md, scripts/fixtures/registry-pinned-command/SKILL.md, skills/community/agent-wrapped/SKILL.md, skills/handover/embedded-captions/SKILL.md, skills/handover/general-video/SKILL.md, skills/handover/hyperframes-animation/SKILL.md, skills/handover/motion-graphics/SKILL.md, skills/handover/music-to-video/SKILL.md, skills/handover/pr-to-video/SKILL.md, skills/handover/product-launch-video/SKILL.md, docs/.mintlify/skills/hyperframes-docs/SKILL.md, packages/cli/src/templates/_shared/AGENTS.md, packages/cli/src/templates/_shared/CLAUDE.md",
+      "highlight": "Skills-first onboarding: agents must install and read the /hyperframes router skill before writing any composition, because generic docs miss framework-specific patterns.",
+      "highlights": [
+        "Skills-first onboarding: agents must install and read the /hyperframes router skill before writing any composition, because generic docs miss framework-specific patterns.",
+        "Two-stage validation gate for every composition: static `hyperframes lint` plus a headless-Chrome `hyperframes check` covering runtime errors, layout, motion, and WCAG contrast \u2014 both must pass before work is considered done.",
+        "Deterministic rendering is a hard rule: no `Date.now()`, no unseeded `Math.random()`, no render-time network fetches."
+      ],
+      "evolution_count": 53,
+      "raw_files": [
+        {
+          "name": ".agents/skills/captions-overlay/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.agents/skills/captions-overlay/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/captions-overlay/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/changelog-video/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.agents/skills/changelog-video/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/changelog-video/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/cut-the-curve/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.agents/skills/cut-the-curve/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/cut-the-curve/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/motion-doctrine/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.agents/skills/motion-doctrine/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/motion-doctrine/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/oversized-cursor/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.agents/skills/oversized-cursor/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/oversized-cursor/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/seam-craft/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.agents/skills/seam-craft/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/seam-craft/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/captions-overlay/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.claude/skills/captions-overlay/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/captions-overlay/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/changelog-video/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.claude/skills/changelog-video/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/changelog-video/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/cut-the-curve/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.claude/skills/cut-the-curve/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/cut-the-curve/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/motion-doctrine/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.claude/skills/motion-doctrine/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/motion-doctrine/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/oversized-cursor/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.claude/skills/oversized-cursor/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/oversized-cursor/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/seam-craft/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/.claude/skills/seam-craft/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/seam-craft/SKILL.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/heygen-com/hyperframes/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/CLAUDE.md"
+        },
+        {
+          "name": "docs/.mintlify/skills/hyperframes-docs/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/docs/.mintlify/skills/hyperframes-docs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/docs/.mintlify/skills/hyperframes-docs/SKILL.md"
+        },
+        {
+          "name": "docs/AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/docs/AGENTS.md"
+        },
+        {
+          "name": "packages/aws-lambda/AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/packages/aws-lambda/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/aws-lambda/AGENTS.md"
+        },
+        {
+          "name": "packages/cli/AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/packages/cli/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/cli/AGENTS.md"
+        },
+        {
+          "name": "packages/cli/src/templates/_shared/AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/AGENTS.md"
+        },
+        {
+          "name": "packages/cli/src/templates/_shared/CLAUDE.md",
+          "path": "discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/CLAUDE.md"
+        },
+        {
+          "name": "packages/gcp-cloud-run/AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/packages/gcp-cloud-run/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/gcp-cloud-run/AGENTS.md"
+        },
+        {
+          "name": "packages/studio/AGENTS.md",
+          "path": "discovered/heygen-com/hyperframes/packages/studio/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/studio/AGENTS.md"
+        },
+        {
+          "name": "registry/blocks/canopy-part-title/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/registry/blocks/canopy-part-title/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/canopy-part-title/SKILL.md"
+        },
+        {
+          "name": "registry/blocks/code-slice-hero/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/registry/blocks/code-slice-hero/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/code-slice-hero/SKILL.md"
+        },
+        {
+          "name": "registry/blocks/cuboid-carousel/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/registry/blocks/cuboid-carousel/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/cuboid-carousel/SKILL.md"
+        },
+        {
+          "name": "registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md"
+        },
+        {
+          "name": "registry/blocks/glass-shard-title/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/registry/blocks/glass-shard-title/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/glass-shard-title/SKILL.md"
+        },
+        {
+          "name": "registry/blocks/orbit-card/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/registry/blocks/orbit-card/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/orbit-card/SKILL.md"
+        },
+        {
+          "name": "registry/blocks/wireframe-portal-title/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/registry/blocks/wireframe-portal-title/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/wireframe-portal-title/SKILL.md"
+        },
+        {
+          "name": "scripts/fixtures/registry-pinned-command/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md"
+        },
+        {
+          "name": "skills/community/agent-wrapped/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/community/agent-wrapped/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/community/agent-wrapped/SKILL.md"
+        },
+        {
+          "name": "skills/figma/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/figma/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/figma/SKILL.md"
+        },
+        {
+          "name": "skills/handover/embedded-captions/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/handover/embedded-captions/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/handover/embedded-captions/SKILL.md"
+        },
+        {
+          "name": "skills/handover/general-video/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/handover/general-video/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/handover/general-video/SKILL.md"
+        },
+        {
+          "name": "skills/handover/hyperframes-animation/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/handover/hyperframes-animation/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/handover/hyperframes-animation/SKILL.md"
+        },
+        {
+          "name": "skills/handover/motion-graphics/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/handover/motion-graphics/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/handover/motion-graphics/SKILL.md"
+        },
+        {
+          "name": "skills/handover/music-to-video/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/handover/music-to-video/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/handover/music-to-video/SKILL.md"
+        },
+        {
+          "name": "skills/handover/pr-to-video/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/handover/pr-to-video/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/handover/pr-to-video/SKILL.md"
+        },
+        {
+          "name": "skills/handover/product-launch-video/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/handover/product-launch-video/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/handover/product-launch-video/SKILL.md"
+        },
+        {
+          "name": "skills/hyperframes/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/hyperframes/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/hyperframes/SKILL.md"
+        },
+        {
+          "name": "skills/hyperframes-cli/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/hyperframes-cli/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/hyperframes-cli/SKILL.md"
+        },
+        {
+          "name": "skills/hyperframes-registry/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/hyperframes-registry/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/hyperframes-registry/SKILL.md"
+        },
+        {
+          "name": "skills/media-use/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/media-use/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/media-use/SKILL.md"
+        },
+        {
+          "name": "skills/remotion-to-hyperframes/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/remotion-to-hyperframes/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/remotion-to-hyperframes/SKILL.md"
+        },
+        {
+          "name": "skills/reverse-any-video/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/reverse-any-video/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/reverse-any-video/SKILL.md"
+        },
+        {
+          "name": "skills/slideshow/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/slideshow/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/slideshow/SKILL.md"
+        },
+        {
+          "name": "skills/style-sampling/SKILL.md",
+          "path": "discovered/heygen-com/hyperframes/skills/style-sampling/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/style-sampling/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heygen-com/hyperframes",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/3",
+      "discovered_at": "2026-10-01T07:59:00Z",
+      "updated_at": "2027-01-02T08:41:44Z",
+      "latest_change": "File added",
+      "llm_powered": false,
+      "analysis_reason": "file_added"
+    },
+    {
+      "repo": "stablyai/orca",
+      "status": "discovered",
+      "stars": 88175,
+      "language": "TypeScript",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
+      "file": "AGENTS.md, tests/AGENTS.md, skills/jira-tickets/SKILL.md, skills/linear-tickets/SKILL.md, skills/orca-cli/SKILL.md, skills/orca-computer-use/SKILL.md, skills/orca-emulator-android/SKILL.md, skills/orca-emulator/SKILL.md, skills/orca-jira/SKILL.md, skills/orca-linear/SKILL.md, skills/orca-per-workspace-env/SKILL.md, skills/orca-plugin-authoring/SKILL.md, skills/orchestration/SKILL.md, tests/e2e/AGENTS.md, docs/agents-md-refs/review-and-submit/SKILL.md, src/main/daemon/AGENTS.md, tests/tools/native-chat-lab/AGENTS.md, resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md, src/renderer/src/store/AGENTS.md, src/renderer/src/components/native-chat/composer/AGENTS.md",
+      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+      "highlights": [
+        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
+        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
+        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
+      ],
+      "evolution_count": 45,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/stablyai/orca/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
+        },
+        {
+          "name": "docs/agents-md-refs/review-and-submit/SKILL.md",
+          "path": "discovered/stablyai/orca/docs/agents-md-refs/review-and-submit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/docs/agents-md-refs/review-and-submit/SKILL.md"
+        },
+        {
+          "name": "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md",
+          "path": "discovered/stablyai/orca/resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md"
+        },
+        {
+          "name": "skills/jira-tickets/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/jira-tickets/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/jira-tickets/SKILL.md"
+        },
+        {
+          "name": "skills/linear-tickets/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/linear-tickets/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/linear-tickets/SKILL.md"
+        },
+        {
+          "name": "skills/orca-cli/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-cli/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-cli/SKILL.md"
+        },
+        {
+          "name": "skills/orca-computer-use/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-computer-use/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-computer-use/SKILL.md"
+        },
+        {
+          "name": "skills/orca-emulator/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-emulator/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-emulator/SKILL.md"
+        },
+        {
+          "name": "skills/orca-emulator-android/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-emulator-android/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-emulator-android/SKILL.md"
+        },
+        {
+          "name": "skills/orca-jira/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-jira/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-jira/SKILL.md"
+        },
+        {
+          "name": "skills/orca-linear/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-linear/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-linear/SKILL.md"
+        },
+        {
+          "name": "skills/orca-per-workspace-env/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-per-workspace-env/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-per-workspace-env/SKILL.md"
+        },
+        {
+          "name": "skills/orca-plugin-authoring/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orca-plugin-authoring/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-plugin-authoring/SKILL.md"
+        },
+        {
+          "name": "skills/orchestration/SKILL.md",
+          "path": "discovered/stablyai/orca/skills/orchestration/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orchestration/SKILL.md"
+        },
+        {
+          "name": "src/main/daemon/AGENTS.md",
+          "path": "discovered/stablyai/orca/src/main/daemon/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/src/main/daemon/AGENTS.md"
+        },
+        {
+          "name": "src/renderer/src/components/native-chat/composer/AGENTS.md",
+          "path": "discovered/stablyai/orca/src/renderer/src/components/native-chat/composer/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/src/renderer/src/components/native-chat/composer/AGENTS.md"
+        },
+        {
+          "name": "src/renderer/src/store/AGENTS.md",
+          "path": "discovered/stablyai/orca/src/renderer/src/store/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/src/renderer/src/store/AGENTS.md"
+        },
+        {
+          "name": "tests/AGENTS.md",
+          "path": "discovered/stablyai/orca/tests/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/tests/AGENTS.md"
+        },
+        {
+          "name": "tests/e2e/AGENTS.md",
+          "path": "discovered/stablyai/orca/tests/e2e/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/tests/e2e/AGENTS.md"
+        },
+        {
+          "name": "tests/tools/native-chat-lab/AGENTS.md",
+          "path": "discovered/stablyai/orca/tests/tools/native-chat-lab/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/tests/tools/native-chat-lab/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/stablyai/orca",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
+      "discovered_at": "2026-10-09T08:09:37Z",
+      "updated_at": "2027-01-02T08:41:38Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "status": "curated",
+      "stars": 390800,
+      "language": "Rust / C",
+      "archetype": "Defensive Architect",
+      "vibe": "Archived agent instructions.",
+      "file": "AGENTS.md",
+      "highlight": "Explore the archived source instructions.",
+      "highlights": [],
+      "evolution_count": 186,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "curated/openclaw/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/openclaw/openclaw",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
+      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
+      "issue_url": null,
+      "discovered_at": null,
+      "updated_at": "2027-01-02T08:41:34Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "status": "discovered",
+      "stars": 1688,
+      "language": "C#",
+      "archetype": "Defensive Architect",
+      "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
+      "file": "CLAUDE.md",
+      "highlight": "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+      "highlights": [
+        "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
+        "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
+        "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE."
+      ],
+      "evolution_count": 3,
+      "raw_files": [
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/zaneris/passenger/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zaneris/passenger/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/Zaneris/passenger",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-16T12:58:54Z",
+      "updated_at": "2027-01-02T08:40:45Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "status": "discovered",
+      "stars": 21662,
+      "language": "Python",
+      "archetype": "Engineering Craft",
+      "vibe": "Channel your inner Samuel Colvin: the public API is the product, so ship the right design slowly rather than the fast one.",
+      "file": "AGENTS.md, docs/AGENTS.md, tests/AGENTS.md, .github/workflows/AGENTS.md, docs/.cursor/rules.mdc, docs/harness/AGENTS.md, docs/model_aliases/AGENTS.md, docs/realtime/AGENTS.md, docs/realtime/gemini.md, pydantic_ai_slim/pydantic_ai/AGENTS.md, src/pydantic_ai_harness/AGENTS.md, src/pydantic_ai_pax/AGENTS.md, tests/benchmarks/AGENTS.md, tests/harness/AGENTS.md, .agents/skills/add-new-model/SKILL.md, .agents/skills/adding-a-provider-api-feature/SKILL.md, .agents/skills/adopt-pr/SKILL.md, .agents/skills/branch-context/SKILL.md, .agents/skills/complete-partial-pr/SKILL.md, .agents/skills/docs-parity-reviewer/SKILL.md, .agents/skills/file-followup-issue/SKILL.md, .agents/skills/i-have-adhd/SKILL.md, .agents/skills/initialize-worktree/SKILL.md, .agents/skills/poweruser-feature-audit/SKILL.md, .agents/skills/pre-push-review/SKILL.md, .agents/skills/pushing-commits-to-the-repo/SKILL.md, .agents/skills/refresh-issue-brief/SKILL.md, .claude/skills/testing-skill/SKILL.md, pydantic_ai_slim/pydantic_ai/agent/AGENTS.md, pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md, pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md, pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md, pydantic_ai_slim/pydantic_ai/images/AGENTS.md, pydantic_ai_slim/pydantic_ai/models/AGENTS.md, pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md, pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md, pydantic_ai_slim/pydantic_ai/providers/AGENTS.md, pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md, pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md, pydantic_ai_slim/pydantic_ai/ui/AGENTS.md, pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md, pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md, pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md, pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md, src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md, src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md, tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md",
+      "highlight": "The agent's primary loyalty is to the project and its whole user base, not the individual requester \u2014 it is explicitly the first line of defense against low-quality contributions.",
+      "highlights": [
+        "The agent's primary loyalty is to the project and its whole user base, not the individual requester \u2014 it is explicitly the first line of defense against low-quality contributions.",
+        "Bug fixes must be the narrowest change that resolves a reproduced defect (often one line plus one regression test); 'others might also be affected' hunches are explicitly unacceptable.",
+        "Surfaces are nested, not peer: a fix motivated by a narrow surface must not move observable behavior on a wider one, and documenting the change doesn't excuse it."
+      ],
+      "evolution_count": 56,
+      "raw_files": [
+        {
+          "name": ".agents/skills/add-new-model/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/add-new-model/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/add-new-model/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/adding-a-provider-api-feature/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/adding-a-provider-api-feature/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/adding-a-provider-api-feature/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/adopt-pr/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/adopt-pr/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/adopt-pr/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/branch-context/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/branch-context/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/branch-context/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/complete-partial-pr/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/complete-partial-pr/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/complete-partial-pr/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/docs-parity-reviewer/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/docs-parity-reviewer/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/docs-parity-reviewer/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/file-followup-issue/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/file-followup-issue/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/file-followup-issue/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/i-have-adhd/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/i-have-adhd/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/i-have-adhd/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/initialize-worktree/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/initialize-worktree/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/initialize-worktree/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/poweruser-feature-audit/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/poweruser-feature-audit/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/poweruser-feature-audit/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/pre-push-review/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/pre-push-review/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/pre-push-review/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/pushing-commits-to-the-repo/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/pushing-commits-to-the-repo/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/pushing-commits-to-the-repo/SKILL.md"
+        },
+        {
+          "name": ".agents/skills/refresh-issue-brief/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.agents/skills/refresh-issue-brief/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.agents/skills/refresh-issue-brief/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/testing-skill/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/.claude/skills/testing-skill/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.claude/skills/testing-skill/SKILL.md"
+        },
+        {
+          "name": ".github/workflows/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/.github/workflows/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/.github/workflows/AGENTS.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/AGENTS.md"
+        },
+        {
+          "name": "docs/.cursor/rules.mdc",
+          "path": "discovered/pydantic/pydantic-ai/docs/.cursor/rules.mdc",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/docs/.cursor/rules.mdc"
+        },
+        {
+          "name": "docs/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/docs/AGENTS.md"
+        },
+        {
+          "name": "docs/harness/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/docs/harness/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/docs/harness/AGENTS.md"
+        },
+        {
+          "name": "docs/model_aliases/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/docs/model_aliases/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/docs/model_aliases/AGENTS.md"
+        },
+        {
+          "name": "docs/realtime/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/docs/realtime/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/docs/realtime/AGENTS.md"
+        },
+        {
+          "name": "docs/realtime/gemini.md",
+          "path": "discovered/pydantic/pydantic-ai/docs/realtime/gemini.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/docs/realtime/gemini.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/agent/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/agent/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/agent/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/images/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/images/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/images/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/models/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/models/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/models/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/providers/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/providers/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/providers/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md"
+        },
+        {
+          "name": "pydantic_ai_slim/pydantic_ai/ui/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/ui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/pydantic_ai_slim/pydantic_ai/ui/AGENTS.md"
+        },
+        {
+          "name": "src/pydantic_ai_harness/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/src/pydantic_ai_harness/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/src/pydantic_ai_harness/AGENTS.md"
+        },
+        {
+          "name": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md"
+        },
+        {
+          "name": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md"
+        },
+        {
+          "name": "src/pydantic_ai_pax/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/src/pydantic_ai_pax/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/src/pydantic_ai_pax/AGENTS.md"
+        },
+        {
+          "name": "tests/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/tests/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/tests/AGENTS.md"
+        },
+        {
+          "name": "tests/benchmarks/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/tests/benchmarks/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/tests/benchmarks/AGENTS.md"
+        },
+        {
+          "name": "tests/harness/AGENTS.md",
+          "path": "discovered/pydantic/pydantic-ai/tests/harness/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/tests/harness/AGENTS.md"
+        },
+        {
+          "name": "tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md",
+          "path": "discovered/pydantic/pydantic-ai/tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/pydantic/pydantic-ai",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/pydantic-ai",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-12T16:15:48Z",
+      "updated_at": "2027-01-02T08:40:33Z",
+      "latest_change": "File added",
+      "llm_powered": false,
+      "analysis_reason": "file_added"
+    },
+    {
+      "repo": "anomalyco/blood",
+      "status": "discovered",
+      "stars": 10209,
+      "language": "C",
+      "archetype": "Defensive Architect",
+      "vibe": "Self-hosting purist who deletes the old path, extends the owner, and measures before touching a single line.",
+      "file": "AGENTS.md, CLAUDE.md, apps/bgrep/AGENTS.md, compiler/llvm/AGENTS.md, pkg/sql/AGENTS.md, pkg/terminal/AGENTS.md, pkg/ui/AGENTS.md, skills/blood/SKILL.md, pkg/ui/linux/AGENTS.md",
+      "highlight": "Zero back-compat policy: no @deprecated, compat layers, or legacy wrappers \u2014 delete the old path and sweep callers, docs, and CI in one commit.",
+      "highlights": [
+        "Zero back-compat policy: no @deprecated, compat layers, or legacy wrappers \u2014 delete the old path and sweep callers, docs, and CI in one commit.",
+        "One canonical thing: one type, API, knob, and flag per concept; never mirror an owner locally, extend it or flag the upstream gap.",
+        "Canonical caches only: reuse Stage<R> or store_v2, no bespoke caches or raw BLAKE3 calls outside the digest and store owners."
+      ],
+      "evolution_count": 24,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/anomalyco/blood/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/AGENTS.md"
+        },
+        {
+          "name": "CLAUDE.md",
+          "path": "discovered/anomalyco/blood/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/CLAUDE.md"
+        },
+        {
+          "name": "apps/bgrep/AGENTS.md",
+          "path": "discovered/anomalyco/blood/apps/bgrep/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/apps/bgrep/AGENTS.md"
+        },
+        {
+          "name": "compiler/llvm/AGENTS.md",
+          "path": "discovered/anomalyco/blood/compiler/llvm/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/compiler/llvm/AGENTS.md"
+        },
+        {
+          "name": "pkg/sql/AGENTS.md",
+          "path": "discovered/anomalyco/blood/pkg/sql/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/sql/AGENTS.md"
+        },
+        {
+          "name": "pkg/terminal/AGENTS.md",
+          "path": "discovered/anomalyco/blood/pkg/terminal/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/terminal/AGENTS.md"
+        },
+        {
+          "name": "pkg/ui/AGENTS.md",
+          "path": "discovered/anomalyco/blood/pkg/ui/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/ui/AGENTS.md"
+        },
+        {
+          "name": "pkg/ui/linux/AGENTS.md",
+          "path": "discovered/anomalyco/blood/pkg/ui/linux/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/ui/linux/AGENTS.md"
+        },
+        {
+          "name": "skills/blood/SKILL.md",
+          "path": "discovered/anomalyco/blood/skills/blood/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/skills/blood/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/anomalyco/blood",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/blood",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-25T08:19:33Z",
+      "updated_at": "2027-01-02T08:40:16Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "status": "discovered",
+      "stars": 40043,
+      "language": "Rust",
+      "archetype": "Defensive Architect",
+      "vibe": "Keep the core pure, the boundaries explicit, and every user-facing failure handled.",
+      "file": "AGENTS.md, skills/llmfit-advisor/SKILL.md",
+      "highlight": "No unsafe code and no unwrap on user-facing paths; internal invariants may use descriptive expect only.",
+      "highlights": [
+        "No unsafe code and no unwrap on user-facing paths; internal invariants may use descriptive expect only.",
+        "TUI rendering is stateless, with tui_events.rs as the sole mutation point for App state.",
+        "Fit analysis is VRAM-first with ordered fit levels and five explicit run modes, preventing ad hoc ranking changes."
+      ],
+      "evolution_count": 2,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/alexsjones/llmfit/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/alexsjones/llmfit/AGENTS.md"
+        },
+        {
+          "name": "skills/llmfit-advisor/SKILL.md",
+          "path": "discovered/alexsjones/llmfit/skills/llmfit-advisor/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/alexsjones/llmfit/skills/llmfit-advisor/SKILL.md"
+        }
+      ],
+      "source_url": "https://github.com/AlexsJones/llmfit",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alexsjones/llmfit",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2026-12-13T15:13:19Z",
+      "updated_at": "2027-01-02T08:39:36Z",
+      "latest_change": "File added",
+      "llm_powered": false,
+      "analysis_reason": "file_added"
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "status": "discovered",
+      "stars": 8866,
+      "language": "Go",
+      "archetype": "Defensive Architect",
+      "vibe": "Guard the perimeter, name the invariant, and never let CI phone home.",
+      "file": "AGENTS.md, .cursor/rules/code-comments.mdc, .cursor/rules/docs-snippet-workflow.mdc, .cursor/rules/docs-writing-style.mdc, .cursor/rules/sdk-reference-docs.mdc, .cursor/rules/taskfile.mdc, .cursor/rules/typescript-e2e-tests.mdc, .github/instructions/analytics.instructions.md, .github/instructions/comments.instructions.md, frontend/docs/AGENTS.md, .claude/skills/build-tui-view/SKILL.md, .claude/skills/sdk-reference-docs/SKILL.md, sdks/ruby/src/CLAUDE.md, cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md",
+      "highlight": "CI boots must explicitly set SERVER_SECURITY_CHECK_ENABLED=false to prevent telemetry phoning home to security.hatchet.run",
+      "highlights": [
+        "CI boots must explicitly set SERVER_SECURITY_CHECK_ENABLED=false to prevent telemetry phoning home to security.hatchet.run",
+        "Comments must state current invariants, never narrate the old implementation or 'preserve original behavior'",
+        "Tests must describe structural properties (e.g. dense_high_action_fanout) rather than leaking customer, tenant, or production namespace names"
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": ".claude/skills/build-tui-view/SKILL.md",
+          "path": "discovered/hatchet-dev/hatchet/.claude/skills/build-tui-view/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.claude/skills/build-tui-view/SKILL.md"
+        },
+        {
+          "name": ".claude/skills/sdk-reference-docs/SKILL.md",
+          "path": "discovered/hatchet-dev/hatchet/.claude/skills/sdk-reference-docs/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.claude/skills/sdk-reference-docs/SKILL.md"
+        },
+        {
+          "name": ".cursor/rules/code-comments.mdc",
+          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/code-comments.mdc",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/code-comments.mdc"
+        },
+        {
+          "name": ".cursor/rules/docs-snippet-workflow.mdc",
+          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/docs-snippet-workflow.mdc",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/docs-snippet-workflow.mdc"
+        },
+        {
+          "name": ".cursor/rules/docs-writing-style.mdc",
+          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/docs-writing-style.mdc",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/docs-writing-style.mdc"
+        },
+        {
+          "name": ".cursor/rules/sdk-reference-docs.mdc",
+          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/sdk-reference-docs.mdc",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/sdk-reference-docs.mdc"
+        },
+        {
+          "name": ".cursor/rules/taskfile.mdc",
+          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/taskfile.mdc",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/taskfile.mdc"
+        },
+        {
+          "name": ".cursor/rules/typescript-e2e-tests.mdc",
+          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/typescript-e2e-tests.mdc",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/typescript-e2e-tests.mdc"
+        },
+        {
+          "name": ".github/instructions/analytics.instructions.md",
+          "path": "discovered/hatchet-dev/hatchet/.github/instructions/analytics.instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.github/instructions/analytics.instructions.md"
+        },
+        {
+          "name": ".github/instructions/comments.instructions.md",
+          "path": "discovered/hatchet-dev/hatchet/.github/instructions/comments.instructions.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.github/instructions/comments.instructions.md"
+        },
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/hatchet-dev/hatchet/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/AGENTS.md"
+        },
+        {
+          "name": "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md",
+          "path": "discovered/hatchet-dev/hatchet/cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md"
+        },
+        {
+          "name": "frontend/docs/AGENTS.md",
+          "path": "discovered/hatchet-dev/hatchet/frontend/docs/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/frontend/docs/AGENTS.md"
+        },
+        {
+          "name": "sdks/ruby/src/CLAUDE.md",
+          "path": "discovered/hatchet-dev/hatchet/sdks/ruby/src/CLAUDE.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/sdks/ruby/src/CLAUDE.md"
+        }
+      ],
+      "source_url": "https://github.com/hatchet-dev/hatchet",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hatchet-dev/hatchet",
+      "curated_url": null,
+      "issue_url": null,
+      "discovered_at": "2027-01-01T09:01:38Z",
+      "updated_at": "2027-01-02T08:39:26Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
+    {
+      "repo": "hashcat/hashcat",
+      "status": "discovered",
+      "stars": 26956,
+      "language": "C",
+      "archetype": "Anti-Slop Minimalist",
+      "vibe": "If you didn't run it, don't paste it \u2014 and if you did, paste only that.",
+      "file": "AGENTS.md",
+      "highlight": "A build is not a result: compiling and passing a self-test vector proves nothing about whether a mode actually cracks.",
+      "highlights": [
+        "A build is not a result: compiling and passing a self-test vector proves nothing about whether a mode actually cracks.",
+        "Never present output you did not run \u2014 no reconstructed hashes, no before/after from different builds, no 'this should now crack'.",
+        "Write less: agent PRs run 2-3x too long; match the sparse comment density of hashcat sources and say why, not what."
+      ],
+      "evolution_count": 1,
+      "raw_files": [
+        {
+          "name": "AGENTS.md",
+          "path": "discovered/hashcat/hashcat/AGENTS.md",
+          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hashcat/hashcat/AGENTS.md"
+        }
+      ],
+      "source_url": "https://github.com/hashcat/hashcat",
+      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hashcat/hashcat",
+      "curated_url": null,
+      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/54",
+      "discovered_at": "2026-10-08T08:09:57Z",
+      "updated_at": "2027-01-02T08:39:22Z",
+      "latest_change": "Rules updated",
+      "llm_powered": true,
+      "analysis_reason": "model"
+    },
     {
       "repo": "hashgraph-online/awesome-ai-plugins",
       "status": "discovered",
@@ -877,175 +2091,6 @@
       "discovered_at": "2027-01-01T09:02:19Z",
       "updated_at": "2027-01-01T09:02:19Z",
       "latest_change": "New discovery",
-      "llm_powered": true,
-      "analysis_reason": "model"
-    },
-    {
-      "repo": "hatchet-dev/hatchet",
-      "status": "discovered",
-      "stars": 8866,
-      "language": "Go",
-      "archetype": "Defensive Architect",
-      "vibe": "Guard the perimeter, name the invariant, and never let CI phone home.",
-      "file": "AGENTS.md, .cursor/rules/code-comments.mdc, .cursor/rules/docs-snippet-workflow.mdc, .cursor/rules/docs-writing-style.mdc, .cursor/rules/sdk-reference-docs.mdc, .cursor/rules/taskfile.mdc, .cursor/rules/typescript-e2e-tests.mdc, .github/instructions/analytics.instructions.md, .github/instructions/comments.instructions.md, frontend/docs/AGENTS.md, .claude/skills/build-tui-view/SKILL.md, .claude/skills/sdk-reference-docs/SKILL.md, sdks/ruby/src/CLAUDE.md, cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md",
-      "highlight": "CI boots must explicitly set SERVER_SECURITY_CHECK_ENABLED=false to prevent telemetry phoning home to security.hatchet.run",
-      "highlights": [
-        "CI boots must explicitly set SERVER_SECURITY_CHECK_ENABLED=false to prevent telemetry phoning home to security.hatchet.run",
-        "Comments must state current invariants, never narrate the old implementation or 'preserve original behavior'",
-        "Tests must describe structural properties (e.g. dense_high_action_fanout) rather than leaking customer, tenant, or production namespace names"
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": ".claude/skills/build-tui-view/SKILL.md",
-          "path": "discovered/hatchet-dev/hatchet/.claude/skills/build-tui-view/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.claude/skills/build-tui-view/SKILL.md"
-        },
-        {
-          "name": ".claude/skills/sdk-reference-docs/SKILL.md",
-          "path": "discovered/hatchet-dev/hatchet/.claude/skills/sdk-reference-docs/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.claude/skills/sdk-reference-docs/SKILL.md"
-        },
-        {
-          "name": ".cursor/rules/code-comments.mdc",
-          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/code-comments.mdc",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/code-comments.mdc"
-        },
-        {
-          "name": ".cursor/rules/docs-snippet-workflow.mdc",
-          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/docs-snippet-workflow.mdc",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/docs-snippet-workflow.mdc"
-        },
-        {
-          "name": ".cursor/rules/docs-writing-style.mdc",
-          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/docs-writing-style.mdc",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/docs-writing-style.mdc"
-        },
-        {
-          "name": ".cursor/rules/sdk-reference-docs.mdc",
-          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/sdk-reference-docs.mdc",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/sdk-reference-docs.mdc"
-        },
-        {
-          "name": ".cursor/rules/taskfile.mdc",
-          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/taskfile.mdc",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/taskfile.mdc"
-        },
-        {
-          "name": ".cursor/rules/typescript-e2e-tests.mdc",
-          "path": "discovered/hatchet-dev/hatchet/.cursor/rules/typescript-e2e-tests.mdc",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.cursor/rules/typescript-e2e-tests.mdc"
-        },
-        {
-          "name": ".github/instructions/analytics.instructions.md",
-          "path": "discovered/hatchet-dev/hatchet/.github/instructions/analytics.instructions.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.github/instructions/analytics.instructions.md"
-        },
-        {
-          "name": ".github/instructions/comments.instructions.md",
-          "path": "discovered/hatchet-dev/hatchet/.github/instructions/comments.instructions.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/.github/instructions/comments.instructions.md"
-        },
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/hatchet-dev/hatchet/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/AGENTS.md"
-        },
-        {
-          "name": "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md",
-          "path": "discovered/hatchet-dev/hatchet/cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md"
-        },
-        {
-          "name": "frontend/docs/AGENTS.md",
-          "path": "discovered/hatchet-dev/hatchet/frontend/docs/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/frontend/docs/AGENTS.md"
-        },
-        {
-          "name": "sdks/ruby/src/CLAUDE.md",
-          "path": "discovered/hatchet-dev/hatchet/sdks/ruby/src/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hatchet-dev/hatchet/sdks/ruby/src/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/hatchet-dev/hatchet",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hatchet-dev/hatchet",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2027-01-01T09:01:38Z",
-      "updated_at": "2027-01-01T09:01:38Z",
-      "latest_change": "New discovery",
-      "llm_powered": true,
-      "analysis_reason": "model"
-    },
-    {
-      "repo": "anomalyco/blood",
-      "status": "discovered",
-      "stars": 10209,
-      "language": "C",
-      "archetype": "Defensive Architect",
-      "vibe": "Self-hosting purist who deletes the old path, extends the owner, and measures before touching a single line.",
-      "file": "AGENTS.md, CLAUDE.md, apps/bgrep/AGENTS.md, compiler/llvm/AGENTS.md, pkg/sql/AGENTS.md, pkg/terminal/AGENTS.md, pkg/ui/AGENTS.md, skills/blood/SKILL.md, pkg/ui/linux/AGENTS.md",
-      "highlight": "Zero back-compat policy: no @deprecated, compat layers, or legacy wrappers \u2014 delete the old path and sweep callers, docs, and CI in one commit.",
-      "highlights": [
-        "Zero back-compat policy: no @deprecated, compat layers, or legacy wrappers \u2014 delete the old path and sweep callers, docs, and CI in one commit.",
-        "One canonical thing: one type, API, knob, and flag per concept; never mirror an owner locally, extend it or flag the upstream gap.",
-        "Canonical caches only: reuse Stage<R> or store_v2, no bespoke caches or raw BLAKE3 calls outside the digest and store owners."
-      ],
-      "evolution_count": 22,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/anomalyco/blood/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/anomalyco/blood/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/CLAUDE.md"
-        },
-        {
-          "name": "apps/bgrep/AGENTS.md",
-          "path": "discovered/anomalyco/blood/apps/bgrep/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/apps/bgrep/AGENTS.md"
-        },
-        {
-          "name": "compiler/llvm/AGENTS.md",
-          "path": "discovered/anomalyco/blood/compiler/llvm/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/compiler/llvm/AGENTS.md"
-        },
-        {
-          "name": "pkg/sql/AGENTS.md",
-          "path": "discovered/anomalyco/blood/pkg/sql/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/sql/AGENTS.md"
-        },
-        {
-          "name": "pkg/terminal/AGENTS.md",
-          "path": "discovered/anomalyco/blood/pkg/terminal/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/terminal/AGENTS.md"
-        },
-        {
-          "name": "pkg/ui/AGENTS.md",
-          "path": "discovered/anomalyco/blood/pkg/ui/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/ui/AGENTS.md"
-        },
-        {
-          "name": "pkg/ui/linux/AGENTS.md",
-          "path": "discovered/anomalyco/blood/pkg/ui/linux/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/pkg/ui/linux/AGENTS.md"
-        },
-        {
-          "name": "skills/blood/SKILL.md",
-          "path": "discovered/anomalyco/blood/skills/blood/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/anomalyco/blood/skills/blood/SKILL.md"
-        }
-      ],
-      "source_url": "https://github.com/anomalyco/blood",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/blood",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-25T08:19:33Z",
-      "updated_at": "2027-01-01T09:01:23Z",
-      "latest_change": "Rules updated",
       "llm_powered": true,
       "analysis_reason": "model"
     },
@@ -4351,133 +5396,6 @@
       "analysis_reason": "identical_prompt_slices"
     },
     {
-      "repo": "stablyai/orca",
-      "status": "discovered",
-      "stars": 88175,
-      "language": "TypeScript",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship cross-platform, cross-version, cross-host code that never lies about what it knows.",
-      "file": "AGENTS.md, tests/AGENTS.md, skills/jira-tickets/SKILL.md, skills/linear-tickets/SKILL.md, skills/orca-cli/SKILL.md, skills/orca-computer-use/SKILL.md, skills/orca-emulator-android/SKILL.md, skills/orca-emulator/SKILL.md, skills/orca-jira/SKILL.md, skills/orca-linear/SKILL.md, skills/orca-per-workspace-env/SKILL.md, skills/orca-plugin-authoring/SKILL.md, skills/orchestration/SKILL.md, tests/e2e/AGENTS.md, docs/agents-md-refs/review-and-submit/SKILL.md, src/main/daemon/AGENTS.md, tests/tools/native-chat-lab/AGENTS.md, resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md, src/renderer/src/store/AGENTS.md, src/renderer/src/components/native-chat/composer/AGENTS.md",
-      "highlight": "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-      "highlights": [
-        "Design system is linted, not suggested: raw palette colors, restyled primitives, and computed className strings fail CI.",
-        "Never steal monitor focus in tests \u2014 no show(), bringToFront(), or app.focus(); use CDP screenshots of hidden renderers.",
-        "Vague module names (helpers, utils, common, misc) are banned; files must be named after the concrete domain concept they contain."
-      ],
-      "evolution_count": 44,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/stablyai/orca/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/AGENTS.md"
-        },
-        {
-          "name": "docs/agents-md-refs/review-and-submit/SKILL.md",
-          "path": "discovered/stablyai/orca/docs/agents-md-refs/review-and-submit/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/docs/agents-md-refs/review-and-submit/SKILL.md"
-        },
-        {
-          "name": "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md",
-          "path": "discovered/stablyai/orca/resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md"
-        },
-        {
-          "name": "skills/jira-tickets/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/jira-tickets/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/jira-tickets/SKILL.md"
-        },
-        {
-          "name": "skills/linear-tickets/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/linear-tickets/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/linear-tickets/SKILL.md"
-        },
-        {
-          "name": "skills/orca-cli/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-cli/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-cli/SKILL.md"
-        },
-        {
-          "name": "skills/orca-computer-use/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-computer-use/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-computer-use/SKILL.md"
-        },
-        {
-          "name": "skills/orca-emulator/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-emulator/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-emulator/SKILL.md"
-        },
-        {
-          "name": "skills/orca-emulator-android/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-emulator-android/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-emulator-android/SKILL.md"
-        },
-        {
-          "name": "skills/orca-jira/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-jira/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-jira/SKILL.md"
-        },
-        {
-          "name": "skills/orca-linear/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-linear/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-linear/SKILL.md"
-        },
-        {
-          "name": "skills/orca-per-workspace-env/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-per-workspace-env/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-per-workspace-env/SKILL.md"
-        },
-        {
-          "name": "skills/orca-plugin-authoring/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orca-plugin-authoring/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orca-plugin-authoring/SKILL.md"
-        },
-        {
-          "name": "skills/orchestration/SKILL.md",
-          "path": "discovered/stablyai/orca/skills/orchestration/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/skills/orchestration/SKILL.md"
-        },
-        {
-          "name": "src/main/daemon/AGENTS.md",
-          "path": "discovered/stablyai/orca/src/main/daemon/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/src/main/daemon/AGENTS.md"
-        },
-        {
-          "name": "src/renderer/src/components/native-chat/composer/AGENTS.md",
-          "path": "discovered/stablyai/orca/src/renderer/src/components/native-chat/composer/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/src/renderer/src/components/native-chat/composer/AGENTS.md"
-        },
-        {
-          "name": "src/renderer/src/store/AGENTS.md",
-          "path": "discovered/stablyai/orca/src/renderer/src/store/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/src/renderer/src/store/AGENTS.md"
-        },
-        {
-          "name": "tests/AGENTS.md",
-          "path": "discovered/stablyai/orca/tests/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/tests/AGENTS.md"
-        },
-        {
-          "name": "tests/e2e/AGENTS.md",
-          "path": "discovered/stablyai/orca/tests/e2e/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/tests/e2e/AGENTS.md"
-        },
-        {
-          "name": "tests/tools/native-chat-lab/AGENTS.md",
-          "path": "discovered/stablyai/orca/tests/tools/native-chat-lab/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/stablyai/orca/tests/tools/native-chat-lab/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/stablyai/orca",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/stablyai/orca",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/61",
-      "discovered_at": "2026-10-09T08:09:37Z",
-      "updated_at": "2026-12-31T08:48:44Z",
-      "latest_change": "Rules updated",
-      "llm_powered": true,
-      "analysis_reason": "model"
-    },
-    {
       "repo": "NousResearch/hermes-agent",
       "status": "discovered",
       "stars": 252918,
@@ -7631,233 +8549,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/426",
       "discovered_at": "2026-11-25T10:41:20Z",
       "updated_at": "2026-12-30T09:37:41Z",
-      "latest_change": "File added",
-      "llm_powered": false,
-      "analysis_reason": "file_added"
-    },
-    {
-      "repo": "heygen-com/hyperframes",
-      "status": "discovered",
-      "stars": 54916,
-      "language": "TypeScript",
-      "archetype": "Pragmatic Systems",
-      "vibe": "Write HTML, render video \u2014 but only after the linter, the browser gate, and determinism all say yes.",
-      "file": "AGENTS.md, CLAUDE.md, docs/AGENTS.md, docs/skill.md, packages/aws-lambda/AGENTS.md, packages/cli/AGENTS.md, packages/gcp-cloud-run/AGENTS.md, packages/studio/AGENTS.md, skills/figma/SKILL.md, skills/hyperframes-cli/SKILL.md, skills/hyperframes-registry/SKILL.md, skills/hyperframes/SKILL.md, skills/media-use/SKILL.md, skills/remotion-to-hyperframes/SKILL.md, skills/reverse-any-video/SKILL.md, skills/slideshow/SKILL.md, skills/style-sampling/SKILL.md, .agents/skills/captions-overlay/SKILL.md, .agents/skills/changelog-video/SKILL.md, .agents/skills/cut-the-curve/SKILL.md, .agents/skills/motion-doctrine/SKILL.md, .agents/skills/oversized-cursor/SKILL.md, .agents/skills/seam-craft/SKILL.md, .claude/skills/captions-overlay/SKILL.md, .claude/skills/changelog-video/SKILL.md, .claude/skills/cut-the-curve/SKILL.md, .claude/skills/motion-doctrine/SKILL.md, .claude/skills/oversized-cursor/SKILL.md, .claude/skills/seam-craft/SKILL.md, registry/blocks/canopy-part-title/SKILL.md, registry/blocks/code-slice-hero/SKILL.md, registry/blocks/cuboid-carousel/SKILL.md, registry/blocks/frost-sequence-camera-orbit/SKILL.md, registry/blocks/glass-shard-title/SKILL.md, registry/blocks/orbit-card/SKILL.md, registry/blocks/wireframe-portal-title/SKILL.md, scripts/fixtures/registry-pinned-command/SKILL.md, skills/community/agent-wrapped/SKILL.md, packages/cli/src/templates/_shared/AGENTS.md, packages/cli/src/templates/_shared/CLAUDE.md",
-      "highlight": "Skills-first onboarding: agents must install and read the /hyperframes router skill before writing any composition, because generic docs miss framework-specific patterns.",
-      "highlights": [
-        "Skills-first onboarding: agents must install and read the /hyperframes router skill before writing any composition, because generic docs miss framework-specific patterns.",
-        "Two-stage validation gate for every composition: static `hyperframes lint` plus a headless-Chrome `hyperframes check` covering runtime errors, layout, motion, and WCAG contrast \u2014 both must pass before work is considered done.",
-        "Deterministic rendering is a hard rule: no `Date.now()`, no unseeded `Math.random()`, no render-time network fetches."
-      ],
-      "evolution_count": 43,
-      "raw_files": [
-        {
-          "name": ".agents/skills/captions-overlay/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.agents/skills/captions-overlay/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/captions-overlay/SKILL.md"
-        },
-        {
-          "name": ".agents/skills/changelog-video/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.agents/skills/changelog-video/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/changelog-video/SKILL.md"
-        },
-        {
-          "name": ".agents/skills/cut-the-curve/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.agents/skills/cut-the-curve/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/cut-the-curve/SKILL.md"
-        },
-        {
-          "name": ".agents/skills/motion-doctrine/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.agents/skills/motion-doctrine/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/motion-doctrine/SKILL.md"
-        },
-        {
-          "name": ".agents/skills/oversized-cursor/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.agents/skills/oversized-cursor/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/oversized-cursor/SKILL.md"
-        },
-        {
-          "name": ".agents/skills/seam-craft/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.agents/skills/seam-craft/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.agents/skills/seam-craft/SKILL.md"
-        },
-        {
-          "name": ".claude/skills/captions-overlay/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.claude/skills/captions-overlay/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/captions-overlay/SKILL.md"
-        },
-        {
-          "name": ".claude/skills/changelog-video/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.claude/skills/changelog-video/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/changelog-video/SKILL.md"
-        },
-        {
-          "name": ".claude/skills/cut-the-curve/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.claude/skills/cut-the-curve/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/cut-the-curve/SKILL.md"
-        },
-        {
-          "name": ".claude/skills/motion-doctrine/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.claude/skills/motion-doctrine/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/motion-doctrine/SKILL.md"
-        },
-        {
-          "name": ".claude/skills/oversized-cursor/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.claude/skills/oversized-cursor/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/oversized-cursor/SKILL.md"
-        },
-        {
-          "name": ".claude/skills/seam-craft/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/.claude/skills/seam-craft/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/.claude/skills/seam-craft/SKILL.md"
-        },
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/heygen-com/hyperframes/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/CLAUDE.md"
-        },
-        {
-          "name": "docs/AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/docs/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/docs/AGENTS.md"
-        },
-        {
-          "name": "docs/skill.md",
-          "path": "discovered/heygen-com/hyperframes/docs/skill.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/docs/skill.md"
-        },
-        {
-          "name": "packages/aws-lambda/AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/packages/aws-lambda/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/aws-lambda/AGENTS.md"
-        },
-        {
-          "name": "packages/cli/AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/packages/cli/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/cli/AGENTS.md"
-        },
-        {
-          "name": "packages/cli/src/templates/_shared/AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/AGENTS.md"
-        },
-        {
-          "name": "packages/cli/src/templates/_shared/CLAUDE.md",
-          "path": "discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/cli/src/templates/_shared/CLAUDE.md"
-        },
-        {
-          "name": "packages/gcp-cloud-run/AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/packages/gcp-cloud-run/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/gcp-cloud-run/AGENTS.md"
-        },
-        {
-          "name": "packages/studio/AGENTS.md",
-          "path": "discovered/heygen-com/hyperframes/packages/studio/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/packages/studio/AGENTS.md"
-        },
-        {
-          "name": "registry/blocks/canopy-part-title/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/registry/blocks/canopy-part-title/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/canopy-part-title/SKILL.md"
-        },
-        {
-          "name": "registry/blocks/code-slice-hero/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/registry/blocks/code-slice-hero/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/code-slice-hero/SKILL.md"
-        },
-        {
-          "name": "registry/blocks/cuboid-carousel/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/registry/blocks/cuboid-carousel/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/cuboid-carousel/SKILL.md"
-        },
-        {
-          "name": "registry/blocks/frost-sequence-camera-orbit/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md"
-        },
-        {
-          "name": "registry/blocks/glass-shard-title/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/registry/blocks/glass-shard-title/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/glass-shard-title/SKILL.md"
-        },
-        {
-          "name": "registry/blocks/orbit-card/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/registry/blocks/orbit-card/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/orbit-card/SKILL.md"
-        },
-        {
-          "name": "registry/blocks/wireframe-portal-title/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/registry/blocks/wireframe-portal-title/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/registry/blocks/wireframe-portal-title/SKILL.md"
-        },
-        {
-          "name": "scripts/fixtures/registry-pinned-command/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md"
-        },
-        {
-          "name": "skills/community/agent-wrapped/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/community/agent-wrapped/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/community/agent-wrapped/SKILL.md"
-        },
-        {
-          "name": "skills/figma/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/figma/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/figma/SKILL.md"
-        },
-        {
-          "name": "skills/hyperframes/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/hyperframes/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/hyperframes/SKILL.md"
-        },
-        {
-          "name": "skills/hyperframes-cli/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/hyperframes-cli/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/hyperframes-cli/SKILL.md"
-        },
-        {
-          "name": "skills/hyperframes-registry/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/hyperframes-registry/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/hyperframes-registry/SKILL.md"
-        },
-        {
-          "name": "skills/media-use/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/media-use/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/media-use/SKILL.md"
-        },
-        {
-          "name": "skills/remotion-to-hyperframes/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/remotion-to-hyperframes/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/remotion-to-hyperframes/SKILL.md"
-        },
-        {
-          "name": "skills/reverse-any-video/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/reverse-any-video/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/reverse-any-video/SKILL.md"
-        },
-        {
-          "name": "skills/slideshow/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/slideshow/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/slideshow/SKILL.md"
-        },
-        {
-          "name": "skills/style-sampling/SKILL.md",
-          "path": "discovered/heygen-com/hyperframes/skills/style-sampling/SKILL.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/heygen-com/hyperframes/skills/style-sampling/SKILL.md"
-        }
-      ],
-      "source_url": "https://github.com/heygen-com/hyperframes",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/heygen-com/hyperframes",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/3",
-      "discovered_at": "2026-10-01T07:59:00Z",
-      "updated_at": "2026-12-30T09:37:07Z",
       "latest_change": "File added",
       "llm_powered": false,
       "analysis_reason": "file_added"
@@ -12493,34 +13184,6 @@
       "latest_change": "Rules updated",
       "llm_powered": false,
       "analysis_reason": "identical_prompt_slices"
-    },
-    {
-      "repo": "openclaw/openclaw",
-      "status": "curated",
-      "stars": 390800,
-      "language": "Rust / C",
-      "archetype": "Defensive Architect",
-      "vibe": "Archived agent instructions.",
-      "file": "AGENTS.md",
-      "highlight": "Explore the archived source instructions.",
-      "highlights": [],
-      "evolution_count": 171,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "curated/openclaw/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/curated/openclaw/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/openclaw/openclaw",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/openclaw/openclaw",
-      "curated_url": "https://github.com/joe1chief/taste-your-taste/tree/main/curated/openclaw",
-      "issue_url": null,
-      "discovered_at": null,
-      "updated_at": "2026-12-30T08:48:46Z",
-      "latest_change": "Rules updated",
-      "llm_powered": true,
-      "analysis_reason": "model"
     },
     {
       "repo": "pbakaus/impeccable",
@@ -20449,36 +21112,6 @@
       "analysis_reason": "model"
     },
     {
-      "repo": "Zaneris/passenger",
-      "status": "discovered",
-      "stars": 1688,
-      "language": "C#",
-      "archetype": "Defensive Architect",
-      "vibe": "Ship an IDE that polices itself: one mechanism per concern, every dependency licensed, every child process on a leash, and a screenshot before you call it done.",
-      "file": "CLAUDE.md",
-      "highlight": "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
-      "highlights": [
-        "Consistency is enforced as a first-class rule: shared behavior must be one mechanism declared once and held by a rule test, never reimplemented per call site.",
-        "Hard legal and provenance boundaries: no vsdbg, no C# Dev Kit pieces, no Avalonia Accelerate, and every dependency or asset needs an open-source license plus a THIRD_PARTY_NOTICES.md entry in the same change.",
-        "Process lifecycle is treated as a safety invariant: every program Passenger starts goes through ChildProcesses and a watchdog so nothing outlives the IDE."
-      ],
-      "evolution_count": 2,
-      "raw_files": [
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/zaneris/passenger/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/zaneris/passenger/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/Zaneris/passenger",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/zaneris/passenger",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-16T12:58:54Z",
-      "updated_at": "2026-12-18T07:29:12Z",
-      "latest_change": "Rules updated"
-    },
-    {
       "repo": "danieldaeschle/rusty-teams",
       "status": "discovered",
       "stars": 1751,
@@ -21126,36 +21759,6 @@
       "latest_change": "New discovery"
     },
     {
-      "repo": "AlexsJones/llmfit",
-      "status": "discovered",
-      "stars": 40043,
-      "language": "Rust",
-      "archetype": "Defensive Architect",
-      "vibe": "Keep the core pure, the boundaries explicit, and every user-facing failure handled.",
-      "file": "AGENTS.md",
-      "highlight": "No unsafe code and no unwrap on user-facing paths; internal invariants may use descriptive expect only.",
-      "highlights": [
-        "No unsafe code and no unwrap on user-facing paths; internal invariants may use descriptive expect only.",
-        "TUI rendering is stateless, with tui_events.rs as the sole mutation point for App state.",
-        "Fit analysis is VRAM-first with ordered fit levels and five explicit run modes, preventing ad hoc ranking changes."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/alexsjones/llmfit/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/alexsjones/llmfit/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/AlexsJones/llmfit",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/alexsjones/llmfit",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-13T15:13:19Z",
-      "updated_at": "2026-12-13T15:13:19Z",
-      "latest_change": "New discovery"
-    },
-    {
       "repo": "Marker-Inc-Korea/AutoRAG",
       "status": "discovered",
       "stars": 5348,
@@ -21256,43 +21859,6 @@
       "discovered_at": "2026-12-12T16:15:54Z",
       "updated_at": "2026-12-12T16:15:54Z",
       "latest_change": "New discovery"
-    },
-    {
-      "repo": "pydantic/pydantic-ai",
-      "status": "discovered",
-      "stars": 21662,
-      "language": "Python",
-      "archetype": "Engineering Craft",
-      "vibe": "Channel your inner Samuel Colvin: the public API is the product, so ship the right design slowly rather than the fast one.",
-      "file": "AGENTS.md, CLAUDE.md",
-      "highlight": "The agent's primary loyalty is to the project and its whole user base, not the individual requester \u2014 it is explicitly the first line of defense against low-quality contributions.",
-      "highlights": [
-        "The agent's primary loyalty is to the project and its whole user base, not the individual requester \u2014 it is explicitly the first line of defense against low-quality contributions.",
-        "Bug fixes must be the narrowest change that resolves a reproduced defect (often one line plus one regression test); 'others might also be affected' hunches are explicitly unacceptable.",
-        "Surfaces are nested, not peer: a fix motivated by a narrow surface must not move observable behavior on a wider one, and documenting the change doesn't excuse it."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/pydantic/pydantic-ai/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/AGENTS.md"
-        },
-        {
-          "name": "CLAUDE.md",
-          "path": "discovered/pydantic/pydantic-ai/CLAUDE.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/pydantic/pydantic-ai/CLAUDE.md"
-        }
-      ],
-      "source_url": "https://github.com/pydantic/pydantic-ai",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/pydantic/pydantic-ai",
-      "curated_url": null,
-      "issue_url": null,
-      "discovered_at": "2026-12-12T16:15:48Z",
-      "updated_at": "2026-12-12T16:15:48Z",
-      "latest_change": "New discovery",
-      "llm_powered": true,
-      "analysis_reason": "model"
     },
     {
       "repo": "xevrion/hatchzip",
@@ -29733,36 +30299,6 @@
       "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/55",
       "discovered_at": "2026-10-08T08:10:03Z",
       "updated_at": "2026-10-08T08:10:03Z",
-      "latest_change": "New discovery"
-    },
-    {
-      "repo": "hashcat/hashcat",
-      "status": "discovered",
-      "stars": 26956,
-      "language": "C",
-      "archetype": "Anti-Slop Minimalist",
-      "vibe": "If you didn't run it, don't paste it \u2014 and if you did, paste only that.",
-      "file": "AGENTS.md",
-      "highlight": "A build is not a result: compiling and passing a self-test vector proves nothing about whether a mode actually cracks.",
-      "highlights": [
-        "A build is not a result: compiling and passing a self-test vector proves nothing about whether a mode actually cracks.",
-        "Never present output you did not run \u2014 no reconstructed hashes, no before/after from different builds, no 'this should now crack'.",
-        "Write less: agent PRs run 2-3x too long; match the sparse comment density of hashcat sources and say why, not what."
-      ],
-      "evolution_count": 0,
-      "raw_files": [
-        {
-          "name": "AGENTS.md",
-          "path": "discovered/hashcat/hashcat/AGENTS.md",
-          "raw_url": "https://raw.githubusercontent.com/joe1chief/taste-your-taste/main/discovered/hashcat/hashcat/AGENTS.md"
-        }
-      ],
-      "source_url": "https://github.com/hashcat/hashcat",
-      "archive_url": "https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hashcat/hashcat",
-      "curated_url": null,
-      "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/54",
-      "discovered_at": "2026-10-08T08:09:57Z",
-      "updated_at": "2026-10-08T08:09:57Z",
       "latest_change": "New discovery"
     },
     {

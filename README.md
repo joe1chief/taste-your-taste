@@ -1,8 +1,8 @@
 <!-- TASTE:COVER:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=d87a3e7cd8b8c2de">
-    <img src="assets/almanac/masthead.svg?v=1ffa0881418cdbd0" alt="Taste Your Taste: 502 tracked projects, 26 curated, 476 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
+    <source media="(max-width: 680px)" srcset="assets/almanac/masthead-compact.svg?v=c6681dadc31e3273">
+    <img src="assets/almanac/masthead.svg?v=f9b6326ba990ce5c" alt="Taste Your Taste: 507 tracked projects, 26 curated, 481 radar discoveries, 7 skill playbooks. Illustrated with Planche VI from Lavoisier’s 1789 chemistry treatise." width="820">
   </picture>
 </p>
 <!-- TASTE:COVER:END -->
@@ -30,15 +30,15 @@ The [curated collection](./curated/) is maintained by hand. [Radar snapshots](./
 <!-- TASTE:LATEST:START -->
 ## Latest Radar Activity
 
-Last completed scan: [`2027-01-01T09:02:54Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/53116322855)
+Last completed scan: [`2027-01-02T08:42:11Z`](https://github.com/joe1chief/taste-your-taste/actions/runs/53273370516)
 
-`2027-01-01` UTC
+`2027-01-02` UTC
 
-- `hashgraph-online/awesome-ai-plugins` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hashgraph-online/awesome-ai-plugins)
-- `promptfoo/promptfoo` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/promptfoo/promptfoo)
-- `anomalyco/bleed` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/anomalyco/bleed)
-- `bytedance/deer-flow` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/bytedance/deer-flow)
-- `hatchet-dev/hatchet` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/hatchet-dev/hatchet)
+- `shanselman/gputaskman` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/shanselman/gputaskman)
+- `DavidHDev/react-bits` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/davidhdev/react-bits)
+- `NVIDIA/SkillEvaluator` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/nvidia/skillevaluator)
+- `huggingface/speech-to-speech` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/huggingface/speech-to-speech)
+- `google/osv-scanner` · Radar discovery · [Archive](https://github.com/joe1chief/taste-your-taste/tree/main/discovered/google/osv-scanner)
 <!-- TASTE:LATEST:END -->
 
 ## Key features

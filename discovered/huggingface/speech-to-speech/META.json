@@ -1,0 +1,29 @@
+{
+  "stars": 14919,
+  "language": "Python",
+  "description": "Build voice agents with open-source models",
+  "archetype": "Defensive Architect",
+  "vibe": "Guardrails first: no surprise merges, no rewritten history, no untested prompt changes.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2027-01-02T08:41:55.972954+00:00",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "86335812f94e9cd633ee1be6d654045f187ed8e2"
+  },
+  "source_commit": "b36689b4ca0001ddd77228e2247d77a47800eed3",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/huggingface/speech-to-speech",
+  "highlights": [
+    "Explicit merge authorization required, with a fresh confirmation immediately before merging into main.",
+    "History is append-only on open PRs: no amend, squash, rebase-rewrite, or force-push unless explicitly requested.",
+    "Behavioral changes to prompts, chat templates, tool handling, or LLM backend must be validated with a tool-use conversation eval compared against main.",
+    "Release PRs are scoped strictly to version metadata and release docs; publishing is tag-driven via GitHub Actions with twine --strict checks.",
+    "No local build artifacts (dist/, build/, wheels/sdists) committed; no 'codex' in branch names or PR titles."
+  ],
+  "assessment": "This file reads like a maintainer who has been burned by agent overreach and encodes the exact failure modes as hard rules: ambiguous merge intent, destructive history rewrites, and unvalidated prompt changes. The eval requirement is the standout — it treats conversation/prompt/tool changes as behavioral changes deserving a baseline comparison rather than a vibe check. The release procedure is unusually concrete for an AGENTS.md, turning a multi-step human ritual into a checkable sequence with a single sanctioned fallback.",
+  "repo": "huggingface/speech-to-speech"
+}

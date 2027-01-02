@@ -1,0 +1,29 @@
+{
+  "stars": 12760,
+  "language": "Go",
+  "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+  "archetype": "Engineering Craft",
+  "vibe": "A disciplined external contributor who ships one surgical change at a time and lets names, types, and tests do the talking.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2027-01-02T08:41:51.104593+00:00",
+  "files": [
+    "AGENTS.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "bb7ea54182b6da0702ca55710abc3921ecdcb16d"
+  },
+  "source_commit": "b480ca7ea5bb4f5fcc155cdb7195fce44191ddb6",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/google/osv-scanner",
+  "highlights": [
+    "Strict Issue Assignment -> Pull Request workflow with explicit prohibition on touching issues assigned to others.",
+    "Anti-comment-slop doctrine: default to no comment, one line max, state what the code must preserve rather than its history.",
+    "Scope discipline: one change per PR, no drive-by refactors, reformatting, or renames.",
+    "Test proportionality: prefer adding a case to an existing table/snapshot test, and skip tests for trivial test-infra changes.",
+    "Clear architectural boundary between osv-scanner (CLI/output/config) and osv-scalibr (extraction/parsing)."
+  ],
+  "assessment": "This file is unusually well-calibrated for an AI contributor: it constrains process (issue-first, no merging authority) as tightly as code, which prevents the classic agent failure mode of opening unsolicited PRs. The comment guidance is the standout — it explicitly separates durable constraints from change history and pushes the latter into commit messages, which is exactly the discipline that keeps diffs reviewable. The testing section's 'if you're unsure whether a test is warranted, say so in the PR description' is a rare and honest escape hatch that avoids test bloat.",
+  "repo": "google/osv-scanner"
+}

@@ -17,8 +17,11 @@
     "CLAUDE.md"
   ],
   "file_shas": {
-    "CLAUDE.md": "96a522ae4320224510a6eabeb53f4df400065948"
+    "CLAUDE.md": "af9029f49b433f790d49870faafb282616c588bc"
   },
   "discovered_at": "2026-12-16T12:58:54.049845+00:00",
-  "repo": "Zaneris/passenger"
+  "repo": "Zaneris/passenger",
+  "source_commit": "b9682dc5b305f2469d19aa7aa537a69fead17ef3",
+  "references": {},
+  "context_paths": []
 }

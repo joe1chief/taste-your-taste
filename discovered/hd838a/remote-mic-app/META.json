@@ -22,5 +22,8 @@
   "discovered_at": "2026-11-21T09:00:26.700503+00:00",
   "repo": "HD838A/remote-mic-app",
   "llm_powered": true,
-  "analysis_reason": "model"
+  "analysis_reason": "model",
+  "source_commit": "bc852f0378e9fbc161d710380e1816d5e1efd5c8",
+  "references": {},
+  "context_paths": []
 }

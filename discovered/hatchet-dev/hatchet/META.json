@@ -24,7 +24,7 @@
     "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "91c0fe8b19e87d5769caa89e56122dd2ed5090f7",
+    "AGENTS.md": "91a56d7b64c1b306538f3a8a251d120902a62701",
     ".cursor/rules/code-comments.mdc": "12b7cffa043ec7add35eaf28b96e6b98bbd517a0",
     ".cursor/rules/docs-snippet-workflow.mdc": "dd3f36d7c89d29bd786cbd2e7890876a1b34a436",
     ".cursor/rules/docs-writing-style.mdc": "2e4cb9fa54f30d3e9ba4636e853a1fa2f29c6127",
@@ -39,7 +39,7 @@
     "sdks/ruby/src/CLAUDE.md": "130b20a9459e596809f2ea01186b84dae738adb6",
     "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md": "6d8b99065180023f7916def086888a84020b9e7a"
   },
-  "source_commit": "9cd8eebfae55a60f83ee1bb47457e34c1e54ec63",
+  "source_commit": "68e5b9e4d087c11985bddfa13291988cc96a3962",
   "references": {},
   "context_paths": [],
   "url": "https://github.com/hatchet-dev/hatchet",

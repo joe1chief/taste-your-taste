@@ -30,14 +30,14 @@
     "apps/bgrep/AGENTS.md": "c5aa3e11662122498cbe24ab1bd0c0bcfcefb6b7",
     "compiler/llvm/AGENTS.md": "96252f6152fa7451e01b11bbc22d155daae466f7",
     "pkg/sql/AGENTS.md": "f51b461502aadc27155b0482821b5811c1c07e6a",
-    "pkg/terminal/AGENTS.md": "01a245f2828767f4d0fe86cae232d861d2abc2aa",
+    "pkg/terminal/AGENTS.md": "7366d0ef5fc13c2bce6c0b48a71fc2ffb3ef7270",
     "pkg/ui/AGENTS.md": "97d22f7938c2d03e37421bca217a6fbf1a2e35e2",
-    "skills/blood/SKILL.md": "91ccf9ad7d6fe0bcae70753cc55e8ea53c8764e8",
+    "skills/blood/SKILL.md": "4194af97c588c4051bb37ca436914fe1bd350b77",
     "pkg/ui/linux/AGENTS.md": "7f7afaaee6fd9268a407a2a4c6e065aa3efe2ff5"
   },
   "discovered_at": "2026-12-25T08:19:33.857834+00:00",
   "repo": "anomalyco/blood",
-  "source_commit": "82587cdd1bdcfb8049b6f85697d2f4493abe4a3a",
+  "source_commit": "91cdf4c9dbb23e4dc9caa39973aed2f6724b6801",
   "references": {
     "CLAUDE.md": "AGENTS.md"
   },

@@ -1,0 +1,29 @@
+{
+  "stars": 56995,
+  "language": "JavaScript",
+  "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+  "archetype": "Engineering Craft",
+  "vibe": "Design the page someone came to see, then make the motion earn its place.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2027-01-02T08:42:06.658395+00:00",
+  "files": [
+    "skills/react-bits/SKILL.md"
+  ],
+  "file_shas": {
+    "skills/react-bits/SKILL.md": "56ac3773b3a8bb4704047ece0549841a0196a82d"
+  },
+  "source_commit": "4c1952cc331503abf366deb89df63eaca81f74d3",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/DavidHDev/react-bits",
+  "highlights": [
+    "Starts from the actual screen, content, and design tokens rather than from a component catalog, and treats examples as ways to think, never templates to repeat.",
+    "Requires a still-frame test: if every effect stops, the hierarchy must survive, and essential text must be visible on first paint.",
+    "Backgrounds are scoped to positioned sections, never fixed to the viewport, with shading behind text and fades into the next surface.",
+    "Feedback must be tied to real events, with explicit checks for interrupted motion, keyboard, touch, slow or failed operations, and reduced-motion preference.",
+    "Strict honesty about verification: never invent a registry item or its API, and distinguish what was rendered, what was inspected in source, and what is untested."
+  ],
+  "assessment": "This skill file reads like a senior design engineer's checklist rather than a component menu. Its strength is that it encodes taste as testable constraints — still-frame hierarchy, concentric corner radii, scoped backgrounds, real-event feedback — so quality is verifiable instead of subjective. The explicit separation of rendered, source-inspected, and untested claims is a rare and valuable anti-hallucination discipline for agent-driven UI work.",
+  "repo": "DavidHDev/react-bits"
+}

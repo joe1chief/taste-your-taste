@@ -22,5 +22,8 @@
   "discovered_at": "2026-12-08T12:33:55.825161+00:00",
   "repo": "helm/helm",
   "llm_powered": true,
-  "analysis_reason": "model"
+  "analysis_reason": "model",
+  "source_commit": "fe6b27c47ee79de1d88b8a66f29a9e6b529eb14d",
+  "references": {},
+  "context_paths": []
 }

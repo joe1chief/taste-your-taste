@@ -55,11 +55,11 @@
     "tests/tools/native-chat-lab/AGENTS.md": "c4a5e8141dd274f8b3602a115cd7c73e1ce43d02",
     "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md": "e3b48a7dfffd7ca013422338384c14cdbb560e4c",
     "src/renderer/src/store/AGENTS.md": "f8fad46bed40a60a8351808678da4e5cf5ca32a1",
-    "src/renderer/src/components/native-chat/composer/AGENTS.md": "8c38c1c60c2708fad184323acbd62ebee1779a5b"
+    "src/renderer/src/components/native-chat/composer/AGENTS.md": "7f249b3193e0e714489a52123a3d393eb9b7db4f"
   },
   "discovered_at": "2026-10-09T08:09:36.911558+00:00",
   "repo": "stablyai/orca",
-  "source_commit": "d8f457f5bfe9b4a00f96dcffbd9627459a532c57",
+  "source_commit": "4c94372f2d6eb0a17ec505700fc33013e6485787",
   "references": {},
   "context_paths": []
 }

@@ -14,11 +14,16 @@
   ],
   "assessment": "This file is effective because it encodes architectural invariants, data flow, and interface boundaries rather than just style preferences. The safety and error-handling rules are concrete, and the stateless TUI plus single-mutation-point rule prevents a common class of state bugs. It also protects generated data and shared core logic from drift across many frontends.",
   "files": [
-    "AGENTS.md"
+    "AGENTS.md",
+    "skills/llmfit-advisor/SKILL.md"
   ],
   "file_shas": {
-    "AGENTS.md": "ce2a980314bddbaaafdcb37c938fde250d8aa00e"
+    "AGENTS.md": "d6413c963bac16078882b369220f8a971cbd9649",
+    "skills/llmfit-advisor/SKILL.md": "de4407da62e83bfaffb18914d118196ca6b2e286"
   },
   "discovered_at": "2026-12-13T15:13:19.714138+00:00",
-  "repo": "AlexsJones/llmfit"
+  "repo": "AlexsJones/llmfit",
+  "source_commit": "5dbaede97bb8f4ac5991fd0047c5608f16c58edb",
+  "references": {},
+  "context_paths": []
 }

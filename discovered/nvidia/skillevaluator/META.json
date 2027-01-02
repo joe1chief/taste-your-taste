@@ -1,0 +1,60 @@
+{
+  "stars": 6089,
+  "language": "Python",
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+  "archetype": "Engineering Craft",
+  "vibe": "Docs are code: every page has a contract, a gate, and a reader's next action.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2027-01-02T08:42:03.122134+00:00",
+  "files": [
+    "docs/AGENTS.md",
+    "examples/receivables-aging/SKILL.md",
+    "examples/revenue-retention/SKILL.md",
+    "examples/shared-answer-key/SKILL.md",
+    "skills/skillevaluator/SKILL.md",
+    "tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md",
+    "tests/fixtures/skills/lookup-code/SKILL.md",
+    "tests/fixtures/skills/simple/SKILL.md",
+    "src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md",
+    "src/skillevaluator/tier3/reference_skills/calculator/SKILL.md",
+    "src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md",
+    "src/skillevaluator/tier3/reference_skills/task-list/SKILL.md",
+    "src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md"
+  ],
+  "file_shas": {
+    "docs/AGENTS.md": "f4e50993d77ffb128f7592990306829ea6f39411",
+    "examples/receivables-aging/SKILL.md": "29d4b72c76c0002ebec34b81f81e7e85f396b4bb",
+    "examples/revenue-retention/SKILL.md": "24779302c840d5dd75e31dc77418fec4786dca4a",
+    "examples/shared-answer-key/SKILL.md": "ee495a8f54f1d9eed2d344d7cff51f9047d2374a",
+    "skills/skillevaluator/SKILL.md": "49f3ba32785bf02f88b110de8e8f17d1d5725e85",
+    "tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md": "b02334a6a9a701bb9a4841a63e7878f0a3b709f8",
+    "tests/fixtures/skills/lookup-code/SKILL.md": "bd5af2945c7788930adb3076eecbf98a865c73c9",
+    "tests/fixtures/skills/simple/SKILL.md": "25996489ea3992371fff8a5f9ce74577f7b95b75",
+    "src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md": "85b22c782b126dcbc5169e7880d7b895561f76a6",
+    "src/skillevaluator/tier3/reference_skills/calculator/SKILL.md": "3719fdf40209921093c40686b49aaafece78696c",
+    "src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md": "e0f0469de7fc98b7a5e893062fdd2a7f9b03a4f0",
+    "src/skillevaluator/tier3/reference_skills/task-list/SKILL.md": "de1668dbda33c113e117282e25cbc00399432708",
+    "src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md": "f51c9448c66b94edf1054d2952fa6a7412c52fe4"
+  },
+  "source_commit": "276bf5395e29ddd9d9b25e7489da30a2daa9a927",
+  "references": {},
+  "context_paths": [
+    "examples/receivables-aging/SKILL.md",
+    "examples/revenue-retention/SKILL.md",
+    "examples/shared-answer-key/SKILL.md",
+    "tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md",
+    "tests/fixtures/skills/lookup-code/SKILL.md",
+    "tests/fixtures/skills/simple/SKILL.md"
+  ],
+  "url": "https://github.com/NVIDIA/SkillEvaluator",
+  "highlights": [
+    "Entry pages must lead with a runnable command and expected output; reference contracts are pushed to linked pages.",
+    "Explicit MDX hazard rules: bare `<` and `{` must be backticked, and `<https://...>` autolinks are banned.",
+    "Link discipline is enforced by tooling — site paths for published pages, GitHub URLs for repo-only files, and a repo-wide grep on rename.",
+    "A single mandatory gate (`fern check`) mirrors the site build, with publishing automated from main and local `fern generate` forbidden.",
+    "Installation recipes are centralized in one page to prevent copy-paste drift across tier guides."
+  ],
+  "assessment": "This file treats documentation as a build artifact with the same rigor as source code: pinned tooling, a single authoritative validation gate, and explicit rules for the failure modes that actually bite MDX authors (JSX parsing, broken relative links, duplicate H1s, unregistered nav entries). The insistence on task-first entry pages with reference material deferred is a mature editorial constraint that keeps onboarding friction low while preserving depth. It is notably anti-slop in that it forbids duplicating package-manager recipes and mixing install workflows, which is where docs rot fastest.",
+  "repo": "NVIDIA/SkillEvaluator"
+}

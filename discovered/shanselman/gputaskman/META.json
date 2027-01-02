@@ -1,0 +1,31 @@
+{
+  "stars": 4256,
+  "language": "Python",
+  "description": "A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).",
+  "archetype": "Defensive Architect",
+  "vibe": "Every byte must confess its provenance — measured, inferred, or unknown — or it doesn't get summed.",
+  "llm_powered": true,
+  "analysis_reason": "model",
+  "discovered_at": "2027-01-02T08:42:11.862094+00:00",
+  "files": [
+    "AGENTS.md",
+    ".github/skills/verify/SKILL.md"
+  ],
+  "file_shas": {
+    "AGENTS.md": "fc1edd0bb23c3605fe7adc64b07a4f57b50de577",
+    ".github/skills/verify/SKILL.md": "86ab6682c65ee5ec4afe962066628ae1084a31a4"
+  },
+  "source_commit": "754fc72c2c5478e4b1103560b69a25913fe69141",
+  "references": {},
+  "context_paths": [],
+  "url": "https://github.com/shanselman/gputaskman",
+  "highlights": [
+    "Provenance is the single governing rule: every number is measured, inferred, estimated, or runtime-reported, and the UI/JSON must label which — never present an inference as a measurement.",
+    "Only measured bytes are summed; inferred rows (WSL, container guesses) sit under their parent total and are never added again, and unknown is null/n/a, never zero.",
+    "Evidence ladder for model detection (api > mapped > cmdline > path-arg > installed) with explicit rules on what can corroborate what and what stays informational only.",
+    "Look, don't touch: no reading other processes' memory, no dumping weights, no launching runtimes, no telemetry; local probes are GET-only to ports the process already listens on.",
+    "Cost discipline: no psutil.open_files(), bounded memory-map scans (150 ms budget), cached GGUF headers, and every new probe must be measured and added to a probe cost table."
+  ],
+  "assessment": "This is unusually mature agent guidance because it encodes epistemic humility as an architectural invariant rather than a style preference — the distinction between measured, inferred, and unknown is enforced at the data model, the JSON schema, the diff logic, and the UI simultaneously. The rules are specific enough to be checkable (named constants, named functions, named test files) while still explaining the 'why' behind each constraint, which is what makes them survive refactoring. The explicit degradation-with-a-reason and hardware-claims-need-hardware rules show a systems engineer who has been burned by silent wrong numbers and refuses to repeat it.",
+  "repo": "shanselman/gputaskman"
+}

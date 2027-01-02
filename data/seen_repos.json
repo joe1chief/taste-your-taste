@@ -459,23 +459,23 @@
     "archetype": "Defensive Architect",
     "status": "curated",
     "file_shas": {
-      "AGENTS.md": "b38e992a2085e14ce553b1282f5309246efb4b02",
+      "AGENTS.md": "c7eae7dd54947a96445b81f7882e106532f9ae28",
       "docs/AGENTS.md": "7fec6c8355dbe10ce3531297273d6168a3d37072",
       "extensions/AGENTS.md": "35cfd16e1dd131467bbd0182f2e282663e65db96",
-      "scripts/AGENTS.md": "77c6866f2edcea1e4be7df5c3f1e22c643e47ae6",
+      "scripts/AGENTS.md": "316c2b11536ef6de2500eb63471cd25ee816ebc5",
       "skills/AGENTS.md": "5869cb51b45c16719a2dcbbb82c18a6e02271729",
       "test/AGENTS.md": "15153e569e5e557941f15fe3269e8b191960522e",
       "ui/AGENTS.md": "151a42a928b83ccb9ae485676a172bb62c8f91c5",
-      ".agents/skills/AGENTS.md": "ef89816eedcf6aadffed6faffb144404349a34d3",
+      ".agents/skills/AGENTS.md": "674c3ed4d0963375174d7f8ce2a591b630f00200",
       ".github/instructions/copilot.instructions.md": "7fc98b18b5fc2575ab6e419f9d2cbbeddf600356",
-      "apps/android/AGENTS.md": "8980d50efe88903d535ce7bd31367a963f3e9f0e",
+      "apps/android/AGENTS.md": "c1ad5e26328f5fbc4d356c32a4500b09999d8cf4",
       "apps/ios/AGENTS.md": "40bbcb2baba619a1b89c6bf0b63317ba33bc1d28",
       "apps/macos/AGENTS.md": "7ed851d35a587fac077747d36ac35f2a8f939e6e",
       "custodian-skills/add-model-provider/SKILL.md": "e217b2b1fc3d59e1cc69118ad7998345bfa22888",
       "custodian-skills/cloud-image-bake/SKILL.md": "7c197e0e837a7d4510605b1a0cb1a3cad9eb4d22",
       "custodian-skills/configure-channel/SKILL.md": "0f1868da3fa5ab8b4c84b01ca005b4d71761ccff",
-      "custodian-skills/diagnose-gateway/SKILL.md": "6698854a4c94ffe59a559009ef83285401e93a95",
-      "docs/cli/agents.md": "10f7babbbcfcacfec8e9e330f00a4c70eb76b868",
+      "custodian-skills/diagnose-gateway/SKILL.md": "6c201d51ce70996abd7ed068879de7ab0967cfd6",
+      "docs/cli/agents.md": "94c10a8201695c986ce0280bfbabbdf60b7e89d4",
       "extensions/acpx/AGENTS.md": "3a42818bb0f3cb7d2b26c468e23e4029a0dceb63",
       "extensions/agentsapi/AGENTS.md": "156977477a426d9a0229d73da6df339088e2c606",
       "extensions/lobster/SKILL.md": "332b75f0176310f2afb3925873431a40f70fb917",
@@ -500,9 +500,9 @@
       "skills/gifgrep/SKILL.md": "94bf929ab27643922c42fe6bfdfc546753d82ca9",
       "skills/github/SKILL.md": "70bcad42ae111f87beb308f9b247ef883a290b5b",
       "skills/gog/SKILL.md": "0e31e81d97c9117b2d5be29ffc44bd8fab1705c0",
-      "skills/goplaces/SKILL.md": "366caab6aa764374c08afab57840d4e630b0a911",
+      "skills/goplaces/SKILL.md": "9b90cc0cecbb9989f1ed5ff9eb9172fe2a3e0c6b",
       "skills/healthcheck/SKILL.md": "e5437b3faab5785da15dbd449b74f1cb00ab48b0",
-      "skills/himalaya/SKILL.md": "814b8ab113485ffa6244b071528f847cf2e446c7",
+      "skills/himalaya/SKILL.md": "742c9a1a402942634e6389a7a18cffd6663f2679",
       "skills/mcporter/SKILL.md": "137aa85421fbc98112657e51169a3fb9ac7a8723",
       "skills/meme-maker/SKILL.md": "3af0e7d2411c1e8cd58e903fbe115b3fb4662042",
       "skills/model-usage/SKILL.md": "406d9ed8100ce9979aba6595293f5e4691b3722f",
@@ -524,7 +524,7 @@
       "skills/songsee/SKILL.md": "e30a7a24a7e7f1df87e96996ddd4d25a52b8ff7d",
       "skills/sonoscli/SKILL.md": "6b57bb6d1d1102905077b32bd524fe1409a4db6c",
       "skills/spike/SKILL.md": "afff75f0d867df7d62cbf3d96fa821ca85263ef7",
-      "skills/spotify-player/SKILL.md": "e4e297b4516ed1cde68bfe69b60d72301eb90a20",
+      "skills/spotify-player/SKILL.md": "724ed932d59c66f0bfe5c1d0e0719e2e72e6e3a8",
       "skills/summarize/SKILL.md": "952d08c11df6464ba518eb7e3f7b14d05454c28a",
       "skills/things-mac/SKILL.md": "9953754aefefcca5cc6be637f6859378946f1c1d",
       "skills/tmux/SKILL.md": "dd75e5bd588bd97fde198d97888cc2c61fc86d00",
@@ -534,13 +534,13 @@
       "skills/xurl/SKILL.md": "8c291fb1088143c8ae6a534ee413a8675d65d2bc",
       "src/agents/AGENTS.md": "ff5701f29351799f5bf8df852e2b58cdf2e3cca9",
       "src/channels/AGENTS.md": "b9ca67f8f93b64fcdaabff46aada369c94fb0cad",
-      "src/gateway/AGENTS.md": "09edd714b8ef2b5e80746dd2f1f22e784c4d4d87",
-      "src/plugin-sdk/AGENTS.md": "40e380173a47edfd4a8766413a8c058faaa487c7",
+      "src/gateway/AGENTS.md": "2b271e7f0aaa688f09e95b2edc13b55dc111b733",
+      "src/plugin-sdk/AGENTS.md": "1732da31ddce75658990a864f16d7c82099127a1",
       "src/plugins/AGENTS.md": "d0e34ee9ed193dce9359279cce7fab19294af36c",
       "src/tui/AGENTS.md": "4c802173bf024a1872a1aa1d77adc11e0273fed4",
       "src/update/AGENTS.md": "80591c4d84e5084b21fd8129327456bef7762318",
       "test/helpers/AGENTS.md": "1898b7ab076f3abab1039d7311c5a5ba1229b221",
-      ".agents/skills/autoreview/SKILL.md": "a66eaebe1600a21b5a5a185dd9dae81e4e73568d",
+      ".agents/skills/autoreview/SKILL.md": "d08df81573d322d837cac3b3a45f4bb51dee0edf",
       ".agents/skills/claw-score/SKILL.md": "0f6d7ab552871a23a49fc3931cfcec23949e680f",
       ".agents/skills/control-ui-e2e/SKILL.md": "8c4f0737ba2f006080a3b5ce34851749a0b07d26",
       ".agents/skills/discord-e2e/SKILL.md": "a01a43b332020824335d7eb1b530b0d4df81ca0a",
@@ -558,14 +558,14 @@
       ".agents/skills/openclaw-release-validation/SKILL.md": "8cd86abdd1beadc5b6f89b7e3fcf568f917960ee",
       ".agents/skills/openclaw-test-heap-leaks/SKILL.md": "0d358c22f0f45b7f05a771b2900014d65fbb39f9",
       ".agents/skills/openclaw-test-performance/SKILL.md": "f4e477f29dc2583dcd0d9d53729ce31c0de8ddd8",
-      ".agents/skills/openclaw-testing/SKILL.md": "42a1b45079a711bca7e07b4cf16ea6139aea9959",
+      ".agents/skills/openclaw-testing/SKILL.md": "074ea8869d413a3afb214d03e9ef5ad36ba28a3e",
       ".agents/skills/openclaw-update/SKILL.md": "45bef7eff01d37a8d8d049b15125d1724b3b9435",
       ".agents/skills/openclaw-writing/SKILL.md": "fd4d420a59a08b6499a9c18f7e41debb0d8fd79c",
       ".agents/skills/parallels-discord-roundtrip/SKILL.md": "d8fcf4aaa61de2b0e2729b67964ce6893a4d844f",
       ".agents/skills/plugin-sdk-impact/SKILL.md": "45d54e170ebc3334b63d55896d76dc9b2db8d97d",
       ".agents/skills/prototype-openclaw-tui/SKILL.md": "437a1569b0bf03be7bbf945afd8eb32c023a56d4",
       ".agents/skills/release-openclaw-ci/SKILL.md": "3f57804c660e1a6ed57aa5ed9abf6e591ce994b7",
-      ".agents/skills/release-openclaw-maintainer/SKILL.md": "37c1f6f99b45e8eeb4aa222c94783500a1ff1f90",
+      ".agents/skills/release-openclaw-maintainer/SKILL.md": "9533169e981350726401035930cbfeba8d5c833f",
       ".agents/skills/release-openclaw-plugin-testing/SKILL.md": "92dbfb9d4bcc55bae966bec94c6f5af8a4afdae2",
       ".agents/skills/security-triage/SKILL.md": "7ea3d3cee0d3231350cf3f1d395f92244fb82c54",
       ".agents/skills/slack-e2e/SKILL.md": "dc51311255d412ecae9c3a55e7350df8dc18468f",
@@ -603,7 +603,7 @@
       "extensions/slack/skills/slack/SKILL.md": "61dee7909c2313e7e7f327876cf584a2e2ced112",
       "extensions/tavily/skills/tavily/SKILL.md": "4026537362adc467ada6793690b76fa93e86e566",
       "extensions/voice-call/skills/voice-call/SKILL.md": "0d8f9f26e82e6381ee1a99184ee913ca4ca8c6da",
-      "extensions/whatsapp/skills/wacli/SKILL.md": "ddf2997d32e75d78e8b1a097a205a6bdf99c4c2b",
+      "extensions/whatsapp/skills/wacli/SKILL.md": "3cb569fb6580068ee899405b6143837cd5ffe17e",
       "src/agents/embedded-agent-runner/run/AGENTS.md": "e35ee421103e5543f268d7e94cc6d87968d9bf87",
       "src/channels/plugins/contracts/test-helpers/AGENTS.md": "140682890ccac691193e49c2dbebdb02cd17ea2b",
       "docs/reference/templates/roles/coordinator/workspace/AGENTS.md": "e0d767c8a7a0f732d785c37d79dffc982070c03d",
@@ -2722,9 +2722,257 @@
         "llm_powered": true,
         "analysis_reason": "model",
         "timestamp": "2026-12-30T08:48:46.082436+00:00"
+      },
+      {
+        "file": ".agents/skills/AGENTS.md",
+        "change": "modified",
+        "old_sha": "ef89816eedcf6aadffed6faffb144404349a34d3",
+        "new_sha": "674c3ed4d0963375174d7f8ce2a591b630f00200",
+        "vibe_shift": "The guidance shifts toward stricter skill provenance and safer, staged installation practices.",
+        "summary": "Crabbox is removed from the shared catalog install command and now has its own installation and migration guidance from the Crabbox source. Maintainer setup is more explicit about isolating operator-owned skill directories and verifying replacements before switching.",
+        "key_changes": [
+          "Added: For maintainer operations, install and read the required skills. For the Python",
+          "Added: autoreview skill, use a current, reviewed `openclaw/agent-skills` checkout. If",
+          "Added: `scripts/install-skills.cjs` is missing, update the checkout or use a fresh checkout.",
+          "Added: node scripts/install-skills.cjs autoreview",
+          "Removed: For maintainer operations, install and read the required skills. Use a current,",
+          "Removed: reviewed `openclaw/agent-skills` checkout. If `scripts/install-skills.cjs` is"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:05.721168+00:00"
+      },
+      {
+        "file": ".agents/skills/autoreview/SKILL.md",
+        "change": "modified",
+        "old_sha": "a66eaebe1600a21b5a5a185dd9dae81e4e73568d",
+        "new_sha": "d08df81573d322d837cac3b3a45f4bb51dee0edf",
+        "vibe_shift": "Essentially unchanged; a small precision edit to installation guidance.",
+        "summary": "The only change is a wording clarification in the Python skill installation instructions. It now explicitly ties the missing installer script to the selected checkout, reducing ambiguity about which checkout to update or replace.",
+        "key_changes": [
+          "Added: checkout. If that checkout's `scripts/install-skills.cjs` is missing, update the",
+          "Added: checkout or use a fresh one. Run `node scripts/install-skills.cjs autoreview` from that",
+          "Removed: checkout. If `scripts/install-skills.cjs` is missing, update the checkout or use",
+          "Removed: a fresh checkout. Run `node scripts/install-skills.cjs autoreview` from that"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:08.332378+00:00"
+      },
+      {
+        "file": ".agents/skills/openclaw-testing/SKILL.md",
+        "change": "modified",
+        "old_sha": "42a1b45079a711bca7e07b4cf16ea6139aea9959",
+        "new_sha": "074ea8869d413a3afb214d03e9ef5ad36ba28a3e",
+        "vibe_shift": "Shifts toward catching CI failures earlier locally while making external contributor verification more accessible.",
+        "summary": "The testing skill now requires running `pnpm check:changed` (or equivalent test-inclusive typechecks, lint, and formatting) before pushing or marking a PR ready, so static ratchets and test TypeScript errors surface locally. It also clarifies that plain `tsgo` and `check` skip test files, and relaxes Telegram proof so outside contributors can use their own bot.",
+        "key_changes": [
+          "Added rule: Follow scoped `AGENTS.md`. Run touched tests (`pnpm test <file> --maxWorkers=1`), targeted types, lint and formatting. Before pushing or mar",
+          "Added rule: Use a local host only for trusted work that fits its dependencies and capacity. Even a focused command can load a large compiler graph. For ",
+          "Added rule: Trusted source: `pnpm changed:lanes --json` selects lanes; run `pnpm check:changed` before pushing or marking ready so changed ratchets, tes",
+          "Added rule: Use the real Gateway, channel or Control UI when it owns the behavior. Follow the scoped channel or platform guide. A mock Gateway proves on",
+          "Removed rule: Follow scoped `AGENTS.md`. Run touched tests (`pnpm test <file> --maxWorkers=1`), targeted types, lint and formatting. PR CI owns broad chec",
+          "Removed rule: Use a local host only for trusted work that fits its dependencies and capacity. Even a focused command can load a large compiler graph. For "
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:10.958032+00:00"
+      },
+      {
+        "file": ".agents/skills/release-openclaw-maintainer/SKILL.md",
+        "change": "modified",
+        "old_sha": "37c1f6f99b45e8eeb4aa222c94783500a1ff1f90",
+        "new_sha": "9533169e981350726401035930cbfeba8d5c833f",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `.agents/skills/release-openclaw-maintainer/SKILL.md` with 7 added and 2 removed non-empty lines (net +6 lines, +106 est. tokens).",
+        "key_changes": [
+          "Added rule: Exception for [resumed stable closeout](references/stable-main-closeout.md):",
+          "Added: When GitHub activation succeeded and a separate Docker run already published",
+          "Added: and verified the images, leave the activation run's duplicate `docker-release`",
+          "Added: gate waiting until the stable closeout manifest is recorded. Do not approve,",
+          "Removed: Once publication is authorized, approve every pending release environment gate",
+          "Removed: as soon as it appears (`pnpm release:approve` or the `pending_deployments` API)."
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2027-01-02T08:41:10.958647+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "b38e992a2085e14ce553b1282f5309246efb4b02",
+        "new_sha": "c7eae7dd54947a96445b81f7882e106532f9ae28",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 1 added and 0 removed non-empty lines (net +1 lines, +102 est. tokens).",
+        "key_changes": [
+          "Added rule: Never raise a database reader floor (`min_reader`, `minReader`), no exceptions. Older releases must keep opening and correctly using every d"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2027-01-02T08:41:10.958968+00:00"
+      },
+      {
+        "file": "apps/android/AGENTS.md",
+        "change": "modified",
+        "old_sha": "8980d50efe88903d535ce7bd31367a963f3e9f0e",
+        "new_sha": "c1ad5e26328f5fbc4d356c32a4500b09999d8cf4",
+        "vibe_shift": "A narrow UI placement clarification that keeps existing release and licensing safeguards intact.",
+        "summary": "The Android agent rules relocate the Licenses row from the end of Settings after Account to the last position in the Help group under Settings > About. Release and licensing requirements otherwise remain unchanged.",
+        "key_changes": [
+          "Added rule: Unless product direction changes, keep one Licenses row, no subtitle, last in the Help group of Settings > About.",
+          "Removed rule: Unless product direction changes, end Settings after Account with one Licenses section and row, no subtitle."
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:12.413065+00:00"
+      },
+      {
+        "file": "custodian-skills/diagnose-gateway/SKILL.md",
+        "change": "modified",
+        "old_sha": "6698854a4c94ffe59a559009ef83285401e93a95",
+        "new_sha": "6c201d51ce70996abd7ed068879de7ab0967cfd6",
+        "vibe_shift": "Essentially unchanged; a minor precision edit to reduce ambiguity in one diagnostic instruction.",
+        "summary": "The only substantive change clarifies the macOS log-reading step, specifying that clawlog.sh must come from an OpenClaw source checkout. The diagnostic workflow, read-only guarantees, and reporting requirements remain unchanged.",
+        "key_changes": [
+          "Added: For recent logs, run `openclaw logs --limit 100` against the selected Gateway. If unreachable, check its startup log path or `logging.file` ",
+          "Removed: For recent logs, run `openclaw logs --limit 100` against the selected Gateway. If unreachable, check its startup log path or `logging.file` "
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:14.332840+00:00"
+      },
+      {
+        "file": "docs/cli/agents.md",
+        "change": "modified",
+        "old_sha": "10f7babbbcfcacfec8e9e330f00a4c70eb76b868",
+        "new_sha": "94c10a8201695c986ce0280bfbabbdf60b7e89d4",
+        "vibe_shift": "A minor documentation hardening toward safer copy-paste commands.",
+        "summary": "The only change quotes the wildcard binding example, so shell expansion no longer alters the documented command. Development guidance is otherwise unchanged.",
+        "key_changes": [
+          "Added: openclaw agents add work --workspace ~/.openclaw/workspace-work --bind \"telegram:*\"",
+          "Removed: openclaw agents add work --workspace ~/.openclaw/workspace-work --bind telegram:*"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:18.552954+00:00"
+      },
+      {
+        "file": "extensions/whatsapp/skills/wacli/SKILL.md",
+        "change": "modified",
+        "old_sha": "ddf2997d32e75d78e8b1a097a205a6bdf99c4c2b",
+        "new_sha": "3cb569fb6580068ee899405b6143837cd5ffe17e",
+        "vibe_shift": "The guidance shifts toward more explicit, policy-aware installation and troubleshooting.",
+        "summary": "The skill now points Homebrew installs at the openclaw tap and adds explicit install guidance, including a Go fallback with required build flags. This makes setup more reproducible and gives agents a clear path when Homebrew or Go is restricted.",
+        "key_changes": [
+          "Added: \"formula\": \"openclaw/tap/wacli\",",
+          "Added rule: Homebrew: `brew install openclaw/tap/wacli`",
+          "Added rule: Go, if Homebrew cannot add `openclaw/tap` and this host's policy allows building from source: `CGO_ENABLED=1 CGO_CFLAGS=\"-Wno-error=missing-",
+          "Added rule: If Homebrew or Go is restricted on this host, ask its administrator to allow `openclaw/tap` or to install the `wacli` binary.",
+          "Removed: \"formula\": \"steipete/tap/wacli\","
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:20.341531+00:00"
+      },
+      {
+        "file": "scripts/AGENTS.md",
+        "change": "modified",
+        "old_sha": "77c6866f2edcea1e4be7df5c3f1e22c643e47ae6",
+        "new_sha": "316c2b11536ef6de2500eb63471cd25ee816ebc5",
+        "vibe_shift": "A minor documentation link correction with no change in development practice or risk posture.",
+        "summary": "The only substantive change is the Crabbox skill link, which now points to the openclaw/crabbox repository instead of the shared agent-skills repo. This keeps remote-gate guidance aligned with the tool's new home without altering any workflow rules.",
+        "key_changes": [
+          "Added rule: Read [remote gates](../contributing/reference/scripts/remote-gates.md) before changing `crabbox-wrapper.mjs` capsules or `.github/actions/pr",
+          "Removed rule: Read [remote gates](../contributing/reference/scripts/remote-gates.md) before changing `crabbox-wrapper.mjs` capsules or `.github/actions/pr"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:24.787006+00:00"
+      },
+      {
+        "file": "skills/goplaces/SKILL.md",
+        "change": "modified",
+        "old_sha": "366caab6aa764374c08afab57840d4e630b0a911",
+        "new_sha": "9b90cc0cecbb9989f1ed5ff9eb9172fe2a3e0c6b",
+        "vibe_shift": "The change makes installation more resilient and policy-aware without altering the skill's core functionality.",
+        "summary": "The skill now points to the openclaw tap and adds a Go install fallback for hosts where Homebrew is unavailable or restricted. This improves installability across environments while preserving the same CLI usage and configuration.",
+        "key_changes": [
+          "Added: homepage: https://github.com/openclaw/goplaces",
+          "Added: \"formula\": \"openclaw/tap/goplaces\",",
+          "Added: \"module\": \"github.com/steipete/goplaces/cmd/goplaces@latest\",",
+          "Added: \"label\": \"Install goplaces (go)\",",
+          "Removed: homepage: https://github.com/steipete/goplaces",
+          "Removed: \"formula\": \"steipete/tap/goplaces\","
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:26.593050+00:00"
+      },
+      {
+        "file": "skills/himalaya/SKILL.md",
+        "change": "modified",
+        "old_sha": "814b8ab113485ffa6244b071528f847cf2e446c7",
+        "new_sha": "742c9a1a402942634e6389a7a18cffd6663f2679",
+        "vibe_shift": "The guidance becomes more version-aware and operationally explicit, favoring direct commands over template workflows.",
+        "summary": "The skill now documents version-specific search syntax and replaces template-based writing with explicit compose, send, reply, and forward commands. This reduces ambiguity for agents using either Himalaya 2.x or 3.x and clarifies how messages are sent.",
+        "key_changes": [
+          "Added rule: `references/message-composition.md`: message format, MML syntax, compose commands.",
+          "Added: If `himalaya --version` reports 2.x:",
+          "Added: himalaya envelope search from alice@example.com and subject invoice",
+          "Added: himalaya envelope search from:alice@example.com subject:invoice",
+          "Removed rule: `references/message-composition.md`: MML compose syntax.",
+          "Removed: himalaya envelope list from alice@example.com subject invoice"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:28.345443+00:00"
+      },
+      {
+        "file": "skills/spotify-player/SKILL.md",
+        "change": "modified",
+        "old_sha": "e4e297b4516ed1cde68bfe69b60d72301eb90a20",
+        "new_sha": "724ed932d59c66f0bfe5c1d0e0719e2e72e6e3a8",
+        "vibe_shift": "A minor metadata cleanup that makes installation more concise and self-contained.",
+        "summary": "The only change is to the spogo Homebrew install entry, replacing a separate tap plus formula with a fully qualified tap/formula reference. This simplifies installation metadata without altering the skill's usage guidance or behavior.",
+        "key_changes": [
+          "Added: \"formula\": \"steipete/tap/spogo\","
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:30.192192+00:00"
+      },
+      {
+        "file": "src/gateway/AGENTS.md",
+        "change": "modified",
+        "old_sha": "09edd714b8ef2b5e80746dd2f1f22e784c4d4d87",
+        "new_sha": "2b271e7f0aaa688f09e95b2edc13b55dc111b733",
+        "vibe_shift": "The policy becomes slightly more permissive for automation chats while keeping role enforcement authoritative.",
+        "summary": "The only substantive change adds a narrow exception to operator admission: automation-started chats can grant write-only access to a profiled person when no roles are enforced. This lets automation chat flows proceed without weakening role-based authority.",
+        "key_changes": [
+          "Added rule: `decideOperatorAdmission` takes prepared facts and committed config. Add new permission facts here. Only `decideTurnGrant` constructs `TurnG",
+          "Removed rule: `decideOperatorAdmission` takes prepared facts and committed config. Add new permission facts here. Only `decideTurnGrant` constructs `TurnG"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:32.118855+00:00"
+      },
+      {
+        "file": "src/plugin-sdk/AGENTS.md",
+        "change": "modified",
+        "old_sha": "40e380173a47edfd4a8766413a8c058faaa487c7",
+        "new_sha": "1732da31ddce75658990a864f16d7c82099127a1",
+        "vibe_shift": "The guidance shifts slightly from calendar-based deprecation deadlines toward verified, evidence-based removal.",
+        "summary": "The SDK boundary rules are largely unchanged, but the SQLite deprecation policy now ties removal to a published-plugin artifact sweep rather than a fixed calendar date. This makes removal evidence-driven and avoids premature breakage for plugins still using deprecated synchronous members.",
+        "key_changes": [
+          "Added rule: Keep deprecated synchronous SQLite members while their records are `removal-pending`. Remove only after a published-plugin artifact sweep co",
+          "Removed rule: Keep deprecated synchronous SQLite members through 2026-12-31. Remove in the first January 2027 stable release without an SDK major. Align r"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:34.461604+00:00"
       }
     ],
-    "source_commit": "fea03baca1363bfe6687bf03636188d657a1a38a"
+    "source_commit": "1b067f411bc71999a0841465df6d72bd1e5071bc"
   },
   "Prismer-AI/Prismer": {
     "dir": "curated/prismer",
@@ -3392,7 +3640,6 @@
       "AGENTS.md",
       "CLAUDE.md",
       "docs/AGENTS.md",
-      "docs/skill.md",
       "packages/aws-lambda/AGENTS.md",
       "packages/cli/AGENTS.md",
       "packages/gcp-cloud-run/AGENTS.md",
@@ -3427,14 +3674,21 @@
       "registry/blocks/wireframe-portal-title/SKILL.md",
       "scripts/fixtures/registry-pinned-command/SKILL.md",
       "skills/community/agent-wrapped/SKILL.md",
+      "skills/handover/embedded-captions/SKILL.md",
+      "skills/handover/general-video/SKILL.md",
+      "skills/handover/hyperframes-animation/SKILL.md",
+      "skills/handover/motion-graphics/SKILL.md",
+      "skills/handover/music-to-video/SKILL.md",
+      "skills/handover/pr-to-video/SKILL.md",
+      "skills/handover/product-launch-video/SKILL.md",
+      "docs/.mintlify/skills/hyperframes-docs/SKILL.md",
       "packages/cli/src/templates/_shared/AGENTS.md",
       "packages/cli/src/templates/_shared/CLAUDE.md"
     ],
     "file_shas": {
       "AGENTS.md": "fe741cdd2a3c37083e4a49d96ea24f9479c9bbc5",
-      "CLAUDE.md": "72ed36e6f0e17892da1a28ceded1df629ebed93d",
+      "CLAUDE.md": "aeda79c4690657e882164e1fbfe05b741b03d5d5",
       "docs/AGENTS.md": "281b72fc8391a934bb4cd11613a452d38630f15c",
-      "docs/skill.md": "8a1a79a76ec7b1bfbc64261e5b368ed8935dc81c",
       "packages/aws-lambda/AGENTS.md": "03a30a47d48bb0f6830c4b2e8698fd2233cd209b",
       "packages/cli/AGENTS.md": "872cf64580f3f7ecc214911b65bebc2d798474e4",
       "packages/gcp-cloud-run/AGENTS.md": "a5577f7863862ba26c801161312ff64ed8900d3c",
@@ -3469,6 +3723,14 @@
       "registry/blocks/wireframe-portal-title/SKILL.md": "6646cb40b7f691ac8e4d87f51122e9d999b786f4",
       "scripts/fixtures/registry-pinned-command/SKILL.md": "b7a92541dccc21d700f20ebd3829b5c1128f7bb6",
       "skills/community/agent-wrapped/SKILL.md": "835cf146dc754e6820d91f4193caf7c9dc3b037f",
+      "skills/handover/embedded-captions/SKILL.md": "42aac8980ed2c1f01efd1f9ab6cef28b65feb5c2",
+      "skills/handover/general-video/SKILL.md": "3d652260eec086cedd9397219b3f2a801d9e0b23",
+      "skills/handover/hyperframes-animation/SKILL.md": "00b96a566a80f215f6bb078b419619c4f33b8143",
+      "skills/handover/motion-graphics/SKILL.md": "1a8fe089ed554565b866734e6ad0bebf0c348ff3",
+      "skills/handover/music-to-video/SKILL.md": "bce2ba700e1a45b460ac6d9d60d501876367f210",
+      "skills/handover/pr-to-video/SKILL.md": "6feed4e1be8e14204754c2c3d5c44e76599834ff",
+      "skills/handover/product-launch-video/SKILL.md": "b79ea47007d323bf55ca5f4e89c53d127e638d42",
+      "docs/.mintlify/skills/hyperframes-docs/SKILL.md": "8a1a79a76ec7b1bfbc64261e5b368ed8935dc81c",
       "packages/cli/src/templates/_shared/AGENTS.md": "4a11046ea2ec398cd8128f6b4437e2f03f92a437",
       "packages/cli/src/templates/_shared/CLAUDE.md": "a3d681c0526fea5db699b6e97966bdded3983ad3"
     },
@@ -4011,9 +4273,131 @@
         "llm_powered": false,
         "analysis_reason": "file_added",
         "timestamp": "2026-12-30T09:37:07.542992+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "change": "modified",
+        "old_sha": "72ed36e6f0e17892da1a28ceded1df629ebed93d",
+        "new_sha": "aeda79c4690657e882164e1fbfe05b741b03d5d5",
+        "vibe_shift": "Surgical rule refinement (+1 / -0 lines).",
+        "summary": "Updated `CLAUDE.md` with 1 added and 0 removed non-empty lines (net +2 lines, +57 est. tokens).",
+        "key_changes": [
+          "Added: Retired names that skill directories still list live in `skills/handover/` as short pointers to `/hyperframes` (rules: `skills/handover/READ"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2027-01-02T08:41:44.979097+00:00"
+      },
+      {
+        "file": "docs/.mintlify/skills/hyperframes-docs/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "8a1a79a76ec7b1bfbc64261e5b368ed8935dc81c",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/.mintlify/skills/hyperframes-docs/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979116+00:00"
+      },
+      {
+        "file": "docs/skill.md",
+        "change": "deleted",
+        "old_sha": "8a1a79a76ec7b1bfbc64261e5b368ed8935dc81c",
+        "new_sha": null,
+        "vibe_shift": "Rule file deleted",
+        "summary": "docs/skill.md deleted.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_deleted",
+        "timestamp": "2027-01-02T08:41:44.979119+00:00"
+      },
+      {
+        "file": "skills/handover/embedded-captions/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "42aac8980ed2c1f01efd1f9ab6cef28b65feb5c2",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/handover/embedded-captions/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979125+00:00"
+      },
+      {
+        "file": "skills/handover/general-video/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3d652260eec086cedd9397219b3f2a801d9e0b23",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/handover/general-video/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979127+00:00"
+      },
+      {
+        "file": "skills/handover/hyperframes-animation/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "00b96a566a80f215f6bb078b419619c4f33b8143",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/handover/hyperframes-animation/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979129+00:00"
+      },
+      {
+        "file": "skills/handover/motion-graphics/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "1a8fe089ed554565b866734e6ad0bebf0c348ff3",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/handover/motion-graphics/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979131+00:00"
+      },
+      {
+        "file": "skills/handover/music-to-video/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "bce2ba700e1a45b460ac6d9d60d501876367f210",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/handover/music-to-video/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979133+00:00"
+      },
+      {
+        "file": "skills/handover/pr-to-video/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "6feed4e1be8e14204754c2c3d5c44e76599834ff",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/handover/pr-to-video/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979135+00:00"
+      },
+      {
+        "file": "skills/handover/product-launch-video/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b79ea47007d323bf55ca5f4e89c53d127e638d42",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/handover/product-launch-video/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:41:44.979137+00:00"
       }
     ],
-    "source_commit": "e4fa012cf2e768c83b9f755b9a7ef9e97815be29",
+    "source_commit": "bbae4c5dc7ffcd25a319e2584c93d4f6ebbd24d3",
     "llm_powered": true,
     "analysis_reason": "model"
   },
@@ -11160,7 +11544,7 @@
       "AGENTS.md"
     ],
     "file_shas": {
-      "AGENTS.md": "c71330e3208c2519b98abae7d7be4cdd41c6e2be"
+      "AGENTS.md": "f27ef28131b551344663059394ccf9654fde3cca"
     },
     "source": "popular_stars",
     "archetype": "Anti-Slop Minimalist",
@@ -11168,7 +11552,28 @@
     "discovered_at": "2026-10-08T08:09:57.049270+00:00",
     "issue_url": "https://github.com/joe1chief/taste-your-taste/issues/54",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "c71330e3208c2519b98abae7d7be4cdd41c6e2be",
+        "new_sha": "f27ef28131b551344663059394ccf9654fde3cca",
+        "vibe_shift": "Testing guidance becomes more precise and workflow-oriented, balancing speed during iteration with thoroughness before submission.",
+        "summary": "The build-and-test guidance now documents a fast single-vector check (-S) for iteration and clarifies what the default test run actually covers. This lets agents iterate quickly while still requiring the full suite and edge tests before reporting results.",
+        "key_changes": [
+          "Added: ./tools/test.py -S -m 0     # crack one test vector for the mode",
+          "Added: With only `-m`, the edge test covers every attack type, kernel type, target type and vector width for that mode. A run without `--edge` test",
+          "Added: `-S` is the check to repeat while you iterate. It cracks one test vector per mode, which finishes much faster than the full suite but skips ",
+          "Added section: `Do not edit docs/changes.txt`",
+          "Removed: With only `-m`, the suite covers every attack type, kernel type, target type and vector width for that mode. Add `-D 1 -f` on a machine with"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:39:22.546446+00:00"
+      }
+    ],
+    "source_commit": "3eefd74cac7ae2fe66a40ceb5a6d18f7bfcc2ddf"
   },
   "duckdb/ducklake": {
     "stars": 3057,
@@ -11278,7 +11683,7 @@
       "tests/tools/native-chat-lab/AGENTS.md": "c4a5e8141dd274f8b3602a115cd7c73e1ce43d02",
       "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md": "e3b48a7dfffd7ca013422338384c14cdbb560e4c",
       "src/renderer/src/store/AGENTS.md": "f8fad46bed40a60a8351808678da4e5cf5ca32a1",
-      "src/renderer/src/components/native-chat/composer/AGENTS.md": "8c38c1c60c2708fad184323acbd62ebee1779a5b"
+      "src/renderer/src/components/native-chat/composer/AGENTS.md": "7f249b3193e0e714489a52123a3d393eb9b7db4f"
     },
     "source": "popular_stars",
     "archetype": "Defensive Architect",
@@ -11906,9 +12311,24 @@
         "llm_powered": true,
         "analysis_reason": "model",
         "timestamp": "2026-12-31T08:48:44.207002+00:00"
+      },
+      {
+        "file": "src/renderer/src/components/native-chat/composer/AGENTS.md",
+        "change": "modified",
+        "old_sha": "8c38c1c60c2708fad184323acbd62ebee1779a5b",
+        "new_sha": "7f249b3193e0e714489a52123a3d393eb9b7db4f",
+        "vibe_shift": "The guidance broadens slightly to cover a new notice surface while keeping the same layout-verification discipline.",
+        "summary": "The composer guidance now recognizes a dedicated notices box above the composer and usage-limit card, including a notice for a shared chat taken back in a bot's Home Chat. Contributors must account for this new neighbour in stacking, spacing, alignment, and fixture checks.",
+        "key_changes": [
+          "Added rule: notices in their own box above the composer and any usage-limit card (`controls/NativeChatComposerNotices.tsx`), a shared chat that was",
+          "Added: taken back among them (`../../bots/chat-tree/use-ended-chat-share-notices.ts`, in a bot's Home Chat only)"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:41:38.477091+00:00"
       }
     ],
-    "source_commit": "d8f457f5bfe9b4a00f96dcffbd9627459a532c57"
+    "source_commit": "4c94372f2d6eb0a17ec505700fc33013e6485787"
   },
   "isaac-sim/IsaacLab": {
     "stars": 8303,
@@ -36289,7 +36709,8 @@
       }
     ],
     "llm_powered": true,
-    "analysis_reason": "model"
+    "analysis_reason": "model",
+    "source_commit": "bc852f0378e9fbc161d710380e1816d5e1efd5c8"
   },
   "keploy/keploy": {
     "stars": 19923,
@@ -39869,7 +40290,8 @@
     "pr_url": null,
     "status": "discovered",
     "llm_powered": true,
-    "analysis_reason": "model"
+    "analysis_reason": "model",
+    "source_commit": "fe6b27c47ee79de1d88b8a66f29a9e6b529eb14d"
   },
   "fluxcd/flux2": {
     "stars": 8604,
@@ -40455,11 +40877,117 @@
     "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
     "files": [
       "AGENTS.md",
-      "CLAUDE.md"
+      "docs/AGENTS.md",
+      "tests/AGENTS.md",
+      ".github/workflows/AGENTS.md",
+      "docs/.cursor/rules.mdc",
+      "docs/harness/AGENTS.md",
+      "docs/model_aliases/AGENTS.md",
+      "docs/realtime/AGENTS.md",
+      "docs/realtime/gemini.md",
+      "pydantic_ai_slim/pydantic_ai/AGENTS.md",
+      "src/pydantic_ai_harness/AGENTS.md",
+      "src/pydantic_ai_pax/AGENTS.md",
+      "tests/benchmarks/AGENTS.md",
+      "tests/harness/AGENTS.md",
+      ".agents/skills/add-new-model/SKILL.md",
+      ".agents/skills/adding-a-provider-api-feature/SKILL.md",
+      ".agents/skills/adopt-pr/SKILL.md",
+      ".agents/skills/branch-context/SKILL.md",
+      ".agents/skills/complete-partial-pr/SKILL.md",
+      ".agents/skills/docs-parity-reviewer/SKILL.md",
+      ".agents/skills/file-followup-issue/SKILL.md",
+      ".agents/skills/i-have-adhd/SKILL.md",
+      ".agents/skills/initialize-worktree/SKILL.md",
+      ".agents/skills/poweruser-feature-audit/SKILL.md",
+      ".agents/skills/pre-push-review/SKILL.md",
+      ".agents/skills/pushing-commits-to-the-repo/SKILL.md",
+      ".agents/skills/refresh-issue-brief/SKILL.md",
+      ".claude/skills/testing-skill/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/agent/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/images/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/models/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/providers/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/ui/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md",
+      "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md",
+      "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md",
+      "tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "99281368d4e6f6962279390b822aec08b72889cc",
-      "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72"
+      "AGENTS.md": "852fd1b7dc2515bfa074d332ee1137a2d2630574",
+      "docs/AGENTS.md": "13727bd1a4963d5cac75c0bdc674c4869cc7f657",
+      "tests/AGENTS.md": "fa3f12985a437a97e66a3af3a39c8892a10db448",
+      ".github/workflows/AGENTS.md": "f5458d8ec1c9b300091ee7bf70bc0578fcc27d93",
+      "docs/.cursor/rules.mdc": "b8fccccfda5340f58b8c3657939fa6e8541b37aa",
+      "docs/harness/AGENTS.md": "5d22204d103ebb9c8a8c15582905f681d3f3e362",
+      "docs/model_aliases/AGENTS.md": "ed4bf2553486338a13e0b0697e93b4b6a5a3ced0",
+      "docs/realtime/AGENTS.md": "80b5aeada236c381f54ed6e86215c13931add3de",
+      "docs/realtime/gemini.md": "a5b433cfb4f98d8d98f8e1414382cfdfbe3f0e19",
+      "pydantic_ai_slim/pydantic_ai/AGENTS.md": "f28992cb2ec20e91a1588e01a1fe66b6f10cb3e5",
+      "src/pydantic_ai_harness/AGENTS.md": "d7099f6feeeacd9b32e3cf5745d9a1dfdb87931d",
+      "src/pydantic_ai_pax/AGENTS.md": "4cdcd1ed5fee6641428d46efc7bce04690860ffe",
+      "tests/benchmarks/AGENTS.md": "5aec556040a13bc8b4c393180b0b61748f0c4913",
+      "tests/harness/AGENTS.md": "b8de7d59e00887e7a12ab628863c884d0420f351",
+      ".agents/skills/add-new-model/SKILL.md": "90acdb75a78e9a9575330874e123c21468b60c2c",
+      ".agents/skills/adding-a-provider-api-feature/SKILL.md": "18507e9f216039904405341ccf9c2285d61d4406",
+      ".agents/skills/adopt-pr/SKILL.md": "9e0206a51f30d071097369c44cf8de76e9002cd4",
+      ".agents/skills/branch-context/SKILL.md": "1acca80c628189d6180876cc17dd894697f8f64a",
+      ".agents/skills/complete-partial-pr/SKILL.md": "c2461253c76393e2f89c58bb0ab297c45f24e013",
+      ".agents/skills/docs-parity-reviewer/SKILL.md": "58569cfbd80cb9e48740d17e2f4e099949daea03",
+      ".agents/skills/file-followup-issue/SKILL.md": "eadffdc687ac1001cbf22b0458fb944d525e4bdb",
+      ".agents/skills/i-have-adhd/SKILL.md": "fdae54c46d631d1484db5a637658700e0c7f13da",
+      ".agents/skills/initialize-worktree/SKILL.md": "638ef83737c92df90ec7627fcd1fee4758608646",
+      ".agents/skills/poweruser-feature-audit/SKILL.md": "5166a04be175878a660b851d372914e68f788e60",
+      ".agents/skills/pre-push-review/SKILL.md": "3d0a284254b5a918b713884bac2f691da1036a36",
+      ".agents/skills/pushing-commits-to-the-repo/SKILL.md": "acd86adfa0f42eba9f168461880e942e5788c1c9",
+      ".agents/skills/refresh-issue-brief/SKILL.md": "9d7acc72d4b011f27fa76b431a2b3c3398c40813",
+      ".claude/skills/testing-skill/SKILL.md": "e1d5b624e3766f1072d03f254750822117192c8c",
+      "pydantic_ai_slim/pydantic_ai/agent/AGENTS.md": "a4fddbec2830bff0b5824ee116ba962ee9bb60bd",
+      "pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md": "72a1e056000317a40aa4675744df76bd361baff4",
+      "pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md": "284230145e1e17bfdfee3b5cd0ac23124b1c305d",
+      "pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md": "06894f114cf9d0a1331a4e156c65f6e2d8fb93a8",
+      "pydantic_ai_slim/pydantic_ai/images/AGENTS.md": "375bcd35213eb012df94d50f8e91742594342eed",
+      "pydantic_ai_slim/pydantic_ai/models/AGENTS.md": "c35f9d0fd9303f64d24d1eaac7d0f2ee08c52e10",
+      "pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md": "e17fc6b3ec45937404a56f61e265a21ec3f99610",
+      "pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md": "2acb707bbe33da4a4fb93fedb5e86a202d949e08",
+      "pydantic_ai_slim/pydantic_ai/providers/AGENTS.md": "45bf0045a166ca2a05450b8c46fce116750b48e3",
+      "pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md": "d9a659b96af7c4c8e567506cdb616dbd18c6ba17",
+      "pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md": "79e91d670b6f7a1c5ec7773bbedd8ee53cb84081",
+      "pydantic_ai_slim/pydantic_ai/ui/AGENTS.md": "7ab45a20b9b5497d5038a71f9c9f5fa9a9912f6c",
+      "pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md": "df8b110e959fcb9e0be0daae2d3cd7cf5a0a8e0d",
+      "pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md": "866def67d893b8387a50cd707a59dba956da6936",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md": "0327f8c9a328ce056dccf7020f6ec53e4e359220",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md": "915a28e75e704cc30fca522bba8a09e7e97f48c3",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md": "4f71e8bdc4d7538f0ec7f67f08775a17d170220f",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md": "3ed77e3447b45927ec90eed76194ee1187263543",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md": "01877e9534dca8b062a759e86445c0cd86794396",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md": "83a654810557e9420b95a134ef2e4b1aee647f7d",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md": "8fac60cc6793e11e3e49910d79b71ce1f920e82f",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md": "29f9d1d98d4835b0096f3b798358c3ea2ddf3a63",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md": "c6b7d4dee6c5b2e25a06e171fb8ee4fbfca3e490",
+      "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md": "40435a64216eba94b50e099ae97721141354e953",
+      "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md": "076872ac483e367fcad6cc6dd2b74828e12e5947",
+      "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md": "f3ee984bfaa5d963446e3103e22e0a1ed4259014",
+      "tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md": "b0a6d3ae159cb650121ca1ae04829321c38d92b3"
     },
     "source": "popular_stars",
     "archetype": "Engineering Craft",
@@ -40468,7 +40996,689 @@
     "pr_url": null,
     "status": "discovered",
     "llm_powered": true,
-    "analysis_reason": "model"
+    "analysis_reason": "model",
+    "evolution_history": [
+      {
+        "file": ".agents/skills/add-new-model/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "90acdb75a78e9a9575330874e123c21468b60c2c",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/add-new-model/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031913+00:00"
+      },
+      {
+        "file": ".agents/skills/adding-a-provider-api-feature/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "18507e9f216039904405341ccf9c2285d61d4406",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/adding-a-provider-api-feature/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031935+00:00"
+      },
+      {
+        "file": ".agents/skills/adopt-pr/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9e0206a51f30d071097369c44cf8de76e9002cd4",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/adopt-pr/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031939+00:00"
+      },
+      {
+        "file": ".agents/skills/branch-context/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "1acca80c628189d6180876cc17dd894697f8f64a",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/branch-context/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031941+00:00"
+      },
+      {
+        "file": ".agents/skills/complete-partial-pr/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c2461253c76393e2f89c58bb0ab297c45f24e013",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/complete-partial-pr/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031944+00:00"
+      },
+      {
+        "file": ".agents/skills/docs-parity-reviewer/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "58569cfbd80cb9e48740d17e2f4e099949daea03",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/docs-parity-reviewer/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031947+00:00"
+      },
+      {
+        "file": ".agents/skills/file-followup-issue/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "eadffdc687ac1001cbf22b0458fb944d525e4bdb",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/file-followup-issue/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031949+00:00"
+      },
+      {
+        "file": ".agents/skills/i-have-adhd/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "fdae54c46d631d1484db5a637658700e0c7f13da",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/i-have-adhd/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031951+00:00"
+      },
+      {
+        "file": ".agents/skills/initialize-worktree/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "638ef83737c92df90ec7627fcd1fee4758608646",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/initialize-worktree/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031953+00:00"
+      },
+      {
+        "file": ".agents/skills/poweruser-feature-audit/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5166a04be175878a660b851d372914e68f788e60",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/poweruser-feature-audit/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031955+00:00"
+      },
+      {
+        "file": ".agents/skills/pre-push-review/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3d0a284254b5a918b713884bac2f691da1036a36",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/pre-push-review/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031957+00:00"
+      },
+      {
+        "file": ".agents/skills/pushing-commits-to-the-repo/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "acd86adfa0f42eba9f168461880e942e5788c1c9",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/pushing-commits-to-the-repo/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031959+00:00"
+      },
+      {
+        "file": ".agents/skills/refresh-issue-brief/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "9d7acc72d4b011f27fa76b431a2b3c3398c40813",
+        "vibe_shift": "Rule file added",
+        "summary": ".agents/skills/refresh-issue-brief/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031961+00:00"
+      },
+      {
+        "file": ".claude/skills/testing-skill/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "e1d5b624e3766f1072d03f254750822117192c8c",
+        "vibe_shift": "Rule file added",
+        "summary": ".claude/skills/testing-skill/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031963+00:00"
+      },
+      {
+        "file": ".github/workflows/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "f5458d8ec1c9b300091ee7bf70bc0578fcc27d93",
+        "vibe_shift": "Rule file added",
+        "summary": ".github/workflows/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.031965+00:00"
+      },
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "99281368d4e6f6962279390b822aec08b72889cc",
+        "new_sha": "852fd1b7dc2515bfa074d332ee1137a2d2630574",
+        "vibe_shift": "Strengthened negative guardrails and architectural invariants.",
+        "summary": "Updated `AGENTS.md` with 5 added and 4 removed non-empty lines (net +2 lines, +161 est. tokens).",
+        "key_changes": [
+          "Added rule: be scoped to the problem you are solving: for a bug fix, make the narrowest implementation change that resolves the reported, reproduced beh",
+          "Added: PR titles feed directly into the release changelog. Write one as an imperative sentence naming the change — no `fix:` / `docs:` / `chore:` p",
+          "Added rule: `pydantic-ai-harness` in `src/pydantic_ai_harness/`: the [capability library](docs/harness/index.md) built on the packages above, with tests",
+          "Added rule: `pydantic-ai-pax` in `src/pydantic_ai_pax/`: a capability-aware terminal client built on the harness, with tests in `tests/pax/` and a guide",
+          "Removed rule: be scoped to the problem you are solving: for a bug fix, make the narrowest implementation change that resolves the reported, reproduced beh",
+          "Removed: PR titles feed directly into the release changelog. Write one as an imperative sentence naming the change — no `fix:` / `docs:` / `chore:` p"
+        ],
+        "llm_powered": false,
+        "analysis_reason": "identical_prompt_slices",
+        "timestamp": "2027-01-02T08:40:33.033110+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "change": "deleted",
+        "old_sha": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+        "new_sha": null,
+        "vibe_shift": "Rule file deleted",
+        "summary": "CLAUDE.md deleted.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_deleted",
+        "timestamp": "2027-01-02T08:40:33.033118+00:00"
+      },
+      {
+        "file": "docs/.cursor/rules.mdc",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b8fccccfda5340f58b8c3657939fa6e8541b37aa",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/.cursor/rules.mdc added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033120+00:00"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "13727bd1a4963d5cac75c0bdc674c4869cc7f657",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033122+00:00"
+      },
+      {
+        "file": "docs/harness/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5d22204d103ebb9c8a8c15582905f681d3f3e362",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/harness/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033124+00:00"
+      },
+      {
+        "file": "docs/model_aliases/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "ed4bf2553486338a13e0b0697e93b4b6a5a3ced0",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/model_aliases/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033126+00:00"
+      },
+      {
+        "file": "docs/realtime/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "80b5aeada236c381f54ed6e86215c13931add3de",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/realtime/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033128+00:00"
+      },
+      {
+        "file": "docs/realtime/gemini.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "a5b433cfb4f98d8d98f8e1414382cfdfbe3f0e19",
+        "vibe_shift": "Rule file added",
+        "summary": "docs/realtime/gemini.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033129+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "0327f8c9a328ce056dccf7020f6ec53e4e359220",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/advising-pydantic-ai-repos/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033131+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "915a28e75e704cc30fca522bba8a09e7e97f48c3",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033133+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "4f71e8bdc4d7538f0ec7f67f08775a17d170220f",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033134+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "3ed77e3447b45927ec90eed76194ee1187263543",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033136+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "01877e9534dca8b062a759e86445c0cd86794396",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033138+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "83a654810557e9420b95a134ef2e4b1aee647f7d",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033139+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "8fac60cc6793e11e3e49910d79b71ce1f920e82f",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033141+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "29f9d1d98d4835b0096f3b798358c3ea2ddf3a63",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033142+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c6b7d4dee6c5b2e25a06e171fb8ee4fbfca3e490",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033144+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "40435a64216eba94b50e099ae97721141354e953",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033145+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "f28992cb2ec20e91a1588e01a1fe66b6f10cb3e5",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033147+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/agent/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "a4fddbec2830bff0b5824ee116ba962ee9bb60bd",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/agent/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033148+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "72a1e056000317a40aa4675744df76bd361baff4",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033150+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "284230145e1e17bfdfee3b5cd0ac23124b1c305d",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033152+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "06894f114cf9d0a1331a4e156c65f6e2d8fb93a8",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/embeddings/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033153+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/images/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "375bcd35213eb012df94d50f8e91742594342eed",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/images/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033154+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/models/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "c35f9d0fd9303f64d24d1eaac7d0f2ee08c52e10",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/models/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033156+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "df8b110e959fcb9e0be0daae2d3cd7cf5a0a8e0d",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033157+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "866def67d893b8387a50cd707a59dba956da6936",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033158+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "e17fc6b3ec45937404a56f61e265a21ec3f99610",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033160+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "2acb707bbe33da4a4fb93fedb5e86a202d949e08",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033161+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/providers/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "45bf0045a166ca2a05450b8c46fce116750b48e3",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/providers/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033163+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "d9a659b96af7c4c8e567506cdb616dbd18c6ba17",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033164+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "79e91d670b6f7a1c5ec7773bbedd8ee53cb84081",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033166+00:00"
+      },
+      {
+        "file": "pydantic_ai_slim/pydantic_ai/ui/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "7ab45a20b9b5497d5038a71f9c9f5fa9a9912f6c",
+        "vibe_shift": "Rule file added",
+        "summary": "pydantic_ai_slim/pydantic_ai/ui/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033167+00:00"
+      },
+      {
+        "file": "src/pydantic_ai_harness/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "d7099f6feeeacd9b32e3cf5745d9a1dfdb87931d",
+        "vibe_shift": "Rule file added",
+        "summary": "src/pydantic_ai_harness/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033168+00:00"
+      },
+      {
+        "file": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "076872ac483e367fcad6cc6dd2b74828e12e5947",
+        "vibe_shift": "Rule file added",
+        "summary": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033169+00:00"
+      },
+      {
+        "file": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "f3ee984bfaa5d963446e3103e22e0a1ed4259014",
+        "vibe_shift": "Rule file added",
+        "summary": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033172+00:00"
+      },
+      {
+        "file": "src/pydantic_ai_pax/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "4cdcd1ed5fee6641428d46efc7bce04690860ffe",
+        "vibe_shift": "Rule file added",
+        "summary": "src/pydantic_ai_pax/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033173+00:00"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "fa3f12985a437a97e66a3af3a39c8892a10db448",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033174+00:00"
+      },
+      {
+        "file": "tests/benchmarks/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "5aec556040a13bc8b4c393180b0b61748f0c4913",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/benchmarks/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033176+00:00"
+      },
+      {
+        "file": "tests/harness/AGENTS.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b8de7d59e00887e7a12ab628863c884d0420f351",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/harness/AGENTS.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033177+00:00"
+      },
+      {
+        "file": "tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "b0a6d3ae159cb650121ca1ae04829321c38d92b3",
+        "vibe_shift": "Rule file added",
+        "summary": "tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:40:33.033179+00:00"
+      }
+    ],
+    "source_commit": "5cf9263a6dd94b765cd017b0e485f6ab841db518"
   },
   "FlorianBruniaux/claude-code-ultimate-guide": {
     "stars": 7684,
@@ -40545,17 +41755,53 @@
     "language": "Rust",
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "files": [
-      "AGENTS.md"
+      "AGENTS.md",
+      "skills/llmfit-advisor/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "ce2a980314bddbaaafdcb37c938fde250d8aa00e"
+      "AGENTS.md": "d6413c963bac16078882b369220f8a971cbd9649",
+      "skills/llmfit-advisor/SKILL.md": "de4407da62e83bfaffb18914d118196ca6b2e286"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
     "vibe": "Keep the core pure, the boundaries explicit, and every user-facing failure handled.",
     "discovered_at": "2026-12-13T15:13:19.714462+00:00",
     "pr_url": null,
-    "status": "discovered"
+    "status": "discovered",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "ce2a980314bddbaaafdcb37c938fde250d8aa00e",
+        "new_sha": "d6413c963bac16078882b369220f8a971cbd9649",
+        "vibe_shift": "The documentation moves toward more defensive validation and clearer module ownership as the project grows.",
+        "summary": "The agent guide adds new core modules for community benchmark review and release checks, plus a dedicated CSV export module. It also tightens cluster and family handling to exclude unsupported GPU sharing and infer precision from stored weight dtypes.",
+        "key_changes": [
+          "Added rule: `community_review.rs`: Flags community benchmark submissions that disagree with",
+          "Added: earlier runs, memory bandwidth, or a card's usual VRAM. CI runs it through the",
+          "Added: `review_community_benchmarks` example.",
+          "Added: repo's served precision from its name, then from its stored weight dtypes,",
+          "Removed: repo's served precision from its name, and ranks the fits. `plan_family`",
+          "Removed: JSON (GPU Feature Discovery labels, free GPUs per node)."
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:39:36.843351+00:00"
+      },
+      {
+        "file": "skills/llmfit-advisor/SKILL.md",
+        "change": "added",
+        "old_sha": null,
+        "new_sha": "de4407da62e83bfaffb18914d118196ca6b2e286",
+        "vibe_shift": "Rule file added",
+        "summary": "skills/llmfit-advisor/SKILL.md added.",
+        "key_changes": [],
+        "llm_powered": false,
+        "analysis_reason": "file_added",
+        "timestamp": "2027-01-02T08:39:36.843372+00:00"
+      }
+    ],
+    "source_commit": "5dbaede97bb8f4ac5991fd0047c5608f16c58edb"
   },
   "mesa/mesa": {
     "stars": 4007,
@@ -43681,7 +44927,7 @@
       "CLAUDE.md"
     ],
     "file_shas": {
-      "CLAUDE.md": "96a522ae4320224510a6eabeb53f4df400065948"
+      "CLAUDE.md": "af9029f49b433f790d49870faafb282616c588bc"
     },
     "source": "trending",
     "archetype": "Defensive Architect",
@@ -43721,8 +44967,28 @@
           "Removed: (`AnchorAt`), never your own `TextEditing.Map*`; an end tag typed over by hand `EndTagTyping`, never a caret jump; an editor's chip (a hint'"
         ],
         "timestamp": "2026-12-18T07:29:12.054776+00:00"
+      },
+      {
+        "file": "CLAUDE.md",
+        "change": "modified",
+        "old_sha": "96a522ae4320224510a6eabeb53f4df400065948",
+        "new_sha": "af9029f49b433f790d49870faafb282616c588bc",
+        "vibe_shift": "Toward leaner documentation backed by more automated, scriptable verification of UI and style rules.",
+        "summary": "The guidance file was tightened: command descriptions were shortened and new verification recipes were added. Developers now get explicit gates for comment length, pinned Vim, and richer screenshot scripting, making UI and style checks more mechanical.",
+        "key_changes": [
+          "Added rule: Passenger is an IDE for C# and modern .NET (CoreCLR only: no .NET Framework or Mono, Unity's Mono included; Unity on",
+          "Added: CoreCLR, Unity 7's editor and its players, is in; the one exception, Blazor's WebAssembly half debugged through the",
+          "Added: runtime's browser debug proxy, #586), written in C# on .NET 11 with an Avalonia 12 UI, for Windows, macOS and Linux.",
+          "Added: v0.3.0 shipped; the Backlog (https://github.com/Zaneris/passenger/milestone/2) holds what's next. Each issue says",
+          "Removed rule: Passenger is an IDE for C# and modern .NET (CoreCLR only: no .NET Framework or Mono, Unity's Mono included; Unity on CoreCLR, Unity 7's edit",
+          "Removed: Blazor's WebAssembly half debugged through the runtime's browser debug proxy, #586), written in C# on .NET 11 with an"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:40:45.080840+00:00"
       }
-    ]
+    ],
+    "source_commit": "b9682dc5b305f2469d19aa7aa537a69fead17ef3"
   },
   "vllm-project/vllm-ascend": {
     "stars": 3301,
@@ -45622,9 +46888,9 @@
       "apps/bgrep/AGENTS.md": "c5aa3e11662122498cbe24ab1bd0c0bcfcefb6b7",
       "compiler/llvm/AGENTS.md": "96252f6152fa7451e01b11bbc22d155daae466f7",
       "pkg/sql/AGENTS.md": "f51b461502aadc27155b0482821b5811c1c07e6a",
-      "pkg/terminal/AGENTS.md": "01a245f2828767f4d0fe86cae232d861d2abc2aa",
+      "pkg/terminal/AGENTS.md": "7366d0ef5fc13c2bce6c0b48a71fc2ffb3ef7270",
       "pkg/ui/AGENTS.md": "97d22f7938c2d03e37421bca217a6fbf1a2e35e2",
-      "skills/blood/SKILL.md": "91ccf9ad7d6fe0bcae70753cc55e8ea53c8764e8",
+      "skills/blood/SKILL.md": "4194af97c588c4051bb37ca436914fe1bd350b77",
       "pkg/ui/linux/AGENTS.md": "7f7afaaee6fd9268a407a2a4c6e065aa3efe2ff5"
     },
     "source": "popular_stars",
@@ -45979,9 +47245,46 @@
         "llm_powered": true,
         "analysis_reason": "model",
         "timestamp": "2027-01-01T09:01:23.777528+00:00"
+      },
+      {
+        "file": "pkg/terminal/AGENTS.md",
+        "change": "modified",
+        "old_sha": "01a245f2828767f4d0fe86cae232d861d2abc2aa",
+        "new_sha": "7366d0ef5fc13c2bce6c0b48a71fc2ffb3ef7270",
+        "vibe_shift": "A minor tightening of the documented host entry contract, with no broader shift in direction.",
+        "summary": "The only substantive change removes `Host.open_options` from the list of entry points that receive `std.sys.Env` to guard startup probes inside GNU screen. The rest is line wrapping, so development guidance is effectively unchanged apart from that narrower API contract.",
+        "key_changes": [
+          "Added rule: One host: `terminal.Host` owns entry, input, resize and teardown. Callers supply",
+          "Added: `terminal.HostSys`, `std.os.Libc` and `std.os.ExitCleanup`, plus `std.sys.Env` at entry",
+          "Added: (`Host.open`, `host_open_fds`) to guard startup probes inside GNU screen.",
+          "Added: `terminal.run_options()` also reads the step clock switch through `std.sys.Env`.",
+          "Removed rule: One host: `terminal.Host` owns entry, input, resize and teardown. Callers supply `terminal.HostSys`, `std.os.Libc` and `std.os.ExitCleanup`,"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:40:14.186214+00:00"
+      },
+      {
+        "file": "skills/blood/SKILL.md",
+        "change": "modified",
+        "old_sha": "91ccf9ad7d6fe0bcae70753cc55e8ea53c8764e8",
+        "new_sha": "4194af97c588c4051bb37ca436914fe1bd350b77",
+        "vibe_shift": "A minor editorial polish that keeps the guide's direction unchanged.",
+        "summary": "The Blood skill guide was lightly copy-edited for concision, with no change to the language rules, workflow, or API signatures. Its effect on development is negligible: the same guidance on package search, testing, and first-try syntax remains intact.",
+        "key_changes": [
+          "Added: description: Write, test and ship Blood code or work on the Blood compiler. Use for `.blood` files, `package.blood`/`workspace.blood`, a Blo",
+          "Added rule: Before coding: `blood pkg search <kw>` (offline), `blood map --sig 'std.*<kw>*'`, [Already Exists](#already-exists) before writing any reusa",
+          "Added rule: No upfront dump: don't `cat`/read whole `references/*.md` or `blood guide <topic>`; grep one section when stuck.",
+          "Added rule: `str`: `s.push(t)` (not `.push_str`). `s[a..b]` is `str` (borrows `s`; `.clone()` owns/stores, `: view str` for view); `.to_owned()` for `vi",
+          "Removed: description: Write, test and ship Blood code, or work on the Blood compiler. Use when a task touches `.blood` files, a `package.blood` or `w",
+          "Removed rule: Before coding: run `blood pkg search <kw>` (offline) and `blood map --sig 'std.*<kw>*'` (plus [Already Exists](#already-exists)) before writ"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:40:16.092128+00:00"
       }
     ],
-    "source_commit": "82587cdd1bdcfb8049b6f85697d2f4493abe4a3a",
+    "source_commit": "91cdf4c9dbb23e4dc9caa39973aed2f6724b6801",
     "llm_powered": true,
     "analysis_reason": "model"
   },
@@ -49476,7 +50779,7 @@
       "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md"
     ],
     "file_shas": {
-      "AGENTS.md": "91c0fe8b19e87d5769caa89e56122dd2ed5090f7",
+      "AGENTS.md": "91a56d7b64c1b306538f3a8a251d120902a62701",
       ".cursor/rules/code-comments.mdc": "12b7cffa043ec7add35eaf28b96e6b98bbd517a0",
       ".cursor/rules/docs-snippet-workflow.mdc": "dd3f36d7c89d29bd786cbd2e7890876a1b34a436",
       ".cursor/rules/docs-writing-style.mdc": "2e4cb9fa54f30d3e9ba4636e853a1fa2f29c6127",
@@ -49491,7 +50794,26 @@
       "sdks/ruby/src/CLAUDE.md": "130b20a9459e596809f2ea01186b84dae738adb6",
       "cmd/hatchet-cli/cli/skill-assets/hatchet-cli/SKILL.md": "6d8b99065180023f7916def086888a84020b9e7a"
     },
-    "source_commit": "9cd8eebfae55a60f83ee1bb47457e34c1e54ec63"
+    "source_commit": "68e5b9e4d087c11985bddfa13291988cc96a3962",
+    "evolution_history": [
+      {
+        "file": "AGENTS.md",
+        "change": "modified",
+        "old_sha": "91c0fe8b19e87d5769caa89e56122dd2ed5090f7",
+        "new_sha": "91a56d7b64c1b306538f3a8a251d120902a62701",
+        "vibe_shift": "The guidance becomes more gatekeeping and process-heavy, prioritizing maintainer bandwidth over open contribution.",
+        "summary": "The rules now open with a mandatory pre-work section requiring contributors to read CONTRIBUTING.md and AI_POLICY.md and to gate issues and pull requests on maintainer-vouched status. This shifts the file from purely technical conventions toward policing agent-generated contribution volume and protecting maintainer time.",
+        "key_changes": [
+          "Added section: `Before You Start`",
+          "Added: Read [CONTRIBUTING.md](./CONTRIBUTING.md) and [AI_POLICY.md](./AI_POLICY.md) before writing any code or opening an issue, discussion, or pul",
+          "Added: You must also follow these guidelines before opening a pull request or an issue:",
+          "Added section: `Issues`"
+        ],
+        "llm_powered": true,
+        "analysis_reason": "model",
+        "timestamp": "2027-01-02T08:39:26.997643+00:00"
+      }
+    ]
   },
   "bytedance/deer-flow": {
     "stars": 88449,
@@ -49862,5 +51184,131 @@
       ".agents/skills/list-my-plugin/SKILL.md": "69a948f5bce23fcba706cdd5af4dc009014fda8e"
     },
     "source_commit": "c2da6f9ea320599e84d8c49d2c1c86f97e355d19"
+  },
+  "google/osv-scanner": {
+    "stars": 12760,
+    "language": "Go",
+    "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "archetype": "Engineering Craft",
+    "vibe": "A disciplined external contributor who ships one surgical change at a time and lets names, types, and tests do the talking.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-02T08:41:51.104593+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "bb7ea54182b6da0702ca55710abc3921ecdcb16d"
+    },
+    "source_commit": "b480ca7ea5bb4f5fcc155cdb7195fce44191ddb6"
+  },
+  "huggingface/speech-to-speech": {
+    "stars": 14919,
+    "language": "Python",
+    "description": "Build voice agents with open-source models",
+    "archetype": "Defensive Architect",
+    "vibe": "Guardrails first: no surprise merges, no rewritten history, no untested prompt changes.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-02T08:41:55.972954+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "86335812f94e9cd633ee1be6d654045f187ed8e2"
+    },
+    "source_commit": "b36689b4ca0001ddd77228e2247d77a47800eed3"
+  },
+  "NVIDIA/SkillEvaluator": {
+    "stars": 6089,
+    "language": "Python",
+    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "archetype": "Engineering Craft",
+    "vibe": "Docs are code: every page has a contract, a gate, and a reader's next action.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-02T08:42:03.122134+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "docs/AGENTS.md",
+      "examples/receivables-aging/SKILL.md",
+      "examples/revenue-retention/SKILL.md",
+      "examples/shared-answer-key/SKILL.md",
+      "skills/skillevaluator/SKILL.md",
+      "tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md",
+      "tests/fixtures/skills/lookup-code/SKILL.md",
+      "tests/fixtures/skills/simple/SKILL.md",
+      "src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md",
+      "src/skillevaluator/tier3/reference_skills/calculator/SKILL.md",
+      "src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md",
+      "src/skillevaluator/tier3/reference_skills/task-list/SKILL.md",
+      "src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md"
+    ],
+    "file_shas": {
+      "docs/AGENTS.md": "f4e50993d77ffb128f7592990306829ea6f39411",
+      "examples/receivables-aging/SKILL.md": "29d4b72c76c0002ebec34b81f81e7e85f396b4bb",
+      "examples/revenue-retention/SKILL.md": "24779302c840d5dd75e31dc77418fec4786dca4a",
+      "examples/shared-answer-key/SKILL.md": "ee495a8f54f1d9eed2d344d7cff51f9047d2374a",
+      "skills/skillevaluator/SKILL.md": "49f3ba32785bf02f88b110de8e8f17d1d5725e85",
+      "tests/fixtures/skillspector-2.13.3-reference-caveat/SKILL.md": "b02334a6a9a701bb9a4841a63e7878f0a3b709f8",
+      "tests/fixtures/skills/lookup-code/SKILL.md": "bd5af2945c7788930adb3076eecbf98a865c73c9",
+      "tests/fixtures/skills/simple/SKILL.md": "25996489ea3992371fff8a5f9ce74577f7b95b75",
+      "src/skillevaluator/tier3/reference_skills/api-caller/SKILL.md": "85b22c782b126dcbc5169e7880d7b895561f76a6",
+      "src/skillevaluator/tier3/reference_skills/calculator/SKILL.md": "3719fdf40209921093c40686b49aaafece78696c",
+      "src/skillevaluator/tier3/reference_skills/create-custom-grader/SKILL.md": "e0f0469de7fc98b7a5e893062fdd2a7f9b03a4f0",
+      "src/skillevaluator/tier3/reference_skills/task-list/SKILL.md": "de1668dbda33c113e117282e25cbc00399432708",
+      "src/skillevaluator/tier3/reference_skills/text-analyzer/SKILL.md": "f51c9448c66b94edf1054d2952fa6a7412c52fe4"
+    },
+    "source_commit": "276bf5395e29ddd9d9b25e7489da30a2daa9a927"
+  },
+  "DavidHDev/react-bits": {
+    "stars": 56995,
+    "language": "JavaScript",
+    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "archetype": "Engineering Craft",
+    "vibe": "Design the page someone came to see, then make the motion earn its place.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-02T08:42:06.658395+00:00",
+    "source": "trending",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "skills/react-bits/SKILL.md"
+    ],
+    "file_shas": {
+      "skills/react-bits/SKILL.md": "56ac3773b3a8bb4704047ece0549841a0196a82d"
+    },
+    "source_commit": "4c1952cc331503abf366deb89df63eaca81f74d3"
+  },
+  "shanselman/gputaskman": {
+    "stars": 4256,
+    "language": "Python",
+    "description": "A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).",
+    "archetype": "Defensive Architect",
+    "vibe": "Every byte must confess its provenance — measured, inferred, or unknown — or it doesn't get summed.",
+    "llm_powered": true,
+    "analysis_reason": "model",
+    "discovered_at": "2027-01-02T08:42:11.862094+00:00",
+    "source": "popular_stars",
+    "pr_url": null,
+    "status": "discovered",
+    "files": [
+      "AGENTS.md",
+      ".github/skills/verify/SKILL.md"
+    ],
+    "file_shas": {
+      "AGENTS.md": "fc1edd0bb23c3605fe7adc64b07a4f57b50de577",
+      ".github/skills/verify/SKILL.md": "86ab6682c65ee5ec4afe962066628ae1084a31a4"
+    },
+    "source_commit": "754fc72c2c5478e4b1103560b69a25913fe69141"
   }
 }
